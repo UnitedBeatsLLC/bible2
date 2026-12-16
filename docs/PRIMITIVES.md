@@ -73,7 +73,7 @@ Recorded so the decision is traceable and can be revisited if recurrence appears
 | Candidate | Passage | Reason held |
 |---|---|---|
 | Breathe / Breath | Gen 2:7 | Single occurrence so far; beats record it locally. Add if it recurs load-bearing (e.g. Ezekiel 37). |
-| Hide | Gen 3:8, 3:10; Ex 2:2–3 | Strengthened at Exodus Unit 1: a mother hides the deliverer three months, and his survival turns on it — but still one actor's act in one scene. Add if a second, independent hiding carries plot weight (next expected test: the spies at Jericho, Josh 2). |
+| Hide | Gen 3:8, 3:10; Ex 2:2–3; Josh 2 | CLOSED without addition at Joshua Unit 1, on the candidacy's own named test. Josh 2 was read in full: Rahab's hiding of the spies is a narrated beat carried by Deceive and ordinary concealment as staging; nothing in the passage names hiding, turns a sentence on it, or makes it the ground of the outcome (which turns on Rahab's confession and covenant). Reopens only if a passage commands hiding by name, or makes hiding itself the pivot of a sentence's verdict — Deuteronomy's "I will hide my face" is an idiom of abandonment, logged there as such, not an instance. |
 | Mark (of Cain) | Gen 4:15 | Nature never described, no clear recurrence as the same primitive; its function (protection) is expressed with Bless/Judge. |
 | Take (God takes a person) | Gen 5:24 | Single occurrence (Enoch). Add if it recurs (e.g. Elijah, 2 Kings 2). |
 | Tower | Gen 11:4–5 | Rare recurrence, no matching weight; expressed as City + the builders' aims. |
