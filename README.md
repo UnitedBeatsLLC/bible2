@@ -87,8 +87,8 @@ addition. Numbers is complete: 13 of 13 units reduced and rewritten
 (Num 1:1 – 36:13) under `books/numbers/`, with the book close in that
 folder's index. Numbers added Believe (Unit 6, at its named proving
 ground, Num 14:11) — the registry stands at 26 additions beyond the
-seed set. Deuteronomy is open: Units 1–6 reduced and rewritten
-(Deut 1:1 – 11:32) under `books/deuteronomy/`; Unit 7 (Deut 12–14, the
-one place of worship) is next. Deuteronomy added Love (Unit 6, at the
+seed set. Deuteronomy is open: Units 1–8 reduced and rewritten
+(Deut 1:1 – 18:22) under `books/deuteronomy/`; Unit 9 (Deut 19–21,
+refuge and war) is next. Deuteronomy added Love (Unit 6, at the
 narrowed test of Deut 10:18–19) — the registry stands at 27 additions
 beyond the seed set.
