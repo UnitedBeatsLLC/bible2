@@ -28,6 +28,6 @@ one file per unit. Disagreements and tensions are kept as data.
 | 6 | Bathsheba; Nathan; the sentence | 2 Sam 11:1 – 12:31 | reduced + rewritten |
 | 7 | Amnon and Tamar; Absalom's return | 2 Sam 13:1 – 14:33 | reduced + rewritten |
 | 8 | Absalom's revolt; the flight | 2 Sam 15:1 – 16:23 | reduced + rewritten |
-| 9 | The war; Absalom's death; the grief | 2 Sam 17:1 – 19:8 | pending |
-| 10 | The return; Sheba's revolt | 2 Sam 19:9 – 20:26 | pending |
+| 9 | The war; Absalom's death; the grief | 2 Sam 17:1 – 19:8 | reduced + rewritten |
+| 10 | The return; Sheba's revolt | 2 Sam 19:9 – 20:26 | reduced + rewritten |
 | 11 | Appendix: famine, warriors, song, census | 2 Sam 21:1 – 24:25 | pending |
