@@ -26,8 +26,8 @@ one file per unit. Disagreements and tensions are kept as data.
 | 4 | Samuel judge; the demand for a king | 1 Sam 7:3 – 8:22 | reduced + rewritten |
 | 5 | Saul anointed and proven | 1 Sam 9:1 – 11:15 | reduced + rewritten |
 | 6 | Farewell; the unlawful sacrifice; Michmash | 1 Sam 12:1 – 14:52 | reduced + rewritten |
-| 7 | Amalek; the rejection; David anointed | 1 Sam 15:1 – 16:23 | pending |
-| 8 | Goliath; the court; the jealousy | 1 Sam 17:1 – 19:24 | pending |
+| 7 | Amalek; the rejection; David anointed | 1 Sam 15:1 – 16:23 | reduced + rewritten |
+| 8 | Goliath; the court; the jealousy | 1 Sam 17:1 – 19:24 | reduced + rewritten |
 | 9 | Jonathan's covenant; the flight; Nob | 1 Sam 20:1 – 22:23 | pending |
 | 10 | The wilderness years; Saul spared twice; Abigail | 1 Sam 23:1 – 26:25 | pending |
 | 11 | Ziklag; Endor | 1 Sam 27:1 – 28:25 | pending |
