@@ -34,6 +34,30 @@ down there, then surface with a version that reads clean.
   yet a primitive.
 - Tooling, when it arrives, follows the workspace language policy: Go by default.
 
+## Sources
+
+The project charter never designated a base translation, and this note
+records the actual state of affairs rather than retroactively inventing
+one (added Dec 16, 2026, after the question was raised by the bible2 show
+adaptation):
+
+- **§2 Reductions quote the English Standard Version (ESV), in effect.**
+  A spot-check on Dec 16, 2026 compared 12 quoted lines sampled across
+  Genesis and Exodus unit files against the ESV text (via BibleGateway /
+  esv.org): 12 of 12 matched the ESV word-for-word, modulo punctuation
+  and the small-caps rendering of the divine name. Sample: Gen 3:13;
+  35:10; 38:26; 40:8; 41:16; 50:20; 50:25; Ex 4:21; 4:25; 5:2; 9:16;
+  12:11. Treat every §2 quotation as an ESV quotation for rights and
+  credit purposes (ESV © Crossway) unless and until the project formally
+  designates otherwise.
+- **§3 Rewrites are original bible2 paraphrase**, written from the
+  reductions; they are not quotations of any published translation.
+- **§4 Disagreements / tensions** frequently work from the underlying
+  Hebrew and from comparison across translations.
+- Adaptations (including the bible2 show) should credit bible2 and derive
+  dialogue from the §3 rewrites; §2 verbatim lifts are ESV quotation and
+  fall under Crossway's permission policy.
+
 ## Status
 
 Founded Dec 16, 2026. Seed work: the primitive hierarchy (`docs/PRIMITIVES.md`) and
