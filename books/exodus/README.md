@@ -22,8 +22,8 @@ Believe, Provide, Wrestle.
 | 3 | Bricks without straw; "who is the LORD?" | Ex 5:1 – 7:7 | reduced + rewritten |
 | 4 | The nine signs against Egypt | Ex 7:8 – 10:29 | reduced + rewritten |
 | 5 | Passover; the night of leaving; the firstborn | Ex 11:1 – 13:16 | reduced + rewritten |
-| 6 | The sea; the song | Ex 13:17 – 15:21 | pending |
-| 7 | Water, manna, quail; Amalek; Jethro | Ex 15:22 – 18:27 | pending |
+| 6 | The sea; the song | Ex 13:17 – 15:21 | reduced + rewritten |
+| 7 | Water, manna, quail; Amalek; Jethro | Ex 15:22 – 18:27 | reduced + rewritten |
 | 8 | Sinai; the covenant; the ten words | Ex 19:1 – 20:26 | pending |
 | 9 | The book of the covenant; the covenant sealed | Ex 21:1 – 24:18 | pending |
 | 10 | The tabernacle pattern; the tablets given | Ex 25:1 – 31:18 | pending |
@@ -68,3 +68,11 @@ is noted here.
   built with Goshen set apart (8:22–23; 9:4, 26; 10:23; 11:7) — "that you may
   know that the LORD makes a distinction between Egypt and Israel." The
   distinction, not only the damage, is the signs' stated content.
+- **Genesis's closing promise, kept on the record** (Unit 6): Joseph's oath
+  (Gen 50:24–25) is discharged at Ex 13:19, with Joseph's words quoted back
+  inside the discharge. The cross-book hand-off the Genesis close left open
+  is closed by the text itself.
+- **Test runs both ways** (Unit 7): God tests Israel (15:25; 16:4) and
+  Israel tests God (17:2, 7) — the same act-word, opposite directions, one
+  the covenant's discipline and the other the offense a place is named for.
+  Test was added to the registry on the bidirectional evidence.

@@ -18,7 +18,7 @@
   Priest
 - **Action** — Create, Speak, Command, Covenant, Bless, Curse, Judge, Redeem,
   Sacrifice, Heal, Teach, Die, Rise, Separate, Fill, Rest, Form, Eat, Deceive, Kill,
-  Scatter, Remember, Rename, Harden
+  Scatter, Remember, Rename, Harden, Test
 - **Place** — Heaven, Earth, Sea, Garden, Wilderness, Temple, City
 - **Object** — Word, Light, Water, Bread, Blood, Stone, Tree, Ark, Cross, Dust,
   Altar, Sign, Dream
@@ -59,7 +59,8 @@ only when a passage proves the existing set cannot express its beat.
 | Remember | Action | Gen 8:1 (God remembered Noah); Gen 19:29 (God remembered Abraham, and sent Lot out) — candidate held from Unit 6, resolved by recurrence outside the flood. Cross-book confirmation: Ex 2:24 (God remembered his covenant with Abraham, Isaac, and Jacob) | 9 |
 | Rename | Action | Gen 17:5, 17:15 (Abram → Abraham, Sarai → Sarah); Gen 32:28 (Jacob → Israel), repeated at Gen 35:10 — candidate held from Unit 9, resolved at the second covenant-turn renaming | 13 |
 | Dream | Object | Gen 37:5–10 (Joseph's dreams cause the hatred and the sale aims to falsify them); Gen 40:5–8 (interpretations on which lives turn; "interpretations belong to God") — candidate held from Unit 11, resolved where dreams became plot content | 14 |
-| Harden | Action | Ex 4:21 (announced, God as agent); Ex 8:15 (Pharaoh hardens his own heart); Ex 9:12 (first performed, God); Ex 11:10 (narrator's summary, God) — candidate held from Exodus Unit 2, resolved at the plagues close on the complete 14-instance table (God 4, Pharaoh 3, unstated/stative 7). The primitive's agent is a recorded variable: the text varies the attribution deliberately | Exodus 5 |
+| Harden | Action | Ex 4:21 (announced, God as agent); Ex 8:15 (Pharaoh hardens his own heart); Ex 9:12 (first performed, God); Ex 11:10 (narrator's summary, God) — candidate held from Exodus Unit 2, resolved at the plagues close on the complete 14-instance table (God 4, Pharaoh 3, unstated/stative 7). The primitive's agent is a recorded variable: the text varies the attribution deliberately. Extended at the sea: Ex 14:4, 17 (announced, God), 14:8 (performed, God) — after the plagues close, no Pharaoh-subject instance occurs | Exodus 5 |
+| Test | Action | Gen 22:1 ("God tested Abraham," narrator's voice); Ex 15:25 ("there he tested them," narrator's voice); Ex 16:4 ("that I may test them, whether they will walk in my law or not," God's voice); Ex 17:7 (Israel tests the LORD — the reverse direction, named in the place Massah) — candidate held from Genesis Unit 10, resolved in Exodus Unit 7 where the pattern recurs in both directions. Like Harden, its agent and direction are recorded variables; the difference between the directions is content | Exodus 7 |
 
 ## Candidates considered and NOT added
 
@@ -75,7 +76,6 @@ Recorded so the decision is traceable and can be revisited if recurrence appears
 | Tower | Gen 11:4–5 | Rare recurrence, no matching weight; expressed as City + the builders' aims. |
 | Promise (as an act distinct from Covenant) | Gen 12:2–3; 13:14–17 | The text itself marks the difference — promises become a *made* covenant only at Gen 15:18 — but Covenant + Speak expresses every beat without loss so far. Add if a passage turns on the distinction. |
 | Believe / faith | Gen 15:6 | One beat so far, in its own context. Registry waits until the pattern of its use, not its later theology, shows what kind of primitive it is. |
-| Test (God tests) | Gen 22:1 | Stated once, in the narrator's voice. Add if the stated pattern recurs (e.g. Ex 15:25; Deut 8). |
 | Provide | Gen 22:8, 22:14 | Frames the binding of Isaac, but every beat is expressed through Sacrifice, Bless, and the Angel's intervention without loss. Emphasis is not necessity. |
 | Wrestle | Gen 32:24–25 | One literal narrative instance (plus Rachel's figurative use at Gen 30:8). The Peniel scene's beats are expressed through touch, Speak, Bless, and Rename without loss. Held despite the scene's centrality — centrality is not recurrence. |
 | Forgive | Gen 50:17 (the word's only Genesis occurrence, inside the brothers' possibly invented message) | Closed WITHOUT addition at the Genesis book close (Unit 16): Joseph reconciles across Gen 45 and 50 without ever performing or naming forgiveness, and keeps "you meant evil" as his verdict. Reopens only if a later book shows forgiving as a stated act (first test: Ex 34:9), with Gen 50:17 cited back. |
