@@ -20,8 +20,8 @@ file per unit. Disagreements and tensions are kept as data.
 |---|-------|--------|--------|
 | 1 | The retelling begins: Horeb to Kadesh | Deut 1:1 – 1:46 | reduced + rewritten |
 | 2 | The long way round; Sihon and Og; the plea refused | Deut 2:1 – 3:29 | reduced + rewritten |
-| 3 | The charge: obey and remember; Horeb and the formless voice | Deut 4:1 – 4:49 | pending |
-| 4 | The Ten Words, second telling | Deut 5:1 – 5:33 | pending |
+| 3 | The charge: obey and remember; Horeb and the formless voice | Deut 4:1 – 4:49 | reduced + rewritten |
+| 4 | The Ten Words, second telling | Deut 5:1 – 5:33 | reduced + rewritten |
 | 5 | Hear, O Israel; teaching the children; the wilderness remembered | Deut 6:1 – 8:20 | pending |
 | 6 | The calf retold; the second tablets; blessing and curse set forth | Deut 9:1 – 11:32 | pending |
 | 7 | One place; false prophets; the foods again | Deut 12:1 – 14:29 | pending |
