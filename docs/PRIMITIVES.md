@@ -18,7 +18,7 @@
   Priest
 - **Action** — Create, Speak, Command, Covenant, Bless, Curse, Judge, Redeem,
   Sacrifice, Heal, Teach, Die, Rise, Separate, Fill, Rest, Form, Eat, Deceive, Kill,
-  Scatter, Remember, Rename
+  Scatter, Remember, Rename, Harden
 - **Place** — Heaven, Earth, Sea, Garden, Wilderness, Temple, City
 - **Object** — Word, Light, Water, Bread, Blood, Stone, Tree, Ark, Cross, Dust,
   Altar, Sign, Dream
@@ -59,6 +59,7 @@ only when a passage proves the existing set cannot express its beat.
 | Remember | Action | Gen 8:1 (God remembered Noah); Gen 19:29 (God remembered Abraham, and sent Lot out) — candidate held from Unit 6, resolved by recurrence outside the flood. Cross-book confirmation: Ex 2:24 (God remembered his covenant with Abraham, Isaac, and Jacob) | 9 |
 | Rename | Action | Gen 17:5, 17:15 (Abram → Abraham, Sarai → Sarah); Gen 32:28 (Jacob → Israel), repeated at Gen 35:10 — candidate held from Unit 9, resolved at the second covenant-turn renaming | 13 |
 | Dream | Object | Gen 37:5–10 (Joseph's dreams cause the hatred and the sale aims to falsify them); Gen 40:5–8 (interpretations on which lives turn; "interpretations belong to God") — candidate held from Unit 11, resolved where dreams became plot content | 14 |
+| Harden | Action | Ex 4:21 (announced, God as agent); Ex 8:15 (Pharaoh hardens his own heart); Ex 9:12 (first performed, God); Ex 11:10 (narrator's summary, God) — candidate held from Exodus Unit 2, resolved at the plagues close on the complete 14-instance table (God 4, Pharaoh 3, unstated/stative 7). The primitive's agent is a recorded variable: the text varies the attribution deliberately | Exodus 5 |
 
 ## Candidates considered and NOT added
 
@@ -69,7 +70,6 @@ Recorded so the decision is traceable and can be revisited if recurrence appears
 | Breathe / Breath | Gen 2:7 | Single occurrence so far; beats record it locally. Add if it recurs load-bearing (e.g. Ezekiel 37). |
 | Hide | Gen 3:8, 3:10; Ex 2:2–3 | Strengthened at Exodus Unit 1: a mother hides the deliverer three months, and his survival turns on it — but still one actor's act in one scene. Add if a second, independent hiding carries plot weight (next expected test: the spies at Jericho, Josh 2). |
 | Fear (of God) | Ex 1:17, 1:21; Gen 42:18 | Logged at Exodus Unit 1. In both books it is the stated motive for refusing a cruel course (the midwives defying the decree; Joseph's credential to his brothers). Scenes so far are carried by existing primitives; held because its recurrence pattern — the shape that produced Remember and Dream — is worth one more proving. |
-| Harden (heart) | Ex 4:21; 7:3 | Logged at Exodus Unit 2, tracked at Unit 3. So far only God-announced instances, stated as policy before the plagues begin. The plagues narrative alternates subjects (God hardens / Pharaoh hardens / subject unstated); decision deferred to the plagues close (Exodus Unit 5) with the full instance table in hand. |
 | Mark (of Cain) | Gen 4:15 | Nature never described, no clear recurrence as the same primitive; its function (protection) is expressed with Bless/Judge. |
 | Take (God takes a person) | Gen 5:24 | Single occurrence (Enoch). Add if it recurs (e.g. Elijah, 2 Kings 2). |
 | Tower | Gen 11:4–5 | Rare recurrence, no matching weight; expressed as City + the builders' aims. |

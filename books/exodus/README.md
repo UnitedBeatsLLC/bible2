@@ -20,8 +20,8 @@ Believe, Provide, Wrestle.
 | 1 | A new king; oppression; Moses born and exiled | Ex 1:1 – 2:25 | reduced + rewritten |
 | 2 | The burning bush; the call; signs; the return | Ex 3:1 – 4:31 | reduced + rewritten |
 | 3 | Bricks without straw; "who is the LORD?" | Ex 5:1 – 7:7 | reduced + rewritten |
-| 4 | The nine signs against Egypt | Ex 7:8 – 10:29 | pending |
-| 5 | Passover; the night of leaving; the firstborn | Ex 11:1 – 13:16 | pending |
+| 4 | The nine signs against Egypt | Ex 7:8 – 10:29 | reduced + rewritten |
+| 5 | Passover; the night of leaving; the firstborn | Ex 11:1 – 13:16 | reduced + rewritten |
 | 6 | The sea; the song | Ex 13:17 – 15:21 | pending |
 | 7 | Water, manna, quail; Amalek; Jethro | Ex 15:22 – 18:27 | pending |
 | 8 | Sinai; the covenant; the ten words | Ex 19:1 – 20:26 | pending |
@@ -58,3 +58,13 @@ is noted here.
 - **Obedience makes it worse first** (Unit 3): the mission's first result is
   a heavier quota, and both Moses (5:22) and the foremen (5:21) say so on the
   record. The book does not hide its own cost curve.
+- **The hardening table, closed** (Units 4–5): 14 instances in the signs
+  narrative — God 4, Pharaoh 3, unstated/stative 7, plus 2 announcements
+  (4:21; 7:3). Harden was added to the registry at the plagues close
+  (Exodus Unit 5) as an action whose agent is a recorded variable, because
+  the text varies the attribution deliberately and no single-cause account
+  survives the table.
+- **The distinction** (Units 4–5): from the fourth sign onward the signs are
+  built with Goshen set apart (8:22–23; 9:4, 26; 10:23; 11:7) — "that you may
+  know that the LORD makes a distinction between Egypt and Israel." The
+  distinction, not only the damage, is the signs' stated content.
