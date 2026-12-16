@@ -107,4 +107,6 @@ the book close in that folder's index; Ruth added no primitives and
 logged one candidate (Hesed). First Samuel is open: Units 1–2
 reduced and rewritten (1 Sam 1:1 – 31:13) under
 `books/first-samuel/`, with the book close in that folder's index.
-First Samuel added no primitives. Second Samuel is next.
+First Samuel added no primitives. Second Samuel is open: Units 1–2
+reduced and rewritten (2 Sam 1:1 – 4:12) under `books/second-samuel/`;
+Unit 3 (2 Sam 5–6, Jerusalem and the ark) is next.
