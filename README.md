@@ -108,5 +108,6 @@ logged one candidate (Hesed). First Samuel is open: Units 1–2
 reduced and rewritten (1 Sam 1:1 – 31:13) under
 `books/first-samuel/`, with the book close in that folder's index.
 First Samuel added no primitives. Second Samuel is open: Units 1–2
-reduced and rewritten (2 Sam 1:1 – 20:26) under `books/second-samuel/`;
-Unit 11 (2 Sam 21–24, the appendix) and the book close are next.
+reduced and rewritten (2 Sam 1:1 – 24:25) under
+`books/second-samuel/`, with the book close in that folder's index.
+Second Samuel added no primitives. First Kings is next.
