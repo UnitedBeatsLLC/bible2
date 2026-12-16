@@ -74,3 +74,4 @@ Recorded so the decision is traceable and can be revisited if recurrence appears
 | Rename (as a covenant act) | Gen 17:5, 17:15 | Both renamings happen inside one covenant event. Add if renaming recurs at a covenant turn (Jacob → Israel, Gen 32/35). |
 | Test (God tests) | Gen 22:1 | Stated once, in the narrator's voice. Add if the stated pattern recurs (e.g. Ex 15:25; Deut 8). |
 | Provide | Gen 22:8, 22:14 | Frames the binding of Isaac, but every beat is expressed through Sacrifice, Bless, and the Angel's intervention without loss. Emphasis is not necessity. |
+| Dream | Gen 20:3; 28:12; 31:11, 31:24 | So far a dream is the setting for a Speak beat, never an act the plot turns on by itself. Decision deferred to the Joseph units (Gen 37–41), where dreams are content that drives events; decide there. |

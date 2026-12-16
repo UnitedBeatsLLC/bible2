@@ -21,8 +21,8 @@ proving passage for each.
 | 8 | Abraham called, covenant, and Egypt | Gen 12:1 – 15:21 | reduced + rewritten |
 | 9 | Hagar, Ishmael, circumcision, Sodom | Gen 16:1 – 19:38 | reduced + rewritten |
 | 10 | Isaac born, the binding, Sarah's death | Gen 20:1 – 23:20 | reduced + rewritten |
-| 11 | Rebekah, Jacob and Esau born | Gen 24:1 – 25:34 | pending |
-| 12 | Jacob: blessing stolen, ladder, wives, children | Gen 26:1 – 31:55 | pending |
+| 11 | Rebekah, Jacob and Esau born | Gen 24:1 – 25:34 | reduced + rewritten |
+| 12 | Jacob: blessing stolen, ladder, wives, children | Gen 26:1 – 31:55 | reduced + rewritten |
 | 13 | Jacob wrestles, Esau reconciled, Dinah | Gen 32:1 – 34:31 | pending |
 | 14 | Joseph sold, Judah and Tamar, prison | Gen 35:1 – 40:23 | pending |
 | 15 | Joseph rises, brothers come, family moves to Egypt | Gen 41:1 – 47:31 | pending |
@@ -62,3 +62,11 @@ is noted here.
   Isaac, not the firstborn Ishmael (21:12) — the pattern from Unit 4 narrows
   into the covenant line itself, while the displaced elder remains blessed
   (21:13) and "God was with the boy" (21:20).
+- **The oracle before the acts** (Unit 11): "the older shall serve the
+  younger" (25:23) is spoken to Rebekah before the twins are born — before
+  the birthright sale and the stolen blessing. Every later Jacob scene sits
+  under a word already given; whether Isaac ever heard it is not stated.
+- **The deceiver deceived** (Unit 12): Jacob takes the blessing by deception
+  (ch. 27) and is deceived in the marriage bed (29:25), with Laban's defense —
+  "not the younger before the firstborn" — aimed at the displacer of a
+  firstborn. Deceive is one primitive running in both directions.
