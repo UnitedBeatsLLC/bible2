@@ -18,7 +18,7 @@
   Priest
 - **Action** — Create, Speak, Command, Covenant, Bless, Curse, Judge, Redeem,
   Sacrifice, Heal, Teach, Die, Rise, Separate, Fill, Rest, Form, Eat, Deceive, Kill,
-  Scatter, Remember, Rename, Harden, Test
+  Scatter, Remember, Rename, Harden, Test, Forgive
 - **Place** — Heaven, Earth, Sea, Garden, Wilderness, Temple, City
 - **Object** — Word, Light, Water, Bread, Blood, Stone, Tree, Ark, Cross, Dust,
   Altar, Sign, Dream
@@ -62,6 +62,7 @@ only when a passage proves the existing set cannot express its beat.
 | Harden | Action | Ex 4:21 (announced, God as agent); Ex 8:15 (Pharaoh hardens his own heart); Ex 9:12 (first performed, God); Ex 11:10 (narrator's summary, God) — candidate held from Exodus Unit 2, resolved at the plagues close on the complete 14-instance table (God 4, Pharaoh 3, unstated/stative 7). The primitive's agent is a recorded variable: the text varies the attribution deliberately. Extended at the sea: Ex 14:4, 17 (announced, God), 14:8 (performed, God) — after the plagues close, no Pharaoh-subject instance occurs | Exodus 5 |
 | Test | Action | Gen 22:1 ("God tested Abraham," narrator's voice); Ex 15:25 ("there he tested them," narrator's voice); Ex 16:4 ("that I may test them, whether they will walk in my law or not," God's voice); Ex 17:7 (Israel tests the LORD — the reverse direction, named in the place Massah) — candidate held from Genesis Unit 10, resolved in Exodus Unit 7 where the pattern recurs in both directions. Like Harden, its agent and direction are recorded variables; the difference between the directions is content | Exodus 7 |
 | Fear | State | Ex 1:17, 21 (the midwives feared God and defied the decree); Gen 42:18 (Joseph's stated rule of conduct); Ex 14:31 (the people feared the LORD — listed separately from believing in him); Ex 20:20 ("that the fear of him may be before you, that you may not sin" — its function stated, and distinguished in the same verse from the terror told to stop) — candidate held from Exodus Unit 1, resolved at Sinai on the fullest context. A durable, conduct-effective disposition toward God; predicated of persons, always with behavioral consequence in this evidence | Exodus 8 |
+| Forgive | Action | Ex 32:32 (Moses: "if you will forgive their sin" — asked of God by name); Ex 34:7 (God proclaims himself "forgiving iniquity and transgression and sin" in the theophany of the name); Ex 34:9 (Moses petitions it: "pardon our iniquity and our sin") with the covenant renewed at 34:10, 27 — the candidacy was CLOSED without addition at the Genesis book close (Gen 50:17, the word's only Genesis occurrence, inside a possibly invented message; Joseph never performs or names it) and reopens per its own stated test, which Exodus 32–34 meets: forgiving shown as a stated act — attributed, requested, and enacted. The Genesis closure stands as correct for Genesis's evidence; this addition supersedes it for the canon | Exodus 11 |
 
 ## Candidates considered and NOT added
 
@@ -78,4 +79,3 @@ Recorded so the decision is traceable and can be revisited if recurrence appears
 | Believe / faith | Gen 15:6 | One beat so far, in its own context. Registry waits until the pattern of its use, not its later theology, shows what kind of primitive it is. |
 | Provide | Gen 22:8, 22:14 | Frames the binding of Isaac, but every beat is expressed through Sacrifice, Bless, and the Angel's intervention without loss. Emphasis is not necessity. |
 | Wrestle | Gen 32:24–25 | One literal narrative instance (plus Rachel's figurative use at Gen 30:8). The Peniel scene's beats are expressed through touch, Speak, Bless, and Rename without loss. Held despite the scene's centrality — centrality is not recurrence. |
-| Forgive | Gen 50:17 (the word's only Genesis occurrence, inside the brothers' possibly invented message) | Closed WITHOUT addition at the Genesis book close (Unit 16): Joseph reconciles across Gen 45 and 50 without ever performing or naming forgiveness, and keeps "you meant evil" as his verdict. Reopens only if a later book shows forgiving as a stated act (first test: Ex 34:9), with Gen 50:17 cited back. |

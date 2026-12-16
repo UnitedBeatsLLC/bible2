@@ -26,8 +26,8 @@ Believe, Provide, Wrestle.
 | 7 | Water, manna, quail; Amalek; Jethro | Ex 15:22 – 18:27 | reduced + rewritten |
 | 8 | Sinai; the covenant; the ten words | Ex 19:1 – 20:26 | reduced + rewritten |
 | 9 | The book of the covenant; the covenant sealed | Ex 21:1 – 24:18 | reduced + rewritten |
-| 10 | The tabernacle pattern; the tablets given | Ex 25:1 – 31:18 | pending |
-| 11 | The golden calf; intercession; the name proclaimed | Ex 32:1 – 34:35 | pending |
+| 10 | The tabernacle pattern; the tablets given | Ex 25:1 – 31:18 | reduced + rewritten |
+| 11 | The golden calf; intercession; the name proclaimed | Ex 32:1 – 34:35 | reduced + rewritten |
 | 12 | The tabernacle built; the glory fills it | Ex 35:1 – 40:38 | pending |
 
 Unit boundaries are working boundaries: a unit is one narrative arc. If a later
@@ -84,3 +84,10 @@ is noted here.
   told to stop from the fear told to stay ("that you may not sin"); Fear was
   added to the registry as a State on the full evidence set (Ex 1:17;
   Gen 42:18; Ex 14:31; 20:20).
+- **Forgive, closed in Genesis, added in Exodus** (Unit 11): the Genesis
+  closure (Gen 50:17 only, inside a possibly invented message) stated its
+  own reopening test — a later book showing forgiving as a stated act.
+  Exodus 32–34 meets it four ways: asked by name (32:32), proclaimed as
+  God's attribute (34:7), petitioned on those terms (34:9), and enacted in
+  the renewed covenant (34:10). The Genesis closure stands as correct for
+  its evidence; the addition supersedes it for the canon.
