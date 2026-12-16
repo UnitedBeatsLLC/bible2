@@ -18,8 +18,8 @@ Believe, Provide, Wrestle.
 | # | Unit | Source | Status |
 |---|---|---|---|
 | 1 | A new king; oppression; Moses born and exiled | Ex 1:1 – 2:25 | reduced + rewritten |
-| 2 | The burning bush; the call; signs; the return | Ex 3:1 – 4:31 | pending |
-| 3 | Bricks without straw; "who is the LORD?" | Ex 5:1 – 7:7 | pending |
+| 2 | The burning bush; the call; signs; the return | Ex 3:1 – 4:31 | reduced + rewritten |
+| 3 | Bricks without straw; "who is the LORD?" | Ex 5:1 – 7:7 | reduced + rewritten |
 | 4 | The nine signs against Egypt | Ex 7:8 – 10:29 | pending |
 | 5 | Passover; the night of leaving; the firstborn | Ex 11:1 – 13:16 | pending |
 | 6 | The sea; the song | Ex 13:17 – 15:21 | pending |
@@ -43,3 +43,18 @@ is noted here.
   Egypt and "God will visit you… carry up my bones" (Gen 50:24–25). Exodus
   opens inside that unfulfilled sentence; its fulfillment in this book is
   tracked where it lands (Ex 13:19 is the recorded carrying of the bones).
+
+## Cross-unit patterns in this book so far
+
+- **"Who is the LORD?"** (Unit 3): Pharaoh's question at 5:2 — "I do not know
+  the LORD" — is the book's stated problem, and God's stated purpose answers
+  it in its own terms: "The Egyptians shall know that I am the LORD" (7:5).
+  The plagues are framed by the text itself as an answer to a question about
+  knowledge.
+- **The hardening, tracked by subject** (Units 2–3): announced three times in
+  God's voice (4:21; 7:3) before any sign; Pharaoh-subject and passive
+  instances begin in Unit 4. Every instance is logged in its unit's §4 with
+  its subject, because the attribution is the tension.
+- **Obedience makes it worse first** (Unit 3): the mission's first result is
+  a heavier quota, and both Moses (5:22) and the foremen (5:21) say so on the
+  record. The book does not hide its own cost curve.

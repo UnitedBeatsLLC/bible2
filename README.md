@@ -47,5 +47,6 @@ In progress: Exodus, under `books/exodus/` (index:
 `books/exodus/README.md`; 12 units planned at Genesis granularity), with the
 registry exactly as Genesis left it (21 primitives added beyond the seed
 set; the open candidates and their reopening tests are listed in
-`docs/PRIMITIVES.md`). Exodus Unit 1 is reduced and rewritten
-(Ex 1:1 – 2:25); Unit 2 (Ex 3–4, the burning bush and the call) is next.
+`docs/PRIMITIVES.md`). Exodus Units 1–3 are reduced and rewritten
+(Ex 1:1 – 7:7); Unit 4 (Ex 7:8–10:29, the nine signs against Egypt) is
+next.
