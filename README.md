@@ -224,7 +224,9 @@ first.** Matthew opens: Units 1–2 (Matt 1:1 –
 14:1 – 22:46) follow; Units 7–8 (Matt 23:1 –
 28:20) complete the book, with the book close
 in that folder's index. Matthew added no
-primitives. Mark is next.
+primitives. Mark opens: Units 1–2 (Mark 1:1 –
+8:26) are under `books/mark/`; Unit 3 (Mark
+8:27–12) is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
