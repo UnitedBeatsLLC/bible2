@@ -105,5 +105,5 @@ close in that folder's index. Judges added no primitives. Ruth is
 complete: 2 of 2 units (Ruth 1:1 – 4:22) under `books/ruth/`, with
 the book close in that folder's index; Ruth added no primitives and
 logged one candidate (Hesed). First Samuel is open: Units 1–2
-reduced and rewritten (1 Sam 1:1 – 8:22) under `books/first-samuel/`;
-Unit 5 (1 Sam 9–11, Saul anointed and proven) is next.
+reduced and rewritten (1 Sam 1:1 – 14:52) under `books/first-samuel/`;
+Unit 7 (1 Sam 15–16, Amalek and the anointing of David) is next.
