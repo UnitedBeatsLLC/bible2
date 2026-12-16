@@ -25,7 +25,7 @@
 - **Relation** — ParentOf, ChosenBy, SentBy, OpposedTo, DwellsIn, InheritsFrom,
   JoinedTo, WalksWith
 - **State** — Formless, Good, Fallen, Exiled, Redeemed, AtPeace, Unashamed,
-  Corrupt, Barren
+  Corrupt, Barren, Fear
 
 A passage is fully reduced when every beat in it is expressed as primitives from
 these categories (extended only when a passage proves a category is missing one).
@@ -61,6 +61,7 @@ only when a passage proves the existing set cannot express its beat.
 | Dream | Object | Gen 37:5–10 (Joseph's dreams cause the hatred and the sale aims to falsify them); Gen 40:5–8 (interpretations on which lives turn; "interpretations belong to God") — candidate held from Unit 11, resolved where dreams became plot content | 14 |
 | Harden | Action | Ex 4:21 (announced, God as agent); Ex 8:15 (Pharaoh hardens his own heart); Ex 9:12 (first performed, God); Ex 11:10 (narrator's summary, God) — candidate held from Exodus Unit 2, resolved at the plagues close on the complete 14-instance table (God 4, Pharaoh 3, unstated/stative 7). The primitive's agent is a recorded variable: the text varies the attribution deliberately. Extended at the sea: Ex 14:4, 17 (announced, God), 14:8 (performed, God) — after the plagues close, no Pharaoh-subject instance occurs | Exodus 5 |
 | Test | Action | Gen 22:1 ("God tested Abraham," narrator's voice); Ex 15:25 ("there he tested them," narrator's voice); Ex 16:4 ("that I may test them, whether they will walk in my law or not," God's voice); Ex 17:7 (Israel tests the LORD — the reverse direction, named in the place Massah) — candidate held from Genesis Unit 10, resolved in Exodus Unit 7 where the pattern recurs in both directions. Like Harden, its agent and direction are recorded variables; the difference between the directions is content | Exodus 7 |
+| Fear | State | Ex 1:17, 21 (the midwives feared God and defied the decree); Gen 42:18 (Joseph's stated rule of conduct); Ex 14:31 (the people feared the LORD — listed separately from believing in him); Ex 20:20 ("that the fear of him may be before you, that you may not sin" — its function stated, and distinguished in the same verse from the terror told to stop) — candidate held from Exodus Unit 1, resolved at Sinai on the fullest context. A durable, conduct-effective disposition toward God; predicated of persons, always with behavioral consequence in this evidence | Exodus 8 |
 
 ## Candidates considered and NOT added
 
@@ -70,7 +71,6 @@ Recorded so the decision is traceable and can be revisited if recurrence appears
 |---|---|---|
 | Breathe / Breath | Gen 2:7 | Single occurrence so far; beats record it locally. Add if it recurs load-bearing (e.g. Ezekiel 37). |
 | Hide | Gen 3:8, 3:10; Ex 2:2–3 | Strengthened at Exodus Unit 1: a mother hides the deliverer three months, and his survival turns on it — but still one actor's act in one scene. Add if a second, independent hiding carries plot weight (next expected test: the spies at Jericho, Josh 2). |
-| Fear (of God) | Ex 1:17, 1:21; Gen 42:18 | Logged at Exodus Unit 1. In both books it is the stated motive for refusing a cruel course (the midwives defying the decree; Joseph's credential to his brothers). Scenes so far are carried by existing primitives; held because its recurrence pattern — the shape that produced Remember and Dream — is worth one more proving. |
 | Mark (of Cain) | Gen 4:15 | Nature never described, no clear recurrence as the same primitive; its function (protection) is expressed with Bless/Judge. |
 | Take (God takes a person) | Gen 5:24 | Single occurrence (Enoch). Add if it recurs (e.g. Elijah, 2 Kings 2). |
 | Tower | Gen 11:4–5 | Rare recurrence, no matching weight; expressed as City + the builders' aims. |

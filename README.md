@@ -70,7 +70,7 @@ Genesis is complete: all 16 narrative units reduced and rewritten
 In progress: Exodus, under `books/exodus/` (index:
 `books/exodus/README.md`; 12 units planned at Genesis granularity), with the
 registry exactly as Genesis left it (21 primitives added beyond the seed
-set, plus Harden and Test, added in Exodus; the open candidates and their
-reopening tests are listed in `docs/PRIMITIVES.md`). Exodus Units 1–7 are
-reduced and rewritten (Ex 1:1 – 18:27); Unit 8 (Ex 19–20, Sinai and the ten
-words) is next.
+set, plus Harden, Test, and Fear, added in Exodus; the open candidates and
+their reopening tests are listed in `docs/PRIMITIVES.md`). Exodus Units 1–9
+are reduced and rewritten (Ex 1:1 – 24:18); Unit 10 (Ex 25–31, the
+tabernacle pattern) is next.

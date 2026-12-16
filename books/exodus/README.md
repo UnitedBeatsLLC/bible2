@@ -24,8 +24,8 @@ Believe, Provide, Wrestle.
 | 5 | Passover; the night of leaving; the firstborn | Ex 11:1 – 13:16 | reduced + rewritten |
 | 6 | The sea; the song | Ex 13:17 – 15:21 | reduced + rewritten |
 | 7 | Water, manna, quail; Amalek; Jethro | Ex 15:22 – 18:27 | reduced + rewritten |
-| 8 | Sinai; the covenant; the ten words | Ex 19:1 – 20:26 | pending |
-| 9 | The book of the covenant; the covenant sealed | Ex 21:1 – 24:18 | pending |
+| 8 | Sinai; the covenant; the ten words | Ex 19:1 – 20:26 | reduced + rewritten |
+| 9 | The book of the covenant; the covenant sealed | Ex 21:1 – 24:18 | reduced + rewritten |
 | 10 | The tabernacle pattern; the tablets given | Ex 25:1 – 31:18 | pending |
 | 11 | The golden calf; intercession; the name proclaimed | Ex 32:1 – 34:35 | pending |
 | 12 | The tabernacle built; the glory fills it | Ex 35:1 – 40:38 | pending |
@@ -76,3 +76,11 @@ is noted here.
   Israel tests God (17:2, 7) — the same act-word, opposite directions, one
   the covenant's discipline and the other the offense a place is named for.
   Test was added to the registry on the bidirectional evidence.
+- **Consent before content, then after** (Units 8–9): the people accept the
+  covenant at 19:8 before any term is stated, then again at 24:3 and 24:7
+  after the terms are read — the sequence is kept at each unit, not
+  collapsed, because the ordering is itself the datum.
+- **Fear, resolved at Sinai** (Unit 8): Ex 20:20 distinguishes the terror
+  told to stop from the fear told to stay ("that you may not sin"); Fear was
+  added to the registry as a State on the full evidence set (Ex 1:17;
+  Gen 42:18; Ex 14:31; 20:20).
