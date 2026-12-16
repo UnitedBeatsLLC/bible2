@@ -229,7 +229,9 @@ primitives. Mark opens: Units 1–2 (Mark 1:1 –
 (Mark 8:27 – 16:8) complete the book, with
 the book close in that folder's index and
 the longer ending logged in Unit 4 §4. Mark
-added no primitives. Luke is next.
+added no primitives. Luke opens: Units
+1–2 (Luke 1:1 – 8:56) are under
+`books/luke/`; Unit 3 (Luke 9–12) is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
