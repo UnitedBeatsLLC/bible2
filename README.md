@@ -175,7 +175,9 @@ now in progress: Units 1–2 (Dan 1:1 – 6:28) are reduced
 and rewritten under `books/daniel/`; Units 3–4
 (Dan 7:1 – 12:13) complete the book, with the book
 close in that folder's index. Daniel added no
-primitives. Hosea opens the twelve minor prophets.
+primitives. Hosea opens the twelve minor prophets:
+Units 1–2 (Hos 1:1 – 10:15) are reduced and rewritten
+under `books/hosea/`; Unit 3 (Hos 11–14) is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
