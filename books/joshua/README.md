@@ -18,8 +18,8 @@ file per unit. Disagreements and tensions are kept as data.
 |---|-------|--------|--------|
 | 1 | Commissioned; the spies and Rahab | Josh 1:1 – 2:24 | reduced + rewritten |
 | 2 | The crossing; the memorial stones | Josh 3:1 – 4:24 | reduced + rewritten |
-| 3 | Gilgal: circumcision, Passover, the commander | Josh 5:1 – 5:15 | pending |
-| 4 | Jericho | Josh 6:1 – 6:27 | pending |
+| 3 | Gilgal: circumcision, Passover, the commander | Josh 5:1 – 5:15 | reduced + rewritten |
+| 4 | Jericho | Josh 6:1 – 6:27 | reduced + rewritten |
 | 5 | Ai: Achan; defeat and second attempt | Josh 7:1 – 8:35 | pending |
 | 6 | The Gibeonite deception; the southern campaign | Josh 9:1 – 10:43 | pending |
 | 7 | The northern campaign; the kings' list | Josh 11:1 – 12:24 | pending |
