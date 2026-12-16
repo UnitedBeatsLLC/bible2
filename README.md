@@ -127,7 +127,9 @@ folder's index. Second Chronicles added no primitives.
 Ezra is complete: Units 1–4 (Ezra 1:1 – 10:44) are
 reduced and rewritten under `books/ezra/`, with the book
 close in that folder's index. Ezra added no primitives.
-Nehemiah is next.
+Nehemiah is now in progress: Units 1–2 (Neh 1:1 – 6:19)
+are reduced and rewritten under `books/nehemiah/`; Unit 3
+(Neh 7–10, the reading of the Law and the covenant) is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
