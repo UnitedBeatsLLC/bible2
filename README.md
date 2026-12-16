@@ -210,8 +210,11 @@ no primitives. Haggai follows: Unit 1 (Hag 1:1 –
 2:23) completes the book, with the book close in
 that folder's index. Haggai added no primitives.
 Zechariah opens: Units 1–2 (Zech 1:1 – 8:23) are
-under `books/zechariah/`; Unit 3 (Zech 9–13) is
-next.
+under `books/zechariah/`; Units 3–4 (Zech 9:1 –
+14:21) complete the book, with the book close in
+that folder's index. Zechariah added no
+primitives. Malachi is next — the last book of
+the Old Testament.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
