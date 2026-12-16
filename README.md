@@ -187,7 +187,11 @@ no primitives. Amos follows: Units 1–2 (Amos 1:1 –
 6:14) are reduced and rewritten under `books/amos/`;
 Unit 3 (Amos 7:1 – 9:15) completes the book, with
 the book close in that folder's index. Amos added
-no primitives. Obadiah is next among the twelve.
+no primitives. Obadiah follows among the twelve:
+its single unit (Obad 1–21) is reduced and rewritten
+under `books/obadiah/`, with the book close in that
+folder's index. Obadiah added no primitives. Jonah
+is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
