@@ -171,7 +171,9 @@ reduced and rewritten under `books/ezekiel/`; Units 3–4
 (Ezek 18:1 – 32:32) followed; Units 5–6 (Ezek 33:1 –
 48:35) complete the book, with the book close in that
 folder's index. Ezekiel added no primitives. Daniel is
-next.
+now in progress: Units 1–2 (Dan 1:1 – 6:28) are reduced
+and rewritten under `books/daniel/`; Unit 3 (Dan 7–9)
+is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
