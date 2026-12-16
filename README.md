@@ -159,8 +159,10 @@ book close in that folder's index. Isaiah added no
 primitives. Jeremiah is now in progress: Units 1–2
 (Jer 1:1 – 20:18) are reduced and rewritten under
 `books/jeremiah/`; Units 3–4 (Jer 21:1 – 33:26, kings, the
-letter, the new covenant) followed. Unit 5 (Jer 34–45,
-the fall and Egypt) is next.
+letter, the new covenant) followed; Units 5–6
+(Jer 34:1 – 52:34, the fall, Egypt, the appendix) complete
+the book, with the book close in that folder's index.
+Jeremiah added no primitives. Lamentations is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
