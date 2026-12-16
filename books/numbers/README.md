@@ -23,8 +23,8 @@ file per unit. Disagreements and tensions are kept as data.
 | 4 | The chiefs' offerings; the Levites set apart; the second Passover | Num 7:1 – 9:23 | reduced + rewritten |
 | 5 | The trumpets; the departure; the complaints begin | Num 10:1 – 11:35 | reduced + rewritten |
 | 6 | Miriam and Aaron; the spies; the refusal | Num 12:1 – 14:45 | reduced + rewritten |
-| 7 | Laws after the refusal; Korah's rebellion | Num 15:1 – 17:13 | pending |
-| 8 | The red heifer; Meribah; the deaths of Miriam and Aaron | Num 18:1 – 20:29 | pending |
+| 7 | Laws after the refusal; Korah's rebellion | Num 15:1 – 17:13 | reduced + rewritten |
+| 8 | The red heifer; Meribah; the deaths of Miriam and Aaron | Num 18:1 – 20:29 | reduced + rewritten |
 | 9 | Around Edom; the bronze serpent; the approach to Moab | Num 21:1 – 22:1 | pending |
 | 10 | Balaam; Baal-Peor | Num 22:2 – 25:18 | pending |
 | 11 | The second census; Zelophehad's daughters; Joshua | Num 26:1 – 27:23 | pending |
@@ -46,3 +46,6 @@ file per unit. Disagreements and tensions are kept as data.
   belief's refusal as the root of the generation's exclusion, and the
   sentence turns on it. Believe was added to the registry as a State;
   the registry stands at 26 additions beyond the seed set.
+- **Believe's first application** (Unit 8): one unit after adoption, the
+  word is predicated of Moses and Aaron at Meribah (20:12) — the
+  addition's definition covered the predication without adjustment.

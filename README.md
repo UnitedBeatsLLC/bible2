@@ -83,8 +83,8 @@ book-close summary in `books/leviticus/README.md`. Leviticus added no
 primitives — the registry stands at 25 additions beyond the seed set —
 and its candidacy work was closures: Clean/Unclean and Atonement both
 considered, tested on their strongest evidence, and closed without
-addition. Numbers is open: Units 1–6 reduced and rewritten (Num 1:1 –
-14:45) under `books/numbers/`; Unit 7 (Num 15–17, laws after the refusal
-and Korah's rebellion) is next. Numbers added Believe (Unit 6, at its
-named proving ground, Num 14:11) — the registry stands at 26 additions
-beyond the seed set.
+addition. Numbers is open: Units 1–8 reduced and rewritten (Num 1:1 –
+20:29) under `books/numbers/`; Unit 9 (Num 21, around Edom and the
+bronze serpent) is next. Numbers added Believe (Unit 6, at its named
+proving ground, Num 14:11) — the registry stands at 26 additions beyond
+the seed set.
