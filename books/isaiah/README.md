@@ -32,7 +32,7 @@ as data.
 |---|-------|--------|--------|
 | 1 | The vision; the vineyard; the coal | Isa 1:1 – 6:13 | reduced + rewritten |
 | 2 | The child-signs; Assyria; the hymn | Isa 7:1 – 12:6 | reduced + rewritten |
-| 3 | The oracles; the apocalypse | Isa 13:1 – 27:13 | pending |
-| 4 | Woe and trust; Hezekiah; the horizon | Isa 28:1 – 39:8 | pending |
+| 3 | The oracles; the apocalypse | Isa 13:1 – 27:13 | reduced + rewritten |
+| 4 | Woe and trust; Hezekiah; the horizon | Isa 28:1 – 39:8 | reduced + rewritten |
 | 5 | Comfort; the servant | Isa 40:1 – 55:13 | pending |
 | 6 | The new heavens; the house of prayer | Isa 56:1 – 66:24 | pending |
