@@ -20,8 +20,8 @@ file per unit. Disagreements and tensions are kept as data.
 | 2 | The crossing; the memorial stones | Josh 3:1 – 4:24 | reduced + rewritten |
 | 3 | Gilgal: circumcision, Passover, the commander | Josh 5:1 – 5:15 | reduced + rewritten |
 | 4 | Jericho | Josh 6:1 – 6:27 | reduced + rewritten |
-| 5 | Ai: Achan; defeat and second attempt | Josh 7:1 – 8:35 | pending |
-| 6 | The Gibeonite deception; the southern campaign | Josh 9:1 – 10:43 | pending |
+| 5 | Ai: Achan; defeat and second attempt | Josh 7:1 – 8:35 | reduced + rewritten |
+| 6 | The Gibeonite deception; the southern campaign | Josh 9:1 – 10:43 | reduced + rewritten |
 | 7 | The northern campaign; the kings' list | Josh 11:1 – 12:24 | pending |
 | 8 | The division begins; Caleb; Judah | Josh 13:1 – 15:63 | pending |
 | 9 | Joseph's tribes; Zelophehad's daughters again | Josh 16:1 – 17:18 | pending |
