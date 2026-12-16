@@ -1,0 +1,42 @@
+# Genesis — Book Index
+
+Testament: Old. Book 1 of the Canon.
+
+Working format per unit file: (1) Source range, (2) Reduction — scenes → beats →
+primitives, (3) Rewrite — plain language built only from the reduction,
+(4) Disagreements / tensions kept as data, (5) New primitives proposed, with the
+proving passage for each.
+
+## Narrative units (in order)
+
+| # | Unit | Source | Status |
+|---|---|---|---|
+| 1 | Creation in seven days | Gen 1:1 – 2:3 | reduced + rewritten (seed example, `examples/genesis-1.md`) |
+| 2 | Man and the garden | Gen 2:4–25 | reduced + rewritten |
+| 3 | The fall | Gen 3:1–24 | reduced + rewritten |
+| 4 | Cain and Abel, and Cain's line | Gen 4:1–26 | reduced + rewritten |
+| 5 | From Adam to Noah | Gen 5:1–32 | pending |
+| 6 | Noah and the flood | Gen 6:1 – 9:29 | pending |
+| 7 | Nations and Babel | Gen 10:1 – 11:32 | pending |
+| 8 | Abraham called, covenant, and Egypt | Gen 12:1 – 15:21 | pending |
+| 9 | Hagar, Ishmael, circumcision, Sodom | Gen 16:1 – 19:38 | pending |
+| 10 | Isaac born, the binding, Sarah's death | Gen 20:1 – 23:20 | pending |
+| 11 | Rebekah, Jacob and Esau born | Gen 24:1 – 25:34 | pending |
+| 12 | Jacob: blessing stolen, ladder, wives, children | Gen 26:1 – 31:55 | pending |
+| 13 | Jacob wrestles, Esau reconciled, Dinah | Gen 32:1 – 34:31 | pending |
+| 14 | Joseph sold, Judah and Tamar, prison | Gen 35:1 – 40:23 | pending |
+| 15 | Joseph rises, brothers come, family moves to Egypt | Gen 41:1 – 47:31 | pending |
+| 16 | Jacob blesses, dies; Joseph dies | Gen 48:1 – 50:26 | pending |
+
+Unit boundaries are working boundaries: a unit is one narrative arc. If a later
+unit proves a boundary cuts an arc in half, the index is corrected and the change
+is noted here.
+
+## Cross-unit patterns seen so far
+
+- **Separate / Fill** (Unit 1): realms are separated, then filled.
+- **Blessing and its loss / narrowing** (Units 2–4): blessing given in the garden,
+  cursed ground after the fall, a marked murderer still protected — blessing does
+  not simply vanish, it narrows and persists in damaged form.
+- **Younger over older** (starts Unit 4): Abel's offering accepted over Cain's;
+  the pattern recurs through Genesis and is logged here as it appears.
