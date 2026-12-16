@@ -144,7 +144,10 @@ and in the registry's candidate table) — in that folder's
 index. Proverbs is complete: Units 1–3 (Prov 1:1 – 31:31)
 are reduced and rewritten under `books/proverbs/`, with
 the book close in that folder's index. Proverbs added no
-primitives. Ecclesiastes is next.
+primitives. Ecclesiastes is complete: Units 1–2 (Eccl 1:1 – 12:14)
+are reduced and rewritten under `books/ecclesiastes/`,
+with the book close in that folder's index. Ecclesiastes
+added no primitives. Song of Songs is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
