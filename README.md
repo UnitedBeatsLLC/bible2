@@ -130,9 +130,10 @@ close in that folder's index. Ezra added no primitives.
 Nehemiah is complete: Units 1–4 (Neh 1:1 – 13:31)
 are reduced and rewritten under `books/nehemiah/`, with the
 book close in that folder's index. Nehemiah added no
-primitives. Esther is now in progress: Units 1–2 (Esth 1:1 – 5:14)
-are reduced and rewritten under `books/esther/`; Unit 3
-(Esth 6–8, the sleepless night and the reversal) is next.
+primitives. Esther is complete: Units 1–4 (Esth 1:1 – 10:3) are
+reduced and rewritten under `books/esther/`, with the book
+close in that folder's index. Esther added no primitives.
+Job is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
