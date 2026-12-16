@@ -1,0 +1,35 @@
+# Leviticus — units
+
+Leviticus opens where Exodus closed: the glory fills the tent, Moses cannot
+enter it (Ex 40:35), and the LORD calls to him from inside (Lev 1:1). The
+book is mostly speech from that tent — the sacrificial code, the priests,
+purity, the Day of Atonement, and the holiness code — with two narrative
+interruptions (Nadab and Abihu, ch. 10; the blasphemer, ch. 24) that the
+units keep in place rather than smoothing over.
+
+Working format per unit is the approved five-section form (source range,
+reduction, rewrite, disagreements/tensions, new primitives proposed), one
+file per unit. Disagreements and tensions are kept as data.
+
+## Units
+
+| # | Title | Source | Status |
+|---|-------|--------|--------|
+| 1 | The offerings I: burnt, grain, peace | Lev 1:1 – 3:17 | reduced + rewritten |
+| 2 | The offerings II: sin, guilt; the priests' torah | Lev 4:1 – 7:38 | reduced + rewritten |
+| 3 | The priests consecrated; fire from the LORD; Nadab and Abihu | Lev 8:1 – 10:20 | pending |
+| 4 | Clean and unclean: food and childbirth | Lev 11:1 – 12:8 | pending |
+| 5 | Skin, garments, houses: diagnosis and cleansing | Lev 13:1 – 14:57 | pending |
+| 6 | Discharges; the boundary of the body | Lev 15:1 – 33 | pending |
+| 7 | The Day of Atonement | Lev 16:1 – 34 | pending |
+| 8 | Blood; the holy life I | Lev 17:1 – 18:30 | pending |
+| 9 | The holiness code | Lev 19:1 – 20:27 | pending |
+| 10 | Priests, feasts, and the blasphemer | Lev 21:1 – 24:23 | pending |
+| 11 | Sabbath years and jubilee | Lev 25:1 – 55 | pending |
+| 12 | Blessings and curses; vows | Lev 26:1 – 27:34 | pending |
+
+## Patterns across units
+
+- **The voice from the tent** (Unit 1): Exodus closed with Moses unable to
+  enter; Leviticus opens with speech, not entry — "The LORD called Moses
+  and spoke to him from the tent of meeting." Access begins as hearing.
