@@ -24,8 +24,8 @@ as data.
 |---|-------|--------|--------|
 | 1 | The genealogy; the birth; the magi; the baptism and the testing | Matt 1:1 – 4:25 | reduced + rewritten |
 | 2 | The Sermon on the Mount | Matt 5:1 – 7:29 | reduced + rewritten |
-| 3 | Miracles and the mission discourse | Matt 8:1 – 11:1 | pending |
-| 4 | Opposition, John, and the parables of the kingdom | Matt 11:2 – 13:58 | pending |
+| 3 | Miracles and the mission discourse | Matt 8:1 – 11:1 | reduced + rewritten |
+| 4 | Opposition, John, and the parables of the kingdom | Matt 11:2 – 13:58 | reduced + rewritten |
 | 5 | Signs, Peter's confession, the transfiguration, the community discourse | Matt 14:1 – 18:35 | pending |
 | 6 | To Jerusalem: divorce, riches, the vineyard, the wedding feast | Matt 19:1 – 22:46 | pending |
 | 7 | The woes and the Olivet discourse | Matt 23:1 – 25:46 | pending |
