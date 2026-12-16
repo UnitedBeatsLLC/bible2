@@ -172,8 +172,10 @@ reduced and rewritten under `books/ezekiel/`; Units 3–4
 48:35) complete the book, with the book close in that
 folder's index. Ezekiel added no primitives. Daniel is
 now in progress: Units 1–2 (Dan 1:1 – 6:28) are reduced
-and rewritten under `books/daniel/`; Unit 3 (Dan 7–9)
-is next.
+and rewritten under `books/daniel/`; Units 3–4
+(Dan 7:1 – 12:13) complete the book, with the book
+close in that folder's index. Daniel added no
+primitives. Hosea opens the twelve minor prophets.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as

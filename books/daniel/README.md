@@ -33,5 +33,64 @@ as data.
 |---|-------|--------|--------|
 | 1 | The table; the statue; the furnace | Dan 1:1 – 3:30 | reduced + rewritten |
 | 2 | The tree; the handwriting; the lions | Dan 4:1 – 6:28 | reduced + rewritten |
-| 3 | The beasts; the ram and goat; the seventy weeks | Dan 7:1 – 9:27 | pending |
-| 4 | The last vision; the resurrection | Dan 10:1 – 12:13 | pending |
+| 3 | The beasts; the ram and goat; the seventy weeks | Dan 7:1 – 9:27 | reduced + rewritten |
+| 4 | The last vision; the resurrection | Dan 10:1 – 12:13 | reduced + rewritten |
+
+## Book close — Daniel (Dec 16, 2026)
+
+**State:** Daniel is complete — 4 of 4 units reduced and
+rewritten (Dan 1:1 – 12:13), under `books/daniel/`. It is the
+twenty-seventh book closed, and the last of the four major
+prophets.
+
+**What the book turned out to be, in the reduction:** the canon's
+book of empire — the tales teaching how the faithful live inside
+it and the visions teaching what it is and how it ends. The tales
+give the ethics: serve excellently, refuse the worship; let the
+resistance be a table declined, a prayer routine unchanged, a
+"but if not" spoken without bargaining — and let kings, not
+saints, do the marveling. The visions give the doctrine the tales
+presuppose: times and seasons are changed by another hand; kings
+are removed and set up; the beasts rise from the sea in sequence
+and are answered not by a better beast but by a court in session
+and a human figure on the clouds; persecution runs on a bounded
+arithmetic — a time, times, and half a time — and the end is not
+an empire at all but a resurrection, in which the wise shine like
+stars. The book holds its own questions open with a discipline
+the reduction kept: its arithmetic is given unreconciled, its
+seer ends not understanding, and its history — the tales'
+chronology against the cuneiform record, ch. 11's precision
+against the dating debate — is logged in §4 rather than settled,
+because the book's own posture toward its mysteries is Daniel's:
+"I heard, but I did not understand," answered with "go your way
+till the end."
+
+**Registry movement in Daniel:** no additions. The registry
+stands at 27 additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The son of man and the saints: the vision's image gives the
+  kingdom to the one; the vision's own interpretation gives it
+  to the other; the chapter holds both.
+- The seventy weeks and the book's several numbers: given, not
+  harmonized; the systems built on them are reception.
+- Ch. 11's correspondence and the dating fork: recorded,
+  unsettled, per the book index.
+- The tales' chronology against the external record: court
+  tale, not chronicle — the genre is the reduction's answer,
+  not an adjudication of the history.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- Two registers, one season: the tales played as court drama —
+  the faithfulness small, daily, and unbargained ("but if
+  not" entire) — and the visions played as the tales' ceiling
+  opens: beasts, court, clouds.
+- The fourth figure in the furnace is never named beyond the
+  king's own words; the kings' conversions are played at the
+  length the text gives them and no longer — each lasts a
+  chapter.
+- The visions' arithmetic is spoken as given and never
+  diagrammed into a system; the season ends on Daniel's
+  dismissal, not on a chart: rest, and standing, at the end
+  of the days.
