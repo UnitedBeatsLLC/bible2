@@ -116,7 +116,10 @@ Units 1–10 (1 Kings 1:1 – 22:53) are reduced and rewritten under
 First Kings added no primitives. Second Kings is now in progress:
 Units 1–11 (2 Kings 1:1 – 25:30) are reduced and rewritten under
 `books/second-kings/`, with the book close in that folder's index.
-Second Kings added no primitives. First Chronicles is next.
+Second Kings added no primitives. First Chronicles is now in
+progress: Units 1–2 (1 Chr 1:1 – 9:44, the genealogies) are
+reduced and rewritten under `books/first-chronicles/`; Unit 3
+(1 Chr 10–12, Saul's fall and David's accession) is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
