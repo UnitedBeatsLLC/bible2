@@ -72,6 +72,10 @@ In progress: Exodus, under `books/exodus/` (index:
 registry exactly as Genesis left it (21 primitives added beyond the seed
 set, plus Harden, Test, Fear, and Forgive, added in Exodus; the open
 candidates and their reopening tests are listed in `docs/PRIMITIVES.md`).
-Exodus Units 1–11 are reduced and rewritten (Ex 1:1 – 34:35); Unit 12
-(Ex 35–40, the tabernacle built and the glory filling it) closes the book
-and is next.
+
+Exodus is complete: all 12 narrative units reduced and rewritten
+(Ex 1:1 – 40:38) under `books/exodus/`, with a book-close summary in
+`books/exodus/README.md`. Exodus added four primitives beyond Genesis's
+21 — Harden, Test, Fear, and Forgive, each the resolution of a candidacy
+opened earlier. Leviticus is next; it opens with a voice calling from
+the tent Moses cannot enter (Ex 40:35).

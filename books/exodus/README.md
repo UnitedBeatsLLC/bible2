@@ -28,7 +28,7 @@ Believe, Provide, Wrestle.
 | 9 | The book of the covenant; the covenant sealed | Ex 21:1 – 24:18 | reduced + rewritten |
 | 10 | The tabernacle pattern; the tablets given | Ex 25:1 – 31:18 | reduced + rewritten |
 | 11 | The golden calf; intercession; the name proclaimed | Ex 32:1 – 34:35 | reduced + rewritten |
-| 12 | The tabernacle built; the glory fills it | Ex 35:1 – 40:38 | pending |
+| 12 | The tabernacle built; the glory fills it | Ex 35:1 – 40:38 | reduced + rewritten |
 
 Unit boundaries are working boundaries: a unit is one narrative arc. If a later
 unit proves a boundary cuts an arc in half, the index is corrected and the change
@@ -91,3 +91,44 @@ is noted here.
   God's attribute (34:7), petitioned on those terms (34:9), and enacted in
   the renewed covenant (34:10). The Genesis closure stands as correct for
   its evidence; the addition supersedes it for the canon.
+
+## Book close — Exodus (Dec 16, 2026)
+
+Coverage: all 12 units reduced and rewritten, Ex 1:1 – 40:38, in the
+approved five-section format. The book opens on a king who did not know
+Joseph and closes on a glory that travels; between them, the registry's
+most productive book so far.
+
+Registry growth in Exodus: 4 additions beyond Genesis's 21, for 25 total
+beyond the seed set — and all four were resolutions of candidacies opened
+earlier, not new coinages: **Harden** (Unit 5, at the plagues close, on the
+complete 14-instance table; agent a recorded variable), **Test** (Unit 7,
+on the bidirectional evidence of Ex 15:25 / 16:4 / 17:7 completing
+Gen 22:1), **Fear** (Unit 8, at Sinai, on Ex 20:20's own distinction
+between the terror told to stop and the fear told to stay), and **Forgive**
+(Unit 11 — the registry's first reversed closure: closed without addition
+at the Genesis close on Genesis's evidence, reopened by its own stated
+test, and added on Ex 32:32 / 34:7 / 34:9 with the covenant renewed at
+34:10). Exodus opened no new candidates. Carried forward: Believe (next
+proving ground Num 14:11), Hide (next test Josh 2), Provide, Wrestle,
+Breathe, Mark, Tower, Promise.
+
+Pattern ledger, book level: the book's stated problem and its answer —
+Pharaoh's "I do not know the LORD" (5:2) answered by "the Egyptians shall
+know that I am the LORD" (7:5) and completed for Israel at 29:46 ("they
+shall know that I am the LORD their God… that I might dwell among them");
+Remember at the hinge of the plot (2:24; 6:5; and predicated of God on
+Moses' appeal at 32:13); the hardening pattern closing at the sea (14:4,
+8, 17 — all God-subject after the plagues); consent before content (19:8)
+and after (24:3, 7); the distinction (Goshen set apart, from the fourth
+sign onward); the two gold collections (32:2–3; 35:22) commenting on each
+other without commentary; and the specification/execution double telling
+of the tabernacle (Units 10 and 12), with variances recorded, not
+harmonized.
+
+Ending hand-off: Exodus ends with the presence housed and moving — the
+cloud on the tabernacle by day, fire by night, "throughout all their
+journeys" (40:38) — and with one open physical problem: Moses cannot
+enter the tent the glory fills (40:35). Leviticus opens inside that
+problem, with a voice calling from the tent. The next book's work begins
+there.
