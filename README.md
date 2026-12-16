@@ -206,7 +206,10 @@ the book close in that folder's index. Habakkuk
 added no primitives. Zephaniah follows: Units
 1–2 (Zeph 1:1 – 3:20) complete the book, with the
 book close in that folder's index. Zephaniah added
-no primitives. Haggai is next.
+no primitives. Haggai follows: Unit 1 (Hag 1:1 –
+2:23) completes the book, with the book close in
+that folder's index. Haggai added no primitives.
+Zechariah is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
