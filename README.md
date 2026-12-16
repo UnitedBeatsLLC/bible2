@@ -218,7 +218,9 @@ primitives. Malachi follows: Units 1–2 (Mal 1:1 –
 that folder's index. Malachi added no primitives.
 **With Malachi, the Old Testament is complete —
 all 39 books. The New Testament follows, Matthew
-first.**
+first.** Matthew opens: Units 1–2 (Matt 1:1 –
+7:29) are under `books/matthew/`; Unit 3 (Matt
+8–11) is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
