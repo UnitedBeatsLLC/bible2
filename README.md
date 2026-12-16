@@ -99,4 +99,6 @@ Deuteronomy: five books, 67 narrative units. Joshua is complete:
 `books/joshua/`, with the book close in that folder's index. Joshua
 added no primitives and closed the Hide candidacy without addition
 (Unit 1, on its named test at Josh 2) — the registry stands at 27
-additions beyond the seed set. Judges is next.
+additions beyond the seed set. Judges is open: Units 1–2 reduced and
+rewritten (Judg 1:1 – 3:31) under `books/judges/`; Unit 3 (Judg 4–5,
+Deborah and the song) is next.
