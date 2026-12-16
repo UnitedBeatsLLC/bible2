@@ -34,7 +34,7 @@ as data.
 |---|-------|--------|--------|
 | 1 | The chariot; the scroll; the siege in clay | Ezek 1:1 – 7:27 | reduced + rewritten |
 | 2 | The glory departs; the eagles; the vine | Ezek 8:1 – 17:24 | reduced + rewritten |
-| 3 | The soul that sins; the two sisters; the sign of the wife | Ezek 18:1 – 24:27 | pending |
-| 4 | The nations; Tyre's lament; Pharaoh's tree | Ezek 25:1 – 32:32 | pending |
+| 3 | The soul that sins; the two sisters; the sign of the wife | Ezek 18:1 – 24:27 | reduced + rewritten |
+| 4 | The nations; Tyre's lament; Pharaoh's tree | Ezek 25:1 – 32:32 | reduced + rewritten |
 | 5 | The watchman; the shepherd; the bones; Gog | Ezek 33:1 – 39:29 | pending |
 | 6 | The measured temple; the river; The LORD Is There | Ezek 40:1 – 48:35 | pending |
