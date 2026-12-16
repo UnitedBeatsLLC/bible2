@@ -156,7 +156,10 @@ are reduced and rewritten under `books/isaiah/`; Units 3–4
 followed; Units 5–6 (Isa 40:1 – 66:24, comfort, the
 servant, the new heavens) complete the book, with the
 book close in that folder's index. Isaiah added no
-primitives. Jeremiah is next.
+primitives. Jeremiah is now in progress: Units 1–2
+(Jer 1:1 – 20:18) are reduced and rewritten under
+`books/jeremiah/`; Unit 3 (Jer 21–29, kings and the letter
+to the exiles) is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
