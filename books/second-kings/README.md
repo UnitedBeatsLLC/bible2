@@ -22,8 +22,8 @@ one file per unit. Disagreements and tensions are kept as data.
 |---|-------|--------|--------|
 | 1 | Elijah taken; the double portion | 2 Kings 1:1 – 3:27 | reduced + rewritten |
 | 2 | Elisha's cycle I: oil, the Shunammite, Naaman | 2 Kings 4:1 – 5:27 | reduced + rewritten |
-| 3 | Elisha's cycle II: the siege lifted | 2 Kings 6:1 – 7:20 | pending |
-| 4 | Hazael; the southern churn begins | 2 Kings 8:1–29 | pending |
+| 3 | Elisha's cycle II: the siege lifted | 2 Kings 6:1 – 7:20 | reduced + rewritten |
+| 4 | Hazael; the southern churn begins | 2 Kings 8:1–29 | reduced + rewritten |
 | 5 | Jehu's revolution | 2 Kings 9:1 – 10:36 | pending |
 | 6 | Athaliah; Joash; Elisha's death | 2 Kings 11:1 – 13:25 | pending |
 | 7 | The long slide; Samaria falls | 2 Kings 14:1 – 17:41 | pending |
