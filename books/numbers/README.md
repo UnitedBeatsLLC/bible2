@@ -19,8 +19,8 @@ file per unit. Disagreements and tensions are kept as data.
 | 1 | The census; the camp ordered | Num 1:1 – 2:34 | reduced + rewritten |
 | 2 | The Levites; the service of the sanctuary | Num 3:1 – 4:49 | reduced + rewritten |
 
-| 3 | The camp's purity; restitution; the ordeal; the Nazirite; the blessing | Num 5:1 – 6:27 | pending |
-| 4 | The chiefs' offerings; the Levites set apart; the second Passover | Num 7:1 – 9:23 | pending |
+| 3 | The camp's purity; restitution; the ordeal; the Nazirite; the blessing | Num 5:1 – 6:27 | reduced + rewritten |
+| 4 | The chiefs' offerings; the Levites set apart; the second Passover | Num 7:1 – 9:23 | reduced + rewritten |
 | 5 | The trumpets; the departure; the complaints begin | Num 10:1 – 11:35 | pending |
 | 6 | Miriam and Aaron; the spies; the refusal | Num 12:1 – 14:45 | pending |
 | 7 | Laws after the refusal; Korah's rebellion | Num 15:1 – 17:13 | pending |
@@ -37,3 +37,7 @@ file per unit. Disagreements and tensions are kept as data.
   generations — 603,550 who came out, and 601,730 who will go in, with the
   overlap between the lists approaching zero by the text's own accounting
   (26:64–65). The frame is the book's thesis in arithmetic.
+- **Amendment by case** (Units 3–4): the code grows by decided cases —
+  the corpse-unclean men's Passover (9:6–14) as at Lev 24 — with Moses'
+  "Wait, that I may hear what the LORD will command concerning you" as
+  the procedure's formula.
