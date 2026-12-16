@@ -27,8 +27,8 @@ as data.
 |---|-------|--------|--------|
 | 1 | Solomon: the wisdom; the building | 2 Chr 1:1 – 5:1 | reduced + rewritten |
 | 2 | The dedication; the glory; the warning | 2 Chr 5:2 – 7:22 | reduced + rewritten |
-| 3 | Solomon's cities; the queen; Rehoboam; the schism | 2 Chr 8:1 – 12:16 | pending |
-| 4 | Abijah; Asa | 2 Chr 13:1 – 16:14 | pending |
+| 3 | Solomon's cities; the queen; Rehoboam; the schism | 2 Chr 8:1 – 12:16 | reduced + rewritten |
+| 4 | Abijah; Asa | 2 Chr 13:1 – 16:14 | reduced + rewritten |
 | 5 | Jehoshaphat | 2 Chr 17:1 – 20:37 | pending |
 | 6 | Jehoram to Joash: the house nearly ends | 2 Chr 21:1 – 24:27 | pending |
 | 7 | Amaziah; Uzziah; Jotham; Ahaz | 2 Chr 25:1 – 28:27 | pending |
