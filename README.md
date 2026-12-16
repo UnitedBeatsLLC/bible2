@@ -183,7 +183,9 @@ folder's index. Hosea added no primitives. Joel
 follows among the twelve: its single unit (Joel 1:1 –
 3:21) is reduced and rewritten under `books/joel/`,
 with the book close in that folder's index. Joel added
-no primitives. Amos is next.
+no primitives. Amos follows: Units 1–2 (Amos 1:1 –
+6:14) are reduced and rewritten under `books/amos/`;
+Unit 3 (Amos 7–9) is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
