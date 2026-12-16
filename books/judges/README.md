@@ -23,8 +23,8 @@ file per unit. Disagreements and tensions are kept as data.
 | 2 | Othniel, Ehud, Shamgar | Judg 3:1 – 3:31 | reduced + rewritten |
 | 3 | Deborah and Barak; the song | Judg 4:1 – 5:31 | reduced + rewritten |
 | 4 | Gideon called; the fleece | Judg 6:1 – 6:40 | reduced + rewritten |
-| 5 | Gideon's victory; the ephod; Abimelech | Judg 7:1 – 9:57 | pending |
-| 6 | Minor judges; Jephthah and the vow | Judg 10:1 – 12:15 | pending |
+| 5 | Gideon's victory; the ephod; Abimelech | Judg 7:1 – 9:57 | reduced + rewritten |
+| 6 | Minor judges; Jephthah and the vow | Judg 10:1 – 12:15 | reduced + rewritten |
 | 7 | Samson: birth and marriage | Judg 13:1 – 15:20 | pending |
 | 8 | Samson: Delilah; the end | Judg 16:1 – 16:31 | pending |
 | 9 | Micah's shrine; the Danite migration | Judg 17:1 – 18:31 | pending |
