@@ -18,10 +18,10 @@
   Priest
 - **Action** — Create, Speak, Command, Covenant, Bless, Curse, Judge, Redeem,
   Sacrifice, Heal, Teach, Die, Rise, Separate, Fill, Rest, Form, Eat, Deceive, Kill,
-  Scatter, Remember
+  Scatter, Remember, Rename
 - **Place** — Heaven, Earth, Sea, Garden, Wilderness, Temple, City
 - **Object** — Word, Light, Water, Bread, Blood, Stone, Tree, Ark, Cross, Dust,
-  Altar, Sign
+  Altar, Sign, Dream
 - **Relation** — ParentOf, ChosenBy, SentBy, OpposedTo, DwellsIn, InheritsFrom,
   JoinedTo, WalksWith
 - **State** — Formless, Good, Fallen, Exiled, Redeemed, AtPeace, Unashamed,
@@ -57,6 +57,8 @@ only when a passage proves the existing set cannot express its beat.
 | Altar | Object | Gen 8:20 (Noah); Gen 12:7–8, 13:18 (Abram at Shechem, Bethel, Hebron) | 8 |
 | Sign | Object | Gen 9:13 (the bow, "sign of the covenant"); Gen 17:11 (circumcision, "a sign of the covenant") — candidate held from Unit 6, resolved by its second instance | 9 |
 | Remember | Action | Gen 8:1 (God remembered Noah); Gen 19:29 (God remembered Abraham, and sent Lot out) — candidate held from Unit 6, resolved by recurrence outside the flood | 9 |
+| Rename | Action | Gen 17:5, 17:15 (Abram → Abraham, Sarai → Sarah); Gen 32:28 (Jacob → Israel), repeated at Gen 35:10 — candidate held from Unit 9, resolved at the second covenant-turn renaming | 13 |
+| Dream | Object | Gen 37:5–10 (Joseph's dreams cause the hatred and the sale aims to falsify them); Gen 40:5–8 (interpretations on which lives turn; "interpretations belong to God") — candidate held from Unit 11, resolved where dreams became plot content | 14 |
 
 ## Candidates considered and NOT added
 
@@ -71,7 +73,6 @@ Recorded so the decision is traceable and can be revisited if recurrence appears
 | Tower | Gen 11:4–5 | Rare recurrence, no matching weight; expressed as City + the builders' aims. |
 | Promise (as an act distinct from Covenant) | Gen 12:2–3; 13:14–17 | The text itself marks the difference — promises become a *made* covenant only at Gen 15:18 — but Covenant + Speak expresses every beat without loss so far. Add if a passage turns on the distinction. |
 | Believe / faith | Gen 15:6 | One beat so far, in its own context. Registry waits until the pattern of its use, not its later theology, shows what kind of primitive it is. |
-| Rename (as a covenant act) | Gen 17:5, 17:15 | Both renamings happen inside one covenant event. Add if renaming recurs at a covenant turn (Jacob → Israel, Gen 32/35). |
 | Test (God tests) | Gen 22:1 | Stated once, in the narrator's voice. Add if the stated pattern recurs (e.g. Ex 15:25; Deut 8). |
 | Provide | Gen 22:8, 22:14 | Frames the binding of Isaac, but every beat is expressed through Sacrifice, Bless, and the Angel's intervention without loss. Emphasis is not necessity. |
-| Dream | Gen 20:3; 28:12; 31:11, 31:24 | So far a dream is the setting for a Speak beat, never an act the plot turns on by itself. Decision deferred to the Joseph units (Gen 37–41), where dreams are content that drives events; decide there. |
+| Wrestle | Gen 32:24–25 | One literal narrative instance (plus Rachel's figurative use at Gen 30:8). The Peniel scene's beats are expressed through touch, Speak, Bless, and Rename without loss. Held despite the scene's centrality — centrality is not recurrence. |

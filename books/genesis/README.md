@@ -23,8 +23,8 @@ proving passage for each.
 | 10 | Isaac born, the binding, Sarah's death | Gen 20:1 – 23:20 | reduced + rewritten |
 | 11 | Rebekah, Jacob and Esau born | Gen 24:1 – 25:34 | reduced + rewritten |
 | 12 | Jacob: blessing stolen, ladder, wives, children | Gen 26:1 – 31:55 | reduced + rewritten |
-| 13 | Jacob wrestles, Esau reconciled, Dinah | Gen 32:1 – 34:31 | pending |
-| 14 | Joseph sold, Judah and Tamar, prison | Gen 35:1 – 40:23 | pending |
+| 13 | Jacob wrestles, Esau reconciled, Dinah | Gen 32:1 – 34:31 | reduced + rewritten |
+| 14 | Joseph sold, Judah and Tamar, prison | Gen 35:1 – 40:23 | reduced + rewritten |
 | 15 | Joseph rises, brothers come, family moves to Egypt | Gen 41:1 – 47:31 | pending |
 | 16 | Jacob blesses, dies; Joseph dies | Gen 48:1 – 50:26 | pending |
 
@@ -70,3 +70,11 @@ is noted here.
   (ch. 27) and is deceived in the marriage bed (29:25), with Laban's defense —
   "not the younger before the firstborn" — aimed at the displacer of a
   firstborn. Deceive is one primitive running in both directions.
+- **"Identify, please"** (Unit 14): the same Hebrew formula (*hakker-na*)
+  convicts Jacob through Joseph's robe (37:32) and Judah through his own
+  pledge (38:25) — a deceiver identified by an object, in his own words back
+  to him. The book's echoes are deliberate and are logged where they land.
+- **Remembering and forgetting** (Units 6–14): God's remembering moves
+  rescues (Noah, Abraham/Lot, Rachel); the cupbearer's forgetting (40:23) is
+  the same primitive with its sign inverted, and leaves Joseph in prison two
+  more years (Unit 15).
