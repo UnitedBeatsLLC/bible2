@@ -31,6 +31,6 @@ as data.
 |---|-------|--------|--------|
 | 1 | Book One: the gateway; the lament learned | Ps 1 – 41 | reduced + rewritten |
 | 2 | Book Two: the king, the city, the maskil of the exile | Ps 42 – 72 | reduced + rewritten |
-| 3 | Book Three: the covenant in crisis | Ps 73 – 89 | pending |
-| 4 | Book Four: the LORD reigns; Moses' psalm | Ps 90 – 106 | pending |
+| 3 | Book Three: the covenant in crisis | Ps 73 – 89 | reduced + rewritten |
+| 4 | Book Four: the LORD reigns; Moses' psalm | Ps 90 – 106 | reduced + rewritten |
 | 5 | Book Five: the great Hallel; the Psalter's close | Ps 107 – 150 | pending |

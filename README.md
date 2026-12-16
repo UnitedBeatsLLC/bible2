@@ -139,8 +139,9 @@ close in that folder's index. Job added no primitives.
 Psalms is now in progress: Units 1–2 (Ps 1 – 72, the
 Psalter's Books One and Two) are reduced and rewritten
 under `books/psalms/`, in the format adaptation recorded
-in that folder's index; Unit 3 (Ps 73–89, Book Three) is
-next.
+in that folder's index; Unit 5 (Ps 107–150, Book Five)
+and the Psalms book close — with the Hesed candidacy's
+disposition — are next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
