@@ -213,8 +213,12 @@ Zechariah opens: Units 1–2 (Zech 1:1 – 8:23) are
 under `books/zechariah/`; Units 3–4 (Zech 9:1 –
 14:21) complete the book, with the book close in
 that folder's index. Zechariah added no
-primitives. Malachi is next — the last book of
-the Old Testament.
+primitives. Malachi follows: Units 1–2 (Mal 1:1 –
+4:6) complete the book, with the book close in
+that folder's index. Malachi added no primitives.
+**With Malachi, the Old Testament is complete —
+all 39 books. The New Testament follows, Matthew
+first.**
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
