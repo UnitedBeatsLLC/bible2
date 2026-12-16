@@ -23,8 +23,8 @@ file per unit. Disagreements and tensions are kept as data.
 | 6 | Discharges; the boundary of the body | Lev 15:1 – 33 | reduced + rewritten |
 | 7 | The Day of Atonement | Lev 16:1 – 34 | reduced + rewritten |
 | 8 | Blood; the holy life I | Lev 17:1 – 18:30 | reduced + rewritten |
-| 9 | The holiness code | Lev 19:1 – 20:27 | pending |
-| 10 | Priests, feasts, and the blasphemer | Lev 21:1 – 24:23 | pending |
+| 9 | The holiness code | Lev 19:1 – 20:27 | reduced + rewritten |
+| 10 | Priests, feasts, and the blasphemer | Lev 21:1 – 24:23 | reduced + rewritten |
 | 11 | Sabbath years and jubilee | Lev 25:1 – 55 | pending |
 | 12 | Blessings and curses; vows | Lev 26:1 – 27:34 | pending |
 
@@ -56,3 +56,10 @@ file per unit. Disagreements and tensions are kept as data.
 - **The land reacts** (Unit 8): defiled land "vomits out its inhabitants"
   (18:25, 28) — Canaanites expelled by the mechanism, Israel warned it
   applies to them equally.
+- **The love sentences travel together** (Unit 9): "love your neighbor as
+  yourself" (19:18) is extended in the same words to the sojourner
+  (19:34), grounded in exodus memory. Readings that restrict the first
+  must reckon with the second.
+- **One law, both directions** (Units 9–10): the same rule for native and
+  sojourner cuts toward love at 19:34 and toward severity at 24:22. Both
+  are in the record.
