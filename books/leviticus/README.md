@@ -19,8 +19,8 @@ file per unit. Disagreements and tensions are kept as data.
 | 2 | The offerings II: sin, guilt; the priests' torah | Lev 4:1 – 7:38 | reduced + rewritten |
 | 3 | The priests consecrated; fire from the LORD; Nadab and Abihu | Lev 8:1 – 10:20 | reduced + rewritten |
 | 4 | Clean and unclean: food and childbirth | Lev 11:1 – 12:8 | reduced + rewritten |
-| 5 | Skin, garments, houses: diagnosis and cleansing | Lev 13:1 – 14:57 | pending |
-| 6 | Discharges; the boundary of the body | Lev 15:1 – 33 | pending |
+| 5 | Skin, garments, houses: diagnosis and cleansing | Lev 13:1 – 14:57 | reduced + rewritten |
+| 6 | Discharges; the boundary of the body | Lev 15:1 – 33 | reduced + rewritten |
 | 7 | The Day of Atonement | Lev 16:1 – 34 | pending |
 | 8 | Blood; the holy life I | Lev 17:1 – 18:30 | pending |
 | 9 | The holiness code | Lev 19:1 – 20:27 | pending |
@@ -40,3 +40,10 @@ file per unit. Disagreements and tensions are kept as data.
 - **Aaron's silence and Aaron's question** (Unit 3): no words at his sons'
   deaths (10:3); the chapter's only successful argument at its close
   (10:19–20). Both stand.
+- **The sliding scale reaches everyone** (Units 1–6): birds for the poor,
+  flour for the poorest, one lamb where two are prescribed — the code
+  prices every rite down to the least offerer (1:14–17; 5:7–11; 12:8;
+  14:21–32) without reducing the rite's stated effect.
+- **The dwelling is the stake** (Unit 6): the purity system's stated
+  purpose, given once, is architectural — "lest they die in their
+  uncleanness by defiling my tabernacle that is in their midst" (15:31).
