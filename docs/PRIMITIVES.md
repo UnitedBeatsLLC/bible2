@@ -18,10 +18,10 @@
   Priest
 - **Action** — Create, Speak, Command, Covenant, Bless, Curse, Judge, Redeem,
   Sacrifice, Heal, Teach, Die, Rise, Separate, Fill, Rest, Form, Eat, Deceive, Kill,
-  Scatter
+  Scatter, Remember
 - **Place** — Heaven, Earth, Sea, Garden, Wilderness, Temple, City
 - **Object** — Word, Light, Water, Bread, Blood, Stone, Tree, Ark, Cross, Dust,
-  Altar
+  Altar, Sign
 - **Relation** — ParentOf, ChosenBy, SentBy, OpposedTo, DwellsIn, InheritsFrom,
   JoinedTo, WalksWith
 - **State** — Formless, Good, Fallen, Exiled, Redeemed, AtPeace, Unashamed,
@@ -55,6 +55,8 @@ only when a passage proves the existing set cannot express its beat.
 | Barren | State | Gen 11:30 (Sarai barren, no child); proved as the standing obstacle at Gen 15:2–3 | 7–8 |
 | Priest | Actor | Gen 14:18 (Melchizedek, priest of God Most High) | 8 |
 | Altar | Object | Gen 8:20 (Noah); Gen 12:7–8, 13:18 (Abram at Shechem, Bethel, Hebron) | 8 |
+| Sign | Object | Gen 9:13 (the bow, "sign of the covenant"); Gen 17:11 (circumcision, "a sign of the covenant") — candidate held from Unit 6, resolved by its second instance | 9 |
+| Remember | Action | Gen 8:1 (God remembered Noah); Gen 19:29 (God remembered Abraham, and sent Lot out) — candidate held from Unit 6, resolved by recurrence outside the flood | 9 |
 
 ## Candidates considered and NOT added
 
@@ -66,8 +68,9 @@ Recorded so the decision is traceable and can be revisited if recurrence appears
 | Hide | Gen 3:8, 3:10 | Local to the fall so far. Add on structural recurrence. |
 | Mark (of Cain) | Gen 4:15 | Nature never described, no clear recurrence as the same primitive; its function (protection) is expressed with Bless/Judge. |
 | Take (God takes a person) | Gen 5:24 | Single occurrence (Enoch). Add if it recurs (e.g. Elijah, 2 Kings 2). |
-| Remember (God remembers) | Gen 8:1; 9:15–16 | Load-bearing in the flood, but may be covenant-language local to this unit. Add on recurrence outside it (e.g. Gen 19:29; Ex 2:24). |
-| Bow (rainbow) / Sign | Gen 9:13–16 | A sign may be its own category (circumcision is called a sign at Gen 17:11); waits for a second sign rather than a one-off object. |
 | Tower | Gen 11:4–5 | Rare recurrence, no matching weight; expressed as City + the builders' aims. |
 | Promise (as an act distinct from Covenant) | Gen 12:2–3; 13:14–17 | The text itself marks the difference — promises become a *made* covenant only at Gen 15:18 — but Covenant + Speak expresses every beat without loss so far. Add if a passage turns on the distinction. |
 | Believe / faith | Gen 15:6 | One beat so far, in its own context. Registry waits until the pattern of its use, not its later theology, shows what kind of primitive it is. |
+| Rename (as a covenant act) | Gen 17:5, 17:15 | Both renamings happen inside one covenant event. Add if renaming recurs at a covenant turn (Jacob → Israel, Gen 32/35). |
+| Test (God tests) | Gen 22:1 | Stated once, in the narrator's voice. Add if the stated pattern recurs (e.g. Ex 15:25; Deut 8). |
+| Provide | Gen 22:8, 22:14 | Frames the binding of Isaac, but every beat is expressed through Sacrifice, Bless, and the Angel's intervention without loss. Emphasis is not necessity. |

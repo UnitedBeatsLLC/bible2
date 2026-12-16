@@ -19,8 +19,8 @@ proving passage for each.
 | 6 | Noah and the flood | Gen 6:1 – 9:29 | reduced + rewritten |
 | 7 | Nations and Babel | Gen 10:1 – 11:32 | reduced + rewritten |
 | 8 | Abraham called, covenant, and Egypt | Gen 12:1 – 15:21 | reduced + rewritten |
-| 9 | Hagar, Ishmael, circumcision, Sodom | Gen 16:1 – 19:38 | pending |
-| 10 | Isaac born, the binding, Sarah's death | Gen 20:1 – 23:20 | pending |
+| 9 | Hagar, Ishmael, circumcision, Sodom | Gen 16:1 – 19:38 | reduced + rewritten |
+| 10 | Isaac born, the binding, Sarah's death | Gen 20:1 – 23:20 | reduced + rewritten |
 | 11 | Rebekah, Jacob and Esau born | Gen 24:1 – 25:34 | pending |
 | 12 | Jacob: blessing stolen, ladder, wives, children | Gen 26:1 – 31:55 | pending |
 | 13 | Jacob wrestles, Esau reconciled, Dinah | Gen 32:1 – 34:31 | pending |
@@ -50,6 +50,15 @@ is noted here.
   Babel's scattering, the genealogy narrows Shem → Terah → Abram, and the
   blessing narrows with it — one man, through whom "all the families of the
   earth" are to be blessed (12:3). The wide and narrow scopes are both kept.
-- **The barrenness obstacle** (Units 7–8): Sarai is barren (11:30) before a
+- **The barrenness obstacle** (Units 7–10): Sarai is barren (11:30) before a
   single promise is made, so every promise of offspring is spoken across a
-  stated impossibility. The obstacle is logged per unit until it resolves.
+  stated impossibility. Resolved for Sarah at Isaac's birth (21:1–2) — and
+  immediately inherited by Rebekah (25:21, Unit 11).
+- **Laughter around Isaac** (Units 9–10): Abraham laughs (17:17), Sarah laughs
+  (18:12), Sarah names the laughter again at the birth (21:6), and Ishmael is
+  seen "laughing" — the Isaac-word — at 21:9, which triggers the expulsion.
+  The name Isaac ("he laughs") accumulates all four.
+- **Younger over older, continued** (Unit 10): the named line runs through
+  Isaac, not the firstborn Ishmael (21:12) — the pattern from Unit 4 narrows
+  into the covenant line itself, while the displaced elder remains blessed
+  (21:13) and "God was with the boy" (21:20).
