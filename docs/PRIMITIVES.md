@@ -14,15 +14,18 @@
 
 ## Primitive categories (seed set)
 
-- **Actor** — God, Human, Angel, King, Prophet, People/Israel, Adversary, Animal
+- **Actor** — God, Human, Angel, King, Prophet, People/Israel, Adversary, Animal,
+  Priest
 - **Action** — Create, Speak, Command, Covenant, Bless, Curse, Judge, Redeem,
-  Sacrifice, Heal, Teach, Die, Rise, Separate, Fill, Rest, Form, Eat, Deceive, Kill
+  Sacrifice, Heal, Teach, Die, Rise, Separate, Fill, Rest, Form, Eat, Deceive, Kill,
+  Scatter
 - **Place** — Heaven, Earth, Sea, Garden, Wilderness, Temple, City
-- **Object** — Word, Light, Water, Bread, Blood, Stone, Tree, Ark, Cross, Dust
+- **Object** — Word, Light, Water, Bread, Blood, Stone, Tree, Ark, Cross, Dust,
+  Altar
 - **Relation** — ParentOf, ChosenBy, SentBy, OpposedTo, DwellsIn, InheritsFrom,
   JoinedTo, WalksWith
 - **State** — Formless, Good, Fallen, Exiled, Redeemed, AtPeace, Unashamed,
-  Corrupt
+  Corrupt, Barren
 
 A passage is fully reduced when every beat in it is expressed as primitives from
 these categories (extended only when a passage proves a category is missing one).
@@ -48,6 +51,10 @@ only when a passage proves the existing set cannot express its beat.
 | Kill | Action | Gen 4:8; Gen 4:23 (Cain kills Abel; Lamech's boast) | 4 |
 | WalksWith | Relation | Gen 5:22–24 (Enoch walks with God); proved again Gen 6:9 (Noah) | 5–6 |
 | Corrupt | State | Gen 6:11–12 (earth corrupt, all flesh had corrupted their way) | 6 |
+| Scatter | Action | Gen 11:4, 11:8–9 (feared by the builders; done by God) | 7 |
+| Barren | State | Gen 11:30 (Sarai barren, no child); proved as the standing obstacle at Gen 15:2–3 | 7–8 |
+| Priest | Actor | Gen 14:18 (Melchizedek, priest of God Most High) | 8 |
+| Altar | Object | Gen 8:20 (Noah); Gen 12:7–8, 13:18 (Abram at Shechem, Bethel, Hebron) | 8 |
 
 ## Candidates considered and NOT added
 
@@ -61,3 +68,6 @@ Recorded so the decision is traceable and can be revisited if recurrence appears
 | Take (God takes a person) | Gen 5:24 | Single occurrence (Enoch). Add if it recurs (e.g. Elijah, 2 Kings 2). |
 | Remember (God remembers) | Gen 8:1; 9:15–16 | Load-bearing in the flood, but may be covenant-language local to this unit. Add on recurrence outside it (e.g. Gen 19:29; Ex 2:24). |
 | Bow (rainbow) / Sign | Gen 9:13–16 | A sign may be its own category (circumcision is called a sign at Gen 17:11); waits for a second sign rather than a one-off object. |
+| Tower | Gen 11:4–5 | Rare recurrence, no matching weight; expressed as City + the builders' aims. |
+| Promise (as an act distinct from Covenant) | Gen 12:2–3; 13:14–17 | The text itself marks the difference — promises become a *made* covenant only at Gen 15:18 — but Covenant + Speak expresses every beat without loss so far. Add if a passage turns on the distinction. |
+| Believe / faith | Gen 15:6 | One beat so far, in its own context. Registry waits until the pattern of its use, not its later theology, shows what kind of primitive it is. |

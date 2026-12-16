@@ -40,5 +40,5 @@ Founded Dec 16, 2026. Seed work: the primitive hierarchy (`docs/PRIMITIVES.md`) 
 the first worked example, Genesis 1 (`examples/genesis-1.md`).
 
 In progress: Genesis, book by book in narrative units under `books/genesis/`
-(index: `books/genesis/README.md`). Units 1–6 are reduced and rewritten
-(Gen 1:1 – 9:29); Unit 7 (Gen 10–11, nations and Babel) is next.
+(index: `books/genesis/README.md`). Units 1–8 are reduced and rewritten
+(Gen 1:1 – 15:21); Unit 9 (Gen 16–19, Hagar, circumcision, Sodom) is next.

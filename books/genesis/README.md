@@ -17,8 +17,8 @@ proving passage for each.
 | 4 | Cain and Abel, and Cain's line | Gen 4:1–26 | reduced + rewritten |
 | 5 | From Adam to Noah | Gen 5:1–32 | reduced + rewritten |
 | 6 | Noah and the flood | Gen 6:1 – 9:29 | reduced + rewritten |
-| 7 | Nations and Babel | Gen 10:1 – 11:32 | pending |
-| 8 | Abraham called, covenant, and Egypt | Gen 12:1 – 15:21 | pending |
+| 7 | Nations and Babel | Gen 10:1 – 11:32 | reduced + rewritten |
+| 8 | Abraham called, covenant, and Egypt | Gen 12:1 – 15:21 | reduced + rewritten |
 | 9 | Hagar, Ishmael, circumcision, Sodom | Gen 16:1 – 19:38 | pending |
 | 10 | Isaac born, the binding, Sarah's death | Gen 20:1 – 23:20 | pending |
 | 11 | Rebekah, Jacob and Esau born | Gen 24:1 – 25:34 | pending |
@@ -46,3 +46,10 @@ is noted here.
 - **Creation blessing restated after judgment** (Unit 6): "be fruitful and
   multiply, fill the earth" (Gen 1) is spoken again after the flood (Gen 9:1),
   and the covenant widens from Noah (6:18) to every living creature (9:9–10).
+- **Narrowing to one family** (Units 7–8): after the table of all nations and
+  Babel's scattering, the genealogy narrows Shem → Terah → Abram, and the
+  blessing narrows with it — one man, through whom "all the families of the
+  earth" are to be blessed (12:3). The wide and narrow scopes are both kept.
+- **The barrenness obstacle** (Units 7–8): Sarai is barren (11:30) before a
+  single promise is made, so every promise of offspring is spoken across a
+  stated impossibility. The obstacle is logged per unit until it resolves.
