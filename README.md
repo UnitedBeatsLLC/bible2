@@ -209,7 +209,9 @@ book close in that folder's index. Zephaniah added
 no primitives. Haggai follows: Unit 1 (Hag 1:1 –
 2:23) completes the book, with the book close in
 that folder's index. Haggai added no primitives.
-Zechariah is next.
+Zechariah opens: Units 1–2 (Zech 1:1 – 8:23) are
+under `books/zechariah/`; Unit 3 (Zech 9–13) is
+next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
