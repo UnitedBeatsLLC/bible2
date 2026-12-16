@@ -26,8 +26,8 @@ file per unit. Disagreements and tensions are kept as data.
 | 6 | The calf retold; the second tablets; blessing and curse set forth | Deut 9:1 – 11:32 | reduced + rewritten |
 | 7 | One place; false prophets; the foods again | Deut 12:1 – 14:29 | reduced + rewritten |
 | 8 | Release and pilgrimage; the offices: king, judge, priest, prophet | Deut 15:1 – 18:22 | reduced + rewritten |
-| 9 | Refuge and war; the unsolved murder; family law | Deut 19:1 – 21:23 | pending |
-| 10 | The miscellaneous laws; Amalek remembered | Deut 22:1 – 25:19 | pending |
+| 9 | Refuge and war; the unsolved murder; family law | Deut 19:1 – 21:23 | reduced + rewritten |
+| 10 | The miscellaneous laws; Amalek remembered | Deut 22:1 – 25:19 | reduced + rewritten |
 | 11 | Firstfruits; the blessings and the curses | Deut 26:1 – 28:68 | pending |
 | 12 | The covenant renewed; the song commissioned as witness | Deut 29:1 – 31:30 | pending |
 | 13 | The Song of Moses | Deut 32:1 – 32:52 | pending |
