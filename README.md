@@ -136,12 +136,12 @@ close in that folder's index. Esther added no primitives.
 Job is complete: Units 1–4 (Job 1:1 – 42:17) are
 reduced and rewritten under `books/job/`, with the book
 close in that folder's index. Job added no primitives.
-Psalms is now in progress: Units 1–2 (Ps 1 – 72, the
-Psalter's Books One and Two) are reduced and rewritten
-under `books/psalms/`, in the format adaptation recorded
-in that folder's index; Unit 5 (Ps 107–150, Book Five)
-and the Psalms book close — with the Hesed candidacy's
-disposition — are next.
+Psalms is complete: Units 1–5 (Ps 1:1 – 150:6) are
+reduced and rewritten under `books/psalms/`, with the
+book close — including the Hesed candidacy's disposition
+(closed without addition, reasoning at Psalms Unit 5 §5
+and in the registry's candidate table) — in that folder's
+index. Proverbs is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
