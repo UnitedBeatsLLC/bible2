@@ -26,7 +26,7 @@ as data.
 | 2 | The Sermon on the Mount | Matt 5:1 – 7:29 | reduced + rewritten |
 | 3 | Miracles and the mission discourse | Matt 8:1 – 11:1 | reduced + rewritten |
 | 4 | Opposition, John, and the parables of the kingdom | Matt 11:2 – 13:58 | reduced + rewritten |
-| 5 | Signs, Peter's confession, the transfiguration, the community discourse | Matt 14:1 – 18:35 | pending |
-| 6 | To Jerusalem: divorce, riches, the vineyard, the wedding feast | Matt 19:1 – 22:46 | pending |
+| 5 | Signs, Peter's confession, the transfiguration, the community discourse | Matt 14:1 – 18:35 | reduced + rewritten |
+| 6 | To Jerusalem: divorce, riches, the vineyard, the wedding feast | Matt 19:1 – 22:46 | reduced + rewritten |
 | 7 | The woes and the Olivet discourse | Matt 23:1 – 25:46 | pending |
 | 8 | The passion and the resurrection | Matt 26:1 – 28:20 | pending |
