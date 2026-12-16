@@ -87,8 +87,11 @@ addition. Numbers is complete: 13 of 13 units reduced and rewritten
 (Num 1:1 – 36:13) under `books/numbers/`, with the book close in that
 folder's index. Numbers added Believe (Unit 6, at its named proving
 ground, Num 14:11) — the registry stands at 26 additions beyond the
-seed set. Deuteronomy is open: Units 1–12 reduced and rewritten
-(Deut 1:1 – 31:30) under `books/deuteronomy/`; Unit 13 (Deut 32, the
-Song of Moses) is next. Deuteronomy added Love (Unit 6, at the
-narrowed test of Deut 10:18–19) — the registry stands at 27 additions
-beyond the seed set.
+seed set. Deuteronomy is complete: 14 of 14 units reduced and
+rewritten (Deut 1:1 – 34:12) under `books/deuteronomy/`, with the
+book close in that folder's index. Deuteronomy added Love (Unit 6,
+at the narrowed test of Deut 10:18–19) — the registry stands at 27
+additions beyond the seed set.
+
+**The Torah is complete** — Genesis, Exodus, Leviticus, Numbers,
+Deuteronomy: five books, 67 narrative units. Joshua is next.
