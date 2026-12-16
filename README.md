@@ -162,7 +162,11 @@ primitives. Jeremiah is now in progress: Units 1–2
 letter, the new covenant) followed; Units 5–6
 (Jer 34:1 – 52:34, the fall, Egypt, the appendix) complete
 the book, with the book close in that folder's index.
-Jeremiah added no primitives. Lamentations is next.
+Jeremiah added no primitives. Lamentations is complete:
+its single unit (Lam 1:1 – 5:22) is reduced and rewritten
+under `books/lamentations/`, with the book close in that
+folder's index. Lamentations added no primitives. Ezekiel
+is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
