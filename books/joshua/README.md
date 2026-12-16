@@ -22,8 +22,8 @@ file per unit. Disagreements and tensions are kept as data.
 | 4 | Jericho | Josh 6:1 – 6:27 | reduced + rewritten |
 | 5 | Ai: Achan; defeat and second attempt | Josh 7:1 – 8:35 | reduced + rewritten |
 | 6 | The Gibeonite deception; the southern campaign | Josh 9:1 – 10:43 | reduced + rewritten |
-| 7 | The northern campaign; the kings' list | Josh 11:1 – 12:24 | pending |
-| 8 | The division begins; Caleb; Judah | Josh 13:1 – 15:63 | pending |
+| 7 | The northern campaign; the kings' list | Josh 11:1 – 12:24 | reduced + rewritten |
+| 8 | The division begins; Caleb; Judah | Josh 13:1 – 15:63 | reduced + rewritten |
 | 9 | Joseph's tribes; Zelophehad's daughters again | Josh 16:1 – 17:18 | pending |
 | 10 | Shiloh; the remaining tribes by lot | Josh 18:1 – 19:51 | pending |
 | 11 | Refuge and Levitical cities; the east dismissed | Josh 20:1 – 21:45 | pending |

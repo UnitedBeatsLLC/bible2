@@ -94,7 +94,7 @@ at the narrowed test of Deut 10:18–19) — the registry stands at 27
 additions beyond the seed set.
 
 **The Torah is complete** — Genesis, Exodus, Leviticus, Numbers,
-Deuteronomy: five books, 67 narrative units. Joshua is open: Units 1–6
-reduced and rewritten (Josh 1:1 – 10:43) under `books/joshua/`; Unit 7
-(Josh 11–12, the northern campaign) is next. Joshua closed the Hide
+Deuteronomy: five books, 67 narrative units. Joshua is open: Units 1–8
+reduced and rewritten (Josh 1:1 – 15:63) under `books/joshua/`; Unit 9
+(Josh 16–17, Joseph's tribes) is next. Joshua closed the Hide
 candidacy without addition (Unit 1, on its named test at Josh 2).
