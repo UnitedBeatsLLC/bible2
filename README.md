@@ -111,6 +111,5 @@ First Samuel added no primitives. Second Samuel is open: Units 1–2
 reduced and rewritten (2 Sam 1:1 – 24:25) under
 `books/second-samuel/`, with the book close in that folder's index.
 Second Samuel added no primitives. First Kings is now in progress:
-Units 1–4 (1 Kings 1:1 – 9:28) are reduced and rewritten under
-`books/first-kings/`; Unit 5 (1 Kings 10–11, Sheba, the wealth, and
-the adversaries) is next.
+Units 1–6 (1 Kings 1:1 – 13:34) are reduced and rewritten under
+`books/first-kings/`; Unit 7 (1 Kings 14–16, the kings churn) is next.

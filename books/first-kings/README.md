@@ -23,8 +23,8 @@ one file per unit. Disagreements and tensions are kept as data.
 | 2 | Wisdom; the judgment; the administration | 1 Kings 3:1 – 4:34 | reduced + rewritten |
 | 3 | The temple built | 1 Kings 5:1 – 7:51 | reduced + rewritten |
 | 4 | The dedication; the second appearance | 1 Kings 8:1 – 9:28 | reduced + rewritten |
-| 5 | Sheba; the wealth; the adversaries | 1 Kings 10:1 – 11:43 | pending |
-| 6 | The schism; the man of God | 1 Kings 12:1 – 13:34 | pending |
+| 5 | Sheba; the wealth; the adversaries | 1 Kings 10:1 – 11:43 | reduced + rewritten |
+| 6 | The schism; the man of God | 1 Kings 12:1 – 13:34 | reduced + rewritten |
 | 7 | The kings churn: Jeroboam to Baasha | 1 Kings 14:1 – 16:34 | pending |
 | 8 | Elijah I: drought and Carmel | 1 Kings 17:1 – 18:46 | pending |
 | 9 | Elijah II: Horeb; Elisha; Naboth | 1 Kings 19:1 – 21:29 | pending |
