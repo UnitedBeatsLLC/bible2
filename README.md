@@ -102,4 +102,6 @@ added no primitives and closed the Hide candidacy without addition
 additions beyond the seed set. Judges is open: Units 1–2 reduced and
 rewritten (Judg 1:1 – 21:25) under `books/judges/`, with the book
 close in that folder's index. Judges added no primitives. Ruth is
-next.
+complete: 2 of 2 units (Ruth 1:1 – 4:22) under `books/ruth/`, with
+the book close in that folder's index; Ruth added no primitives and
+logged one candidate (Hesed). First Samuel is next.
