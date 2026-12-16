@@ -21,8 +21,8 @@ one file per unit. Disagreements and tensions are kept as data.
 |---|-------|--------|--------|
 | 1 | The succession settled in blood | 1 Kings 1:1 – 2:46 | reduced + rewritten |
 | 2 | Wisdom; the judgment; the administration | 1 Kings 3:1 – 4:34 | reduced + rewritten |
-| 3 | The temple built | 1 Kings 5:1 – 7:51 | pending |
-| 4 | The dedication; the second appearance | 1 Kings 8:1 – 9:28 | pending |
+| 3 | The temple built | 1 Kings 5:1 – 7:51 | reduced + rewritten |
+| 4 | The dedication; the second appearance | 1 Kings 8:1 – 9:28 | reduced + rewritten |
 | 5 | Sheba; the wealth; the adversaries | 1 Kings 10:1 – 11:43 | pending |
 | 6 | The schism; the man of God | 1 Kings 12:1 – 13:34 | pending |
 | 7 | The kings churn: Jeroboam to Baasha | 1 Kings 14:1 – 16:34 | pending |
