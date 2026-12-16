@@ -28,8 +28,8 @@ file per unit. Disagreements and tensions are kept as data.
 | 8 | Release and pilgrimage; the offices: king, judge, priest, prophet | Deut 15:1 – 18:22 | reduced + rewritten |
 | 9 | Refuge and war; the unsolved murder; family law | Deut 19:1 – 21:23 | reduced + rewritten |
 | 10 | The miscellaneous laws; Amalek remembered | Deut 22:1 – 25:19 | reduced + rewritten |
-| 11 | Firstfruits; the blessings and the curses | Deut 26:1 – 28:68 | pending |
-| 12 | The covenant renewed; the song commissioned as witness | Deut 29:1 – 31:30 | pending |
+| 11 | Firstfruits; the blessings and the curses | Deut 26:1 – 28:68 | reduced + rewritten |
+| 12 | The covenant renewed; the song commissioned as witness | Deut 29:1 – 31:30 | reduced + rewritten |
 | 13 | The Song of Moses | Deut 32:1 – 32:52 | pending |
 | 14 | The blessing of the tribes; the death of Moses | Deut 33:1 – 34:12 | pending |
 
