@@ -195,7 +195,10 @@ follows: Units 1–2 (Jonah 1:1 – 4:11) complete the
 book, with the book close in that folder's index.
 Jonah added no primitives. Micah follows: Units
 1–2 (Mic 1:1 – 5:15) are reduced and rewritten
-under `books/micah/`; Unit 3 (Mic 6–7) is next.
+under `books/micah/`; Unit 3 (Mic 6:1 – 7:20)
+completes the book, with the book close in that
+folder's index. Micah added no primitives. Nahum
+is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
