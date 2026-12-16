@@ -153,8 +153,10 @@ with the book close in that folder's index. Song of Songs
 added no primitives. Isaiah is now in progress: Units 1–2 (Isa 1:1 – 12:6)
 are reduced and rewritten under `books/isaiah/`; Units 3–4
 (Isa 13:1 – 39:8, the oracles, the apocalypse, Hezekiah)
-followed. Unit 5 (Isa 40–55, comfort and the servant) is
-next.
+followed; Units 5–6 (Isa 40:1 – 66:24, comfort, the
+servant, the new heavens) complete the book, with the
+book close in that folder's index. Isaiah added no
+primitives. Jeremiah is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
