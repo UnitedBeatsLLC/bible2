@@ -179,8 +179,11 @@ primitives. Hosea opens the twelve minor prophets:
 Units 1–2 (Hos 1:1 – 10:15) are reduced and rewritten
 under `books/hosea/`; Unit 3 (Hos 11:1 – 14:9)
 completes the book, with the book close in that
-folder's index. Hosea added no primitives. Joel is
-next among the twelve.
+folder's index. Hosea added no primitives. Joel
+follows among the twelve: its single unit (Joel 1:1 –
+3:21) is reduced and rewritten under `books/joel/`,
+with the book close in that folder's index. Joel added
+no primitives. Amos is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
