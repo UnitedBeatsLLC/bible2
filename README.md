@@ -39,7 +39,9 @@ down there, then surface with a version that reads clean.
 Founded Dec 16, 2026. Seed work: the primitive hierarchy (`docs/PRIMITIVES.md`) and
 the first worked example, Genesis 1 (`examples/genesis-1.md`).
 
-In progress: Genesis, book by book in narrative units under `books/genesis/`
-(index: `books/genesis/README.md`). Units 1–14 are reduced and rewritten
-(Gen 1:1 – 40:23); Unit 15 (Gen 41–47, Joseph rises; the family moves to
-Egypt) is next.
+Genesis is complete: all 16 narrative units reduced and rewritten
+(Gen 1:1 – 50:26) under `books/genesis/`, with a book-close summary in
+`books/genesis/README.md`. Next book: Exodus, beginning with the registry
+exactly as Genesis left it (21 primitives added beyond the seed set; the
+open candidates and their reopening tests are listed in
+`docs/PRIMITIVES.md`).

@@ -25,8 +25,10 @@ proving passage for each.
 | 12 | Jacob: blessing stolen, ladder, wives, children | Gen 26:1 – 31:55 | reduced + rewritten |
 | 13 | Jacob wrestles, Esau reconciled, Dinah | Gen 32:1 – 34:31 | reduced + rewritten |
 | 14 | Joseph sold, Judah and Tamar, prison | Gen 35:1 – 40:23 | reduced + rewritten |
-| 15 | Joseph rises, brothers come, family moves to Egypt | Gen 41:1 – 47:31 | pending |
-| 16 | Jacob blesses, dies; Joseph dies | Gen 48:1 – 50:26 | pending |
+| 15 | Joseph rises, brothers come, family moves to Egypt | Gen 41:1 – 47:31 | reduced + rewritten |
+| 16 | Jacob blesses, dies; Joseph dies | Gen 48:1 – 50:26 | reduced + rewritten |
+
+**Genesis is complete: all 16 units, Gen 1:1 – 50:26.**
 
 Unit boundaries are working boundaries: a unit is one narrative arc. If a later
 unit proves a boundary cuts an arc in half, the index is corrected and the change
@@ -78,3 +80,36 @@ is noted here.
   rescues (Noah, Abraham/Lot, Rachel); the cupbearer's forgetting (40:23) is
   the same primitive with its sign inverted, and leaves Joseph in prison two
   more years (Unit 15).
+
+## Book close — Genesis (Dec 16, 2026)
+
+- **Coverage:** 16 of 16 narrative units reduced and rewritten, Gen 1:1 –
+  50:26, every unit in the 5-section format (source range / reduction /
+  rewrite / disagreements kept as data / new primitives with proving
+  passages). Unit 1 is the founding worked example at
+  `examples/genesis-1.md`; Units 2–16 live in this folder.
+- **Registry growth across the book:** 21 primitives added beyond the seed
+  set, each with a proving passage in `docs/PRIMITIVES.md` — Separate, Fill,
+  Rest, Form, Eat, Animal, Dust, JoinedTo, Unashamed, Deceive, Kill,
+  WalksWith, Corrupt, Scatter, Barren, Priest, Altar, Sign, Remember, Rename,
+  Dream. Four of them (Sign, Remember, Rename, Dream) were held as candidates
+  across multiple units and added only when their predicted second proving
+  arrived.
+- **Candidates carried into Exodus, still NOT added** (each with its reason
+  and its reopening test in the registry's candidate table): Breathe/Breath,
+  Hide, Mark, Take, Tower, Promise (as distinct from Covenant), Believe,
+  Test, Provide, Wrestle, and Forgive — the last closed without addition on
+  Genesis evidence at Unit 16, reopening only if a later book shows forgiving
+  as a stated act (first test: Ex 34:9).
+- **Pattern ledger for the book:** Separate/Fill; blessing narrowing and
+  persisting in damaged form; younger over older (Abel, Isaac, Jacob,
+  Joseph, Ephraim — completed at the crossed hands, 48:14); the genealogy
+  and table forms; creation blessing restated after judgment; narrowing to
+  one family through whom all families are blessed; the barrenness obstacle
+  (Sarah → Rebekah → Rachel, each resolved by an opening of the womb);
+  laughter around Isaac; the deceiver deceived; "identify, please"; the
+  oracle before the acts; remembering and forgetting.
+- **The book's own ending is the hand-off:** Genesis closes with a coffin in
+  Egypt and a twice-stated promise — "God will visit you… carry up my bones"
+  (50:24–25). Exodus opens inside that promise. The Exodus lane work begins
+  at Exodus Unit 1 with the registry exactly as Genesis left it.
