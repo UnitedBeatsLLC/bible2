@@ -198,7 +198,9 @@ Jonah added no primitives. Micah follows: Units
 under `books/micah/`; Unit 3 (Mic 6:1 – 7:20)
 completes the book, with the book close in that
 folder's index. Micah added no primitives. Nahum
-is next.
+follows: Units 1–2 (Nah 1:1 – 3:19) complete the
+book, with the book close in that folder's index.
+Nahum added no primitives. Habakkuk is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
