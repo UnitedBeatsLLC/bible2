@@ -1,0 +1,39 @@
+# Numbers — units
+
+Numbers opens in the wilderness of Sinai, a year and a month after the
+exodus, with the count Leviticus's close handed off: the muster of the
+generation that came out of Egypt. It closes on the plains of Moab, thirty-
+eight years later, with a second count of their children. Between the two
+censuses stands the book's subject: the first generation's failure at the
+land's edge (chs. 13–14 — the Believe candidacy's named proving ground,
+Num 14:11), the long unwritten years, and the new generation's approach.
+
+Working format per unit is the approved five-section form (source range,
+reduction, rewrite, disagreements/tensions, new primitives proposed), one
+file per unit. Disagreements and tensions are kept as data.
+
+## Units
+
+| # | Title | Source | Status |
+|---|-------|--------|--------|
+| 1 | The census; the camp ordered | Num 1:1 – 2:34 | reduced + rewritten |
+| 2 | The Levites; the service of the sanctuary | Num 3:1 – 4:49 | reduced + rewritten |
+
+| 3 | The camp's purity; restitution; the ordeal; the Nazirite; the blessing | Num 5:1 – 6:27 | pending |
+| 4 | The chiefs' offerings; the Levites set apart; the second Passover | Num 7:1 – 9:23 | pending |
+| 5 | The trumpets; the departure; the complaints begin | Num 10:1 – 11:35 | pending |
+| 6 | Miriam and Aaron; the spies; the refusal | Num 12:1 – 14:45 | pending |
+| 7 | Laws after the refusal; Korah's rebellion | Num 15:1 – 17:13 | pending |
+| 8 | The red heifer; Meribah; the deaths of Miriam and Aaron | Num 18:1 – 20:29 | pending |
+| 9 | Around Edom; the bronze serpent; the approach to Moab | Num 21:1 – 22:1 | pending |
+| 10 | Balaam; Baal-Peor | Num 22:2 – 25:18 | pending |
+| 11 | The second census; Zelophehad's daughters; Joshua | Num 26:1 – 27:23 | pending |
+| 12 | The calendar of offerings; vows; the war with Midian | Num 28:1 – 31:54 | pending |
+| 13 | Across the Jordan in prospect: land, boundaries, refuge | Num 32:1 – 36:13 | pending |
+
+## Patterns across units
+
+- **The two counts** (Units 1, 11): the book is framed by censuses of two
+  generations — 603,550 who came out, and 601,730 who will go in, with the
+  overlap between the lists approaching zero by the text's own accounting
+  (26:64–65). The frame is the book's thesis in arithmetic.
