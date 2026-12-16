@@ -32,7 +32,7 @@ as data.
 |---|-------|--------|--------|
 | 1 | Preface, annunciations, births, the temple boy, the testing | Luke 1:1 – 4:13 | reduced + rewritten |
 | 2 | Nazareth's manifesto, the Galilean ministry, the Sermon on the Plain | Luke 4:14 – 8:56 | reduced + rewritten |
-| 3 | Confession, transfiguration, the road: Samaritan, prayer, the controversies | Luke 9:1 – 12:59 | pending |
-| 4 | The parables of the road: the lost, the steward, Lazarus, the tax collector | Luke 13:1 – 18:30 | pending |
+| 3 | Confession, transfiguration, the road: Samaritan, prayer, the controversies | Luke 9:1 – 12:59 | reduced + rewritten |
+| 4 | The parables of the road: the lost, the steward, Lazarus, the tax collector | Luke 13:1 – 18:30 | reduced + rewritten |
 | 5 | Jericho, Zacchaeus, the entry, the temple, Olivet | Luke 18:31 – 21:38 | pending |
 | 6 | The supper, the passion, Emmaus, the ascension | Luke 22:1 – 24:53 | pending |
