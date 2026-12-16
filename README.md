@@ -141,11 +141,10 @@ reduced and rewritten under `books/psalms/`, with the
 book close — including the Hesed candidacy's disposition
 (closed without addition, reasoning at Psalms Unit 5 §5
 and in the registry's candidate table) — in that folder's
-index. Proverbs is now in progress: Units 1–2 (Prov 1:1 – 24:34)
-are reduced and rewritten under `books/proverbs/`, in the
-format adaptation recorded in that folder's index; Unit 3
-(Prov 25–31, the Hezekiah collection, Agur, Lemuel, and
-the woman of strength) and the book close are next.
+index. Proverbs is complete: Units 1–3 (Prov 1:1 – 31:31)
+are reduced and rewritten under `books/proverbs/`, with
+the book close in that folder's index. Proverbs added no
+primitives. Ecclesiastes is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
