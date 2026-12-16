@@ -22,8 +22,8 @@ file per unit. Disagreements and tensions are kept as data.
 | 2 | The long way round; Sihon and Og; the plea refused | Deut 2:1 – 3:29 | reduced + rewritten |
 | 3 | The charge: obey and remember; Horeb and the formless voice | Deut 4:1 – 4:49 | reduced + rewritten |
 | 4 | The Ten Words, second telling | Deut 5:1 – 5:33 | reduced + rewritten |
-| 5 | Hear, O Israel; teaching the children; the wilderness remembered | Deut 6:1 – 8:20 | pending |
-| 6 | The calf retold; the second tablets; blessing and curse set forth | Deut 9:1 – 11:32 | pending |
+| 5 | Hear, O Israel; teaching the children; the wilderness remembered | Deut 6:1 – 8:20 | reduced + rewritten |
+| 6 | The calf retold; the second tablets; blessing and curse set forth | Deut 9:1 – 11:32 | reduced + rewritten |
 | 7 | One place; false prophets; the foods again | Deut 12:1 – 14:29 | pending |
 | 8 | Release and pilgrimage; the offices: king, judge, priest, prophet | Deut 15:1 – 18:22 | pending |
 | 9 | Refuge and war; the unsolved murder; family law | Deut 19:1 – 21:23 | pending |
@@ -38,3 +38,8 @@ file per unit. Disagreements and tensions are kept as data.
 - **Retelling difference as data** (book-wide): every place Deuteronomy
   retells Exodus–Numbers, the difference is logged in the unit's §4 with
   both tellings cited — never resolved into one account.
+- **Love, added at its narrowed test** (Unit 6): held since Lev 19 under a
+  test narrowed at Unit 5 (love doing causal work in the text's own
+  chain), met at Deut 10:18–19 — God's love as provision enacted, made
+  the ground of Israel's commanded love. The registry stands at 27
+  additions beyond the seed set.
