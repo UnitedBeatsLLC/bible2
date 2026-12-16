@@ -24,8 +24,8 @@ one file per unit. Disagreements and tensions are kept as data.
 |---|-------|--------|--------|
 | 1 | The genealogies I: Adam to Judah | 1 Chr 1:1 – 4:23 | reduced + rewritten |
 | 2 | The genealogies II: the tribes; the return | 1 Chr 4:24 – 9:44 | reduced + rewritten |
-| 3 | Saul's fall; David king; the mighty men | 1 Chr 10:1 – 12:40 | pending |
-| 4 | The ark comes up; the song | 1 Chr 13:1 – 16:43 | pending |
+| 3 | Saul's fall; David king; the mighty men | 1 Chr 10:1 – 12:40 | reduced + rewritten |
+| 4 | The ark comes up; the song | 1 Chr 13:1 – 16:43 | reduced + rewritten |
 | 5 | The covenant; the wars | 1 Chr 17:1 – 20:8 | pending |
 | 6 | The census; the site; the preparation | 1 Chr 21:1 – 22:19 | pending |
 | 7 | The organization of the house | 1 Chr 23:1 – 26:32 | pending |
