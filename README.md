@@ -166,7 +166,9 @@ Jeremiah added no primitives. Lamentations is complete:
 its single unit (Lam 1:1 – 5:22) is reduced and rewritten
 under `books/lamentations/`, with the book close in that
 folder's index. Lamentations added no primitives. Ezekiel
-is next.
+is now in progress: Units 1–2 (Ezek 1:1 – 17:24) are
+reduced and rewritten under `books/ezekiel/`; Unit 3
+(Ezek 18–24) is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
