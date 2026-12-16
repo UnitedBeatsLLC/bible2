@@ -221,8 +221,10 @@ all 39 books. The New Testament follows, Matthew
 first.** Matthew opens: Units 1–2 (Matt 1:1 –
 7:29) are under `books/matthew/`; Units 3–4
 (Matt 8:1 – 13:58) follow; Units 5–6 (Matt
-14:1 – 22:46) follow; Unit 7 (Matt 23–25) is
-next.
+14:1 – 22:46) follow; Units 7–8 (Matt 23:1 –
+28:20) complete the book, with the book close
+in that folder's index. Matthew added no
+primitives. Mark is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
