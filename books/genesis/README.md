@@ -15,8 +15,8 @@ proving passage for each.
 | 2 | Man and the garden | Gen 2:4–25 | reduced + rewritten |
 | 3 | The fall | Gen 3:1–24 | reduced + rewritten |
 | 4 | Cain and Abel, and Cain's line | Gen 4:1–26 | reduced + rewritten |
-| 5 | From Adam to Noah | Gen 5:1–32 | pending |
-| 6 | Noah and the flood | Gen 6:1 – 9:29 | pending |
+| 5 | From Adam to Noah | Gen 5:1–32 | reduced + rewritten |
+| 6 | Noah and the flood | Gen 6:1 – 9:29 | reduced + rewritten |
 | 7 | Nations and Babel | Gen 10:1 – 11:32 | pending |
 | 8 | Abraham called, covenant, and Egypt | Gen 12:1 – 15:21 | pending |
 | 9 | Hagar, Ishmael, circumcision, Sodom | Gen 16:1 – 19:38 | pending |
@@ -40,3 +40,9 @@ is noted here.
   not simply vanish, it narrows and persists in damaged form.
 - **Younger over older** (starts Unit 4): Abel's offering accepted over Cain's;
   the pattern recurs through Genesis and is logged here as it appears.
+- **The genealogy formula** (Unit 5): fathered at age X, lived Y more years, died
+  at Z — recorded once as a form, reused by reference for later genealogies.
+  Its one break is Enoch, whose death beat is replaced by "God took him."
+- **Creation blessing restated after judgment** (Unit 6): "be fruitful and
+  multiply, fill the earth" (Gen 1) is spoken again after the flood (Gen 9:1),
+  and the covenant widens from Noah (6:18) to every living creature (9:9–10).
