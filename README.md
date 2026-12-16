@@ -41,7 +41,11 @@ the first worked example, Genesis 1 (`examples/genesis-1.md`).
 
 Genesis is complete: all 16 narrative units reduced and rewritten
 (Gen 1:1 – 50:26) under `books/genesis/`, with a book-close summary in
-`books/genesis/README.md`. Next book: Exodus, beginning with the registry
-exactly as Genesis left it (21 primitives added beyond the seed set; the
-open candidates and their reopening tests are listed in
-`docs/PRIMITIVES.md`).
+`books/genesis/README.md`.
+
+In progress: Exodus, under `books/exodus/` (index:
+`books/exodus/README.md`; 12 units planned at Genesis granularity), with the
+registry exactly as Genesis left it (21 primitives added beyond the seed
+set; the open candidates and their reopening tests are listed in
+`docs/PRIMITIVES.md`). Exodus Unit 1 is reduced and rewritten
+(Ex 1:1 – 2:25); Unit 2 (Ex 3–4, the burning bush and the call) is next.
