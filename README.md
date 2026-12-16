@@ -120,10 +120,10 @@ Second Kings added no primitives. First Chronicles is complete:
 Units 1–8 (1 Chr 1:1 – 29:30) are
 reduced and rewritten under `books/first-chronicles/`, with the
 book close in that folder's index. First Chronicles added no
-primitives. Second Chronicles is now in progress: Units 1–6
-(2 Chr 1:1 – 24:27) are reduced and rewritten under
-`books/second-chronicles/`; Unit 7 (2 Chr 25–28,
-Amaziah, Uzziah, Jotham, and Ahaz) is next.
+primitives. Second Chronicles is now in progress: Units 1–8
+(2 Chr 1:1 – 32:33) are reduced and rewritten under
+`books/second-chronicles/`; Unit 9 (2 Chr 33–35,
+Manasseh's repentance, Amon, and Josiah) is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
