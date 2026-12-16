@@ -168,7 +168,9 @@ under `books/lamentations/`, with the book close in that
 folder's index. Lamentations added no primitives. Ezekiel
 is now in progress: Units 1–2 (Ezek 1:1 – 17:24) are
 reduced and rewritten under `books/ezekiel/`; Units 3–4
-(Ezek 18:1 – 32:32) followed. Unit 5 (Ezek 33–39) is
+(Ezek 18:1 – 32:32) followed; Units 5–6 (Ezek 33:1 –
+48:35) complete the book, with the book close in that
+folder's index. Ezekiel added no primitives. Daniel is
 next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
