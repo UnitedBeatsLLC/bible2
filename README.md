@@ -150,7 +150,10 @@ with the book close in that folder's index. Ecclesiastes
 added no primitives. Song of Songs is complete: Units 1–2 (Song 1:1 – 8:14)
 are reduced and rewritten under `books/song-of-songs/`,
 with the book close in that folder's index. Song of Songs
-added no primitives. Isaiah is next.
+added no primitives. Isaiah is now in progress: Units 1–2 (Isa 1:1 – 12:6)
+are reduced and rewritten under `books/isaiah/`; Unit 3
+(Isa 13–27, the oracles against the nations and the
+apocalypse) is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
