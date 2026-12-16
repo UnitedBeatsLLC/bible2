@@ -200,7 +200,10 @@ completes the book, with the book close in that
 folder's index. Micah added no primitives. Nahum
 follows: Units 1–2 (Nah 1:1 – 3:19) complete the
 book, with the book close in that folder's index.
-Nahum added no primitives. Habakkuk is next.
+Nahum added no primitives. Habakkuk follows:
+Units 1–2 (Hab 1:1 – 3:19) complete the book, with
+the book close in that folder's index. Habakkuk
+added no primitives. Zephaniah is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
