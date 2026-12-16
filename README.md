@@ -108,5 +108,5 @@ logged one candidate (Hesed). First Samuel is open: Units 1–2
 reduced and rewritten (1 Sam 1:1 – 31:13) under
 `books/first-samuel/`, with the book close in that folder's index.
 First Samuel added no primitives. Second Samuel is open: Units 1–2
-reduced and rewritten (2 Sam 1:1 – 8:18) under `books/second-samuel/`;
-Unit 5 (2 Sam 9–10, Mephibosheth and the Ammonite war) is next.
+reduced and rewritten (2 Sam 1:1 – 12:31) under `books/second-samuel/`;
+Unit 7 (2 Sam 13–14, Amnon, Tamar, and Absalom's return) is next.
