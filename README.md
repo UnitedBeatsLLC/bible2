@@ -100,5 +100,5 @@ Deuteronomy: five books, 67 narrative units. Joshua is complete:
 added no primitives and closed the Hide candidacy without addition
 (Unit 1, on its named test at Josh 2) — the registry stands at 27
 additions beyond the seed set. Judges is open: Units 1–2 reduced and
-rewritten (Judg 1:1 – 12:15) under `books/judges/`; Unit 7 (Judg
-13–15, Samson's birth and marriage) is next.
+rewritten (Judg 1:1 – 16:31) under `books/judges/`; Unit 9 (Judg
+17–18, Micah's shrine and the Danite migration) is next.

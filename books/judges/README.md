@@ -25,7 +25,7 @@ file per unit. Disagreements and tensions are kept as data.
 | 4 | Gideon called; the fleece | Judg 6:1 – 6:40 | reduced + rewritten |
 | 5 | Gideon's victory; the ephod; Abimelech | Judg 7:1 – 9:57 | reduced + rewritten |
 | 6 | Minor judges; Jephthah and the vow | Judg 10:1 – 12:15 | reduced + rewritten |
-| 7 | Samson: birth and marriage | Judg 13:1 – 15:20 | pending |
-| 8 | Samson: Delilah; the end | Judg 16:1 – 16:31 | pending |
+| 7 | Samson: birth and marriage | Judg 13:1 – 15:20 | reduced + rewritten |
+| 8 | Samson: Delilah; the end | Judg 16:1 – 16:31 | reduced + rewritten |
 | 9 | Micah's shrine; the Danite migration | Judg 17:1 – 18:31 | pending |
 | 10 | The concubine; civil war; the book's end | Judg 19:1 – 21:25 | pending |
