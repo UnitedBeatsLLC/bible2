@@ -191,7 +191,9 @@ no primitives. Obadiah follows among the twelve:
 its single unit (Obad 1–21) is reduced and rewritten
 under `books/obadiah/`, with the book close in that
 folder's index. Obadiah added no primitives. Jonah
-is next.
+follows: Units 1–2 (Jonah 1:1 – 4:11) complete the
+book, with the book close in that folder's index.
+Jonah added no primitives. Micah is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
