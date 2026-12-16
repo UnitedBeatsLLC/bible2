@@ -31,7 +31,7 @@ as data.
 |---|-------|--------|--------|
 | 1 | The call; the forsaken fountain | Jer 1:1 – 6:30 | reduced + rewritten |
 | 2 | The temple sermon; the potter; the confessions | Jer 7:1 – 20:18 | reduced + rewritten |
-| 3 | Kings and shepherds; the letter to the exiles | Jer 21:1 – 29:32 | pending |
-| 4 | The book of consolation; the new covenant | Jer 30:1 – 33:26 | pending |
+| 3 | Kings and shepherds; the letter to the exiles | Jer 21:1 – 29:32 | reduced + rewritten |
+| 4 | The book of consolation; the new covenant | Jer 30:1 – 33:26 | reduced + rewritten |
 | 5 | The fall; the cistern; Egypt | Jer 34:1 – 45:5 | pending |
 | 6 | The nations; the appendix | Jer 46:1 – 52:34 | pending |
