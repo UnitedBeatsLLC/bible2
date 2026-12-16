@@ -29,8 +29,8 @@ as data.
 | 2 | The dedication; the glory; the warning | 2 Chr 5:2 – 7:22 | reduced + rewritten |
 | 3 | Solomon's cities; the queen; Rehoboam; the schism | 2 Chr 8:1 – 12:16 | reduced + rewritten |
 | 4 | Abijah; Asa | 2 Chr 13:1 – 16:14 | reduced + rewritten |
-| 5 | Jehoshaphat | 2 Chr 17:1 – 20:37 | pending |
-| 6 | Jehoram to Joash: the house nearly ends | 2 Chr 21:1 – 24:27 | pending |
+| 5 | Jehoshaphat | 2 Chr 17:1 – 20:37 | reduced + rewritten |
+| 6 | Jehoram to Joash: the house nearly ends | 2 Chr 21:1 – 24:27 | reduced + rewritten |
 | 7 | Amaziah; Uzziah; Jotham; Ahaz | 2 Chr 25:1 – 28:27 | pending |
 | 8 | Hezekiah: the Passover and the invasion | 2 Chr 29:1 – 32:33 | pending |
 | 9 | Manasseh repents; Amon; Josiah | 2 Chr 33:1 – 35:27 | pending |
