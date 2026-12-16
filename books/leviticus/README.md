@@ -17,8 +17,8 @@ file per unit. Disagreements and tensions are kept as data.
 |---|-------|--------|--------|
 | 1 | The offerings I: burnt, grain, peace | Lev 1:1 – 3:17 | reduced + rewritten |
 | 2 | The offerings II: sin, guilt; the priests' torah | Lev 4:1 – 7:38 | reduced + rewritten |
-| 3 | The priests consecrated; fire from the LORD; Nadab and Abihu | Lev 8:1 – 10:20 | pending |
-| 4 | Clean and unclean: food and childbirth | Lev 11:1 – 12:8 | pending |
+| 3 | The priests consecrated; fire from the LORD; Nadab and Abihu | Lev 8:1 – 10:20 | reduced + rewritten |
+| 4 | Clean and unclean: food and childbirth | Lev 11:1 – 12:8 | reduced + rewritten |
 | 5 | Skin, garments, houses: diagnosis and cleansing | Lev 13:1 – 14:57 | pending |
 | 6 | Discharges; the boundary of the body | Lev 15:1 – 33 | pending |
 | 7 | The Day of Atonement | Lev 16:1 – 34 | pending |
@@ -33,3 +33,10 @@ file per unit. Disagreements and tensions are kept as data.
 - **The voice from the tent** (Unit 1): Exodus closed with Moses unable to
   enter; Leviticus opens with speech, not entry — "The LORD called Moses
   and spoke to him from the tent of meeting." Access begins as hearing.
+- **The same fire** (Unit 3): fire from before the LORD consumes the
+  offering in acceptance (9:24) and the offerers in judgment (10:2), one
+  chapter apart — the book's structural statement about nearness, glossed
+  by Moses at 10:3 ("among those who are near me I will be sanctified").
+- **Aaron's silence and Aaron's question** (Unit 3): no words at his sons'
+  deaths (10:3); the chapter's only successful argument at its close
+  (10:19–20). Both stand.
