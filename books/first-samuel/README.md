@@ -22,8 +22,8 @@ one file per unit. Disagreements and tensions are kept as data.
 |---|-------|--------|--------|
 | 1 | Hannah; the song | 1 Sam 1:1 – 2:10 | reduced + rewritten |
 | 2 | Eli's house judged; Samuel called | 1 Sam 2:11 – 4:1a | reduced + rewritten |
-| 3 | The ark lost and returned | 1 Sam 4:1b – 7:2 | pending |
-| 4 | Samuel judge; the demand for a king | 1 Sam 7:3 – 8:22 | pending |
+| 3 | The ark lost and returned | 1 Sam 4:1b – 7:2 | reduced + rewritten |
+| 4 | Samuel judge; the demand for a king | 1 Sam 7:3 – 8:22 | reduced + rewritten |
 | 5 | Saul anointed and proven | 1 Sam 9:1 – 11:15 | pending |
 | 6 | Farewell; the unlawful sacrifice; Michmash | 1 Sam 12:1 – 14:52 | pending |
 | 7 | Amalek; the rejection; David anointed | 1 Sam 15:1 – 16:23 | pending |
