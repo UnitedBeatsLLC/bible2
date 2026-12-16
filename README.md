@@ -77,6 +77,6 @@ Exodus is complete: all 12 narrative units reduced and rewritten
 (Ex 1:1 – 40:38) under `books/exodus/`, with a book-close summary in
 `books/exodus/README.md`. Exodus added four primitives beyond Genesis's
 21 — Harden, Test, Fear, and Forgive, each the resolution of a candidacy
-opened earlier. Leviticus is open: Units 1–6 reduced and rewritten
-(Lev 1:1 – 15:33) under `books/leviticus/`; Unit 7 (Lev 16, the Day of
-Atonement — where the Atonement watch comes due) is next.
+opened earlier. Leviticus is open: Units 1–8 reduced and rewritten
+(Lev 1:1 – 18:30) under `books/leviticus/`; Unit 9 (Lev 19–20, the
+holiness code) is next.

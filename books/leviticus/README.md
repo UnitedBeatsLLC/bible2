@@ -21,8 +21,8 @@ file per unit. Disagreements and tensions are kept as data.
 | 4 | Clean and unclean: food and childbirth | Lev 11:1 – 12:8 | reduced + rewritten |
 | 5 | Skin, garments, houses: diagnosis and cleansing | Lev 13:1 – 14:57 | reduced + rewritten |
 | 6 | Discharges; the boundary of the body | Lev 15:1 – 33 | reduced + rewritten |
-| 7 | The Day of Atonement | Lev 16:1 – 34 | pending |
-| 8 | Blood; the holy life I | Lev 17:1 – 18:30 | pending |
+| 7 | The Day of Atonement | Lev 16:1 – 34 | reduced + rewritten |
+| 8 | Blood; the holy life I | Lev 17:1 – 18:30 | reduced + rewritten |
 | 9 | The holiness code | Lev 19:1 – 20:27 | pending |
 | 10 | Priests, feasts, and the blasphemer | Lev 21:1 – 24:23 | pending |
 | 11 | Sabbath years and jubilee | Lev 25:1 – 55 | pending |
@@ -47,3 +47,12 @@ file per unit. Disagreements and tensions are kept as data.
 - **The dwelling is the stake** (Unit 6): the purity system's stated
   purpose, given once, is architectural — "lest they die in their
   uncleanness by defiling my tabernacle that is in their midst" (15:31).
+- **Atonement, watched and closed** (Units 1–8): the verb was watched from
+  1:4, tested at its strongest chapter (Lev 16, where it takes the
+  sanctuary itself as object), and confirmed against its hardest verse
+  (17:11) — closed without addition; it names the operation the existing
+  primitives compose. The closure and its reopening test are in the
+  registry's candidate table.
+- **The land reacts** (Unit 8): defiled land "vomits out its inhabitants"
+  (18:25, 28) — Canaanites expelled by the mechanism, Israel warned it
+  applies to them equally.
