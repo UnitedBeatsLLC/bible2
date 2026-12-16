@@ -27,8 +27,8 @@ file per unit. Disagreements and tensions are kept as data.
 | 8 | The red heifer; Meribah; the deaths of Miriam and Aaron | Num 18:1 – 20:29 | reduced + rewritten |
 | 9 | Around Edom; the bronze serpent; the approach to Moab | Num 21:1 – 22:1 | reduced + rewritten |
 | 10 | Balaam; Baal-Peor | Num 22:2 – 25:18 | reduced + rewritten |
-| 11 | The second census; Zelophehad's daughters; Joshua | Num 26:1 – 27:23 | pending |
-| 12 | The calendar of offerings; vows; the war with Midian | Num 28:1 – 31:54 | pending |
+| 11 | The second census; Zelophehad's daughters; Joshua | Num 26:1 – 27:23 | reduced + rewritten |
+| 12 | The calendar of offerings; vows; the war with Midian | Num 28:1 – 31:54 | reduced + rewritten |
 | 13 | Across the Jordan in prospect: land, boundaries, refuge | Num 32:1 – 36:13 | pending |
 
 ## Patterns across units
