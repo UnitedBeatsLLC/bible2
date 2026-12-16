@@ -77,6 +77,12 @@ Exodus is complete: all 12 narrative units reduced and rewritten
 (Ex 1:1 – 40:38) under `books/exodus/`, with a book-close summary in
 `books/exodus/README.md`. Exodus added four primitives beyond Genesis's
 21 — Harden, Test, Fear, and Forgive, each the resolution of a candidacy
-opened earlier. Leviticus is open: Units 1–10 reduced and rewritten
-(Lev 1:1 – 24:23) under `books/leviticus/`; Unit 11 (Lev 25, sabbath
-years and jubilee) is next.
+opened earlier. Leviticus is complete: all 12 narrative units reduced
+and rewritten (Lev 1:1 – 27:34) under `books/leviticus/`, with a
+book-close summary in `books/leviticus/README.md`. Leviticus added no
+primitives — the registry stands at 25 additions beyond the seed set —
+and its candidacy work was closures: Clean/Unclean and Atonement both
+considered, tested on their strongest evidence, and closed without
+addition. Numbers is next; it opens with the census in the wilderness
+of Sinai, and the Believe candidacy's named proving ground waits at
+Num 14:11.

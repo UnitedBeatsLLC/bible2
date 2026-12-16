@@ -25,8 +25,8 @@ file per unit. Disagreements and tensions are kept as data.
 | 8 | Blood; the holy life I | Lev 17:1 – 18:30 | reduced + rewritten |
 | 9 | The holiness code | Lev 19:1 – 20:27 | reduced + rewritten |
 | 10 | Priests, feasts, and the blasphemer | Lev 21:1 – 24:23 | reduced + rewritten |
-| 11 | Sabbath years and jubilee | Lev 25:1 – 55 | pending |
-| 12 | Blessings and curses; vows | Lev 26:1 – 27:34 | pending |
+| 11 | Sabbath years and jubilee | Lev 25:1 – 55 | reduced + rewritten |
+| 12 | Blessings and curses; vows | Lev 26:1 – 27:34 | reduced + rewritten |
 
 ## Patterns across units
 
@@ -63,3 +63,52 @@ file per unit. Disagreements and tensions are kept as data.
 - **One law, both directions** (Units 9–10): the same rule for native and
   sojourner cuts toward love at 19:34 and toward severity at 24:22. Both
   are in the record.
+
+## Book close — Leviticus (Dec 16, 2026)
+
+Coverage: all 12 units reduced and rewritten, Lev 1:1 – 27:34, in the
+approved five-section format. The book opens with a voice from a tent
+Moses cannot enter and closes with two colophons on Mount Sinai; between
+them, almost pure speech — the canon’s most law-dense book, and the
+registry’s quietest.
+
+Registry growth in Leviticus: ZERO additions — the only book so far to add
+none. Its four candidacy events were all closures or holds, each decided
+on scheduled evidence: Clean/Unclean considered at Unit 4 and not added
+(a classification assigned to existing things; its hardest tests in
+chs. 13–15 and the land passages of ch. 18 run at Units 5, 6, and 8 and
+recorded as not met); Atonement watched from Unit 1, closed without
+addition at Unit 7 on its strongest chapter (Lev 16), and confirmed
+against its hardest verse at Unit 8 (17:11); Silence considered at Unit 3
+(Aaron, 10:3) and left unproposed, its first instance logged; Love
+considered at Unit 9 (19:18, 34) and left unproposed, its first instances
+logged. The registry stands at 25 additions beyond the seed set, exactly
+where Exodus left it. A book of this density forcing no new category is
+itself the finding: the sacrificial, purity, and holiness systems compose
+from the Genesis–Exodus primitives without residue.
+
+Confirmations logged in Leviticus: Forgive in ordinary operation (the
+refrain "and he shall be forgiven," Lev 4–6, in the narrator’s voice —
+the evidence class Genesis never supplied); Fear applied as the motive
+of social and commercial statutes (19:14; 25:17, 36); Remember predicated
+of God as the mechanism of return from exile (26:42, 45); Sign carried
+by the calendar.
+
+Pattern ledger, book level: the sliding scale reaches everyone (birds
+for the poor, flour for the poorest, one lamb where two are prescribed —
+1:14–17; 5:7–11; 12:8; 14:21–32; 27:8); the same fire in acceptance and
+in judgment (9:24; 10:2); the dwelling as the system’s stake (15:31;
+16:16); the land as a party — resting (25:2), reacting (18:25, 28),
+collecting its Sabbaths in exile (26:34–35); the two love sentences
+traveling together (19:18, 34); one law for native and sojourner in both
+directions (19:34; 24:22); and the asymmetries recorded at full strength
+wherever the code states them (12:5; 21:7–14; 25:44–46; 27:3–7), with the
+text’s silences beside them.
+
+Ending hand-off: Leviticus ends at Sinai, the camp ordered around a
+dwelling, the calendar set, the covenant’s two ways stated — and the
+people still in the wilderness of Sinai, uncounted and unjourneyed since
+Exodus. Numbers opens with the count: “Take a census of all the
+congregation” (Num 1:2), a year and a month after the exodus, in the
+same wilderness. The next book’s work begins with the muster — and with
+the Believe candidacy’s named proving ground ahead at Num 14:11.
