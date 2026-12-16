@@ -1,0 +1,48 @@
+# Proposed sequence — phase 3: the other famous holy books
+
+**Status: DRAFT for Robert's ruling, prepared Dec 16, 2026 at planning
+pace. Nothing here is authorized work yet.** Robert's direction
+(Dec 16, 2026): "then do other famous holy books" — following the
+complete Bible (phase 1) and the Quran (phase 2), same five-section
+reduction method throughout.
+
+## Selection criteria applied
+
+1. **Fame / cultural weight** — the book is one the world actually
+   reads, argues with, and lives by.
+2. **Narrative grip** — the reduction is built for story-shaped text:
+   scenes, beats, actors, speech. Candidates that are mostly liturgy,
+   law codes, or pure lyric are flagged as such; the method can still
+   take them (Leviticus proved the registry absorbs law), but the
+   unit shape will differ and Robert should know before ruling.
+3. **A designatable translation base** — an English translation that
+   can be named the way the ESV was named for the Bible: stable,
+   respected, and quotable under a clear permission posture.
+
+## Proposed order
+
+Ordered to alternate traditions and to move, roughly, from the most
+narrative-grippable to the most aphoristic — so the method's
+adaptations are proven on story first.
+
+| # | Book | Tradition | Narrative grip | Proposed translation base |
+|---|------|-----------|---------------|---------------------------|
+| 1 | **Bhagavad Gita** | Hinduism | High — a dialogue on a battlefield, framed by a war narrative; philosophy carried as speech between named actors | Eknath Easwaran, or the Barbara Stoler Miller translation |
+| 2 | **Book of Mormon** | Latter-day Saint | Very high — chronicle narrative in the Bible's own idiom; the closest structural cousin to phase 1 in the whole list | The official LDS edition (public-domain 1830 text underlies it) |
+| 3 | **Tao Te Ching** | Taoism | Low — 81 short aphoristic chapters, no narrative frame. Flagged: units will be thematic, not scenic | Stephen Mitchell, or the Gia-Fu Feng / Jane English translation |
+| 4 | **Dhammapada** | Buddhism | Low–medium — verse anthology organized by theme, with a traditional commentary carrying stories the text itself omits (a §4-class question in itself) | Eknath Easwaran, or Gil Fronsdal |
+| 5 | **Analects** | Confucianism | Medium — fragments of a life: sayings plus small scenes of the Master acting; the reduction can grip the scenes and log the sayings against them | D. C. Lau (Penguin), or Edward Slingerland |
+| 6 | **Guru Granth Sahib** | Sikhism | Low for narrative — a vast hymnary (1,430 pages) organized by raga. Flagged: this is the phase's Leviticus-at-scale problem, only larger and lyric rather than legal; a selection policy will be a ruling of its own | Manmohan Singh (widely used, public-domain), or the Sant Singh Khalsa translation |
+| 7 | **Avesta (surviving Yasna / Yashts selections)** | Zoroastrianism | Low — liturgy and hymn, fragmentary survival. Flagged: the text is incomplete by history, not by choice; the reduction would work on what survives and log the losses as data | Public-domain Sacred Books of the East translations (Darmesteter / Mills) |
+
+## Open questions held with this draft
+
+- Whether the phase-3 registry continues the single bible2 registry
+  (phases 1–2 question (c) decides the pattern this phase inherits).
+- Selection policy for very large or fragmentary works (Guru Granth
+  Sahib, Avesta): whole-text vs representative selection is Robert's
+  ruling, per book.
+- Whether story-collections attached to a text (e.g., the Dhammapada
+  commentary's tales, Jataka tales generally) count as part of the
+  book or as its first commentary — a §2/§4 boundary ruling.
+- Additions Robert may name: this list is a proposal, not a canon.

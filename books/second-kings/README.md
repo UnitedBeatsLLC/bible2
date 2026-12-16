@@ -26,8 +26,8 @@ one file per unit. Disagreements and tensions are kept as data.
 | 4 | Hazael; the southern churn begins | 2 Kings 8:1–29 | reduced + rewritten |
 | 5 | Jehu's revolution | 2 Kings 9:1 – 10:36 | reduced + rewritten |
 | 6 | Athaliah; Joash; Elisha's death | 2 Kings 11:1 – 13:25 | reduced + rewritten |
-| 7 | The long slide; Samaria falls | 2 Kings 14:1 – 17:41 | pending |
-| 8 | Hezekiah | 2 Kings 18:1 – 20:21 | pending |
+| 7 | The long slide; Samaria falls | 2 Kings 14:1 – 17:41 | reduced + rewritten |
+| 8 | Hezekiah | 2 Kings 18:1 – 20:21 | reduced + rewritten |
 | 9 | Manasseh; Josiah's book found | 2 Kings 21:1 – 22:20 | pending |
 | 10 | Josiah's Passover; the last kings | 2 Kings 23:1 – 23:37 | pending |
 | 11 | The fall; the prisoner's table | 2 Kings 24:1 – 25:30 | pending |
