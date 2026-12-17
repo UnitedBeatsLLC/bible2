@@ -113,6 +113,17 @@ Suno-verified set of exactly 5 tracks (strict reading, bible2_usable = yes in
 the Dec 16–17, 2026 verification manifest) plus the Step 1 pairings approved
 Dec 16, 2026 above — nothing else is credited in this section.
 
+**Ruling note (Dec 17, 2026, Robert, board answer "6 use 86"):** the five
+tracks credited individually below remain the strict-verified set. For
+bible2 *use* (Step 2 audio sourcing and episode mixing), Robert has accepted
+the pattern-level set: `bible2_usable` in the verification manifest now
+covers **86** tracks (the 5 strict-verified plus 81 pattern-level rows),
+**with the disclosed ≤5 possible overstatement carried wherever the 86
+count is cited** (the pattern count may overstate true covers by up to 5;
+the evidence levels are unchanged — 81 rows are usable by this ruling, not
+by per-page proof). The manifest and match report were updated the same day
+to record the ruling.
+
 ## 1. The verified set — Suno-verified bible2-usable tracks (5)
 
 Verified per page on suno.com (Resurrecting Beats account), Dec 16–17, 2026:
