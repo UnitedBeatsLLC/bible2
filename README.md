@@ -235,7 +235,10 @@ added no primitives. Luke opens: Units
 follow; Units 5–6 (Luke 18:31 – 24:53)
 complete the book, with the book close in
 that folder's index. Luke added no
-primitives. John is next.
+primitives. John opens: Units 1–2
+(John 1:1 – 8:59) are under
+`books/john/`; Unit 3 (John 9–12) is
+next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
