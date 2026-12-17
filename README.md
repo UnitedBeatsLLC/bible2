@@ -1,4 +1,4 @@
-# bible2 — a bibley undersea adventure
+# bible2 — THE HOLIER BIBLE, a bibley undersea adventure
 
 Robert Pelloni's project to take the Bible apart and put it back together so it makes sense.
 
