@@ -1,0 +1,498 @@
+{
+  "book": "genesis",
+  "book_title": "Genesis",
+  "extract_version": 1,
+  "unit": 16,
+  "unit_title": "Jacob blesses Ephraim and Manasseh, blesses his sons, and dies; Joseph dies",
+  "season": 1,
+  "source_file": "books/genesis/16-jacob-blesses-and-dies.md",
+  "source_range": "Gen 48:1-50:26",
+  "format_note": "Scenes follow the unit file's section-2 structure exactly (4 scenes); dialogue rides in place per beat (standing speech-heavy schema) with the dialogue_inventory field giving the section-3 quotation map. REGISTRY EVENT (a closure, not an addition): FORGIVE is CLOSED WITHOUT ADDITION at this unit (section 5) - the two-scene proving ground set at Unit 15 read in full: the word 'forgive' appears in Genesis only inside the brothers' possibly invented message (50:17), and Joseph in both reconciliation scenes acts without performing or naming forgiveness. No new primitives are added; no card primitives are designated. This is the FINAL unit of Genesis - the season's supply completes with this extract.",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Ephraim set before Manasseh",
+      "verse_range": "Gen 48:1-22",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Word comes to Joseph: 'Your father is ill.' He takes his two sons, Manasseh and Ephraim, and goes to him. Israel strengthens himself and sits up in bed.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Jacob retells the covenant history AS HIS OWN CREDENTIAL for what he is about to do: God Almighty appeared at Luz, blessed him, promised the land to his offspring as an everlasting possession. 'AND NOW YOUR TWO SONS, WHO WERE BORN TO YOU IN THE LAND OF EGYPT BEFORE I CAME TO YOU IN EGYPT, ARE MINE; EPHRAIM AND MANASSEH SHALL BE MINE, AS REUBEN AND SIMEON ARE.' Later children of Joseph will be Joseph's, called by their brothers' names in their inheritance. RACHEL'S DEATH on the road from Paddan is recalled INSIDE THE ADOPTION SPEECH ITSELF - in Jacob's mouth, where the text puts it.",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "God Almighty appeared to me at Luz in the land of Canaan and blessed me, and said to me, 'Behold, I will make you fruitful and multiply you, and I will make of you a company of peoples and will give this land to your offspring after you for an everlasting holding.' And now your two sons, who were born to you in the land of Egypt before I came to you in Egypt, are mine; Ephraim and Manasseh shall be mine, as Reuben and Simeon are. And the children that you father after them shall be yours. They shall be called by the name of their brothers in their inheritance. As for me, when I came from Paddan, to my sorrow Rachel died in the land of Canaan on the way, when there was still some distance to go to Ephrath, and I buried her there on the way to Ephrath (that is, Bethlehem)."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Covenant",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Israel's eyes are heavy with age; he cannot see. Joseph brings the boys near; Israel kisses them and embraces them: 'I NEVER EXPECTED TO SEE YOUR FACE; AND BEHOLD, GOD HAS LET ME SEE YOUR OFFSPRING ALSO.'",
+          "dialogue": [
+            {
+              "speaker": "Israel",
+              "line": "I never expected to see your face; and behold, God has let me see your offspring also."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Love"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Joseph places them DELIBERATELY: Ephraim at his right hand toward Israel's left, Manasseh at his left hand toward Israel's right - Manasseh the firstborn positioned for the right hand.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "THE CROSSED HANDS: Israel stretches out his hands CROSSED, WITTINGLY - the text says he guided his hands KNOWINGLY - his right hand on Ephraim's head, though he is the younger, and his left on Manasseh's head, and blesses Joseph in the blessing spoken over the boys: 'THE GOD BEFORE WHOM MY FATHERS ABRAHAM AND ISAAC WALKED, THE GOD WHO HAS BEEN MY SHEPHERD ALL MY LIFE LONG TO THIS DAY, THE ANGEL WHO HAS REDEEMED ME FROM ALL EVIL, BLESS THE BOYS; AND IN THEM LET MY NAME BE CARRIED ON, AND THE NAME OF MY FATHERS ABRAHAM AND ISAAC; AND LET THEM GROW INTO A MULTITUDE IN THE MIDST OF THE EARTH.' (The younger-over-older pattern completes its Genesis run here - in a gesture, staged exactly as the text stages it: deliberate, knowing, and seen.)",
+          "dialogue": [
+            {
+              "speaker": "Israel (the blessing)",
+              "line": "The God before whom my fathers Abraham and Isaac walked, the God who has been my shepherd all my life long to this day, the angel who has redeemed me from all evil, bless the boys; and in them let my name be carried on, and the name of my fathers Abraham and Isaac; and let them grow into a multitude in the midst of the earth."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Bless",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "Joseph sees, and it DISPLEASES him; he takes his father's hand to move it: 'NOT THIS WAY, MY FATHER; SINCE THIS ONE IS THE FIRSTBORN, PUT YOUR RIGHT HAND ON HIS HEAD.'",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "Not this way, my father; since this one is the firstborn, put your right hand on his head."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "ISRAEL REFUSES: 'I KNOW, MY SON, I KNOW. He also shall become a people, and he also shall be great. NEVERTHELESS, HIS YOUNGER BROTHER SHALL BE GREATER THAN HE, AND HIS OFFSPRING SHALL BECOME A MULTITUDE OF NATIONS.' He sets Ephraim before Manasseh. 'By you Israel will pronounce blessings, saying, God make you as Ephraim and as Manasseh.' (The refusal is the beat: the crossing was not the blindness - 'I know' is stated twice.)",
+          "dialogue": [
+            {
+              "speaker": "Israel",
+              "line": "I know, my son, I know. He also shall become a people, and he also shall be great. Nevertheless, his younger brother shall be greater than he, and his offspring shall become a multitude of nations."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 8,
+          "text": "Israel to Joseph: 'Behold, I am about to die, but God will be with you and will bring you again to the land of your fathers. Moreover, I have given to you rather than to your brothers ONE MOUNTAIN SLOPE [the Hebrew word is SHECHEM, a shoulder/portion - and the name of the city of Unit 13] THAT I TOOK FROM THE HAND OF THE AMORITES WITH MY SWORD AND WITH MY BOW.' GENESIS RECORDS JACOB BUYING THE LAND AT SHECHEM (33:19) AND HIS SONS TAKING THE CITY BY THE SWORD WHILE JACOB OBJECTED (ch. 34) - no scene shows Jacob himself conquering Shechem. The deathbed sentence stands against the book's own narrative; BOTH ARE RECORDED (section 4), and the episode stages the sentence as Jacob's words without staging a conquest to back it and without correcting him. (The wordplay reading - shechem as 'portion' - is logged as a reading, in the beat.)",
+          "dialogue": [
+            {
+              "speaker": "Israel",
+              "line": "Behold, I am about to die, but God will be with you and will bring you again to the land of your fathers. Moreover, I have given to you rather than to your brothers one mountain slope that I took from the hand of the Amorites with my sword and with my bow."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "The blessings of the twelve",
+      "verse_range": "Gen 49:1-28",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Jacob calls his sons: 'Gather yourselves together, that I may tell you what shall happen to you in days to come. Assemble and listen, O sons of Jacob, listen to Israel your father.' THE WORDS ARE POETRY, and the reduction keeps them as SPOKEN ASSESSMENTS, son by son - staged as the father's spoken words over each son, in section 3's forms, not paraphrased into prose summaries.",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "Gather yourselves together, that I may tell you what will happen to you in days to come. Assemble and listen, O sons of Jacob, listen to Israel your father."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Bless",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "REUBEN (49:3-4): 'my firstborn, my might, and the firstfruits of my strength, preeminent in dignity and preeminent in power. UNSTABLE AS WATER, YOU SHALL NOT HAVE PREEMINENCE, BECAUSE YOU WENT UP TO YOUR FATHER'S BED; THEN YOU DEFILED IT.' - THE BILHAH ACT OF UNIT 14 (35:22), WHOSE CONSEQUENCE WAS DEFERRED TO EXACTLY HERE. The verdict arrives at the deathbed, in the father's own words - cross-referenced to its act, not merged into that scene (Unit 14 staged the hearing without it; this scene pays it, as the book pays it).",
+          "dialogue": [
+            {
+              "speaker": "Jacob (over Reuben)",
+              "line": "Reuben, you are my firstborn, my might, and the firstfruits of my strength, preeminent in dignity and preeminent in power. Unstable as water, you shall not have preeminence, because you went up to your father's bed; then you defiled it."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "SIMEON AND LEVI (49:5-7): 'brothers; weapons of violence are their swords. Let my soul come not into their council... FOR IN THEIR ANGER THEY KILLED MEN, AND IN THEIR WILLFULNESS THEY HAMSTRUNG OXEN. CURSED BE THEIR ANGER, FOR IT IS FIERCE, AND THEIR WRATH, FOR IT IS CRUEL! I WILL DIVIDE THEM IN JACOB AND SCATTER THEM IN ISRAEL.' - THE SHECHEM ACT OF UNIT 13 (ch. 34), JUDGED BY THEIR FATHER ON HIS DEATHBED. (Within Genesis only the sentence exists; the divergent fulfillments - Simeon absorbed into Judah's territory, Levi scattered as priests with no territory, his scattering become an office - belong to later books and are forward data, section 4, NOT staged or resolved here.)",
+          "dialogue": [
+            {
+              "speaker": "Jacob (over Simeon and Levi)",
+              "line": "Simeon and Levi are brothers; weapons of violence are their swords. Let my soul come not into their council; O my glory, be not joined to their company. For in their anger they killed men, and in their willfulness they hamstrung oxen. Cursed be their anger, for it is fierce, and their wrath, for it is cruel! I will divide them in Jacob and scatter them in Israel."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Scatter",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "JUDAH (49:8-12): 'Judah, your brothers shall praise you; your hand shall be on the neck of your enemies; your father's sons shall bow down before you. Judah is a lion's cub... he stooped down; he crouched as a lion and as a lioness; who dares rouse him? THE SCEPTER SHALL NOT DEPART FROM JUDAH, NOR THE RULER'S STAFF FROM BETWEEN HIS FEET, UNTIL TRIBUTE COMES TO HIM [the phrase is famously difficult - 'until Shiloh comes' is the traditional reading; section 4]; and to him shall be the obedience of the peoples. Binding his foal to the vine... he has washed his garments in wine... His eyes are darker than wine, and his teeth whiter than milk.' Section 3 uses the tribute reading; the alternatives live in the beat.",
+          "dialogue": [
+            {
+              "speaker": "Jacob (over Judah)",
+              "line": "Judah, your brothers shall praise you; your hand shall be on the neck of your enemies; your father's sons shall bow down before you. Judah is a lion's cub; from the prey, my son, you have gone up. He stooped down; he crouched as a lion and as a lioness; who dares rouse him? The scepter shall not depart from Judah, nor the ruler's staff from between his feet, until tribute comes to him; and to him shall be the obedience of the peoples. Binding his foal to the vine and his donkey's colt to the choice vine, he has washed his garments in wine and his vesture in the blood of grapes. His eyes are darker than wine, and his teeth whiter than milk."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Bless",
+            "King"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "THE SHORT WORDS, kept whole and in order: ZEBULUN (49:13): 'shall dwell at the shore of the sea; his shore shall be for ships, and his border shall be at Sidon.' ISSACHAR (49:14-15): 'a strong donkey, lying down between the sheepfolds. He saw that a resting place was good, and that the land was pleasant, so he bowed his shoulder to bear, and became a servant at forced labor.' DAN (49:16-18): 'Dan shall judge his people as one of the tribes of Israel. Dan shall be a serpent in the way, a viper by the path, that bites the horse's heels so that his rider falls backward.' THEN, IN THE MIDDLE OF THE BLESSINGS, JACOB'S OWN CRY BREAKS IN: 'I WAIT FOR YOUR SALVATION, O LORD.' (The cry is inside the sequence, in Jacob's voice - staged where the text breaks it in, not moved to a frame.) GAD (49:19): 'Raiders shall raid Gad, but he shall raid at their heels.' ASHER (49:20): 'Asher's food shall be rich, and he shall yield royal delicacies.' NAPHTALI (49:21): 'a doe let loose that bears beautiful fawns' (the Hebrew also permits 'that gives beautiful words'; section 4 - section 3's reading staged, the fork in the beat).",
+          "dialogue": [
+            {
+              "speaker": "Jacob (over Zebulun, Issachar, Dan, Gad, Asher, Naphtali)",
+              "line": "Zebulun shall dwell at the shore of the sea; his shore shall be for ships, and his border shall be at Sidon. / Issachar is a strong donkey, crouching between the sheepfolds. He saw that a resting place was good, and that the land was pleasant, so he bowed his shoulder to bear, and became a servant at forced labor. / Dan shall judge his people as one of the tribes of Israel. Dan shall be a serpent by the way, a viper by the path, that bites the horse's heels so that his rider falls backward. I wait for your salvation, O LORD. / Gad: raiders shall raid him, but he shall raid at their heels. / Asher's food shall be rich, and he shall yield royal delicacies. / Naphtali is a doe let loose that bears beautiful fawns."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "JOSEPH (49:22-26): THE LONGEST BLESSING, MATCHING JUDAH'S WEIGHT: 'a fruitful bough by a spring, whose branches run over the wall. The archers bitterly attacked him, shot at him, and harassed him, but his bow remained firm... by the hands of the Mighty One of Jacob, by the Shepherd, the Stone of Israel, by the God of your father who will help you, by the Almighty who will bless you with blessings of heaven above, blessings of the deep that crouches beneath, blessings of the breasts and of the womb. The blessings of your father are mighty beyond the blessings of my parents, up to the bounties of the everlasting hills. May they be on the head of Joseph, and on the brow of him who was set apart from his brothers.'",
+          "dialogue": [
+            {
+              "speaker": "Jacob (over Joseph)",
+              "line": "Joseph is a fruitful bough, a fruitful bough by a spring; his branches run over the wall. The archers bitterly attacked him, shot at him, and harassed him, but his bow remained firm, and his arms were made agile by the hands of the Mighty One of Jacob (from there is the Shepherd, the Stone of Israel), by the God of your father who will help you, by the Almighty who will bless you with blessings of heaven above, blessings of the deep that crouches beneath, blessings of the breasts and of the womb. The blessings of your father are mighty beyond the blessings of my ancestors up to the utmost bound of the everlasting hills. May they be on the head of Joseph, and on the brow of him who was set apart from his brothers!"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Bless",
+            "God"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "BENJAMIN (49:27): 'a ravenous wolf; in the morning he devours the prey, and in the evening he divides the spoil.' Last and shortest - kept at its length.",
+          "dialogue": [
+            {
+              "speaker": "Jacob (over Benjamin)",
+              "line": "Benjamin is a ravenous wolf, in the morning devouring the prey and in the evening dividing the spoil."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 8,
+          "text": "THE NARRATOR'S SEAL: 'All these are the twelve tribes of Israel. This is what their father said to them as he blessed them, BLESSING EACH WITH THE BLESSING SUITABLE TO HIM.' - 'BLESSING' COVERS DEMOTION AND CURSE (49:28): assessments, judgments, and demotions are included under the narrator's word. The reduction follows the narrator's word and notes the stretch (section 4) - the episode likewise calls the scene what the text calls it and does not rename the speeches into 'verdicts' in its titles, while staging each speech's own content unsoftened.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Bless"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "Jacob's charge and death",
+      "verse_range": "Gen 49:29-33",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Jacob charges them all: 'I am to be gathered to my people; BURY ME WITH MY FATHERS IN THE CAVE THAT IS IN THE FIELD OF EPHRON THE HITTITE... MACHPELAH, east of Mamre... which Abraham bought with the field from Ephron the Hittite to possess as a burying place. THERE THEY BURIED ABRAHAM AND SARAH HIS WIFE. THERE THEY BURIED ISAAC AND REBEKAH HIS WIFE. AND THERE I BURIED LEAH. The field and the cave that is in it were bought from the Hittites.' (The burial roll is Jacob's own recital - staged as his charge, in his words, with Leah's burial in his mouth as the text gives it.)",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "I am to be gathered to my people; bury me with my fathers in the cave that is in the field of Ephron the Hittite, in the cave that is in the field at Machpelah, to the east of Mamre, in the land of Canaan, which Abraham bought with the field from Ephron the Hittite to possess as a burying place. There they buried Abraham and Sarah his wife. There they buried Isaac and Rebekah his wife, and there I buried Leah - the field and the cave that is in it were bought from the sons of Heth."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Covenant"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "'When Jacob finished commanding his sons, HE DREW UP HIS FEET INTO THE BED AND BREATHED HIS LAST AND WAS GATHERED TO HIS PEOPLE.' Staged as written - the drawing up of the feet is the text's own gesture of a finished charge.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "The burial; the brothers' fear; Joseph's last words",
+      "verse_range": "Gen 50:1-26",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Joseph falls on his father's face and weeps over him and kisses him. He commands the physicians in his service to embalm his father; the embalming takes FORTY DAYS, and the Egyptians weep for him SEVENTY DAYS. (Counts as the text's data.)",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Love"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Joseph asks Pharaoh's household to carry his request: his father made him swear to bury him in the grave he dug for himself in Canaan; 'now therefore, please let me go up and bury my father. Then I will return.' Pharaoh: 'GO UP AND BURY YOUR FATHER, AS HE MADE YOU SWEAR.'",
+          "dialogue": [
+            {
+              "speaker": "Joseph (to Pharaoh's household)",
+              "line": "If now I have found favor in your eyes, please speak in the ears of Pharaoh, saying, 'My father made me swear, saying, I am about to die: in my tomb that I dug for myself in the land of Canaan, there shall you bury me. Now therefore, let me please go up and bury my father. Then I will return.'"
+            },
+            {
+              "speaker": "Pharaoh",
+              "line": "Go up and bury your father, as he made you swear."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "King",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "THE PROCESSION: all the servants of Pharaoh, the elders of his house and of Egypt, Joseph's household and brothers and his father's household - only their little ones, flocks, and herds remain in Goshen - with chariots and horsemen, 'A VERY GREAT COMPANY.' Beyond the Jordan, at the threshing floor of Atad, they lament with a great and grievous lamentation for SEVEN DAYS; the Canaanites who see it name the place ABEL-MIZRAIM, 'the mourning of Egypt.'",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "King"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "The sons carry Jacob to Canaan and bury him in the cave of Machpelah, AS HE COMMANDED. Joseph returns to Egypt with his brothers and all who went up with him.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "NOW THE FEAR SURFACES: 'When Joseph's brothers saw that their father was dead, they said, IT MAY BE THAT JOSEPH WILL HATE US AND WILL SURELY REPAY US FOR ALL THE EVIL THAT WE DID TO HIM.' (The fear is the brothers' - spoken among themselves, as the text gives it; Joseph is given no confirming word or act.)",
+          "dialogue": [
+            {
+              "speaker": "The brothers (among themselves)",
+              "line": "It may be that Joseph will hate us and will surely repay us for all the evil that we did to him."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Fear",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "THE MESSAGE: they send word to Joseph: 'Your father gave this command before he died: Say to Joseph, PLEASE FORGIVE THE TRANSGRESSION OF YOUR BROTHERS AND THEIR SIN, BECAUSE THEY DID EVIL TO YOU. And now, please forgive the transgression of the servants of the God of your father.' WHETHER JACOB GAVE THIS COMMAND IS NOWHERE RECORDED IN THE BOOK (section 4): no scene records Jacob instructing the brothers to ask, or Jacob addressing the sale at all after ch. 45. The message may be their invention, made in fear after the one restraining presence is gone. THE MESSAGE IS NEITHER CERTIFIED NOR EXPOSED BY THE NARRATOR - and the episode stages it exactly so: a message, sent in fear, its provenance unstated on screen, in beat, and in packaging (never 'Jacob's dying command' as a stated fact, never 'the brothers lied' as one either). THE WORD 'FORGIVE' APPEARS IN GENESIS ONLY HERE - inside this message (see the registry event in the format note and section 5).",
+          "dialogue": [
+            {
+              "speaker": "The brothers (message)",
+              "line": "Your father gave this command before he died, saying, 'Say to Joseph, Please forgive the transgression of your brothers and their sin, because they did evil to you.' And now, please forgive the transgression of the servants of the God of your father."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "JOSEPH WEEPS WHEN THEY SPEAK TO HIM - the text does not say at which part (section 4); the weeping is staged without an assigned cause. His brothers then come in person, fall before his face, and say: 'BEHOLD, WE ARE YOUR SERVANTS.'",
+          "dialogue": [
+            {
+              "speaker": "The brothers",
+              "line": "Behold, we are your servants."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 8,
+          "text": "JOSEPH'S ANSWER - AND IT IS NOT A FORGIVENESS FORMULA EITHER: 'DO NOT FEAR, FOR AM I IN THE PLACE OF GOD? AS FOR YOU, YOU MEANT EVIL AGAINST ME, BUT GOD MEANT IT FOR GOOD, TO BRING IT ABOUT THAT MANY PEOPLE SHOULD BE KEPT ALIVE, AS THEY ARE TODAY. SO DO NOT FEAR; I WILL PROVIDE FOR YOU AND YOUR LITTLE ONES.' - 'Thus he comforted them and spoke kindly to them.' HIS WORD FOR THEIR ACT STAYS 'EVIL'; HIS WORD FOR GOD'S ACT ON THE SAME EVENTS IS 'GOOD.' BOTH KEPT (section 4). Across ch. 45 and ch. 50 Joseph never says 'I forgive you': he says God sent me (45:8); am I in the place of God (50:19); you meant evil, God meant it for good (50:20); and he provides for them and speaks to their hearts. WHATEVER JOSEPH DOES ACROSS THESE SCENES, THE TEXT PERFORMS IT WITHOUT NAMING IT ABSOLUTION - and the episode performs it the same way: the comfort, the provision, and the kindness are staged whole, and the absolution word is never supplied, in scene, narration, beat, or packaging. THE FORGIVE CLOSURE (section 5) IS THE REGISTRY'S RECORD OF THIS: Genesis shows reconciliation happening AROUND the word, not through it.",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "Do not fear, for am I in the place of God? As for you, you meant evil against me, but God meant it for good, to bring it about that many people should be kept alive, as they are today. So do not fear; I will provide for you and your little ones."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "God",
+            "Love"
+          ]
+        },
+        {
+          "beat": 9,
+          "text": "Joseph lives in Egypt, he and his father's house. He lives 110 years. He sees Ephraim's children of the third generation; the children of Machir, Manasseh's son, are born on Joseph's knees.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "ParentOf"
+          ]
+        },
+        {
+          "beat": 10,
+          "text": "Joseph to his brothers: 'I AM ABOUT TO DIE, BUT GOD WILL VISIT YOU AND BRING YOU UP OUT OF THIS LAND TO THE LAND THAT HE SWORE TO ABRAHAM, TO ISAAC, AND TO JACOB.' Then Joseph makes the sons of Israel swear: 'GOD WILL SURELY VISIT YOU, AND YOU SHALL CARRY UP MY BONES FROM HERE.'",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "I am about to die, but God will visit you and bring you up out of this land to the land that he swore to Abraham, to Isaac, and to Jacob... God will surely visit you, and you shall carry up my bones from here."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Covenant",
+            "God"
+          ]
+        },
+        {
+          "beat": 11,
+          "text": "THE LAST SENTENCE OF GENESIS: 'So Joseph died, being 110 years old. They embalmed him, and HE WAS PUT IN A COFFIN IN EGYPT.' THE BOOK ENDS UNFULFILLED ON PURPOSE: not in the promised land but in Egypt, its last patriarch in a coffin, its final sentences a sworn promise about bones (50:24-25) that Exodus 13:19 and Joshua 24:32 will record as kept - LATER BOOKS' RECORDS, forward data only, NOT staged or resolved here. THE SEASON FINALE'S SHAPE IS THE BOOK'S OWN: the coffin and the unfulfilled promise, exactly as the S1 arc was framed from the pilot on. No land-taking, no departure, no fulfillment imagery is staged or teased inside this episode.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogue_inventory": "SEE_SCENES (standing schema for speech-heavy units): lines ride in place per beat; this field gives the section-3 quotation map. QUOTED in section 3 (in section 3's forms) - the adoption speech in substance (with Rachel's death recalled inside it); 'I never expected to see your face'; the blessing over the boys entire in section 3's form; Joseph's correction and Israel's 'I know, my son, I know' refusal in substance; the Shechem sentence; the twelve blessings in section 3's poetic forms (each son's word carried in Scene 2's beats in its section-2 fullness; section 3's compressions govern staging where they differ in length, never in content); Jacob's burial charge in substance (the roll of burials quoted); the Pharaoh request and answer in substance; the brothers' fear in substance; THE MESSAGE entire in substance - including the word 'forgive,' which appears in Genesis only inside it; Joseph's weeping (no words); 'Behold, we are your servants'; JOSEPH'S ANSWER in section 3's near-full form ('Am I in the place of God? You meant evil against me. God meant it for good... I will provide for you and your little ones') with the narrator's seal ('he comforted them, and spoke to their hearts' in section 3's form); Joseph's deathbed charge ('God will surely come to you... carry my bones up from here') in substance. REPORTED in section 3 - the procession's scale; the embalming and mourning counts. ABSOLUTES for this unit: (1) no forgiveness formula may be staged for Joseph in any form - his answer is comfort, provision, and the evil/good pair, exactly as written; (2) the brothers' message may be neither certified ('Jacob commanded it' as fact) nor exposed ('the brothers invented it' as fact) - its provenance is unstated in the text and stays unstated everywhere. Direct staging of other REPORTED items follows the standing discipline (flag first, lock when ruled).",
+  "rewrite": "Joseph was told his father was ill, and he took his two sons, Manasseh and\nEphraim, and went to him. Israel pulled himself up and sat in bed. He told\nJoseph how God Almighty had appeared to him at Luz and promised the land to\nhis offspring forever. \"Now then,\" he said, \"your two sons who were born to\nyou in Egypt before I came — Ephraim and Manasseh — are mine, just as Reuben\nand Simeon are mine. The children you have after them will be yours, and will\nbe counted under their brothers' names in the inheritance.\" And in the middle\nof it he remembered Rachel, who had died on the road in Canaan and was buried\non the way to Bethlehem.\n\nIsrael's eyes were dim with age and he could not see. Joseph brought the boys\nclose, and Israel kissed and embraced them. \"I never expected to see your\nface again,\" he said, \"and God has let me see your children too.\" Joseph set\nthem carefully: Ephraim on his right, toward Israel's left hand; Manasseh on\nhis left, toward Israel's right — Manasseh, the firstborn, positioned for the\nright hand of blessing. But Israel crossed his arms. He laid his right hand\non Ephraim's head — the younger — and his left hand on Manasseh's head, and he\ndid it knowingly. And he blessed Joseph, in the words he spoke over the boys:\n\"The God before whom my fathers Abraham and Isaac walked. The God who has\nshepherded me all my life to this day. The angel who has redeemed me from all\nharm. May he bless these boys. May my name live on in them, and the names of\nmy fathers Abraham and Isaac. And may they grow into a multitude on the\nearth.\"\n\nJoseph saw it, and it was wrong in his eyes. He caught his father's hand to\nmove it from Ephraim's head to Manasseh's: \"Not like this, my father. This\none is the firstborn. Put your right hand on his head.\" His father refused.\n\"I know, my son, I know. He too will become a people; he too will be great.\nBut his younger brother will be greater than he, and his offspring will become\na whole multitude of nations.\" And he set Ephraim ahead of Manasseh. \"By you,\nIsrael will bless, saying: God make you like Ephraim and like Manasseh.\"\nThen Israel told Joseph: \"I am about to die. But God will be with you, and\nwill bring you back to the land of your fathers. And I give you one portion\nmore than your brothers — Shechem, which I took from the Amorites with my\nsword and my bow.\"\n\nThen Jacob called all his sons together: \"Gather around, and I will tell you\nwhat will happen to you in the days to come.\" And he spoke over each of them,\nin poetry, the blessing that fit him.\n\nOver Reuben, the firstborn: \"My might, the firstfruits of my strength —\nexcelling in honor and excelling in power. But unstable as water, you will\nnot excel, because you went up onto your father's bed and defiled it.\"\n\nOver Simeon and Levi, together: \"Brothers whose swords are weapons of\nviolence. I will not come into their council; I will not join their assembly.\nIn their anger they killed men; at their pleasure they hamstrung oxen. Cursed\nbe their anger, so fierce, and their wrath, so cruel. I will divide them in\nJacob, and scatter them in Israel.\"\n\nOver Judah, the longest royal word: \"Judah — your brothers will praise you.\nYour hand will be on your enemies' neck; your father's sons will bow before\nyou. Judah is a lion's cub. He crouches like a lion, like a lioness — who\nwould dare wake him? The scepter will not leave Judah, nor the ruler's staff\nfrom between his feet, until tribute comes to him, and the peoples obey him.\nHe ties his donkey to the vine, his colt to the best branch; he washes his\nclothes in wine, his eyes dark with wine, his teeth white with milk.\"\n\nOver Zebulun: he would live by the seashore, a shore for ships, reaching to\nSidon. Over Issachar: a strong donkey resting between the sheepfolds — he saw\nthe land was pleasant and bent his shoulder to the burden, and became a forced\nlaborer. Over Dan: he would judge his people as one of Israel's tribes, a\nsnake by the roadside that bites the horse's heels so the rider falls\nbackward — and in the middle of it Jacob cried out, \"I wait for your\nsalvation, LORD.\" Over Gad: raiders would raid him, and he would raid at their\nheels. Over Asher: rich food, royal delicacies. Over Naphtali: a doe let\nloose, bearing beautiful fawns.\n\nOver Joseph, the blessing to match Judah's: \"Joseph is a fruitful branch, a\nfruitful branch by a spring, its shoots climbing over the wall. Archers\nattacked him bitterly, shot at him, hated him — but his bow stayed steady,\nand his arms were made strong by the hands of the Mighty One of Jacob, by the\nShepherd, the Stone of Israel, by his father's God who helps him, by the\nAlmighty who blesses him: blessings of heaven above, blessings of the deep\nlying below, blessings of breast and womb. The blessings of your father are\ngreater than the blessings of the ancient mountains, the bounty of the eternal\nhills. Let them rest on Joseph's head, on the brow of the one set apart from\nhis brothers.\"\n\nOver Benjamin, last and shortest: \"Benjamin is a ravenous wolf. In the\nmorning he devours the prey; in the evening he divides the spoil.\"\n\n\"All these are the twelve tribes of Israel,\" the record says, \"and this is\nwhat their father said to them as he blessed them — each with the blessing\nthat suited him.\"\n\nThen Jacob charged them: bury me with my fathers, in the cave in Ephron's\nfield at Machpelah, facing Mamre in Canaan — the field Abraham bought from\nEphron the Hittite. \"There they buried Abraham and his wife Sarah. There they\nburied Isaac and his wife Rebekah. And there I buried Leah.\" When he finished\nspeaking, he drew his feet up into the bed, breathed his last, and was\ngathered to his people.\n\nJoseph fell on his father's face and wept over him and kissed him. He had his\nfather embalmed by the Egyptian physicians — forty days of embalming — and\nEgypt mourned him for seventy days. Then Joseph spoke to Pharaoh's court:\n\"My father made me swear: I am about to die; bury me in the tomb I prepared\nfor myself in Canaan. Let me go up and bury my father, and I will come back.\"\nPharaoh answered: \"Go up and bury your father, as he made you swear.\" So\nJoseph went up — and with him went Pharaoh's servants, the elders of Egypt,\nall Joseph's household and brothers, a very great company with chariots and\nhorsemen, leaving only the children and the flocks behind in Goshen. Across\nthe Jordan they stopped for seven days of great, heavy mourning, so loud that\nthe Canaanites named the place Abel-mizraim — Egypt's Mourning. Then his sons\ncarried Jacob into Canaan and buried him in the cave of Machpelah, exactly as\nhe had commanded, and Joseph and his brothers returned to Egypt.\n\nWith their father gone, the brothers' fear came back. \"What if Joseph bears a\ngrudge after all,\" they said, \"and pays us back for all the evil we did him?\"\nSo they sent him a message: \"Your father gave this command before he died:\nSay to Joseph — please forgive the wrongdoing and the sin of your brothers,\nfor they did evil to you. And now, please forgive the wrongdoing of the\nservants of your father's God.\" Joseph wept when he read it. Then his\nbrothers came themselves and threw themselves down before him: \"Here we are —\nyour slaves.\" Joseph said: \"Do not be afraid. Am I in the place of God? You\nmeant evil against me. God meant it for good — to keep many people alive, as\nhe is doing today. So do not be afraid. I will provide for you and your little\nones.\" And he comforted them, and spoke to their hearts.\n\nJoseph stayed in Egypt with his father's whole household, and lived to a\nhundred and ten. He saw Ephraim's grandchildren, and Manasseh's grandchildren\nwere born on his knees. At the end he said to his brothers: \"I am about to\ndie. But God will surely come to you, and bring you up out of this land, to\nthe land he swore to Abraham, to Isaac, and to Jacob.\" And he made Israel's\nsons swear an oath: \"God will surely come to you — and then you must carry my\nbones up from here.\"\n\nJoseph died at a hundred and ten years old. They embalmed him, and he was\nplaced in a coffin in Egypt.",
+  "tensions": [
+    {
+      "name": "'I took Shechem from the Amorites with my sword and my bow' (48:22)",
+      "note": "Genesis records Jacob buying the land at Shechem (33:19) and his sons taking the city by the sword while Jacob objected (ch. 34). No scene shows Jacob himself conquering Shechem. The deathbed sentence stands against the book's own narrative; both are recorded. (The word shechem also means 'shoulder/portion,' so the sentence may be a wordplay on the gift rather than a battle report - a reading, logged as a reading.)",
+      "source": "books/genesis/16-jacob-blesses-and-dies.md section 4"
+    },
+    {
+      "name": "The verdicts deferred across the book land here",
+      "note": "Reuben's demotion is for ch. 35's act, twenty-two chapters later in the telling; Simeon and Levi are cursed for ch. 34's. Genesis carries consequences in suspension and pays them off at the deathbed, in the father's own words. The reduction cross-references the acts and the sentences rather than merging them into either scene - the episode likewise stages the acts without their sentences (Units 13-14) and the sentences here with their acts named, never importing the verdict into the earlier episode.",
+      "source": "books/genesis/16-jacob-blesses-and-dies.md section 4"
+    },
+    {
+      "name": "Simeon and Levi are scattered together - and history scatters them differently",
+      "note": "Simeon's tribe is absorbed into Judah's territory; Levi's tribe is scattered as priests and teachers with no territory of its own, and Levi's scattering becomes an office. Within Genesis only the sentence exists; the divergent fulfillments belong to later books and are logged here as forward data, not resolved.",
+      "source": "books/genesis/16-jacob-blesses-and-dies.md section 4"
+    },
+    {
+      "name": "'Until Shiloh comes' (49:10)",
+      "note": "Among the most disputed phrases in the book: the Hebrew can be read as a place/name ('Shiloh'), as 'until he comes to whom it belongs,' or as 'until tribute comes to him.' Translations and traditions divide sharply, and the verse carries enormous later weight. The rewrite uses the tribute reading; this note carries the alternatives and the dispute itself is the data - the beat carries the dispute; staging speaks section 3's reading.",
+      "source": "books/genesis/16-jacob-blesses-and-dies.md section 4"
+    },
+    {
+      "name": "Jacob's command quoted at 50:16-17 is not in the book",
+      "note": "No scene records Jacob instructing the brothers to ask Joseph's forgiveness, or Jacob addressing the sale at all after ch. 45. The brothers' message may be their invention, made in fear after the one restraining presence is gone. Joseph weeps on hearing it - the text does not say at which part. All of this is recorded; the message is neither certified nor exposed by the narrator - and the episode follows the narrator exactly: provenance unstated, in scene, beat, and packaging.",
+      "source": "books/genesis/16-jacob-blesses-and-dies.md section 4"
+    },
+    {
+      "name": "Joseph's answer is not a forgiveness formula either",
+      "note": "Across ch. 45 and ch. 50 Joseph never says 'I forgive you.' He says: God sent me (45:8); am I in the place of God (50:19); you meant evil, God meant it for good (50:20); and he provides for them and speaks to their hearts. The brothers' word for the act remains 'evil' in Joseph's own mouth (50:20). Whatever Joseph does across these scenes, the text performs it without naming it absolution - see section 5, where the registry closes the Forgive candidacy on Genesis evidence.",
+      "source": "books/genesis/16-jacob-blesses-and-dies.md section 4"
+    },
+    {
+      "name": "'Blessing' covers demotion and curse (49:28)",
+      "note": "The narrator calls all twelve speeches blessings, including Reuben's loss of preeminence and the curse on Simeon and Levi's anger. The reduction follows the narrator's word and notes the stretch, rather than renaming the unit's speeches - the episode calls the scene what the text calls it, staging each speech's content unsoftened.",
+      "source": "books/genesis/16-jacob-blesses-and-dies.md section 4"
+    },
+    {
+      "name": "The book ends unfulfilled on purpose",
+      "note": "Genesis closes not in the promised land but in Egypt, with its last patriarch in a coffin and its final sentences a sworn promise about bones (50:24-25) that Exodus 13:19 and Joshua 24:32 will record as kept. The reduction ends where the book ends: the promise is left open, pointing out of the book - and the finale stages the coffin and the promise, with no fulfillment staged, teased, or imaged inside the episode.",
+      "source": "books/genesis/16-jacob-blesses-and-dies.md section 4"
+    }
+  ],
+  "fidelity_flags": [
+    "FORGIVE IS CLOSED WITHOUT ADDITION ON GENESIS EVIDENCE - THE SEASON'S LAST REGISTRY EVENT, AND IT IS A CLOSURE: the two-scene proving ground set at Unit 15 has been read in full. The WORD 'forgive' appears in Genesis only inside the brothers' (possibly invented) message at 50:17; Joseph, in both reconciliation scenes, ACTS - theological reframing, provision, comfort, speech to the heart - without performing or naming forgiveness as an act, and he retains 'you meant evil' as his own verdict on the act itself. A primitive must be something the text DOES; Genesis shows reconciliation happening AROUND the word, not through it. Section 5 records the reopening path exactly: if Exodus or later books show God or a person forgiving as a stated act (Ex 34:9 is the first place to test), the candidate reopens there, with Gen 50:17 cited back as the request that went formally unanswered in its own terms. For THIS season the consequence is absolute: no forgiveness formula is staged for Joseph anywhere in Genesis's episodes - the S1E15 ch. 45 line and this unit's ch. 50 line are the same line - and no card presents Forgive as a Genesis primitive.",
+    "THE MESSAGE'S PROVENANCE IS UNSTATED AND STAYS UNSTATED: Jacob's quoted command (50:16-17) is nowhere recorded in the book. The episode never certifies it ('Jacob's dying command' as fact) and never exposes it ('the brothers lied' as fact) - in scene, beat, or packaging. Joseph's weeping on hearing it is staged WITHOUT an assigned cause - the text does not say at which part he wept, and no cause is staged for him.",
+    "JOSEPH'S ANSWER IS COMFORT, NOT ABSOLUTION: 'Am I in the place of God? You meant evil against me, but God meant it for good... I will provide for you and your little ones' - with the narrator's seal ('he comforted them and spoke kindly to them'). The evil/good pair is kept whole in his mouth: 'evil' is NOT softened (not 'you made a mistake,' not 'it all worked out'), and the comfort is NOT trimmed to make room for a harsher Joseph either. Both halves of the man the text presents are staged.",
+    "THE DEATHBED VERDICTS LAND HERE AND ONLY HERE: Reuben's demotion (for 35:22) and Simeon and Levi's curse (for ch. 34) are staged in the father's own words at the deathbed, their acts named in the speeches themselves. Nothing of them was imported into Units 13-14's episodes, and nothing here is softened - 'Cursed be their anger' stands as spoken. 'BLESSING' COVERS THEM ANYWAY: the scene is titled and framed as the text titles it (49:28 - each with the blessing suitable to him), the stretch noted in the beat, the speeches' contents unsoftened in scene. The divergent scatterings (Simeon absorbed; Levi's become an office) are later books' data - forward only, never staged or resolved in Genesis.",
+    "THE CROSSED HANDS ARE WITTING: 'he guided his hands knowingly' - Joseph's correction is staged and Israel's refusal with it ('I know, my son, I know,' the knowing stated twice). The crossing is never staged as the blindness's accident: Israel cannot see the boys' faces, and he knows exactly which head is under which hand - both facts, as the text holds them. Rachel's death is recalled inside the adoption speech, in Jacob's mouth, where the text puts it - not moved to narration.",
+    "THE SHECHEM SENTENCE STANDS AGAINST THE BOOK, UNRESOLVED: Jacob's 'I took it with my sword and my bow' (48:22) against 33:19's purchase and ch. 34's sons-with-swords-while-he-objected. No conquest scene is staged to back the sentence; Jacob is not corrected in scene or beat resolution; the wordplay reading (shechem = portion) is logged as a reading in the beat. SHILOH (49:10): staging speaks section 3's tribute reading; the dispute itself is the beat's data. NAPHTALI (49:21): section 3's 'beautiful fawns' staged; 'beautiful words' in the beat.",
+    "THE FINALE IS THE COFFIN AND THE UNFULFILLED PROMISE: the book ends in Egypt, the promise about bones stated twice as future (50:24-25). Exodus 13:19 and Joshua 24:32 will record it kept - later books, forward data, NOT staged, teased, or imaged inside this episode (no departure montage, no land imagery in the close or the packaging). The season ends where the book ends."
+  ],
+  "registry_snapshot": {
+    "registry_file": "docs/PRIMITIVES.md",
+    "card_primitives": [],
+    "primitives_used": [
+      "God",
+      "Human",
+      "King",
+      "Speak",
+      "Bless",
+      "Covenant",
+      "Scatter",
+      "Love",
+      "Fear",
+      "ParentOf"
+    ],
+    "candidates_in_play": [
+      "Forgive (CLOSED WITHOUT ADDITION on Genesis evidence at this unit - reopens only if Exodus or later books show forgiving as a stated act; Ex 34:9 named as the first test)",
+      "Wrestle (considered at Unit 13, NOT added)",
+      "Test / Provide (open from Unit 10 within Genesis; Genesis closes with them unresolved in-book)"
+    ],
+    "unsettled_identities": []
+  }
+}
