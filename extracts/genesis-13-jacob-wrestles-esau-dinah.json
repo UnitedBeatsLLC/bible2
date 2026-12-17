@@ -1,0 +1,535 @@
+{
+  "book": "genesis",
+  "book_title": "Genesis",
+  "extract_version": 1,
+  "unit": 13,
+  "unit_title": "Jacob wrestles, Esau met, Dinah and Shechem",
+  "season": 1,
+  "source_file": "books/genesis/13-jacob-wrestles-esau-dinah.md",
+  "source_range": "Gen 32:1-34:31",
+  "format_note": "Scenes follow the unit file's section-2 structure exactly (4 scenes); dialogue rides in place per beat (the standing schema for speech-heavy units, S1E12 precedent) with the dialogue_inventory field giving the section-3 quotation map. REGISTRY EVENT: this unit ADDS a primitive - RENAME is RESOLVED and ADDED at section 5 (held since Unit 9; proved at Gen 32:28 with 17:5 and 17:15) - and RENAME is this unit's card primitive. WRESTLE is a candidate considered and NOT added (one literal instance; section 5).",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Messengers, fear, prayer, gifts",
+      "verse_range": "Gen 32:1-21",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Jacob goes on his way; angels of God meet him - 'This is God's camp!' Place named MAHANAIM (from Unit 12's close).",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "This is God's camp!"
+            }
+          ],
+          "primitives": [
+            "Angel",
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Jacob sends messengers ahead to Esau in Seir, land of Edom, with a servant's message: your servant Jacob has sojourned with Laban until now; he has oxen, donkeys, flocks, servants; 'I have sent to tell my lord, in order that I may find favor in your sight.'",
+          "dialogue": [
+            {
+              "speaker": "Jacob (message)",
+              "line": "Thus you shall say to my lord Esau: Thus says your servant Jacob, 'I have sojourned with Laban and stayed until now. I have oxen, donkeys, flocks, male and female servants. I have sent to tell my lord, in order that I may find favor in your sight.'"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "The messengers return: 'We came to your brother Esau, and he is coming to meet you, and there are 400 MEN with him.'",
+          "dialogue": [
+            {
+              "speaker": "The messengers",
+              "line": "We came to your brother Esau, and he is coming to meet you, and there are four hundred men with him."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Jacob GREATLY AFRAID and distressed. He divides people and flocks into two camps: if Esau comes to one camp and attacks it, the other camp may escape.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Fear"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "JACOB'S PRAYER - the longest in Genesis so far, and its structure is the reduction: (a) God named by the promises ('God of my father Abraham and God of my father Isaac... who said to me, Return to your country and to your kindred, that I may do you good'); (b) CONFESSION - 'I am not worthy of the least of all the deeds of steadfast love and faithfulness that you have shown to your servant, for with only my staff I crossed this Jordan, and now I have become two camps' (the prayer's 'steadfast love' is hesed in a character's speech - the Psalms closure's register distinction holds; narration does not take it up); (c) THE ASK - 'Please deliver me from the hand of my brother, from the hand of Esau, for I fear him, that he may come and attack me, the mothers with the children'; (d) THE PROMISE QUOTED BACK - 'But you said, I will surely do you good, and make your offspring as the sand of the sea, which cannot be numbered.'",
+          "dialogue": [
+            {
+              "speaker": "Jacob (prayer)",
+              "line": "O God of my father Abraham and God of my father Isaac, O LORD who said to me, 'Return to your country and to your kindred, that I may do you good,' I am not worthy of the least of all the deeds of steadfast love and all the faithfulness that you have shown to your servant, for with only my staff I crossed this Jordan, and now I have become two camps. Please deliver me from the hand of my brother, from the hand of Esau, for I fear him, that he may come and attack me, the mothers with the children. But you said, 'I will surely do you good, and make your offspring as the sand of the sea, which cannot be numbered for multitude.'"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Fear"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "THE GIFT STRATEGY, in droves with space between (TABLE DATA - the counts are the text's): 200 female goats and 20 male goats, 200 ewes and 20 rams, 30 nursing camels and their colts, 40 cows and 10 bulls, 20 female donkeys and 10 male donkeys - each drove its own servant, each with the same instruction: say the animals are a present to my lord Esau from your servant Jacob, and 'he also is behind us.' Jacob's stated reasoning: 'I may appease him with the present that goes ahead of me, and afterward I shall see his face. Perhaps he will accept me.'",
+          "dialogue": [
+            {
+              "speaker": "Jacob (instruction)",
+              "line": "When Esau my brother meets you and asks you, 'To whom do you belong? Where are you going? And whose are these ahead of you?' then you shall say, 'They belong to your servant Jacob. They are a present sent to my lord Esau. And moreover, he is behind us.'"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "The present passes over before him; Jacob himself stays that night in the camp.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "The wrestling at the Jabbok",
+      "verse_range": "Gen 32:22-32",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "That night Jacob rises, takes his two wives, two maidservants, and eleven children, and crosses the ford of the Jabbok. He sends them over the stream, and everything he has. JACOB IS LEFT ALONE.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "A MAN WRESTLES WITH HIM until the breaking of the day. THE WRESTLER IS NEVER NAMED IN THE TEXT - 'a man' is the passage's own word, and the passage's refusal to name him is part of its structure ('Why do you ask my name?'). He is NOT identified on screen or in copy as God, an angel, Esau, or anyone else: Jacob's own words about the encounter (Peniel, beat 5; the blessing speech's 'with God and with men') are Jacob's words, staged as his. HOSEA 12's later double naming (angel and God) is a later book's word, logged in section 4 - NOT imported into this scene's staging or titles. When the man sees he does not prevail against Jacob, he touches his hip socket, and Jacob's hip is put out of joint as he wrestles with him.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "The man: 'Let me go, for the day has broken.' Jacob: 'I will not let you go unless you bless me.'",
+          "dialogue": [
+            {
+              "speaker": "The man",
+              "line": "Let me go, for the day has broken."
+            },
+            {
+              "speaker": "Jacob",
+              "line": "I will not let you go unless you bless me."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "THE RENAMING: 'What is your name?' - 'Jacob.' - 'YOUR NAME SHALL NO LONGER BE CALLED JACOB, BUT ISRAEL, FOR YOU HAVE STRIVEN WITH GOD AND WITH MEN, AND HAVE PREVAILED.' RENAME IS ADDED AT THIS UNIT (section 5): held since Unit 9 on the condition that renaming recur at a covenant turn; Gen 32:28 supplies it, with Gen 17:5 (Abram to Abraham) and 17:15 (Sarai to Sarah) - the pattern: God renames at the turn where a promise changes shape, and the new name carries the change. A SECOND GIVING of the Israel name follows at Gen 35:10 (Unit 14), where the same words are spoken again - a repetition, NOT a second primitive, and not staged as a second renaming event with new weight.",
+          "dialogue": [
+            {
+              "speaker": "The man",
+              "line": "What is your name?"
+            },
+            {
+              "speaker": "Jacob",
+              "line": "Jacob."
+            },
+            {
+              "speaker": "The man",
+              "line": "Your name shall no longer be called Jacob, but Israel, for you have striven with God and with men, and have prevailed."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Rename",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Jacob asks the man's name. 'WHY IS IT THAT YOU ASK MY NAME?' And there he blessed him. The question is the passage's answer - the name is withheld, on screen as in the text.",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "Please tell me your name."
+            },
+            {
+              "speaker": "The man",
+              "line": "Why is it that you ask my name?"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "Jacob names the place PENIEL ('face of God'): 'For I have seen God face to face, and yet my life has been delivered.' These are JACOB'S words about the night - the episode stages them as his naming and his claim, in his mouth, exactly where the text puts them.",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "I have seen God face to face, and yet my life has been delivered."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "The sun rises on him as he passes Penuel, LIMPING because of his hip. The etiology note the text itself attaches: 'Therefore to this day the people of Israel do not eat the sinew of the thigh that is on the hip socket, because he touched the socket of Jacob's hip on the sinew of the thigh.'",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "Esau met",
+      "verse_range": "Gen 33:1-20",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Jacob lifts his eyes: Esau is coming, and 400 men with him. He divides the children among Leah, Rachel, and the two maidservants - maids and their children in front, Leah and hers next, Rachel and Joseph last.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "ParentOf"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Jacob himself goes on before them, BOWING himself to the ground SEVEN TIMES as he approaches his brother.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "ESAU RUNS TO MEET HIM, embraces him, falls on his neck, kisses him - AND THEY WEEP. THERE IS NO APOLOGY SCENE: Esau, who planned to kill Jacob (27:41), does all this with NO WORD of change spoken by him or explained by the narrator. Between the plan and the embrace the text gives only: twenty years, Jacob's prayer, the gift-droves, and the wrestling. The episode stages the embrace as the text stages it - unexplained, unmotivated on screen, neither distrusted nor sentimentalized beyond the text's own verbs.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Love"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Esau asks about the women and children: 'Who are these with you?' Jacob: 'The children whom God has graciously given your servant.' The families come near and bow, in the order Jacob placed them.",
+          "dialogue": [
+            {
+              "speaker": "Esau",
+              "line": "Who are these with you?"
+            },
+            {
+              "speaker": "Jacob",
+              "line": "The children whom God has graciously given your servant."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Esau asks about the droves: 'What do you mean by all this company?' Jacob: 'To find favor in the sight of my lord.' Esau: 'I HAVE ENOUGH, MY BROTHER; KEEP WHAT YOU HAVE FOR YOURSELF.'",
+          "dialogue": [
+            {
+              "speaker": "Esau",
+              "line": "What do you mean by all this company that I met?"
+            },
+            {
+              "speaker": "Jacob",
+              "line": "To find favor in the sight of my lord."
+            },
+            {
+              "speaker": "Esau",
+              "line": "I have enough, my brother; keep what you have for yourself."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "Jacob insists: 'No, please, if I have found favor in your sight, then accept my present from my hand. FOR I HAVE SEEN YOUR FACE, WHICH IS LIKE SEEING THE FACE OF GOD, AND YOU HAVE ACCEPTED ME. Please accept my blessing that is brought to you, because God has dealt graciously with me, and because I have enough.' He urges him, and Esau takes it. (Jacob's face-of-God line ties the brother's face to Peniel's - the tie is in the text; its meaning is left where the text leaves it, section 4.)",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "No, please, if I have found favor in your sight, then accept my present from my hand. For I have seen your face, which is like seeing the face of God, and you have accepted me. Please accept my blessing that is brought to you, because God has dealt graciously with me, and because I have enough."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "Esau proposes travelling together and leaving some of his men; Jacob declines both, on the children's and the nursing flocks' account - 'my lord knows that the children are frail' - and SAYS HE WILL COME TO HIS LORD AT SEIR, slowly. Esau returns to Seir that day. Jacob journeys to SUCCOTH, builds a house, makes booths for his livestock (hence the name) - AND THEN TO SHECHEM. JACOB IS NEVER SHOWN GOING TO SEIR: a stated intention not carried out in the text, recorded as such (section 4) - diplomacy, deception, or a changed plan, the narrative does not say, and the episode does not choose.",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "Let my lord pass on ahead of his servant, and I will lead on slowly, at the pace of the livestock that are ahead of me and at the pace of the children, until I come to my lord in Seir."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 8,
+          "text": "Jacob comes safely to Shechem, buys the piece of land where he has pitched his tent from the sons of Hamor for a hundred pieces of money, and erects an altar, calling it EL-ELOHE-ISRAEL ('God, the God of Israel') - the renaming's FIRST PUBLIC USE is Jacob's own, at an altar, in the land, using his new name as God's people's name in a possessive (section 4, logged as usage, not ceremony).",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Altar"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "Dinah and Shechem",
+      "verse_range": "Gen 34:1-31",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "DINAH, Leah's daughter, goes out to see the women of the land. SHECHEM, son of Hamor the Hivite, prince of the land, sees her, takes her, lies with her, and VIOLATES her ('defiled' her, in the text's word - kept as the text's word). DINAH NEVER SPEAKS IN THIS UNIT - not before, not after; in a book full of women's words she is given NO LINE AT ALL. PROTECTED SILENCE: no invented dialogue, no invented interiority, no reaction lines, no voice for her in narration beyond the text's acts. Her brothers speak of her, her father is silent until the household's danger is the subject, and Shechem's words are his.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "King"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "'And his soul was drawn to Dinah... HE LOVED THE YOUNG WOMAN AND SPOKE TENDERLY TO HER.' Shechem to his father: 'Get me this girl for my wife.' THE TEXT'S OWN ORDER IS KEPT: the love and the tender speech FOLLOW the violation in the text's sequence - they are not moved before it, not used to soften it, and not staged as romance that redeems the act. The order is the data.",
+          "dialogue": [
+            {
+              "speaker": "Shechem",
+              "line": "Get me this girl to be my wife."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Love",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Jacob hears that his daughter has been defiled; his sons are with his livestock in the field; JACOB HOLDS HIS PEACE until they come. (Jacob's silence in this unit is a beat, not an omission - section 4.)",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Hamor comes out to speak with Jacob. Jacob's sons come in from the field; they are 'INDIGNANT AND VERY ANGRY, because he had done an outrageous thing in Israel by lying with Jacob's daughter, for such a thing must not be done.'",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "King",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "HAMOR'S OFFER: intermarriage and open land - 'make marriages with us; give your daughters to us, and take our daughters for yourselves. You shall dwell with us, and the land shall be open to you.' SHECHEM'S ADDITION: 'Let me find favor in your eyes, and whatever you say to me I will give. Ask me for as great a bride-price and gift as you will, and I will give according as you say to me. Only give me the young woman to be my wife.'",
+          "dialogue": [
+            {
+              "speaker": "Hamor",
+              "line": "The soul of my son Shechem longs for your daughter. Please give her to him to be his wife. Make marriages with us. Give your daughters to us, and take our daughters for yourselves. You shall dwell with us, and the land shall be open to you. Dwell and trade in it, and get property in it."
+            },
+            {
+              "speaker": "Shechem",
+              "line": "Let me find favor in your eyes, and whatever you say to me I will give. Ask me for as great a bride-price and gift as you will, and I will give according as you say to me. Only give me the young woman to be my wife."
+            }
+          ],
+          "primitives": [
+            "King",
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "The sons of Jacob answer Shechem and Hamor WITH DECEIT - THE TEXT NAMES THE METHOD BEFORE THE WORDS (34:13) - 'because he had defiled their sister Dinah': they cannot give their sister to an uncircumcised man, 'for that would be a disgrace to us. Only on this condition will we agree: if you will become as we are and every male of you is circumcised. Then we will give our daughters to you, and we will take your daughters to ourselves, and we will dwell with you and become one people. But if you will not listen to us and be circumcised, then we will take our daughter, and we will be gone.' THE COVENANT SIGN IS THE CONDITION - circumcision (Unit 9's Sign) made the term of a treaty the brothers never intend to keep, and the city's circumcised state is what makes the massacre possible (section 4). The episode stages the condition as the text stages it: the Sign's misuse is the text's own presentation, neither hidden nor editorialized in-scene.",
+          "dialogue": [
+            {
+              "speaker": "The sons of Jacob",
+              "line": "We cannot do this thing, to give our sister to one who is uncircumcised, for that would be a disgrace to us. Only on this condition will we agree with you: if you will become as we are and every male of you be circumcised. Then we will give our daughters to you, and we will take your daughters to ourselves, and we will dwell with you and become one people. But if you will not listen to us, to be circumcised, then we will take our daughter, and we will be gone."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Deceive",
+            "Sign"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "The words please Hamor and Shechem; Shechem, the most honored of his father's house, does not delay. At the city gate Hamor and Shechem persuade their men: these people are at peace with us; their livestock and property 'WILL BE OURS' - the argument that carries the gate. Every male of the city is circumcised.",
+          "dialogue": [],
+          "primitives": [
+            "King",
+            "Human"
+          ]
+        },
+        {
+          "beat": 8,
+          "text": "ON THE THIRD DAY, when they are in pain, SIMEON AND LEVI, Dinah's brothers, each take their swords and come against the city while it feels secure and KILL ALL THE MALES. They kill Hamor and Shechem with the sword and TAKE DINAH OUT OF SHECHEM'S HOUSE and go away. Dinah is taken out - the text gives her no word in the rescue either.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Kill"
+          ]
+        },
+        {
+          "beat": 9,
+          "text": "The sons of Jacob come upon the slain and PLUNDER the city - 'because their sister had been defiled' - flocks, herds, donkeys, everything in the city and the field; all their wealth, ALL THEIR LITTLE ONES AND WIVES THEY CAPTURE, and everything in the houses they plunder. The plunder's full scope is the text's - wives and children taken are in the record and are not trimmed from the narration.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Kill"
+          ]
+        },
+        {
+          "beat": 10,
+          "text": "Jacob to Simeon and Levi: 'You have brought trouble on me by making me stink to the inhabitants of the land, the Canaanites and the Perizzites. My numbers are few, and if they gather themselves against me and attack me, I shall be destroyed, both I and my household.' JACOB'S REBUKE IS ABOUT CONSEQUENCES TO THE HOUSEHOLD - not about the wrong done to Shechem, and not about Dinah. It is staged in its own terms; no broader condemnation is put in his mouth here. (His deathbed words at 49:5-7, Unit 16, curse Simeon and Levi's anger over this - a verdict that arrives two units later, cross-referenced there, NOT imported here.)",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "You have brought trouble on me by making me stink to the inhabitants of the land, the Canaanites and the Perizzites. We are few in number. If they gather themselves against me and attack me, I shall be destroyed, both I and my household."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 11,
+          "text": "THEIR ANSWER IS THE UNIT'S LAST WORD: 'Should he treat our sister like a prostitute?' IT STANDS UNANSWERED - the text gives Jacob no reply, and the episode gives him none. The unit ends on the brothers' question, as the book does.",
+          "dialogue": [
+            {
+              "speaker": "Simeon and Levi (the brothers)",
+              "line": "Should he treat our sister like a prostitute?"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogue_inventory": "SEE_SCENES (standing schema for speech-heavy units, S1E12 precedent): lines ride in place per beat; this field gives the section-3 quotation map. QUOTED in section 3 - Jacob's prayer in section 3's shaped form (the naming of God, the unworthiness confession with the staff and the two camps, the deliverance ask, the promise quoted back); 'I will not let you go unless you bless me'; the name exchange and the renaming entire; 'Why do you ask my name?'; Peniel's naming reason; Jacob's 'the children God has graciously given your servant' (in section 3's report flow, quoted); Esau's 'I have enough, my brother' (same form); Jacob's insistence in section 3's compressed form ('I have seen your face, and it is like seeing the face of God... Accept my blessing, because God has been gracious to me and I have enough'); Jacob's rebuke of Simeon and Levi in substance; the brothers' closing question entire. REPORTED in section 3 - the messengers' errand and report (reported with the 400 men quoted in substance); the gift instruction (reported); Esau's questions and the Seir exchange (reported in substance, Jacob's declining in report); Hamor's and Shechem's offers (reported in substance); the brothers' treaty terms (reported with the condition's substance); Shechem's 'Get me this girl' (reported in substance). DINAH HAS NO SPEECH OF ANY FORM - quoted, reported, or otherwise - and none may be created by conversion: the reported-to-direct discipline does not apply to her, because there is nothing to convert; any line for her would be invention, which the protected-silence rule bars absolutely. Direct staging of other REPORTED items follows the standing discipline (flag first, lock when ruled).",
+  "rewrite": "Jacob went on his way home, and angels of God met him, and he named the place\nMahanaim — God's camp. He sent messengers ahead to Esau in Edom: your servant\nJacob has lived with Laban until now; he has oxen and donkeys and flocks and\nservants, and sends this word to find favor in your sight. The messengers\ncame back: \"Your brother Esau is coming to meet you — with four hundred men.\"\n\nJacob was terrified. He split his people and animals into two camps, so that\nif Esau struck one, the other might escape. Then he prayed — naming God by his\npromises, and confessing his own unworthiness: \"God of my father Abraham, God\nof my father Isaac, LORD who told me to return to my country and my family so\nyou could do me good — I am not worthy of the least of all the love and\nfaithfulness you have shown your servant. With only my staff I crossed this\nJordan, and now I have become two camps. Please, deliver me from my brother\nEsau. I fear him — that he will come and strike me down, mothers and children\ntogether. But you said: I will surely do you good, and make your offspring like\nthe sand of the sea, too many to count.\"\n\nThen he sent his brother a present in waves — goats, sheep, camels with their\nyoung, cows, donkeys, drove after drove with space between, each servant\ninstructed to say the animals were a present from your servant Jacob, and that\nJacob himself was behind them. \"I will soften his face with the present that\ngoes ahead of me,\" Jacob reasoned, \"and afterward I will see his face.\nPerhaps he will accept me.\" The present crossed ahead of him, and Jacob stayed\nthe night in the camp.\n\nThat night he got up and sent his two wives, his two maidservants, and his\neleven children across the ford of the Jabbok, and then everything he had.\nJacob was left alone.\n\nAnd a man wrestled with him until daybreak. When the man saw he could not win\nagainst Jacob, he touched the socket of Jacob's hip and put it out of joint as\nthey wrestled. \"Let me go,\" the man said, \"for the day is breaking.\" Jacob\nsaid, \"I will not let you go unless you bless me.\" \"What is your name?\" —\n\"Jacob.\" — \"Your name will no longer be Jacob, but Israel, because you have\nstriven with God and with men, and you have prevailed.\" Jacob asked his name\nin return: \"Why do you ask my name?\" And there the man blessed him. Jacob\nnamed the place Peniel — face of God — \"because I have seen God face to face,\nand my life was spared.\" The sun rose on him as he passed the place, limping\non his hip. That is why Israel's children to this day do not eat the sinew of\nthe thigh on the hip socket: because he touched Jacob's hip there.\n\nJacob looked up, and there was Esau, coming with his four hundred men. He\ndivided the children — the maidservants and their children first, Leah and\nhers next, Rachel and Joseph last of all — and went ahead of them himself,\nbowing to the ground seven times as he came toward his brother.\n\nEsau ran to meet him. He embraced him, fell on his neck, kissed him, and they\nwept. He asked about the women and children — \"The children God has graciously\ngiven your servant\" — and the families came forward and bowed. He asked about\nthe droves: \"I have enough, my brother. Keep what you have.\" Jacob pressed\nhim: \"Please — accept my present. I have seen your face, and it is like seeing\nthe face of God, and you have accepted me. Accept my blessing, because God has\nbeen gracious to me and I have enough.\" And Esau took it. Esau offered to\ntravel with him, and to leave some of his men; Jacob declined both, pleading\nthe frail children and the nursing flocks, and promised to come to Seir in his\nown time. Esau went back to Seir that day. Jacob went to Succoth, where he\nbuilt a house and shelters for his animals, and then came safely to Shechem,\nwhere he bought a piece of land, pitched his tent, and built an altar he\ncalled El-Elohe-Israel — God, the God of Israel.\n\nDinah, Leah's daughter, went out to visit the women of the region. Shechem,\nson of Hamor, the prince of the land, saw her, took her, lay with her, and\nviolated her. And then his soul clung to her: he loved the girl and spoke\ntenderly to her, and told his father, \"Get me this girl as my wife.\" Jacob\nheard that his daughter had been defiled, but his sons were in the field with\nthe livestock, and Jacob kept silent until they came home. The sons came in\nfurious — an outrageous thing had been done in Israel; such a thing must not\nbe done. Hamor came to negotiate: intermarry with us, live here, the land is\nopen, trade in it. Shechem added: name any bride-price and gift, however\ngreat — \"only give me the girl to be my wife.\"\n\nJacob's sons answered with deceit — the story says so before it quotes them.\nThey could not give their sister to an uncircumcised man; that would disgrace\nthem. But if every male in the city would be circumcised, like them, then\nthey would intermarry and become one people. If not, they would take their\ndaughter and go. The terms pleased Hamor and Shechem, and at the gate they\npersuaded their men — pointing out that the Israelites' livestock and property\nwould become theirs. Every male in the city was circumcised.\n\nOn the third day, when the men were in pain, Simeon and Levi — Dinah's\nbrothers — took their swords, came on the unsuspecting city, and killed every\nmale. They killed Hamor and Shechem, took Dinah out of Shechem's house, and\nleft. Then Jacob's other sons came over the bodies and looted the city —\nflocks, herds, donkeys, everything in the city and the fields — and carried\noff all the wealth, the children, and the wives.\n\nJacob said to Simeon and Levi: \"You have brought trouble on me. You have made\nme stink to the people of this land. I am few in number — if they gather\nagainst me and strike me, I and my household will be destroyed.\" And they\nanswered him: \"Should he treat our sister like a prostitute?\"",
+  "tensions": [
+    {
+      "name": "Who wrestled Jacob?",
+      "note": "The text calls him 'a man' (32:24), Jacob names the place for having 'seen God face to face' (32:30), the blessing speech says Jacob strove 'with God and with men' (32:28), and Hosea 12 later calls the opponent both the angel and God. The reduction keeps each passage's own word per beat and does not settle the identity in advance - the passage's refusal to name the wrestler is part of its structure ('Why do you ask my name?'). The episode follows: the wrestler is staged as the text presents him - a man, unnamed - and every identification beyond that stays in Jacob's own quoted words or in the beat, never in staging, titles, or packaging.",
+      "source": "books/genesis/13-jacob-wrestles-esau-dinah.md section 4"
+    },
+    {
+      "name": "The reconciliation has no apology scene",
+      "note": "Esau, who planned to kill Jacob (27:41), runs, embraces, kisses, weeps, and refuses then accepts a gift. Between the plan and the embrace the text gives: twenty years, Jacob's prayer, the gift-droves, and the wrestling. No word of Esau's change is spoken by Esau or explained by the narrator. Jacob's 'seeing your face is like seeing the face of God' (33:10) ties the brother's face to Peniel's - the tie is in the text; its meaning is left where the text leaves it.",
+      "source": "books/genesis/13-jacob-wrestles-esau-dinah.md section 4"
+    },
+    {
+      "name": "Jacob says he will come to Seir (33:14) - and goes to Succoth and Shechem instead",
+      "note": "Whether this is diplomacy, deception, or a plan changed, the narrative does not say, and Jacob is never shown going to Seir. Recorded as a stated intention not carried out in the text; the episode records it the same way and chooses none of the three readings.",
+      "source": "books/genesis/13-jacob-wrestles-esau-dinah.md section 4"
+    },
+    {
+      "name": "Dinah never speaks",
+      "note": "In a book full of naming speeches and women's words (Hagar, Sarah, Rebekah, Rachel, Leah), Dinah is given no line at all - not before, not after. Her brothers speak for her, her father is silent until the danger to the household is the subject, and Shechem's 'love' and tender speech follow the violation in the text's own order. All of this is recorded as the text presents it; the reduction adds nothing in her voice, and the episode adds nothing in her voice - no dialogue, no interiority, no reaction lines, in scene or in packaging.",
+      "source": "books/genesis/13-jacob-wrestles-esau-dinah.md section 4"
+    },
+    {
+      "name": "The covenant sign used as a weapon",
+      "note": "Circumcision - the Sign of the covenant (Unit 9) - is made the condition of a treaty the brothers never intend to keep, and the city's circumcised state is what makes the massacre possible. The text names the brothers' method 'deceit' (34:13) in advance. Jacob's rebuke (34:30) is about consequences to the household, not about the wrong done to Shechem or to Dinah; the brothers' closing line stands unanswered. Later, Jacob's deathbed words (49:5-7, Unit 16) curse Simeon and Levi's anger over this - a verdict that arrives two units later and is cross-referenced there, not imported here.",
+      "source": "books/genesis/13-jacob-wrestles-esau-dinah.md section 4"
+    },
+    {
+      "name": "Two namings of Jacob's God",
+      "note": "Jacob limps away from Peniel having named a place for God's face; at Shechem he names an altar El-Elohe-Israel - using his new name Israel as God's people's name for the first time, in a possessive: the God of Israel. The renaming's first public use is Jacob's own, at an altar, in the land. Logged as usage, not ceremony - the episode may show the altar naming as the text gives it, without building a ceremony around it the text doesn't stage.",
+      "source": "books/genesis/13-jacob-wrestles-esau-dinah.md section 4"
+    }
+  ],
+  "fidelity_flags": [
+    "RENAME IS ADDED AT THIS UNIT AND IS ITS CARD: held since Unit 9 on the condition that renaming recur at a covenant turn; Gen 32:28 supplies it ('Your name shall no longer be called Jacob, but Israel, for you have striven with God and with men, and have prevailed'), with Gen 17:5 and 17:15 as the pattern's earlier instances. The card presents the pattern as the registry states it - God renames at the turn where a promise changes shape. The second giving of the name (35:10, Unit 14) is a REPETITION of the same words, recorded as such - not a second renaming with new weight, and not this episode's material.",
+    "THE WRESTLER STAYS UNNAMED: the text calls him 'a man'; Jacob's Peniel words and the blessing speech's 'with God and with men' are staged as the speakers' own words, in their mouths. He is not identified in staging, scene titles, end cards, or packaging as God, an angel, a theophany, Esau, or Jacob's conscience; Hosea 12's later double naming is a later book's word, confined to the beat if used at all, and never staged. His withheld name ('Why do you ask my name?') is itself a beat - the refusal is played, not filled.",
+    "WRESTLE IS NOT A PRIMITIVE: candidate considered at section 5 and NOT added - one literal instance (32:24-25) plus Rachel's figurative use at 30:8 does not make a reusable primitive; the scene's beats are expressed by the wrestler's acts. Wrestle is never carded or presented as a primitive; the scene is staged from the text's verbs (wrestled, touched, blessed, renamed) without a primitive label.",
+    "DINAH'S SILENCE IS ABSOLUTE AND PROTECTED: she has no line of any form in the text - quoted, reported, or implied - and the reported-to-direct conversion discipline DOES NOT APPLY to her, because there is nothing to convert; any line, interiority, or reaction for her would be invention, barred absolutely, in scene and in packaging. Shechem's 'love' and tender speech are staged in the text's own order - AFTER the violation - and are never moved before it or used to soften it; the violation is named in the text's word ('defiled'/'violated,' as section 3 carries it) and not euphemized in narration or copy. Jacob's silence until the sons come is a staged beat, as section 4 marks it.",
+    "THE SIGN IS THE WEAPON AND THE TEXT SAYS SO FIRST: the brothers answer 'with deceit' - the text names the method before the words (34:13) - and circumcision, the covenant Sign, is the treaty's condition. The episode stages the condition and the third day as the text stages them; the plunder's full scope (wives and little ones captured) is in the narration untrimmed; Jacob's rebuke is staged in its own terms (household consequences), with no broader condemnation put in his mouth and the Unit 16 deathbed verdict NOT imported; the brothers' closing question is the unit's last word and stands UNANSWERED - Jacob is given no reply, in scene or in beat resolution.",
+    "THE RECONCILIATION HAS NO APOLOGY AND NO EXPLANATION: Esau's embrace is staged with the text's verbs only (ran, embraced, fell on his neck, kissed, wept); no change of heart is narrated for him, no apology is staged for Jacob, and the gift's acceptance follows Jacob's insistence in section 3's form. The Seir intention is recorded as stated-and-not-carried-out; none of diplomacy/deception/changed-plan is chosen on screen.",
+    "JACOB'S PRAYER IS STAGED IN ITS STRUCTURE: named-by-the-promises, unworthiness confessed (staff, two camps), deliverance asked with the fear named, the promise quoted back. Its 'steadfast love' is hesed in a character's prayer - speech register, consistent with the registry's closure; narration does not take the word up as its own ground. The gift counts are table data (200/20 goats, 200/20 sheep, 30 camels, 40/10 cattle, 20/10 donkeys) and may ride as data presentation under the S1E5 precedent."
+  ],
+  "registry_snapshot": {
+    "registry_file": "docs/PRIMITIVES.md",
+    "card_primitives": [
+      "Rename"
+    ],
+    "primitives_used": [
+      "Angel",
+      "Human",
+      "King",
+      "Speak",
+      "Fear",
+      "Bless",
+      "Rename",
+      "Love",
+      "ParentOf",
+      "Altar",
+      "Sign",
+      "Deceive",
+      "Kill"
+    ],
+    "candidates_in_play": [
+      "Wrestle (considered at this unit, NOT added - one literal instance)",
+      "Dream (still deferred to the Joseph units)",
+      "Test / Provide (still open from Unit 10)"
+    ],
+    "unsettled_identities": [
+      "The wrestler at the Jabbok - 'a man' in the text; Jacob's words claim more; Hosea 12 names him twice over, later; never settled by the reduction"
+    ]
+  }
+}
