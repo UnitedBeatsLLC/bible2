@@ -1,0 +1,320 @@
+{
+  "book": "genesis",
+  "book_title": "Genesis",
+  "extract_version": 1,
+  "unit": 2,
+  "unit_title": "Man and the garden",
+  "season": 1,
+  "source_file": "books/genesis/02-man-and-garden.md",
+  "source_range": "Gen 2:4-25",
+  "format_note": "Range correction against the requesting handoff: the handoff guessed Gen 2:4-3:24, but the book's own unit division (the unit file's section 1, which the handoff itself made authoritative) gives Unit 2 as Genesis 2:4-25. The fall (Gen 3:1-24) is Unit 3 (03-the-fall.md) and will be S1E3, not part of this episode. Scenes below follow the unit file's section-2 scene headings exactly (4 scenes). Dialogue lines are quoted from the source text (ESV); the dialogue_inventory states, for every line of speech in the unit, whether and in what form section 3's rewrite carries it - script dialogue derives from section 3 only, per standing rule.",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "No growth yet, man formed",
+      "verse_range": "Gen 2:4-7",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "No growth yet: no rain has fallen and there is no human to work the ground; a mist/water rises and waters the earth.",
+          "dialogue": [],
+          "primitives": [
+            "Earth",
+            "Water",
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "God forms the man from the dust of the ground.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Form",
+            "Dust",
+            "Human"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "God breathes the breath of life into the man; the man becomes a living being.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Breathe",
+            "Breath",
+            "Human",
+            "Alive"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "The garden planted, man placed in it",
+      "verse_range": "Gen 2:8-14",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "God plants a garden in Eden, in the east, and places the man there.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Create",
+            "Garden",
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Every tree good to look at and good for food grows in the garden; in its middle, the tree of life and the tree of the knowledge of good and evil.",
+          "dialogue": [],
+          "primitives": [
+            "Tree",
+            "Garden"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "The man dwells in the garden, to work it and keep it.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Garden",
+            "Command"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "A river flows out of Eden and divides into four rivers: Pishon, Gihon, Tigris, Euphrates. Kept as geography, not reduced further.",
+          "dialogue": [],
+          "primitives": [
+            "Water",
+            "Garden"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "The one command",
+      "verse_range": "Gen 2:15-17",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "God gives the man permission to eat of every tree in the garden.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "You may surely eat of every tree of the garden,"
+            }
+          ],
+          "primitives": [
+            "God",
+            "Command",
+            "Eat",
+            "Tree"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "One tree is prohibited: the tree of the knowledge of good and evil.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "but of the tree of the knowledge of good and evil you shall not eat,"
+            }
+          ],
+          "primitives": [
+            "God",
+            "Command",
+            "Eat",
+            "Tree"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "The stated consequence: in the day he eats of it, he shall surely die. NOTE the knowledge asymmetry: the command is given to the man alone, before the woman exists (Scene 4). The text never shows the woman being told the command in this unit.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "for in the day that you eat of it you shall surely die."
+            }
+          ],
+          "primitives": [
+            "Eat",
+            "Die"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "A partner who corresponds to him",
+      "verse_range": "Gen 2:18-25",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "God says it is not good for the man to be alone - the first 'not good' in a book of 'good' - and resolves to make a helper fit for him.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "It is not good that the man should be alone; I will make him a helper fit for him."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Human",
+            "Good"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "God forms the animals from the ground and brings them to the man; the man names each one. No partner who corresponds to him is found among them. The text records that he named them, but records none of the names.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Form",
+            "Animal",
+            "Human"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "God puts the man into a deep sleep, takes part of his side, and forms the woman from it. The man is asleep for the forming; he does not witness it.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Form",
+            "Human"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "The man recognizes the woman on waking: bone of his bones, flesh of his flesh; she is called Woman, taken out of Man.",
+          "dialogue": [
+            {
+              "speaker": "the man",
+              "line": "This at last is bone of my bones and flesh of my flesh; she shall be called Woman, because she was taken out of Man."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "JoinedTo"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Narrator's aside (not dialogue): therefore a man leaves his father and mother and is joined to his wife, and the two become one flesh.",
+          "dialogue": [],
+          "primitives": [
+            "JoinedTo",
+            "ParentOf",
+            "Human"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "The man and his wife are both naked and unashamed.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Unashamed"
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogue_inventory": [
+    {
+      "speaker": "God",
+      "verse_range": "Gen 2:16-17",
+      "line": "You may surely eat of every tree of the garden, but of the tree of the knowledge of good and evil you shall not eat, for in the day that you eat of it you shall surely die.",
+      "in_rewrite": true,
+      "rewrite_form": "Carried as quoted speech in section 3, in the rewrite's own compressed wording: 'Eat freely from every tree in the garden. But do not eat from the tree of the knowledge of good and evil - on the day you eat from it, you will die.' Script dialogue must use the section-3 wording, not the ESV line."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 2:18",
+      "line": "It is not good that the man should be alone; I will make him a helper fit for him.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Carried as narration in section 3 ('Then God said the first \"not good\" in the story: it is not good for the man to be alone'), not as a direct quotation. If staged as spoken dialogue, the wording must be built from the section-3 narration and flagged to the bible2 lane before it hardens."
+    },
+    {
+      "speaker": "the man",
+      "verse_range": "Gen 2:23",
+      "line": "This at last is bone of my bones and flesh of my flesh; she shall be called Woman, because she was taken out of Man.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Carried as reported recognition in section 3 ('The man recognized her at once: bone of his bone, flesh of his flesh'), not as a direct quotation. Same staging rule as Gen 2:18."
+    },
+    {
+      "speaker": "narrator",
+      "verse_range": "Gen 2:24",
+      "line": "Therefore a man shall leave his father and his mother and hold fast to his wife, and they shall become one flesh.",
+      "in_rewrite": true,
+      "rewrite_form": "Narrator's aside, not a character's speech; carried in section 3 as narration ('That is why a man leaves his father and mother and is joined to his wife, and the two become one flesh'). Must not be assigned to a character as dialogue."
+    }
+  ],
+  "rewrite": "This is the second account of beginnings, told closer to the ground. Before there were crops there was no rain and no one to work the soil, though water rose and soaked the earth. Then God formed a man out of the dust of the ground and breathed the breath of life into him, and the man became a living being.\n\nGod planted a garden in Eden, in the east, and put the man there to work it and keep it. In the garden grew every tree that is good to look at and good for food - and in the middle of it, the tree of life and the tree of the knowledge of good and evil. A river flowed out of Eden and divided into four rivers.\n\nGod gave the man one command with a warning inside it: \"Eat freely from every tree in the garden. But do not eat from the tree of the knowledge of good and evil - on the day you eat from it, you will die.\"\n\nThen God said the first \"not good\" in the story: it is not good for the man to be alone. He formed the animals from the ground and brought them to the man, who named each one - but none of them was a partner who matched him. So God put the man into a deep sleep, took part of his side, and formed a woman from it. The man recognized her at once: bone of his bone, flesh of his flesh.\n\nThat is why a man leaves his father and mother and is joined to his wife, and the two become one flesh. And the man and his wife were both naked, and they were not ashamed.",
+  "tensions": [
+    {
+      "name": "Genesis 1 / Genesis 2 creation-order tension",
+      "note": "MANDATORY for S1E2's Disagreement Beat (carried obligation from the pilot's garden-tease ruling: Bibley's closing line in S1E1 stands only because this tension gets its beat here). Unit 1 (Gen 1) creates plants, then animals, then humans - male and female together, last, by speaking. Unit 2 creates the man first, then the garden/plants, then the animals, then the woman - by forming, from material. Order and method both differ. Kept as data, unharmonized: the episode must not merge the two accounts into one timeline.",
+      "source": "books/genesis/02-man-and-garden.md section 4"
+    },
+    {
+      "name": "Death 'in the day'",
+      "note": "The command's stated consequence (Gen 2:17) is death on the day of eating; Unit 3 does not show the humans dying that day. Logged here and in Unit 3, not resolved by rewording the command. Forward pointer only in this episode - its beat belongs to S1E3.",
+      "source": "books/genesis/02-man-and-garden.md section 4"
+    },
+    {
+      "name": "Naming as authority vs. knowledge",
+      "note": "Naming the animals is presented both as the man's work and as the search that proves no animal is his partner. Both functions are kept; the episode should not collapse it to only one.",
+      "source": "books/genesis/02-man-and-garden.md section 4"
+    }
+  ],
+  "fidelity_flags": [
+    "KNOWLEDGE ASYMMETRY (load-bearing): the command and its death-warning are given to the man alone (Gen 2:15-17), before the woman is formed (2:21-22). The text never shows the woman being told the command in this unit. Do not stage her receiving it, being present for it, or quoting it in S1E2; her knowledge of it is first visible in Unit 3 (Gen 3:2-3), where her version carries an addition ('neither shall you touch it') - that asymmetry is data and is preserved for S1E3.",
+    "The man is in a deep sleep while the woman is formed (2:21); he does not witness the forming. His recognition speech (2:23) is spoken on waking, to what he finds, not over a process he watched.",
+    "UNSETTLED NAMES: neither human is given a proper name in this unit. The text calls them 'the man' and 'the woman / his wife.' 'Eve' is not named until Gen 3:20 (Unit 3) and 'Adam' as a proper name settles later still. Do not name her Eve in S1E2.",
+    "The animals' names are not recorded: the text says the man named every animal and whatever he called each was its name, but gives none of the names. Do not invent specific animal names as if textual.",
+    "The serpent does not appear in this unit (first appearance Gen 3:1, Unit 3). Do not introduce the serpent, the tree's fruit being eaten, or any fall imagery in S1E2 - the pilot's garden-tease conditions carry over: the garden here is this unit's own ground (planting, rivers, the command, the partner), and the fall is the next episode.",
+    "Card primitives designated by this extract (the unit file names none): Form and JoinedTo - the unit's two signature additions to the registry. Eat is the command's pivot primitive and is available if a third card is needed; flag any other card promotion to the bible2 lane first, per the standing candidates rule.",
+    "Breathe / Breath are recorded in the unit's beats for traceability but are CANDIDATES ONLY in the registry, not added primitives (single occurrence at this unit; the registry's candidate table still carries it as not added - Ezekiel 37's recurrence was the named test and the registry was not extended there either). Do not present Breathe as a settled Genesis primitive in cards or narration.",
+    "No protected-class silences are in play in this unit (no character is present-and-silent under the standing list); the flags above are identity/knowledge flags, not silences. The woman speaks no line in this unit in the source - that is a textual fact to preserve, not a silence to fill: do not invent dialogue for her in S1E2."
+  ],
+  "registry_snapshot": {
+    "registry_file": "docs/PRIMITIVES.md",
+    "card_primitives": [
+      "Form",
+      "JoinedTo"
+    ],
+    "primitives_used": [
+      "God",
+      "Human",
+      "Animal",
+      "Earth",
+      "Water",
+      "Dust",
+      "Garden",
+      "Tree",
+      "Form",
+      "Create",
+      "Command",
+      "Eat",
+      "Die",
+      "Good",
+      "JoinedTo",
+      "ParentOf",
+      "Unashamed"
+    ],
+    "candidates_in_play": [
+      "Breathe (candidate only at this unit, Gen 2:7 - not added here)",
+      "Breath (candidate only at this unit, Gen 2:7 - not added here)"
+    ],
+    "unsettled_identities": [
+      "the man - no proper name given in this unit ('Adam' settles later)",
+      "the woman - no proper name given in this unit ('Eve' named at Gen 3:20, Unit 3)"
+    ]
+  }
+}
