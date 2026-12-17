@@ -1,0 +1,240 @@
+{
+  "book": "genesis",
+  "book_title": "Genesis",
+  "extract_version": 1,
+  "unit": 7,
+  "unit_title": "Nations and Babel",
+  "season": 1,
+  "source_file": "books/genesis/07-nations-and-babel.md",
+  "source_range": "Gen 10:1-11:32",
+  "format_note": "Two forms and a narrowing: a table of nations (ch. 10), a single story (11:1-9), and a genealogy narrowing from all nations to one family (11:10-32). Scenes follow the unit file's section-2 structure exactly (3 scenes). Section 3 compresses the table into summary prose (the S1E5 compression discipline applies to ch. 10 as it did to ch. 5); the Babel story is the unit's narrative center and its only quoted speech. Canonical order is preserved as the text gives it - the table (with languages already divided) comes BEFORE the Babel story that explains the division, and that ordering is itself a tension, not an error to fix by reordering.",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "The table of nations",
+      "verse_range": "Gen 10:1-32",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "The Unit 5 genealogy form widened: from Noah's three sons, the nations spread over the earth after the flood. The grouping formula, stated three times (10:5, 20, 31): each people listed 'by their clans, their languages, their lands, and their nations' - ALREADY divided by language, a chapter before Babel. (The total is traditionally counted as seventy nations; the text itself gives no total.)",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf",
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Japheth's branch: Gomer, Magog, Javan, Tubal, Meshech, Tiras and their sons - the coastland peoples, maritime, to the north and west.",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Ham's branch: Cush - whose descendant NIMROD is 'the first on earth to be a mighty man,' a mighty hunter; his kingdom BEGINS AT BABEL, Erech, Akkad in Shinar, and extends to Assyria, where he builds Nineveh and other cities. (Babel exists in 10:10, a chapter before the tower story names it - logged as tension.) Egypt (Mizraim) and its peoples; Canaan - Sidon, Heth, and the Canaanite peoples, their territory drawn from Sidon toward Gerar/Gaza and toward Sodom and Gomorrah - the land the story will later promise to Abram's offspring.",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf",
+            "City",
+            "Human"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Shem's branch: Elam, Asshur, Arpachshad, Lud, Aram - and EBER, from whom the line narrows; Eber's son is PELEG, 'for in his days the earth was divided' - what the division was (languages, lands, peoples) the verse does not say; left open.",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "Babel",
+      "verse_range": "Gen 11:1-9",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "The whole earth has one language and the same words. People migrate east, find a plain in Shinar, and settle there. They learn the technology: bricks burned thoroughly for stone, bitumen for mortar.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "City"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "The builders speak together - the unit's one quoted speech: build a city and a tower with its top in the heavens; make a name for ourselves; LEST WE BE SCATTERED over the face of the whole earth. (The stated fear is the exact reverse of Unit 1's command to fill the earth.) No idol, sacrifice, or act of violence is mentioned among their aims.",
+          "dialogue": [
+            {
+              "speaker": "the builders (together)",
+              "line": "Come, let us build ourselves a city and a tower with its top in the heavens, and let us make a name for ourselves, lest we be scattered over the face of the whole earth."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "City"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "God comes down to see the city and the tower. His stated concern, reported in section 3: as one people with one language this is only the beginning of what they will do, and nothing they propose will be impossible for them. The concern as written is unified human capability - no specific sin is named in the passage.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Behold, they are one people, and they have all one language, and this is only the beginning of what they will do. And nothing that they propose to do will now be impossible for them. Come, let us go down and there confuse their language, so that they may not understand one another's speech."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Judge"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "God confuses their language so they cannot understand one another, and SCATTERS them from there over the face of all the earth (the unit's new Action). Building stops. The place is named Babel - it sounds like the Hebrew word for 'confused' - because there God confused the language of all the earth. The city is left unfinished.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Scatter",
+            "City"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "From Shem to Terah",
+      "verse_range": "Gen 11:10-32",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "The Unit 5 genealogy form resumes, one line only: Shem, Arpachshad, Shelah, Eber, Peleg, Reu, Serug, Nahor, Terah. The ages fall steadily across the list (Shem 600 total, down to Terah 205) - the centuries of ch. 5 are shrinking toward ordinary spans.",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf",
+            "Die"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Terah fathers Abram, Nahor, and Haran. Haran fathers Lot, and dies in Ur of the Chaldeans in his father's lifetime.",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf",
+            "Die"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Abram marries Sarai - and SARAI IS BARREN; she has no child (11:30). Stated plainly, in one verse, at the family's introduction: the standing obstacle every promise to Abram must cross (Unit 8 onward).",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Barren"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Terah takes Abram, Sarai, and Lot out of Ur toward the land of Canaan - and stops at a place called Haran, settles there, and dies there at 205. The family is MID-JOURNEY when the unit ends; the book's main story begins from an interrupted migration.",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf",
+            "Die"
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogue_inventory": [
+    {
+      "speaker": "the builders (to one another)",
+      "verse_range": "Gen 11:3",
+      "line": "Come, let us make bricks, and burn them thoroughly.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3 absorbs it into narration: 'They learned to burn bricks for stone and use bitumen for mortar, and they said to one another:' - leading into the 11:4 quotation. Not staged as its own line from section 3."
+    },
+    {
+      "speaker": "the builders (together)",
+      "verse_range": "Gen 11:4",
+      "line": "Come, let us build ourselves a city and a tower with its top in the heavens, and let us make a name for ourselves, lest we be scattered over the face of the whole earth.",
+      "in_rewrite": true,
+      "rewrite_form": "Carried as quoted speech in section 3: 'Come, let us build ourselves a city, and a tower with its top in the heavens, and let us make a name for ourselves - otherwise we will be scattered over the face of the whole earth.' Script dialogue uses the section-3 wording. It is spoken by the builders TOGETHER ('they said to one another') - a collective voice, not a named leader; the text names no leader, architect, or king for the project (Nimrod is not placed at the tower by this text)."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 11:6-7",
+      "line": "Behold, they are one people, and they have all one language, and this is only the beginning of what they will do. And nothing that they propose to do will now be impossible for them. Come, let us go down and there confuse their language, so that they may not understand one another's speech.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'He said that as one people with one language, this was only the beginning of what they would do, and nothing they proposed would be impossible for them. So he confused their language...' Direct staging, if proposed, follows the standing reported-to-direct discipline."
+    }
+  ],
+  "rewrite": "These are the generations of Noah's three sons, and from them the nations spread over the earth after the flood. From Japheth came the coastland peoples of the north and west. From Ham came Cush - whose son Nimrod was the first mighty man on earth, a mighty hunter whose kingdom began at Babel in Shinar and reached to Nineveh in Assyria - and Egypt, and Canaan, whose peoples held the territory from Sidon down toward Sodom and Gomorrah. From Shem came Elam, Asshur, and Aram, and Eber, whose son Peleg was named because in his days the earth was divided. Each people is listed the same way: by their clans, their languages, their lands, and their nations.\n\nAt first the whole earth had one language and the same words. People migrated east and found a plain in Shinar and settled there. They learned to burn bricks for stone and use bitumen for mortar, and they said to one another: \"Come, let us build ourselves a city, and a tower with its top in the heavens, and let us make a name for ourselves - otherwise we will be scattered over the face of the whole earth.\"\n\nGod came down to see the city and the tower. He said that as one people with one language, this was only the beginning of what they would do, and nothing they proposed would be impossible for them. So he confused their language, so that they could not understand one another's speech, and scattered them from there over the face of all the earth. They stopped building the city. Its name was called Babel, because there God confused the language of all the earth.\n\nThen the record narrows again: Shem's line, father to son - Arpachshad, Shelah, Eber, Peleg, Reu, Serug, Nahor - with the ages shrinking at every step, down to Terah. Terah had three sons: Abram, Nahor, and Haran. Haran was the father of Lot, and Haran died in Ur of the Chaldeans while his father still lived. Abram married Sarai, and Sarai was barren; she had no child. Terah took Abram, Sarai, and Lot out of Ur to go to the land of Canaan, but they came to a place called Haran and settled there, and there Terah died, at 205 years old.",
+  "tensions": [
+    {
+      "name": "Languages before Babel",
+      "note": "Chapter 10 three times describes the nations as already divided 'by their languages' (10:5, 20, 31); chapter 11 then tells Babel as the event that produced the division, starting from 'the whole earth had one language' (11:1). In the text's own order the effect is catalogued before its cause is narrated. Both stand as given; no timeline is imposed, and the episode does NOT reorder the chapters to fix it - the table comes first on screen, as it does in the book.",
+      "source": "books/genesis/07-nations-and-babel.md section 4"
+    },
+    {
+      "name": "Babel exists before Babel",
+      "note": "Nimrod's kingdom already begins at Babel in 10:10, a chapter before the tower story names the place (11:9). Same class of tension as the languages, logged the same way - the table's Babel reference is staged as the table gives it, without importing the tower into Scene 1.",
+      "source": "books/genesis/07-nations-and-babel.md section 4"
+    },
+    {
+      "name": "What was wrong at Babel?",
+      "note": "The builders' stated aims are a city, a tower, a name, and not being scattered. No idol, sacrifice, or act of violence is mentioned. God's stated concern is unified human capability ('nothing they propose will be impossible'). Readings that supply a specific sin - pride is the usual one - go beyond what the passage states. The episode records the aims and the concern as written: pride is not staged, named, or designed-in as the text's charge.",
+      "source": "books/genesis/07-nations-and-babel.md section 4"
+    },
+    {
+      "name": "Scattering: judgment and command at once",
+      "note": "Being scattered is what the builders fear (11:4) and what God imposes (11:8) - and spreading over the earth is also what humans were blessed and commanded to do in Units 1 and 6 (fill the earth). The same outcome is curse-shaped here and blessing-shaped there. Kept as data; the beat holds both shapings without resolving them.",
+      "source": "books/genesis/07-nations-and-babel.md section 4"
+    },
+    {
+      "name": "Peleg's 'division' (10:25)",
+      "note": "Explained by tradition as a reference to Babel, but the verse itself does not say whether the division is of languages, lands, or peoples. Left open: section 3's form ('named because in his days the earth was divided') is the episode's form; the tradition's explanation is not asserted in narration.",
+      "source": "books/genesis/07-nations-and-babel.md section 4"
+    }
+  ],
+  "fidelity_flags": [
+    "CANONICAL ORDER IS THE EPISODE'S ORDER: table first (languages already divided), Babel second (the division's cause). The ordering tension is section-4 data for the Disagreement Beat - the episode must not silently reorder, flashback-frame, or narrate around it to produce a smooth timeline.",
+    "NO NAMED SIN AT BABEL: the builders' aims and God's concern are staged exactly as written (city, tower, name, not-scattered; unified capability). Pride, idolatry, and rebellion-as-such are later readings - not staged, named, or designed-in as the passage's charge, in episode or packaging.",
+    "THE BUILDERS' SPEECH IS COLLECTIVE: 'they said to one another.' No leader, architect, or spokesman is named by the text, and Nimrod is NOT placed at the tower by this text (his Babel is 10:10's kingdom notice, in the table). Do not cast a tower-leader or import Nimrod into Scene 2.",
+    "TABLE DISCIPLINE (the S1E5 rule applied to ch. 10): section 3 compresses the nations into summary prose; the branch names and territories in the extract's scenes are the table's data and may ride as record/map presentation (data as data). No invented incidents, speeches, or biographies for the named peoples or for Nimrod beyond the file's beats (mighty man, mighty hunter, kingdom from Babel to Nineveh - that is all the text gives him).",
+    "THE SEVENTY COUNT IS TRADITION, NOT TEXT: the chapter gives no total for the nations; 'seventy' is the traditional count of the table. If the number is used on screen, it is attributed as the traditional count, never stated as the chapter's own figure.",
+    "PELEG'S DIVISION STAYS UNSPECIFIED in narration ('in his days the earth was divided' - section 3's form). The tradition's Babel explanation belongs to the beat's openness, not to Scene 1's narration.",
+    "SARAI'S BARRENNESS IS STATED PLAINLY AND LEFT STANDING (11:30): one verse at the family's introduction, no commentary, no softening, no foreshadowing staged beyond the statement - it is the obstacle Unit 8's promises must cross, and its weight here is its plainness.",
+    "THE UNIT ENDS MID-JOURNEY: Terah dies at Haran en route to Canaan; Abram's story proper begins in Unit 8 with the call. The episode ends with the family settled short of their destination - no arrival staged, no call anticipated in-scene (a words-only tease toward Unit 8 follows the standing pattern).",
+    "Card primitives designated by this extract: Scatter (this unit's registry addition, Gen 11:4, 8-9 - God's act of dispersing a whole people, distinct from Exiled) and Barren (added with this unit, proposed here and proved in Unit 8 - Gen 11:30; the standing obstacle of the Abram promises). Tower is a CANDIDATE ONLY (11:4-5) - never carded. The table form itself is a form, not a primitive (the widened genealogy form), per section 5."
+  ],
+  "registry_snapshot": {
+    "registry_file": "docs/PRIMITIVES.md",
+    "card_primitives": [
+      "Scatter",
+      "Barren"
+    ],
+    "primitives_used": [
+      "God",
+      "Human",
+      "ParentOf",
+      "City",
+      "Speak",
+      "Judge",
+      "Scatter",
+      "Die",
+      "Barren"
+    ],
+    "candidates_in_play": [
+      "Tower (candidate only, Gen 11:4-5 - not added)",
+      "Take (still open from Unit 5)",
+      "Remember / Bow (still open from Unit 6)"
+    ],
+    "unsettled_identities": []
+  }
+}
