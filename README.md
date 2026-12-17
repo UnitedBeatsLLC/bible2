@@ -243,7 +243,8 @@ primitives. John opens: Units 1–2
 John. Acts opens: Units 1–2 (Acts
 1:1 – 9:31) are under `books/acts/`;
 Units 3–4 (Acts 9:32 – 15:35)
-follow; Unit 5 (Acts 15:36 – 19:41)
+follow; Units 5–6 (Acts 15:36 –
+23:35) follow; Unit 7 (Acts 24–28)
 is next.
 `MASTER-SUMMARY.md` at the root
 compiles all 43 completed books'

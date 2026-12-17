@@ -25,6 +25,6 @@ proposed), one file per unit.
 | 2 | Stephen; the scattering; Philip; Saul | Acts 6:1 – 9:31 | reduced + rewritten |
 | 3 | Peter and Cornelius; Antioch; the prison doors | Acts 9:32 – 12:25 | reduced + rewritten |
 | 4 | The first journey; the council at Jerusalem | Acts 13:1 – 15:35 | reduced + rewritten |
-| 5 | Philippi, Athens, Corinth, Ephesus | Acts 15:36 – 19:41 | pending |
-| 6 | The road to Jerusalem; the arrest; the hearings begin | Acts 20:1 – 23:35 | pending |
+| 5 | Philippi, Athens, Corinth, Ephesus | Acts 15:36 – 19:41 | reduced + rewritten |
+| 6 | The road to Jerusalem; the arrest; the hearings begin | Acts 20:1 – 23:35 | reduced + rewritten |
 | 7 | Caesarea; the voyage; Rome | Acts 24:1 – 28:31 | pending |
