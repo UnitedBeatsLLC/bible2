@@ -257,7 +257,8 @@ close complete Romans.
 Unit 5 (1 Cor 15:1 – 16:24) and
 the book close complete
 1 Corinthians. 2 Corinthians
-is next.
+Units 1–2 (2 Cor 1:1 – 5:21)
+follow; Unit 3 (2 Cor 6–9) is next.
 `MASTER-SUMMARY.md` at the root
 compiles all 46 completed books'
 closing summaries.
