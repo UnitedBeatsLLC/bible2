@@ -1,0 +1,502 @@
+{
+  "book": "genesis",
+  "book_title": "Genesis",
+  "extract_version": 1,
+  "unit": 6,
+  "unit_title": "Noah and the flood",
+  "season": 1,
+  "source_file": "books/genesis/06-noah-and-the-flood.md",
+  "source_range": "Gen 6:1-9:29",
+  "format_note": "The season's largest unit: seven scenes, following the unit file's section-2 scene headings exactly. Despite the unit's size it contains NO direct quotation in section 3 at all - every speech, including God's commands and Noah's one speech, is carried in section 3 as reported narration. The dialogue_inventory therefore marks every item 'reported' (or heart-speech), and the staging consequences are flagged: this episode's dialogue is narration-led end to end, and any direct staging of a speech follows the standing reported-to-direct discipline (built from section 3's reports, flagged to the bible2 lane before it hardens, locked once ruled). Noah speaks exactly once in the entire unit - at 9:25-27, after the flood, after the vineyard - and that speech is reported.",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Corruption and grief",
+      "verse_range": "Gen 6:1-8",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Humans multiply. The sons of God take wives from the daughters of man. WHO the sons of God are is not defined in the text (readings divide: heavenly beings, Seth's line, rulers) - kept open. The Nephilim are on the earth in those days, and afterward - mighty men of old, men of renown.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "God speaks: human days shall be 120 years. Reported in section 3.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "My Spirit shall not abide in man forever, for he is flesh: his days shall be 120 years."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "God sees human wickedness: every intention of the heart only evil, continually. God regrets making man and is grieved to his heart - the text's plain words, unsoftened. Judgment announced: 'I will blot out man... and animals and creeping things and birds.'",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "I will blot out man whom I have created from the face of the land, man and animals and creeping things and birds of the heavens, for I am sorry that I have made them."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Judge"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "But Noah finds favor in the eyes of the LORD.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "God"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "The ark commanded, covenant promised",
+      "verse_range": "Gen 6:9-22",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Noah is described: righteous, blameless in his generation; Noah WALKS WITH GOD - Unit 5's Enoch relation, here proved a second time and applied to Noah. Noah speaks no line.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "WalksWith",
+            "God"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "The earth is CORRUPT in God's sight and filled with violence (the unit's new State). God tells Noah: the end of all flesh has come.",
+          "dialogue": [],
+          "primitives": [
+            "Earth",
+            "Corrupt",
+            "God"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "The command: make an ark of gopher wood, pitched inside and out; 300 cubits long, 50 wide, 30 high; a window, a door in its side, three decks. Reported in section 3 with the dimensions kept.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Command",
+            "Ark"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "The flood announced, and COVENANT promised - the seed primitive's first application (6:18): 'I will establish my covenant with you.' Noah and his household enter; TWO of every living thing are to be kept alive; food is to be gathered. (Hold this number against Scene 3's - the text gives both; see tensions.)",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Covenant",
+            "Human",
+            "Animal"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Noah does all that God commands him. No reply of Noah's is recorded.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Command"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "Entry",
+      "verse_range": "Gen 7:1-16",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "God commands the entry: SEVEN pairs of clean animals, one pair of the unclean, seven pairs of birds; in seven days, rain for forty days and forty nights. This instruction stands beside Scene 2's 'two of every kind' - both are in the text a few verses apart, and section 3 carries both without picking one.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Command",
+            "Animal"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Noah is 600 years old. He enters with his sons, his wife, and his sons' wives - eight people; the wives and sons speak no lines in the unit.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Ark"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "And the LORD shuts the door behind them - God shuts it, not Noah (the registry's own example beat for the hierarchy).",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Ark"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "The flood",
+      "verse_range": "Gen 7:17-8:5",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Rain falls forty days; the fountains of the great deep burst open and the windows of the heavens open; the waters rise, the ark floats, the mountains are covered by fifteen cubits.",
+          "dialogue": [],
+          "primitives": [
+            "Water",
+            "Ark"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "All flesh on dry land dies - birds, animals, creeping things, humans. 'Only Noah was left, and those who were with him in the ark.' The waters prevail 150 days.",
+          "dialogue": [],
+          "primitives": [
+            "Die",
+            "Human",
+            "Animal"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "But God REMEMBERS Noah (8:1 - the candidate primitive's first station) and sends a wind; the fountains and windows close; the waters recede; the ark rests on the mountains of Ararat.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Water",
+            "Ark"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "title": "Birds, dry ground, exit, sacrifice",
+      "verse_range": "Gen 8:6-22",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Noah sends a raven (it goes to and fro), then a dove three times: no resting place, returns; an olive leaf in its mouth; does not return.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Animal"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "God commands the exit: leave the ark, bring out every living thing, that they may swarm, be fruitful, and multiply. Reported in section 3.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Command",
+            "Animal"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Noah builds an altar and offers burnt offerings of the clean animals and birds. God smells the pleasing aroma.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Sacrifice",
+            "God"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "God speaks IN HIS HEART (8:21-22 - heart-speech, not audible address): never again curse the ground because of man, FOR THE INTENTION OF MAN'S HEART IS EVIL FROM HIS YOUTH - the same diagnosis that brought the flood, now the reason for mercy; never again strike down every living creature; seedtime and harvest, cold and heat, summer and winter, day and night shall not cease.",
+          "dialogue": [
+            {
+              "speaker": "God (in his heart)",
+              "line": "I will never again curse the ground because of man, for the intention of man's heart is evil from his youth. Neither will I ever again strike down every living creature as I have done. While the earth remains, seedtime and harvest, cold and heat, summer and winter, day and night, shall not cease."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "title": "Blessing and covenant with all flesh",
+      "verse_range": "Gen 9:1-17",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "God blesses Noah and his sons: 'Be fruitful and multiply and fill the earth' - Unit 1's creation blessing restated after the flood. Reported in section 3.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Bless",
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "The fear of man falls on every animal; animals are given as food, as plants were - with one limit: flesh with its life, its blood, shall not be eaten.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Animal",
+            "Eat",
+            "Blood"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "For a human life taken, God requires an accounting: 'Whoever sheds the blood of man, by man shall his blood be shed, for God made man in his own image.' Section 3 carries the saying in direct form inside its report.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Whoever sheds the blood of man, by man shall his blood be shed, for God made man in his own image."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Blood",
+            "Kill"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "The COVENANT is made - its scope now widened from Scene 2's promise: with Noah, his descendants, and EVERY LIVING CREATURE: never again a flood to destroy the earth.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Covenant",
+            "Animal"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "The sign: a bow set in the cloud. When God sees it, he will REMEMBER the covenant (the candidate's second station, 9:15-16). The bow is a sign; what a sign is, as a category, the registry leaves open until a second sign appears.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Covenant"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "title": "Noah's vineyard, his sons, his death",
+      "verse_range": "Gen 9:18-29",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Noah, a man of the soil, plants a vineyard, drinks of the wine, becomes drunk, and lies uncovered in his tent.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Ham sees his father's nakedness and tells his two brothers outside. Shem and Japheth take a garment, walk backward with faces turned away, and cover their father without looking.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Noah wakes and knows what his youngest son has done to him. His ONE speech in the whole unit - reported in section 3: he curses CANAAN (Ham's son - the curse falls on the son, not on Ham who saw and told; the text gives no reason for the transfer); he blesses 'the LORD, the God of Shem'; he prays Japheth enlarged, dwelling in Shem's tents; Canaan servant to both.",
+          "dialogue": [
+            {
+              "speaker": "Noah",
+              "line": "Cursed be Canaan; a servant of servants shall he be to his brothers. Blessed be the LORD, the God of Shem; and let Canaan be his servant. May God enlarge Japheth, and let him dwell in the tents of Shem, and let Canaan be his servant."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Curse",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Noah lives 350 years after the flood and dies at 950 - Unit 5's pattern closes over him too.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Die"
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogue_inventory": [
+    {
+      "speaker": "God",
+      "verse_range": "Gen 6:3",
+      "line": "My Spirit shall not abide in man forever, for he is flesh: his days shall be 120 years.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'God said human days would now be 120 years.'"
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 6:7",
+      "line": "I will blot out man whom I have created from the face of the land, man and animals and creeping things and birds of the heavens, for I am sorry that I have made them.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'He said he would blot out man and animal and bird from the earth.' The regret and grief around it are section 3 narration in plain words ('He regretted that he had made man, and it grieved him to his heart') - not softened."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 6:13-21",
+      "line": "The end of all flesh has come before me... Make yourself an ark of gopher wood... And behold, I will establish my covenant with you... two of every sort you shall bring into the ark... take with you every sort of food.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3 reports the whole speech as command-narration, keeping the ark's dimensions (300 x 50 x 30 cubits, window, door in its side, three decks), the covenant promise, the two-of-every-kind instruction, and the food. Direct staging follows the standing reported-to-direct discipline."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 7:1-4",
+      "line": "Go into the ark, you and all your household... Take with you seven pairs of all clean animals... seven pairs of the birds of the heavens also... For in seven days I will send rain on the earth forty days and forty nights.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'Then God told him to enter the ark - taking seven pairs of every clean animal, a pair of the unclean, and seven pairs of birds - because in seven days the rain would come.' Both animal instructions stand in section 3 (Scene 2's two-of-every-kind and this scene's seven pairs); neither is edited away."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 8:15-17",
+      "line": "Go out from the ark, you, your wife, and your sons and your sons' wives with you. Bring out with you every living thing... that they may swarm on the earth, and be fruitful and multiply.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'God told Noah to leave the ark and bring out every living thing, to swarm and multiply on the earth.'"
+    },
+    {
+      "speaker": "God (in his heart)",
+      "verse_range": "Gen 8:21-22",
+      "line": "I will never again curse the ground because of man, for the intention of man's heart is evil from his youth. Neither will I ever again strike down every living creature as I have done. While the earth remains, seedtime and harvest, cold and heat, summer and winter, day and night, shall not cease.",
+      "in_rewrite": "reported (heart-speech)",
+      "rewrite_form": "Section 3: 'God smelled the pleasing aroma and said in his heart that he would never again curse the ground because of man - for the intention of man's heart is evil from his youth, the same fact that had brought the judgment - and never again destroy every living creature. While the earth remains, seedtime and harvest, cold and heat, summer and winter, day and night will not cease.' It is speech IN THE HEART - the text's own framing - and is not staged as audible address to Noah."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 9:1-7",
+      "line": "Be fruitful and multiply and fill the earth... Every moving thing that lives shall be food for you... But you shall not eat flesh with its life, that is, its blood... Whoever sheds the blood of man, by man shall his blood be shed, for God made man in his own image.",
+      "in_rewrite": "reported with one saying in direct form",
+      "rewrite_form": "Section 3 reports the blessing and the food grant, and carries the blood saying in direct form inside the report: 'And whoever sheds human blood, by man shall his blood be shed, because God made man in his own image.'"
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 9:8-17",
+      "line": "Behold, I establish my covenant with you and your offspring after you, and with every living creature that is with you... I have set my bow in the cloud, and it shall be a sign of the covenant... and I will remember my covenant.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'Then God made his covenant with Noah, his descendants, and every living creature: never again will a flood destroy the earth. The sign of the covenant is the bow in the cloud: when God sees it, he will remember.'"
+    },
+    {
+      "speaker": "Noah",
+      "verse_range": "Gen 9:25-27",
+      "line": "Cursed be Canaan; a servant of servants shall he be to his brothers. Blessed be the LORD, the God of Shem; and let Canaan be his servant. May God enlarge Japheth, and let him dwell in the tents of Shem, and let Canaan be his servant.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'he cursed Canaan, Ham's son, to be a servant of servants; he blessed the LORD, the God of Shem; and he prayed Japheth be enlarged and dwell in Shem's tents, with Canaan as their servant.' This is Noah's ONLY speech in the unit - his first recorded words in the canon come after the flood, over his sons, not during it."
+    }
+  ],
+  "rewrite": "When human beings multiplied on the earth, the sons of God took wives from the daughters of men, and the Nephilim - the mighty men of old - were on the earth. God said human days would now be 120 years.\n\nGod saw that human wickedness was great, and that every thought of the human heart was only evil, all the time. He regretted that he had made man, and it grieved him to his heart. He said he would blot out man and animal and bird from the earth. But Noah found favor in God's eyes.\n\nNoah was a righteous man, blameless in his generation, and he walked with God. The earth before God was corrupt and filled with violence, and God told Noah the end of all flesh had come. He commanded him to build an ark of gopher wood - three hundred cubits long, fifty wide, thirty high, with a window, a door in its side, and three decks - and promised a covenant with him: Noah and his household would enter, two of every living thing would be kept alive with him, and he was to gather food for them all. Noah did everything God commanded.\n\nThen God told him to enter the ark - taking seven pairs of every clean animal, a pair of the unclean, and seven pairs of birds - because in seven days the rain would come. Noah was six hundred years old. He entered with his sons, his wife, and his sons' wives, and God shut the door behind them.\n\nThe flood came: rain for forty days, the fountains of the great deep bursting open and the windows of the heavens opening. The waters rose until the ark floated and the highest mountains were covered by fifteen cubits. Everything on dry land that breathed died. Only Noah was left, and those with him in the ark. The waters prevailed on the earth 150 days.\n\nBut God remembered Noah. He sent a wind, the fountains and windows closed, and the waters went down until the ark rested on the mountains of Ararat. Noah sent out a raven, which flew back and forth, then a dove: the first time it found no rest and returned; the second time it brought back a freshly plucked olive leaf; the third time it did not return. When the ground was dry, God told Noah to leave the ark and bring out every living thing, to swarm and multiply on the earth.\n\nNoah built an altar and offered burnt offerings. God smelled the pleasing aroma and said in his heart that he would never again curse the ground because of man - for the intention of man's heart is evil from his youth, the same fact that had brought the judgment - and never again destroy every living creature. While the earth remains, seedtime and harvest, cold and heat, summer and winter, day and night will not cease.\n\nGod blessed Noah and his sons: be fruitful, multiply, fill the earth. Every animal would fear them, and animals were now given as food, as plants had been - except flesh with its lifeblood in it. And whoever sheds human blood, by man shall his blood be shed, because God made man in his own image. Then God made his covenant with Noah, his descendants, and every living creature: never again will a flood destroy the earth. The sign of the covenant is the bow in the cloud: when God sees it, he will remember.\n\nAfterward Noah, a man of the soil, planted a vineyard, drank, and lay drunk and uncovered in his tent. Ham saw his father's nakedness and told his brothers. Shem and Japheth took a garment and, walking backward with faces turned away, covered their father without looking. When Noah woke and learned what his youngest son had done, he cursed Canaan, Ham's son, to be a servant of servants; he blessed the LORD, the God of Shem; and he prayed Japheth be enlarged and dwell in Shem's tents, with Canaan as their servant.\n\nNoah lived 350 years after the flood, and died at 950 years old.",
+  "tensions": [
+    {
+      "name": "Two of every animal, or seven pairs?",
+      "note": "Gen 6:19-20 commands two of every kind; Gen 7:2-3 commands seven pairs of clean animals and birds, one pair of unclean. Both instructions are in the text, a few verses apart; section 3 carries both (Scene 2 and Scene 3) and the episode does the same - the count is never silently unified on screen.",
+      "source": "books/genesis/06-noah-and-the-flood.md section 4"
+    },
+    {
+      "name": "Who are the 'sons of God' (6:2)?",
+      "note": "Readings divide: heavenly beings/angels, the human line of Seth (with 'daughters of man' as Cain's line), or rulers. Genesis does not define the term here. Kept open as data: the episode does not settle their identity in staging, design, or narration - no angelic costuming presented as the text's answer.",
+      "source": "books/genesis/06-noah-and-the-flood.md section 4"
+    },
+    {
+      "name": "The layered flood chronology",
+      "note": "Rain 40 days (7:12); waters prevail 150 days (7:24); dry ground dated in Noah's 601st year (8:13-14). The figures come from interwoven tellings and do not form one simple calendar. Recorded as given - the episode uses the text's figures in the text's places and does not impose a single harmonized timeline.",
+      "source": "books/genesis/06-noah-and-the-flood.md section 4"
+    },
+    {
+      "name": "God regrets - and God remembers",
+      "note": "The text states God's regret and grief (6:6) and God's remembering (8:1; 9:15-16) in plain words. Later theology debates whether God can change; Genesis's wording is not softened here in either direction - the episode keeps 'regretted,' 'grieved,' and 'remembered' as section 3 keeps them.",
+      "source": "books/genesis/06-noah-and-the-flood.md section 4"
+    },
+    {
+      "name": "Same diagnosis, opposite outcome",
+      "note": "THE UNIT'S SHARPEST TENSION, and its Disagreement Beat core: 'the intention of man's heart is evil' is the reason FOR the flood at 6:5 and the reason God promises never to repeat it at 8:21. Stated verbatim in both places in section 3 ('the same fact that had brought the judgment'); the beat states the reversal and does not explain it away.",
+      "source": "books/genesis/06-noah-and-the-flood.md section 4"
+    },
+    {
+      "name": "Canaan cursed for Ham's act - and the passage's later reception",
+      "note": "The curse falls on Canaan, Ham's son, not on Ham who saw and told; the text gives no reason for the transfer. Later uses of this passage to justify slavery or racial curses go beyond - and against the limits of - what the passage itself sets out, and are logged as reception, not text. The episode states the curse as the text states it (on Canaan, servitude to his brothers) and imports none of the reception - in staging, design, or packaging.",
+      "source": "books/genesis/06-noah-and-the-flood.md section 4"
+    },
+    {
+      "name": "Clean and unclean before Sinai",
+      "note": "The clean/unclean distinction operates at 7:2 and 8:20 centuries before the law that defines it in the narrative's own timeline. Noted, not resolved - the episode uses the distinction as the text uses it, without staging an explanation.",
+      "source": "books/genesis/06-noah-and-the-flood.md section 4"
+    }
+  ],
+  "fidelity_flags": [
+    "NOAH'S SILENCE THROUGH THE FLOOD: Noah speaks no line in Genesis 6-8 - not at the command, the entry, the flood, or the exit. His only speech in the unit (and his first recorded words in the canon) is the curse-and-blessing at 9:25-27, and section 3 carries even that as reported narration. No invented dialogue for Noah anywhere in Scenes 1-6; his obedience is narrated ('Noah did everything God commanded'), not voiced. The same holds for his wife, his sons, and his sons' wives: no lines in the unit, none invented.",
+    "NO DIRECT QUOTATION EXISTS IN SECTION 3 FOR THIS UNIT: every speech is reported. The episode is narration-led end to end. Any speech converted to direct staging (God's commands are the likely candidates) follows the standing discipline in full: built only from section 3's report, flagged to this lane BEFORE it hardens, locked once ruled (the S1E3 precedent and its conditions). Unflagged conversions are the one failure mode this unit makes easy - everything sounds quotable; section 3 quotes none of it.",
+    "GOD'S 8:21-22 SPEECH IS IN HIS HEART: the text's own framing, kept in section 3 ('said in his heart'). It is not staged as audible address to Noah or anyone - no voice-over presented as God speaking aloud at the altar. Narration carries it as the text frames it.",
+    "BOTH ANIMAL COUNTS STAND: Scene 2's two-of-every-kind (6:19-20) and Scene 3's seven pairs of clean / one pair of unclean / seven pairs of birds (7:2-3) are both staged as section 3 stages them, in their own scenes. No unified count in narration, staging, or packaging.",
+    "THE SONS OF GOD STAY UNDEFINED: no identity settled in design or narration (no angelic presentation as the text's answer, no Seth-line exposition). Genesis does not define the term here; neither does the episode.",
+    "THE CANAAN RECEPTION BAR: the curse is stated as the text states it - on Canaan, servitude - and the later slavery/racial-curse reception is contradicted by the passage's own limits and barred from staging, design, and packaging, on the same discipline as the mark of Cain (S1E4) and the serpent (S1E3).",
+    "CHRONOLOGY AS GIVEN: 40 days of rain, 150 days prevailing, dry ground in the 601st year - each figure in its own place, no single harmonized calendar imposed by narration or on-screen dates.",
+    "Card primitives designated by this extract: Covenant (seed primitive, FIRST APPLIED here - promised to Noah at 6:18, made with every living creature at 9:9-17; the widening of scope is itself a beat) and Corrupt (this unit's registry addition, Gen 6:11-12 - the earth's own state word). WalksWith recurs (Noah, 6:9) but was S1E5's card; it is noted, not re-carded. Remember and Bow are CANDIDATES ONLY (8:1 / 9:15-16; 9:13-16) - never carded or named as primitives; the bow is staged as the covenant's sign, which is the text's word for it."
+  ],
+  "registry_snapshot": {
+    "registry_file": "docs/PRIMITIVES.md",
+    "card_primitives": [
+      "Covenant",
+      "Corrupt"
+    ],
+    "primitives_used": [
+      "God",
+      "Human",
+      "Animal",
+      "Earth",
+      "Water",
+      "Speak",
+      "Judge",
+      "Command",
+      "Covenant",
+      "WalksWith",
+      "Corrupt",
+      "Ark",
+      "Die",
+      "Sacrifice",
+      "Bless",
+      "Eat",
+      "Blood",
+      "Kill",
+      "Curse"
+    ],
+    "candidates_in_play": [
+      "Remember (candidate only - Gen 8:1; 9:15-16; registry waits on recurrence outside the flood, e.g. Gen 19:29, Ex 2:24)",
+      "Bow (candidate only - Gen 9:13-16; a sign; the category of signs waits on a second example, e.g. circumcision at Gen 17:11)",
+      "Take (still open from Unit 5, Gen 5:24)"
+    ],
+    "unsettled_identities": [
+      "the sons of God (Gen 6:2) - heavenly beings / Seth's line / rulers; Genesis does not define the term here and the registry keeps it open"
+    ]
+  }
+}
