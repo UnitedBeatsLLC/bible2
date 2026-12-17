@@ -58,6 +58,23 @@ adaptation):
   dialogue from the §3 rewrites; §2 verbatim lifts are ESV quotation and
   fall under Crossway's permission policy.
 
+## Music
+
+**Music:** Hymn remixes by **Resurrecting Beats** — electronic-worship remixes of
+public-domain hymns, generated and produced with **Hymnmania**, the custom hymn-remix
+automation platform engineered by **Bob & Lum** (Robert Pelloni and Lumbros Kourlos).
+Channel: Resurrecting Beats (@ResurrectingBeats) on YouTube. Hymn melodies and texts are
+public domain except where a modern author is credited in the track list.
+
+The full track list, the licensing notes, the short-form credit block for episode
+descriptions, and the approved Bibley season pairings (Genesis — "God Is So Good";
+Psalms — "Thy Word," with Dundee as fallback; Habakkuk — "God Is in His Holy Temple";
+Matthew — "Emmanuel"; Luke — "Glory to God on High"; Acts — "I've Found The Way";
+Revelation — "How Long O Lord") live in [`MUSIC-CREDITS.md`](MUSIC-CREDITS.md).
+"Thy Word" is a copyrighted 1984 composition by Amy Grant & Michael W. Smith and is
+credited exactly and fully there; it is not public domain. Winchester and Dundee stay
+deliberately unpaired as season beds.
+
 ## Status
 
 Founded Dec 16, 2026. Seed work: the primitive hierarchy (`docs/PRIMITIVES.md`) and
