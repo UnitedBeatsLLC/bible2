@@ -1,0 +1,429 @@
+{
+  "book": "genesis",
+  "book_title": "Genesis",
+  "extract_version": 1,
+  "unit": 3,
+  "unit_title": "The fall",
+  "season": 1,
+  "source_file": "books/genesis/03-the-fall.md",
+  "source_range": "Gen 3:1-24",
+  "format_note": "Scenes follow the unit file's section-2 scene headings exactly (4 scenes). Dialogue lines are quoted from the source text (ESV); the dialogue_inventory states, for every line of speech in the unit, whether and in what form section 3's rewrite carries it - script dialogue derives from section 3 only, per standing rule. This unit is dialogue-heavy where Unit 2 was narration-led: section 3 carries some speeches as direct quotation and the judgment speeches (3:14-19, 22) as reported narration, and the inventory marks each accordingly.",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "The serpent questions the command",
+      "verse_range": "Gen 3:1-5",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "The serpent - 'more crafty than any other beast of the field that the LORD God had made' - speaks to the woman and questions God's command, exaggerating it: did God actually say you shall not eat of ANY tree?",
+          "dialogue": [
+            {
+              "speaker": "the serpent",
+              "line": "Did God actually say, 'You shall not eat of any tree in the garden'?"
+            }
+          ],
+          "primitives": [
+            "Animal",
+            "Speak",
+            "Command"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "The woman restates the command - WITH AN ADDITION not in Gen 2:16-17 as recorded: 'neither shall you touch it.' Whether the addition is hers, the man's transmission, or a second command is not stated. Kept as data.",
+          "dialogue": [
+            {
+              "speaker": "the woman",
+              "line": "We may eat of the fruit of the trees in the garden, but God said, 'You shall not eat of the fruit of the tree that is in the midst of the garden, neither shall you touch it, lest you die.'"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Command",
+            "Eat"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "The serpent denies the consequence outright ('You will not surely die') and reframes the prohibition: God knows eating opens eyes and makes them like God, knowing good and evil.",
+          "dialogue": [
+            {
+              "speaker": "the serpent",
+              "line": "You will not surely die. For God knows that when you eat of it your eyes will be opened, and you will be like God, knowing good and evil."
+            }
+          ],
+          "primitives": [
+            "Animal",
+            "Speak",
+            "Deceive",
+            "Eat"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "Eating, eyes opened, hiding",
+      "verse_range": "Gen 3:6-10",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "The woman sees the tree: good for food, a delight to the eyes, desired to make one wise. She takes its fruit and eats.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Eat",
+            "Tree"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "She gives some to her husband, 'who was with her,' and he eats. The text places him with her at the eating; it does not make him a party to the Scene 1 conversation and gives him no line in it.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Eat"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Their eyes are opened; they know they are naked (the Unashamed state of Unit 2 ends). They sew fig leaves together and make coverings.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Fallen"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Hearing God walking in the garden in the cool of the day, they hide among the trees. God calls: 'Where are you?' The man answers: he heard, was afraid because he was naked, and hid.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Where are you?"
+            },
+            {
+              "speaker": "the man",
+              "line": "I heard the sound of you in the garden, and I was afraid, because I was naked, and I hid myself."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Hide"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "Blame passed, judgments spoken",
+      "verse_range": "Gen 3:11-19",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "God asks who told him he was naked, and whether he ate of the forbidden tree. The man blames the woman - 'the woman whom you gave to be with me.'",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Who told you that you were naked? Have you eaten of the tree of which I commanded you not to eat?"
+            },
+            {
+              "speaker": "the man",
+              "line": "The woman whom you gave to be with me, she gave me fruit of the tree, and I ate."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "God asks the woman what she has done. She blames the serpent: 'The serpent deceived me, and I ate' - her own word for the serpent's speech act is the unit's new primitive, Deceive.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "What is this that you have done?"
+            },
+            {
+              "speaker": "the woman",
+              "line": "The serpent deceived me, and I ate."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Human",
+            "Deceive"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Judgment on the serpent (no reply is invited or given): cursed above all livestock and beasts, on its belly it goes, dust it eats all its life; enmity set between the serpent and the woman, its offspring and her offspring - 'he shall bruise your head, and you shall bruise his heel.' Carried in section 3 as reported narration.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Because you have done this, cursed are you above all livestock and above all beasts of the field; on your belly you shall go, and dust you shall eat all the days of your life. I will put enmity between you and the woman, and between your offspring and her offspring; he shall bruise your head, and you shall bruise his heel."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Curse",
+            "Animal",
+            "OpposedTo",
+            "Dust"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Judgment on the woman: pain in childbearing multiplied; her desire toward her husband, and 'he shall rule over you.' Carried in section 3 as reported narration.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "I will surely multiply your pain in childbearing; in pain you shall bring forth children. Your desire shall be contrary to your husband, but he shall rule over you."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Curse",
+            "Human"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Judgment on the man: the ground cursed because of him; in pain he eats of it all his life; thorns and thistles; bread by the sweat of his face, until he returns to the ground - 'for you are dust, and to dust you shall return' (Unit 2's Dust completing its frame). Carried in section 3 as reported narration.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Because you have listened to the voice of your wife and have eaten of the tree of which I commanded you, 'You shall not eat of it,' cursed is the ground because of you; in pain you shall eat of it all the days of your life; thorns and thistles it shall bring forth for you; and you shall eat the plants of the field. By the sweat of your face you shall eat bread, till you return to the ground, for out of it you were taken; for you are dust, and to dust you shall return."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Curse",
+            "Earth",
+            "Dust",
+            "Human"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "Clothed and exiled",
+      "verse_range": "Gen 3:20-24",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "The man names his wife Eve, 'because she was the mother of all living.' This is her first proper name in the canon - it arrives here, after the judgments, not before.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "God makes garments of skins and clothes them.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Create",
+            "Human"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "God speaks (to whom is not specified in the text): the man has become like one of us, knowing good and evil - now, lest he reach out and take also of the tree of life and eat and live forever. The exile's stated motive is prevention, spoken alongside judgment; both are in the text and neither is deleted.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Behold, the man has become like one of us in knowing good and evil. Now, lest he reach out his hand and take also of the tree of life and eat, and live forever -"
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Eat"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "God sends him out of Eden to work the ground from which he was taken; he drives the man out. East of the garden God stations the cherubim and a flaming sword that turns every way, to guard the way to the tree of life. No speech is given to the cherubim or the sword.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Human",
+            "Exiled",
+            "Angel",
+            "Garden"
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogue_inventory": [
+    {
+      "speaker": "the serpent",
+      "verse_range": "Gen 3:1",
+      "line": "Did God actually say, 'You shall not eat of any tree in the garden'?",
+      "in_rewrite": true,
+      "rewrite_form": "Carried as quoted speech in section 3, in the rewrite's own wording: 'Did God really say you must not eat from any tree in the garden?' Script dialogue uses the section-3 wording."
+    },
+    {
+      "speaker": "the woman",
+      "verse_range": "Gen 3:2-3",
+      "line": "We may eat of the fruit of the trees in the garden, but God said, 'You shall not eat of the fruit of the tree that is in the midst of the garden, neither shall you touch it, lest you die.'",
+      "in_rewrite": "reported",
+      "rewrite_form": "Carried as reported speech in section 3 ('The woman corrected him: they could eat from the trees, except the one in the middle; they must not eat from it or touch it, or they would die'). The ADDITION ('or touch it') is preserved in the rewrite's report. If staged as a direct line, build it from the section-3 report, keep the addition in, and flag to the bible2 lane before it hardens."
+    },
+    {
+      "speaker": "the serpent",
+      "verse_range": "Gen 3:4-5",
+      "line": "You will not surely die. For God knows that when you eat of it your eyes will be opened, and you will be like God, knowing good and evil.",
+      "in_rewrite": true,
+      "rewrite_form": "Carried as quoted speech in section 3: 'You will not die. God knows that when you eat from it your eyes will be opened and you will be like God, knowing good and evil.' Script dialogue uses the section-3 wording."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 3:9",
+      "line": "Where are you?",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted verbatim in section 3 ('God called, \"Where are you?\"')."
+    },
+    {
+      "speaker": "the man",
+      "verse_range": "Gen 3:10",
+      "line": "I heard the sound of you in the garden, and I was afraid, because I was naked, and I hid myself.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Reported in section 3 ('The man said he had heard God, was afraid because he was naked, and hid')."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 3:11",
+      "line": "Who told you that you were naked? Have you eaten of the tree of which I commanded you not to eat?",
+      "in_rewrite": "reported",
+      "rewrite_form": "Reported in section 3 ('Asked who told him he was naked, and whether he had eaten from the forbidden tree')."
+    },
+    {
+      "speaker": "the man",
+      "verse_range": "Gen 3:12",
+      "line": "The woman whom you gave to be with me, she gave me fruit of the tree, and I ate.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Reported in section 3 with one quoted fragment kept: the man blamed the woman - 'the woman you gave me.' The fragment is section 3's own quotation; the full ESV line is not staged from section 3."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 3:13a",
+      "line": "What is this that you have done?",
+      "in_rewrite": false,
+      "rewrite_form": "NOT carried in section 3 - the rewrite passes directly to the woman's answer. Do not stage this question as dialogue without a bible2-lane flag; narration may note God questioned her, per section 3's flow."
+    },
+    {
+      "speaker": "the woman",
+      "verse_range": "Gen 3:13b",
+      "line": "The serpent deceived me, and I ate.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted verbatim in section 3 ('The serpent deceived me, and I ate'). This is her given speech in full - protected under the standing rule for this arc: no added lines for her beyond what the text gives."
+    },
+    {
+      "speaker": "God (to the serpent)",
+      "verse_range": "Gen 3:14-15",
+      "line": "Because you have done this, cursed are you above all livestock and above all beasts of the field; on your belly you shall go, and dust you shall eat all the days of your life. I will put enmity between you and the woman, and between your offspring and her offspring; he shall bruise your head, and you shall bruise his heel.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Reported in section 3 ('The serpent was cursed above all animals, to crawl and eat dust, with enmity between its offspring and the woman's offspring - hers would strike its head, and it would strike his heel')."
+    },
+    {
+      "speaker": "God (to the woman)",
+      "verse_range": "Gen 3:16",
+      "line": "I will surely multiply your pain in childbearing; in pain you shall bring forth children. Your desire shall be contrary to your husband, but he shall rule over you.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Reported in section 3 ('The woman would bear children in multiplied pain, and her husband would rule over her'). The desire clause is carried in the unit file's section 2 and in this inventory; section 3's report compresses it - do not expand the staged version beyond section 3 without a flag."
+    },
+    {
+      "speaker": "God (to the man)",
+      "verse_range": "Gen 3:17-19",
+      "line": "Because you have listened to the voice of your wife and have eaten of the tree of which I commanded you, 'You shall not eat of it,' cursed is the ground because of you; in pain you shall eat of it all the days of your life; thorns and thistles it shall bring forth for you; and you shall eat the plants of the field. By the sweat of your face you shall eat bread, till you return to the ground, for out of it you were taken; for you are dust, and to dust you shall return.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Reported in section 3 ('The man would eat only by toil from a cursed ground, sweating for bread all his life, until he returned to the dust he was taken from')."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 3:22",
+      "line": "Behold, the man has become like one of us in knowing good and evil. Now, lest he reach out his hand and take also of the tree of life and eat, and live forever -",
+      "in_rewrite": "reported",
+      "rewrite_form": "Reported in section 3 ('saying the man had become like one of them, knowing good and evil, God sent him out of Eden so he could not also take from the tree of life and live forever'). The speech's addressee is unspecified in the text; do not stage an audience for it."
+    }
+  ],
+  "rewrite": "Now the serpent - the craftiest of the wild animals God had made - spoke to the woman. \"Did God really say you must not eat from any tree in the garden?\" The woman corrected him: they could eat from the trees, except the one in the middle; they must not eat from it or touch it, or they would die. The serpent answered, \"You will not die. God knows that when you eat from it your eyes will be opened and you will be like God, knowing good and evil.\"\n\nThe woman looked at the tree: its fruit was good for food, beautiful, and able to make her wise. She took it and ate, and gave some to her husband, who was with her, and he ate. Then their eyes were opened, and they knew they were naked. They sewed leaves together to cover themselves, and when they heard God walking in the garden they hid among the trees.\n\nGod called, \"Where are you?\" The man said he had heard God, was afraid because he was naked, and hid. Asked who told him he was naked, and whether he had eaten from the forbidden tree, the man blamed the woman - \"the woman you gave me.\" The woman blamed the serpent: \"The serpent deceived me, and I ate.\"\n\nGod judged each in turn. The serpent was cursed above all animals, to crawl and eat dust, with enmity between its offspring and the woman's offspring - hers would strike its head, and it would strike his heel. The woman would bear children in multiplied pain, and her husband would rule over her. The man would eat only by toil from a cursed ground, sweating for bread all his life, until he returned to the dust he was taken from.\n\nThe man named his wife Eve, because she would be the mother of all the living. God made garments of skin and clothed them. Then, saying the man had become like one of them, knowing good and evil, God sent him out of Eden so he could not also take from the tree of life and live forever. God stationed cherubim and a flaming, turning sword east of the garden, to guard the way back to the tree of life.",
+  "tensions": [
+    {
+      "name": "The command grows in the retelling",
+      "note": "Gen 2:16-17 prohibits eating; the woman's version at Gen 3:2-3 adds 'neither shall you touch it.' Whether the addition is the woman's, the man's transmission of the command (she was not present when it was given - Unit 2's knowledge asymmetry, coming due here), or a second command is NOT stated. Kept as data: the episode must not 'correct' her version back to Gen 2's wording, and must not stage an explanation for the addition.",
+      "source": "books/genesis/03-the-fall.md section 4"
+    },
+    {
+      "name": "Death on the day",
+      "note": "MANDATORY Disagreement Beat for S1E3 - logged in Unit 2 section 4, carried as a forward pointer through S1E2, and due here. The command warned of death on the day of eating (Gen 2:17); the humans do not die on that day. What happens that day is exile-shaped: shame, hiding, cursed ground, and a barred return to the tree of life. The text does not explain the gap between the warning and the outcome. Not harmonized - the beat states the gap, it does not close it (no 'they died spiritually' gloss presented as the text's own explanation).",
+      "source": "books/genesis/03-the-fall.md section 4"
+    },
+    {
+      "name": "The serpent's identity",
+      "note": "Genesis 3 calls the serpent a wild animal God made - the unit's reduction follows Gen 3's own wording (Actor: Animal). Later tradition and later scripture (e.g. Revelation 12:9) identify it with the Adversary/Satan; that identification is logged here and NOT imported into this unit. Staging consequence: the serpent is staged as the crafty animal of this text - no devil/Satan costuming, naming, or framing in S1E3.",
+      "source": "books/genesis/03-the-fall.md section 4"
+    },
+    {
+      "name": "God's stated motive for the exile",
+      "note": "The exile is spoken as judgment AND as prevention (lest he take also of the tree of life and live forever, 3:22). Both are in the text; neither is deleted to simplify the other. The episode keeps both motives standing.",
+      "source": "books/genesis/03-the-fall.md section 4"
+    }
+  ],
+  "fidelity_flags": [
+    "SERPENT IDENTITY (hard line): in this unit the serpent is a wild animal God made, 'more crafty than any other.' The Satan/Adversary identification belongs to later texts (logged at Rev 12:9's station) and is NOT imported here - no devil framing, naming, or design language for the serpent in S1E3.",
+    "THE ADDITION IS DATA: the woman's restatement of the command (3:2-3) includes 'neither shall you touch it,' which is not in Gen 2:16-17 as recorded. She was never shown receiving the command (Unit 2 flag, coming due). Do not correct her wording, do not stage where she got it, do not assign the addition an author - the text assigns none.",
+    "THE MAN'S PRESENCE: at the eating he is 'with her' (3:6). The text gives him no line in the serpent conversation and does not say he heard it. Do not stage him as a participant in Scene 1's dialogue; his first speech is 3:10, after the hiding.",
+    "THE WOMAN'S SPEECH IS COMPLETE AS GIVEN: her lines in this unit are 3:2-3 (reported in section 3) and 3:13 ('The serpent deceived me, and I ate,' quoted). No invented dialogue or interiority for her beyond the text - the standing protected-speech discipline for this arc applies.",
+    "NAMING TIMING: she is named Eve only at 3:20, after the judgments, by the man, 'because she was the mother of all living.' Do not call her Eve anywhere earlier in the episode. Section 3 calls the man 'the man' throughout (he is never given a staged proper-name moment in this unit's rewrite); keep that usage.",
+    "GOD'S QUESTION AT 3:13a ('What is this that you have done?') is NOT carried in section 3 - the rewrite passes straight to her answer. Do not stage it as dialogue without flagging this lane first.",
+    "The judgment speeches (3:14-19) and the exile speech (3:22) are carried in section 3 as REPORTED narration, not quotation - staging them as direct divine speech requires building from section 3's reports and a flag to this lane, same rule as Unit 2's reported lines. God's only section-3 quotations in this unit are 'Where are you?' and the fragment inside the man's blame is the man's, not God's.",
+    "God's 3:22 speech has NO specified addressee in the text ('like one of us'). Do not stage an audience, a council scene, or a reaction shot presented as textual.",
+    "The cherubim and the flaming, turning sword speak no lines and are given no motives beyond guarding the way to the tree of life. No invented dialogue or menace beyond the text.",
+    "Card primitives designated by this extract: Deceive (the unit's signature registry addition, Gen 3:13 - the woman's own word) and Exiled (seed State, first applied here, 3:23-24). Fallen (seed State, also first applied here) is available if a third card is needed. Hide is a CANDIDATE ONLY at this unit (Gen 3:8, 10) - it was later closed without addition at Joshua Unit 1 - and must never be carded or named as a primitive."
+  ],
+  "registry_snapshot": {
+    "registry_file": "docs/PRIMITIVES.md",
+    "card_primitives": [
+      "Deceive",
+      "Exiled"
+    ],
+    "primitives_used": [
+      "God",
+      "Human",
+      "Animal",
+      "Speak",
+      "Deceive",
+      "Command",
+      "Eat",
+      "Hide",
+      "Curse",
+      "OpposedTo",
+      "Dust",
+      "Earth",
+      "Tree",
+      "Garden",
+      "Fallen",
+      "Exiled",
+      "Angel"
+    ],
+    "candidates_in_play": [
+      "Hide (candidate only at this unit, Gen 3:8, 10 - not added here; closed without addition at Joshua Unit 1)"
+    ],
+    "unsettled_identities": [
+      "the serpent - a wild animal in this text; the later Satan identification logged, not imported",
+      "the woman - unnamed until Gen 3:20, where the man names her Eve"
+    ]
+  }
+}
