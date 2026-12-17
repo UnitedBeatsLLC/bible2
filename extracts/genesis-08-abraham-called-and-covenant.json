@@ -1,0 +1,487 @@
+{
+  "book": "genesis",
+  "book_title": "Genesis",
+  "extract_version": 1,
+  "unit": 8,
+  "unit_title": "Abraham called, and the covenant",
+  "season": 1,
+  "source_file": "books/genesis/08-abraham-called-and-covenant.md",
+  "source_range": "Gen 12:1-15:21",
+  "format_note": "The book's main story opens. Scenes follow the unit file's section-2 structure exactly (5 scenes). NAMES: he is ABRAM throughout this unit - the renaming to Abraham is Gen 17, Unit 9 - and she is SARAI (Sarah likewise Unit 9). Section 3 quotes the call (12:1-3), the land word at Shechem (12:7), Abram's offer to Lot (13:8-9), and the vision's opening and star word (15:1, 5); the remaining speeches are section-3 reported narration and are marked as such in the dialogue inventory.",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "The call and the promises",
+      "verse_range": "Gen 12:1-9",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "God commands Abram: go from your country, your kindred, your father's house, to the land I will show you. The promise rides with the command: a great nation; blessing and a great name, so that he will be a blessing; blessing on those who bless him, curse on the one who dishonors him; in him all the families of the earth blessed. Quoted in section 3 in full.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Go from your country and your kindred and your father's house to the land that I will show you. And I will make of you a great nation, and I will bless you and make your name great, so that you will be a blessing. I will bless those who bless you, and him who dishonors you I will curse, and in you all the families of the earth shall be blessed."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Command",
+            "Speak",
+            "Bless",
+            "ChosenBy"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Abram, 75, departs Haran with Sarai and Lot and all their possessions, to Canaan. He gives no recorded reply to the call - he goes.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "ChosenBy"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "At Shechem, the oak of Moreh, God appears: 'To your offspring I will give this land.' Abram builds an ALTAR there (the unit's new Object; Noah's at 8:20 was its first). At Bethel another altar, and he calls on the name of the LORD; then on toward the Negeb.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "To your offspring I will give this land."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Altar",
+            "Human"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "Abram in Egypt",
+      "verse_range": "Gen 12:10-20",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Famine in Canaan; Abram goes down to Egypt to sojourn. Fearing he will be killed for Sarai's beauty, he asks her to say she is his sister. (She is, the text will add at Gen 20:12, his half-sister - a fact NOT given in this unit.) Sarai speaks no line in this unit.",
+          "dialogue": [
+            {
+              "speaker": "Abram (to Sarai)",
+              "line": "Say you are my sister, that it may go well with me because of you, and that my life may be spared for your sake."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Pharaoh's officials praise Sarai to Pharaoh; she is taken into Pharaoh's house; Abram is enriched because of her - sheep, oxen, servants, camels. What happens to Sarai in Pharaoh's house the text does not narrate.",
+          "dialogue": [],
+          "primitives": [
+            "King",
+            "Human"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "God strikes Pharaoh and his house with great plagues because of Sarai. Pharaoh rebukes Abram - 'What is this you have done to me? Why did you not tell me she was your wife?' - and his rebuke is left standing WITHOUT AN ANSWER from Abram in the text. Pharaoh returns Sarai and sends Abram away with everything he has.",
+          "dialogue": [
+            {
+              "speaker": "Pharaoh",
+              "line": "What is this you have done to me? Why did you not tell me that she was your wife? Why did you say, 'She is my sister,' so that I took her for my wife? Now then, here is your wife; take her, and go."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Judge",
+            "King",
+            "Speak"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "Abram and Lot separate",
+      "verse_range": "Gen 13:1-18",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Both men rich in livestock; the land cannot support both; strife between their herdsmen. Abram refuses the quarrel and offers the choice - quoted in section 3.",
+          "dialogue": [
+            {
+              "speaker": "Abram (to Lot)",
+              "line": "Let there be no strife between you and me, and between your herdsmen and my herdsmen, for we are kinsmen. Is not the whole land before you? Separate yourself from me. If you take the left hand, then I will go to the right, or if you take the right hand, then I will go to the left."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Lot lifts his eyes, chooses the whole Jordan valley - well-watered 'like the garden of the LORD, like the land of Egypt' - and settles near Sodom, whose men are stated to be wicked, great sinners against the LORD. Abram settles in Canaan. Lot speaks no line in the unit; his choice is action.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "After Lot leaves, God speaks the promise again, WIDER (reported in section 3): all the land Abram can see, in every direction, to him and his offspring forever; offspring as the dust of the earth, uncountable. Abram settles at the oaks of Mamre, Hebron, and builds an altar.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Lift up your eyes and look from the place where you are, northward and southward and eastward and westward, for all the land that you see I will give to you and to your offspring forever. I will make your offspring as the dust of the earth, so that if one can count the dust of the earth, your offspring also can be counted."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Bless",
+            "Altar"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "Lot rescued; Melchizedek",
+      "verse_range": "Gen 14:1-24",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "War of kings: four kings against five; Sodom falls, is looted, and Lot, living there, is taken captive. A fugitive tells Abram.",
+          "dialogue": [],
+          "primitives": [
+            "King",
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Abram musters 318 trained men, pursues by night to Dan and beyond Damascus, defeats the kings, and recovers everything - Lot, his goods, the women, the people.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "On the return, MELCHIZEDEK - king of Salem, PRIEST of God Most High (the unit's new Actor) - brings out bread and wine and blesses Abram. He arrives with no genealogy, no introduction, and no further appearance in Genesis; later texts make much of him (Ps 110; Heb 7). Genesis simply presents him. His blessing's words are section-3 reported, not quoted. Abram gives him a tenth of everything.",
+          "dialogue": [
+            {
+              "speaker": "Melchizedek",
+              "line": "Blessed be Abram by God Most High, Possessor of heaven and earth; and blessed be God Most High, who has delivered your enemies into your hand!"
+            }
+          ],
+          "primitives": [
+            "King",
+            "Priest",
+            "Bless",
+            "Human"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "The king of Sodom offers Abram the recovered goods. Abram refuses - down to a thread or a sandal strap - on his oath to God Most High, so Sodom's king can never say 'I made Abram rich'; only what the men ate and his allies' share excepted. (Contrast Scene 2: in Egypt Abram ACCEPTED enrichment that came through the deception. The contrast is in the text, unexplained.)",
+          "dialogue": [
+            {
+              "speaker": "the king of Sodom",
+              "line": "Give me the persons, but take the goods for yourself."
+            },
+            {
+              "speaker": "Abram",
+              "line": "I have lifted my hand to the LORD, God Most High, Possessor of heaven and earth, that I would not take a thread or a sandal strap or anything that is yours, lest you should say, 'I have made Abram rich.'"
+            }
+          ],
+          "primitives": [
+            "King",
+            "Human",
+            "Speak"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "title": "The covenant cut",
+      "verse_range": "Gen 15:1-21",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "In a vision, God: 'Fear not, Abram, I am your shield; your reward shall be very great.' Quoted in section 3.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Fear not, Abram, I am your shield; your reward shall be very great."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Abram's objection - the BARREN fact (Unit 7) spoken aloud by him: he continues childless, and the heir of his house is Eliezer of Damascus (named in the text and section 2; section 3's report does not name him). God answers: Eliezer will not inherit; his own son will. Reported in section 3.",
+          "dialogue": [
+            {
+              "speaker": "Abram",
+              "line": "O Lord GOD, what will you give me, for I continue childless, and the heir of my house is Eliezer of Damascus? Behold, you have given me no offspring, and a member of my household will be my heir."
+            },
+            {
+              "speaker": "God",
+              "line": "This man shall not be your heir; your very own son shall be your heir."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Barren",
+            "God"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "God brings him outside: 'Look toward heaven and number the stars, if you are able... So shall your offspring be.' And Abram BELIEVED the LORD, and he counted it to him as righteousness (15:6). What he believed is this night's specific promise - a son, and countless offspring. The verse's enormous later career (Rom 4; Gal 3; Jas 2) is reception, logged in section 4.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Look toward heaven, and number the stars, if you are able to number them. So shall your offspring be."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Human"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "The ceremony commanded: a heifer, a goat, a ram - each three years old - a turtledove, a pigeon. Abram cuts the animals in two and lays the halves opposite; the birds he does not cut; he drives the birds of prey away from the carcasses until dark.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Command",
+            "Human",
+            "Sacrifice"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "A deep sleep and 'a dreadful and great darkness' fall on Abram. In it, God's prophecy (reported in section 3): his offspring will be sojourners in a land not theirs, enslaved and oppressed 400 YEARS; God will judge that nation; they will come out with great possessions; Abram will die in peace at a good old age; in the FOURTH GENERATION they will return here, 'for the iniquity of the Amorites is not yet complete.' Both figures stand in the same speech (Ex 12:40's 430 is a later place's figure).",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Know for certain that your offspring will be sojourners in a land that is not theirs and will be servants there, and they will be afflicted for four hundred years. But I will bring judgment on the nation that they serve, and afterward they shall come out with great possessions. As for you, you shall go to your fathers in peace; you shall be buried in a good old age. And they shall come back here in the fourth generation, for the iniquity of the Amorites is not yet complete."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Judge"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "A smoking fire pot and a flaming torch pass between the pieces. ONLY GOD passes between the halves - Abram, asleep, does not. The covenant as narrated is one-sided in its oath-taking (later covenants add human obligations - Unit 9's circumcision; the difference is data).",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Covenant"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "'On that day the LORD made a covenant with Abram' - the formal act (Covenant's second application; the earlier speeches were promises, and Promise is a candidate only, not a primitive): the land from the river of Egypt to the Euphrates, its peoples named - Kenites, Kenizzites, Kadmonites, Hittites, Perizzites, Rephaim, Amorites, Canaanites, Girgashites, Jebusites.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Covenant",
+            "Human"
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogue_inventory": [
+    {
+      "speaker": "God",
+      "verse_range": "Gen 12:1-3",
+      "line": "Go from your country and your kindred and your father's house to the land that I will show you. And I will make of you a great nation, and I will bless you and make your name great, so that you will be a blessing. I will bless those who bless you, and him who dishonors you I will curse, and in you all the families of the earth shall be blessed.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in full in section 3, opening the unit. Script dialogue uses section 3's text (which matches the source wording)."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 12:7",
+      "line": "To your offspring I will give this land.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3."
+    },
+    {
+      "speaker": "Abram (to Sarai)",
+      "verse_range": "Gen 12:11-13",
+      "line": "I know that you are a woman beautiful in appearance, and when the Egyptians see you, they will say, 'This is his wife.' Then they will kill me, but they will let you live. Say you are my sister, that it may go well with me because of you, and that my life may be spared for your sake.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'Afraid that the Egyptians would kill him to take his beautiful wife, he asked Sarai to say she was his sister.'"
+    },
+    {
+      "speaker": "Pharaoh",
+      "verse_range": "Gen 12:18-19",
+      "line": "What is this you have done to me? Why did you not tell me that she was your wife? Why did you say, 'She is my sister,' so that I took her for my wife? Now then, here is your wife; take her, and go.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'Pharaoh called Abram and demanded why he had not been told she was Abram's wife, gave her back, and sent Abram away with everything he had.' The text records NO reply from Abram to the rebuke - none is staged."
+    },
+    {
+      "speaker": "Abram (to Lot)",
+      "verse_range": "Gen 13:8-9",
+      "line": "Let there be no strife between you and me, and between your herdsmen and my herdsmen, for we are kinsmen. Is not the whole land before you? Separate yourself from me. If you take the left hand, then I will go to the right, or if you take the right hand, then I will go to the left.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3 in compressed form: 'Separate yourself from me. If you take the left hand, I will go right; if you take the right, I will go left.' Script dialogue uses the section-3 wording."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 13:14-17",
+      "line": "Lift up your eyes and look from the place where you are, northward and southward and eastward and westward, for all the land that you see I will give to you and to your offspring forever. I will make your offspring as the dust of the earth...",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'After Lot left, God spoke the promise again, wider: every direction Abram could see, the land would be his and his offspring's forever, and his offspring would be like the dust of the earth, too many to count.'"
+    },
+    {
+      "speaker": "Melchizedek",
+      "verse_range": "Gen 14:19-20",
+      "line": "Blessed be Abram by God Most High, Possessor of heaven and earth; and blessed be God Most High, who has delivered your enemies into your hand!",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'Melchizedek, king of Salem and priest of God Most High, brought out bread and wine and blessed him, and Abram gave him a tenth of everything.' The blessing's WORDS are not quoted in section 3 - staging them as spoken lines is a reported-to-direct conversion under the standing discipline (flag first)."
+    },
+    {
+      "speaker": "the king of Sodom",
+      "verse_range": "Gen 14:21",
+      "line": "Give me the persons, but take the goods for yourself.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'The king of Sodom offered Abram the recovered goods as payment.'"
+    },
+    {
+      "speaker": "Abram (to the king of Sodom)",
+      "verse_range": "Gen 14:22-24",
+      "line": "I have lifted my hand to the LORD, God Most High, Possessor of heaven and earth, that I would not take a thread or a sandal strap or anything that is yours, lest you should say, 'I have made Abram rich.' I will take nothing but what the young men have eaten, and the share of the men who went with me.",
+      "in_rewrite": "reported with a quoted fragment",
+      "rewrite_form": "Section 3: 'Abram refused, down to a thread or a sandal strap: he had sworn to God Most High that Sodom's king would never be able to say, \"I made Abram rich.\"' The fragment 'I made Abram rich' is section 3's own quotation - of the words Abram refuses to let be said."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 15:1",
+      "line": "Fear not, Abram, I am your shield; your reward shall be very great.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3."
+    },
+    {
+      "speaker": "Abram",
+      "verse_range": "Gen 15:2-3",
+      "line": "O Lord GOD, what will you give me, for I continue childless, and the heir of my house is Eliezer of Damascus? Behold, you have given me no offspring, and a member of my household will be my heir.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'Abram answered with the one fact that made every promise sound impossible: he was still childless, and a servant born in his house stood to inherit everything.' Section 3 does not name Eliezer (the text and section 2 do)."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 15:4-5",
+      "line": "This man shall not be your heir; your very own son shall be your heir... Look toward heaven, and number the stars, if you are able to number them. So shall your offspring be.",
+      "in_rewrite": "partly quoted",
+      "rewrite_form": "Section 3 reports the heir answer ('God said no - his own son would be his heir') and quotes the star word in the rewrite's form: 'Count the stars, if you can. So shall your offspring be.' Script dialogue uses the section-3 wording for the quoted part."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 15:7-11",
+      "line": "I am the LORD who brought you out from Ur of the Chaldeans to give you this land to possess... Bring me a heifer three years old, a female goat three years old, a ram three years old, a turtledove, and a young pigeon.",
+      "in_rewrite": "reported (as action)",
+      "rewrite_form": "Section 3 carries the command through its execution: 'Then God made the covenant in form. Abram brought a heifer, a goat, and a ram, cut them in two, and laid the halves opposite each other...' The 'I am the LORD who brought you out' self-introduction is not separately carried in section 3."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 15:13-16",
+      "line": "Know for certain that your offspring will be sojourners in a land that is not theirs and will be servants there, and they will be afflicted for four hundred years. But I will bring judgment on the nation that they serve, and afterward they shall come out with great possessions. As for you, you shall go to your fathers in peace; you shall be buried in a good old age. And they shall come back here in the fourth generation, for the iniquity of the Amorites is not yet complete.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3 reports the prophecy in full content: the 400 years, the judgment, the exodus with possessions, Abram's peaceful death, the fourth-generation return, and the Amorites clause - all carried, none trimmed."
+    }
+  ],
+  "rewrite": "God said to Abram: \"Go from your country and your kindred and your father's house to the land I will show you. I will make of you a great nation, and I will bless you and make your name great, so that you will be a blessing. I will bless those who bless you, and curse the one who dishonors you, and in you all the families of the earth shall be blessed.\"\n\nAbram went, as God had told him. He was seventy-five years old. He took Sarai his wife, and Lot his brother's son, and all they had, and came to the land of Canaan. At the oak of Moreh in Shechem, God appeared to him and said, \"To your offspring I will give this land.\" Abram built an altar there, and another at Bethel, where he called on the name of the LORD, and journeyed on.\n\nA famine drove him down to Egypt. Afraid that the Egyptians would kill him to take his beautiful wife, he asked Sarai to say she was his sister. Pharaoh's officials did take her into Pharaoh's house, and Abram grew rich because of her. But God struck Pharaoh and his house with great plagues because of Sarai. Pharaoh called Abram and demanded why he had not been told she was Abram's wife, gave her back, and sent Abram away with everything he had.\n\nBack in Canaan, Abram and Lot were both too rich in livestock for the land to hold them together, and their herdsmen quarreled. Abram refused the quarrel: \"Separate yourself from me. If you take the left hand, I will go right; if you take the right, I will go left.\" Lot looked over the Jordan valley - well watered everywhere, like the garden of the LORD - and chose it all, settling near Sodom, whose men were wicked. After Lot left, God spoke the promise again, wider: every direction Abram could see, the land would be his and his offspring's forever, and his offspring would be like the dust of the earth, too many to count. Abram settled by the oaks of Mamre at Hebron and built an altar.\n\nThen kings made war in the valley. Sodom fell, and Lot was carried off with everything he had. Abram heard, led out his 318 trained men by night, chased the kings past Damascus, and brought back all of it - Lot, the goods, the people. On his return, Melchizedek, king of Salem and priest of God Most High, brought out bread and wine and blessed him, and Abram gave him a tenth of everything. The king of Sodom offered Abram the recovered goods as payment. Abram refused, down to a thread or a sandal strap: he had sworn to God Most High that Sodom's king would never be able to say, \"I made Abram rich.\"\n\nAfter this, God spoke to Abram in a vision: \"Fear not, Abram, I am your shield; your reward shall be very great.\" Abram answered with the one fact that made every promise sound impossible: he was still childless, and a servant born in his house stood to inherit everything. God said no - his own son would be his heir - and took him outside: \"Count the stars, if you can. So shall your offspring be.\" And Abram believed God, and God counted it to him as righteousness.\n\nThen God made the covenant in form. Abram brought a heifer, a goat, and a ram, cut them in two, and laid the halves opposite each other, driving the birds of prey away from the carcasses until dark. In a deep sleep, under a dreadful darkness, God told him what was coming: his offspring would live as strangers in a land not theirs, enslaved and oppressed for four hundred years; God would judge that nation; they would come out with great possessions; Abram himself would die in peace at a good old age; and in the fourth generation they would return here, because the iniquity of the Amorites was not yet complete. A smoking fire pot and a flaming torch passed between the pieces. On that day God made a covenant with Abram: the land from the river of Egypt to the great river Euphrates, and all the peoples in it, given to his offspring.",
+  "tensions": [
+    {
+      "name": "The wife-sister danger, first telling",
+      "note": "Abram's fear produces the lie; the plagues fall on Pharaoh, who acted on the lie in good faith; Pharaoh's rebuke stands in the text WITHOUT an answer from Abram. The scene recurs twice more in Genesis (chs. 20 and 26, different kings and husbands), and Gen 20:12 will add that Sarai is in fact Abram's half-sister - a fact not given here and not to be imported into this episode. All logged, none smoothed.",
+      "source": "books/genesis/08-abraham-called-and-covenant.md section 4"
+    },
+    {
+      "name": "Abram takes Pharaoh's wealth but refuses Sodom's",
+      "note": "In Egypt he accepts enrichment that came through the deception; after the rescue he refuses even a thread from Sodom, on oath, so no man can claim to have made him rich. The contrast is in the text, unexplained - the episode stages both halves and explains neither.",
+      "source": "books/genesis/08-abraham-called-and-covenant.md section 4"
+    },
+    {
+      "name": "Melchizedek arrives from nowhere",
+      "note": "A king-priest of Salem, priest of the same God ('God Most High'), with no genealogy, no introduction, and no further appearance in Genesis - blessing Abram, receiving a tenth, and gone. Later texts make much of him (Ps 110; Heb 7); Genesis simply presents him. The episode presents him exactly so: no backstory invented, no later material imported.",
+      "source": "books/genesis/08-abraham-called-and-covenant.md section 4"
+    },
+    {
+      "name": "Believed, and counted as righteousness (15:6)",
+      "note": "What Abram believed is the specific promise of a son and countless offspring, spoken that night. The verse later carries enormous theological weight (Rom 4; Gal 3; Jas 2 - which pair it differently with works). The reduction records the beat in its own context; the episode does the same - the later readings are reception, logged here, and belong to their own episodes.",
+      "source": "books/genesis/08-abraham-called-and-covenant.md section 4"
+    },
+    {
+      "name": "400 years and the fourth generation (15:13, 16)",
+      "note": "Both figures are given for the same sojourn in the same speech. Exodus 12:40 will give 430 years. The numbers are recorded as stated in each place; reconciling them is not the episode's job - both of this unit's figures stand as given.",
+      "source": "books/genesis/08-abraham-called-and-covenant.md section 4"
+    },
+    {
+      "name": "Only God passes between the pieces",
+      "note": "In ch. 15's ceremony the fire pot and torch - God - pass between the halves; Abram, asleep, does not. The covenant as narrated is one-sided in its oath-taking. Later covenants add human obligations (Unit 9, circumcision). The difference is data about how the covenant changes, kept visible: the episode stages Abram asleep and God alone passing - no mutual oath-walk staged.",
+      "source": "books/genesis/08-abraham-called-and-covenant.md section 4"
+    }
+  ],
+  "fidelity_flags": [
+    "NAMES: he is ABRAM and she is SARAI for the whole unit. The renamings (Abraham, Sarah) are Gen 17, Unit 9 - never used early, in episode or packaging. The season's own episode title follows the book's usage for this unit.",
+    "SARAI SPEAKS NO LINE in this unit - and in Egypt she is acted on (taken into Pharaoh's house) with her experience unnarrated. No invented dialogue or interiority for her; what the text does not narrate about Pharaoh's house is not staged. (The standing protected-silence discipline; her first recorded speech in the canon is Gen 16's, Unit 9.)",
+    "PHARAOH'S REBUKE STANDS UNANSWERED: the text records no reply from Abram. Do not invent one - the silence after the rebuke, and the departure with the wealth, are the text's own beats.",
+    "LOT SPEAKS NO LINE in this unit: his choice is lifted eyes and action. No dialogue invented for him at the separation.",
+    "THE WIFE-SISTER FACTS AS GIVEN HERE: in this unit the sister-claim is Abram's protective lie, full stop. Gen 20:12's half-sister fact belongs to Unit 10's telling and is not imported backward into this episode's narration or beat beyond the section-4 log that the addition exists later.",
+    "MELCHIZEDEK AS PRESENTED: king of Salem, priest of God Most High, bread and wine, blessing, a tenth received, gone. No genealogy, backstory, or later-text material (Ps 110 / Heb 7) imported into his scene. His blessing's words are section-3 REPORTED - staging them as spoken lines is a conversion under the standing discipline (flag first, lock when ruled).",
+    "THE COVENANT CEREMONY STAGED AS WRITTEN: Abram in deep sleep under dreadful darkness during the prophecy; the fire pot and torch - God - pass between the pieces ALONE. No mutual passing, no Abram oath-walk. The one-sidedness is section-4 data, kept visible.",
+    "BELIEVE IS NOT CARDED IN THIS EPISODE: at this unit Gen 15:6 is recorded as a beat of Abram and Believe is a CANDIDATE ONLY in the registry's Genesis accounting (it is added later, at Numbers, with Gen 15:6 among its proving passages - the registry file governs). The beat is narrated in section 3's words ('And Abram believed God, and God counted it to him as righteousness'); the later theological readings (Rom 4; Gal 3; Jas 2) are reception for their own episodes, not this one's framing.",
+    "PROMISE IS A CANDIDATE ONLY: the speeches of chs. 12-13 are promises; the COVENANT is made at 15:18 ('on that day the LORD made a covenant'). The episode keeps the distinction the text keeps - do not call the call itself 'the covenant' in narration or cards. Covenant was S1E6's card and is not re-carded here.",
+    "Card primitives designated by this extract: Priest (this unit's registry addition, Gen 14:18 - Melchizedek, the canon's first priest) and Altar (this unit's other addition, proved at Gen 8:20 and 12:7-8; 13:18 - the built place that marks Abram's route: Shechem, Bethel, Hebron). Barren recurs as the unit's standing fact (15:2-3 is Abram's own complaint built on it) but was S1E7's card - noted, not re-carded, per the WalksWith precedent."
+  ],
+  "registry_snapshot": {
+    "registry_file": "docs/PRIMITIVES.md",
+    "card_primitives": [
+      "Priest",
+      "Altar"
+    ],
+    "primitives_used": [
+      "God",
+      "Human",
+      "King",
+      "Priest",
+      "Command",
+      "Speak",
+      "Bless",
+      "ChosenBy",
+      "Altar",
+      "Judge",
+      "Covenant",
+      "Sacrifice",
+      "Barren"
+    ],
+    "candidates_in_play": [
+      "Promise (candidate only - Gen 12:2-3; 13:14-17; Covenant + Speak expresses the beats; waits on a passage where promise-vs-covenant turns the sense)",
+      "Believe (candidate only at this unit - Gen 15:6; added later at Numbers Unit 6 with Gen 15:6, Ex 14:31, Num 14:11 as proving passages)"
+    ],
+    "unsettled_identities": [
+      "Melchizedek - king of Salem, priest of God Most High; no genealogy or further Genesis appearance; presented as-is"
+    ]
+  }
+}
