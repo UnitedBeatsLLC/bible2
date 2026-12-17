@@ -1,0 +1,784 @@
+{
+  "book": "genesis",
+  "book_title": "Genesis",
+  "extract_version": 1,
+  "unit": 14,
+  "unit_title": "Joseph sold, Judah and Tamar, Joseph in Egypt and in prison",
+  "season": 1,
+  "source_file": "books/genesis/14-joseph-sold-and-in-prison.md",
+  "source_range": "Gen 35:1-40:23",
+  "format_note": "Scenes follow the unit file's section-2 structure exactly (6 scenes); dialogue rides in place per beat (standing speech-heavy schema) with the dialogue_inventory field giving the section-3 quotation map. REGISTRY EVENT: this unit ADDS a primitive - DREAM is RESOLVED and ADDED at section 5 as an OBJECT primitive (candidate held since Unit 11 for exactly this material; proved at Gen 37:5-10 and 40:5-8) - and DREAM is this unit's card primitive. RENAME is proved a second time here (35:10) as application/confirmation only. REMEMBER appears in its negative human form at 40:23 - an application with inverted sign, no new primitive.",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Bethel again; Rachel dies; Isaac dies",
+      "verse_range": "Gen 35:1-29",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "God: 'Arise, go up to Bethel and dwell there. Make there an altar to the God who appeared to you when you fled from your brother Esau.'",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Arise, go up to Bethel and dwell there. Make there an altar to the God who appeared to you when you fled from your brother Esau."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Altar"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Jacob commands his household: put away the foreign gods among you (RACHEL'S STOLEN GODS OF UNIT 12 AMONG THEM, UNNAMED HERE - the text does not name them at the burial, and the episode does not name them either), purify yourselves, change your garments. They give him all their foreign gods and the rings in their ears; Jacob buries them under the terebinth at Shechem.",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "Put away the foreign gods that are among you and purify yourselves and change your garments. Then let us arise and go up to Bethel, so that I may make there an altar to the God who answers me in the day of my distress and has been with me wherever I have gone."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "A terror from God falls on the cities around them, and no one pursues Jacob's sons - the exposure Jacob feared at 34:30 does not come. (Stated as the text states it; no pursuit scene is invented to be averted.)",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Human"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "At Bethel/Luz, Jacob builds an altar and calls the place EL-BETHEL, 'because there God had revealed himself to him when he fled.'",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Altar"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "DEBORAH, Rebekah's nurse, dies and is buried under an oak below Bethel: ALLON-BACUTH, 'oak of weeping.' HER NAME ARRIVES HERE, AT HER DEATH NOTICE - exactly as Unit 11's extract flagged (unnamed in ch. 24; named at 35:8). The forward flag is discharged at this beat, in the text's own timing.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "THE NAME GIVEN A SECOND TIME: God appears to Jacob again and blesses him: 'Your name is Jacob; no longer shall your name be called Jacob, but Israel shall be your name' - RENAME SPOKEN A SECOND TIME (35:10 repeats 32:28 nearly verbatim, as if new), with the promise in full: God Almighty; be fruitful and multiply; a nation and a company of nations; kings from your own body; the land given to Abraham and Isaac given to you and your offspring. THE REGISTRY COUNTS ONE PRIMITIVE WITH TWO PROVINGS (section 4): whether ch. 35 is a second giving, a confirmation, or a second tradition of the same event, the text presents both in full - the episode stages this giving as the text stages it, without building a 're-naming ceremony' frame around it and without treating Unit 13's as provisional. Jacob sets up a pillar, pours a drink offering and oil on it.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Your name is Jacob; no longer shall your name be called Jacob, but Israel shall be your name... I am God Almighty: be fruitful and multiply. A nation and a company of nations shall come from you, and kings shall come from your own body. The land that I gave to Abraham and Isaac I will give to you, and I will give the land to your offspring after you."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Bless",
+            "Rename",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "RACHEL DIES: on the journey from Bethel she goes into hard labor near Ephrath (Bethlehem). The midwife: 'Do not fear, for you have another son.' DYING, SHE NAMES HIM BEN-ONI ('son of my sorrow'); HIS FATHER CALLS HIM BENJAMIN ('son of the right hand'). BOTH NAMES ARE IN THE TEXT and both are recorded - the episode keeps the double naming as the text gives it (her dying word and his father's word, side by side, neither erased). Rachel dies and is buried on the way to Ephrath; Jacob sets a pillar over her tomb. Rachel's own speeches in this unit are the midwife exchange only as the text gives them - she is given no deathbed speech beyond the naming.",
+          "dialogue": [
+            {
+              "speaker": "The midwife",
+              "line": "Do not fear, for you have another son."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "ParentOf"
+          ]
+        },
+        {
+          "beat": 8,
+          "text": "REUBEN, the firstborn, lies with BILHAH, his father's concubine. 'AND ISRAEL HEARD OF IT.' NOTHING FURTHER IS SAID IN THIS SCENE - no confrontation, no sentence, no reaction is staged; the consequence is deferred to Jacob's deathbed words (49:3-4, Unit 16) and is NOT imported here. The hearing-without-response is the beat, exactly as the text leaves it.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 9,
+          "text": "The TWELVE SONS are listed by mother - Leah's six, Rachel's two, Bilhah's two, Zilpah's two - the full set the next book will call Israel (list form; table data discipline).",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "ParentOf"
+          ]
+        },
+        {
+          "beat": 10,
+          "text": "Jacob comes home to Isaac at Mamre. Isaac dies at 180, 'old and full of days,' gathered to his people, and is buried BY HIS SONS ESAU AND JACOB - the two brothers together at a father's grave, as Isaac and Ishmael were at Abraham's (Unit 11). Stated without comment, as the text states it.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "Esau's line; the kings of Edom",
+      "verse_range": "Gen 36:1-43",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "The genealogy form, for Esau/Edom: his wives Adah, Basemath, and Oholibamah (the names and fathers DO NOT MATCH chs. 26 and 28 - see tensions; all lists stand as given, NO MERGED LIST is offered anywhere); his sons; his move from Canaan to the hill country of Seir 'because their possessions were too great for them to dwell together' - the same reason Abram and Lot separated (Unit 8), with no quarrel recorded.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "ParentOf"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "The line of Seir the Horite, the land's earlier people, is woven into Esau's list.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "A KING LIST for Edom: eight kings who reigned 'before any king reigned over the Israelites,' each named with his city; then a list of chiefs. THE FORM MATTERS: Edom has kings while Israel is still a family. (List form; table data discipline - the list may ride as data presentation, S1E5 precedent, and is not dramatized into scenes the text doesn't give.)",
+          "dialogue": [],
+          "primitives": [
+            "King",
+            "Human"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "Joseph's dreams; Joseph sold",
+      "verse_range": "Gen 37:1-36",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Joseph, 17, pasturing the flock with his brothers, brings a BAD REPORT of the sons of Bilhah and Zilpah to their father. Jacob loves Joseph more than any other son, 'because he was the son of his old age,' and makes him a ROBE - ketonet passim: a robe of many colors, a long robe with sleeves, or an ornamented tunic; the Hebrew is uncertain and the famous 'many colors' comes through the Greek (section 4). The narrative weight is the same on any reading - a visible mark of favor - and the episode does not settle the translation in design copy. When the brothers see their father loves him more, they hate him and 'could not speak peacefully to him.'",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Love",
+            "ParentOf"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "THE FIRST DREAM (Object:Dream, see the card): Joseph dreams: 'We were binding sheaves in the field, and behold, my sheaf arose and stood upright. And behold, your sheaves gathered around it and bowed down to my sheaf.' The brothers: 'Are you indeed to reign over us?' - and hate him yet more FOR HIS DREAMS AND FOR HIS WORDS. The dream here is not a setting for a speech: it is CONTENT the plot turns on - the stated cause of the hatred's increase.",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "Hear this dream that I have dreamed: Behold, we were binding sheaves in the field, and behold, my sheaf arose and stood upright. And behold, your sheaves gathered around it and bowed down to my sheaf."
+            },
+            {
+              "speaker": "The brothers",
+              "line": "Are you indeed to reign over us? Or are you indeed to rule over us?"
+            }
+          ],
+          "primitives": [
+            "Dream",
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "A SECOND DREAM: 'the sun, the moon, and eleven stars were bowing down to me.' He tells his father also. Jacob rebukes him: 'Shall I and your mother and your brothers indeed come to bow ourselves to the ground before you?' His brothers are jealous of him, 'BUT HIS FATHER KEPT THE SAYING IN MIND' - the rebuke and the keeping stand side by side in the text, both staged, neither canceling the other.",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "Behold, I have dreamed another dream. Behold, the sun, the moon, and eleven stars were bowing down to me."
+            },
+            {
+              "speaker": "Jacob",
+              "line": "What is this dream that you have dreamed? Shall I and your mother and your brothers indeed come to bow ourselves to the ground before you?"
+            }
+          ],
+          "primitives": [
+            "Dream",
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "The brothers are pasturing at Shechem. Jacob sends Joseph: 'Go now, see if it is well with your brothers and with the flock, and bring me word.' Joseph, finding them gone, wanders in the field; A MAN (UNNAMED - another of this book's unnamed men; he is given no identity beyond his direction) directs him to Dothan, where the brothers have moved on.",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "Are not your brothers pasturing the flock at Shechem? Come, I will send you to them... Go now, see if it is well with your brothers and with the flock, and bring me word again."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "They see him from afar and conspire to kill him before he reaches them: 'HERE COMES THIS DREAMER. Come now, let us kill him and throw him into one of the pits. Then we will say that a fierce animal has devoured him, AND WE WILL SEE WHAT WILL BECOME OF HIS DREAMS.' The sale is aimed at the dreams themselves - the text says so in the brothers' own words.",
+          "dialogue": [
+            {
+              "speaker": "The brothers",
+              "line": "Here comes this dreamer. Come now, let us kill him and throw him into one of the pits. Then we will say that a fierce animal has devoured him, and we will see what will become of his dreams."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Kill"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "REUBEN INTERVENES: 'Let us not take his life... Shed no blood. Throw him into this pit here in the wilderness, but do not lay a hand on him' - INTENDING, THE TEXT SAYS, TO RESCUE HIM and restore him to his father. (Reuben's intention is the text's own narration, staged as narration - the text states it; the episode does not invent a private scene of it.)",
+          "dialogue": [
+            {
+              "speaker": "Reuben",
+              "line": "Let us not take his life. Shed no blood; throw him into this pit here in the wilderness, but do not lay a hand on him."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "Joseph arrives; they strip him of the robe and throw him into the pit - empty, with no water in it. THEY SIT DOWN TO EAT. (The meal over the pit is the text's beat, staged as written - no comment added.)",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 8,
+          "text": "A caravan of Ishmaelites comes from Gilead, camels laden with gum, balm, and myrrh, going down to Egypt. JUDAH SPEAKS: 'What profit is it if we kill our brother and conceal his blood? Come, let us sell him to the Ishmaelites, and let not our hand be upon him, for he is our brother, our own flesh.' The brothers listen.",
+          "dialogue": [
+            {
+              "speaker": "Judah",
+              "line": "What profit is it if we kill our brother and conceal his blood? Come, let us sell him to the Ishmaelites, and let not our hand be upon him, for he is our brother, our own flesh."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 9,
+          "text": "WHO SOLD JOSEPH - THE TEXT OVERLAPS, AND THE EPISODE DOES NOT ASSIGN IT: Midianite traders pass by; Joseph is drawn up out of the pit and sold - the beats of 37:25-28 overlap three ways (the brothers agree to sell to the Ishmaelites at Judah's word; the Midianites draw him up and sell him to the Ishmaelites in the Hebrew's plain sequence; 37:36 and 39:1 have the Midianites / the Ishmaelites selling him to Potiphar) - FOR TWENTY SHEKELS OF SILVER, and Joseph is brought to Egypt. Reuben's plan and Judah's plan also sit side by side as TWO RESCUES THAT BOTH FAIL. The reduction records the actors per verse and assigns the sale to no one party; the staging keeps the overlap visible rather than casting a single seller (section 4).",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 10,
+          "text": "Reuben returns to the pit, finds it empty, tears his clothes: 'The boy is gone, and I, where shall I go?' The brothers kill a goat, dip the robe in its blood, and send it to their father with a messenger's formula: 'This we have found; PLEASE IDENTIFY whether it is your son's robe or not.' (Hakker-na, 'identify, please' - the formula returns at 38:25, Scene 4, where it convicts Judah: one of the book's deliberate echoes, section 4.)",
+          "dialogue": [
+            {
+              "speaker": "Reuben",
+              "line": "The boy is gone, and I, where shall I go?"
+            },
+            {
+              "speaker": "The brothers (message)",
+              "line": "This we have found; please identify whether it is your son's robe or not."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 11,
+          "text": "Jacob identifies it: 'It is my son's robe. A fierce animal has devoured him. Joseph is without doubt torn to pieces.' He tears his garments, puts sackcloth on his loins, and mourns many days. All his sons and daughters rise to comfort him; HE REFUSES: 'No, I shall go down to Sheol to my son, mourning.'",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "It is my son's robe. A fierce animal has devoured him. Joseph is without doubt torn to pieces... No, I shall go down to Sheol to my son, mourning."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 12,
+          "text": "Meanwhile, in Egypt, the Midianites sell Joseph to POTIPHAR, an officer of Pharaoh, the captain of the guard.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "King"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "Judah and Tamar",
+      "verse_range": "Gen 38:1-30",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Judah leaves his brothers and turns aside to Hirah the Adullamite. He marries the daughter of Shua, a Canaanite: three sons - Er, Onan, Shelah.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "ParentOf"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Judah takes a wife for Er: TAMAR. Er is wicked in the sight of the LORD, and the LORD puts him to death. (NO ACT IS SPECIFIED - none is invented or hinted on screen; the text's silence about Er's wickedness is total.)",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Human",
+            "Kill"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Judah to Onan, under the levirate duty: 'Go in to your brother's wife and perform the duty of a brother-in-law to her, and raise up offspring for your brother.' Onan, knowing the offspring would not be his, wastes the seed on the ground whenever he goes in, so as not to give offspring to his brother. What he does is displeasing in the sight of the LORD, and he puts him to death also. (Narrated in the text's own terms, section 3's plain form.)",
+          "dialogue": [
+            {
+              "speaker": "Judah",
+              "line": "Go in to your brother's wife and perform the duty of a brother-in-law to her, and raise up offspring for your brother."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "God",
+            "Kill"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Judah to Tamar: 'Remain a widow in your father's house, till Shelah my son grows up' - FOR, THE TEXT SAYS, HE FEARED SHELAH WOULD DIE LIKE HIS BROTHERS. Tamar goes and lives in her father's house. (Judah's fear is the text's narration, not his speech - he does not say it to her, and the episode does not stage him saying it.)",
+          "dialogue": [
+            {
+              "speaker": "Judah",
+              "line": "Remain a widow in your father's house, till Shelah my son grows up."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "In time Judah's wife dies. Judah, comforted, goes up to Timnah to his sheepshearers, with Hirah. Tamar is told. She takes off her widow's garments, covers herself with a veil, wraps herself, and sits at the entrance to Enaim, on the road to Timnah - 'FOR SHE SAW THAT SHELAH WAS GROWN UP, AND SHE HAD NOT BEEN GIVEN TO HIM IN MARRIAGE.' Her reasoning is the text's narration, staged as narration.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Deceive"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "Judah sees her and thinks her a prostitute, for she had covered her face. He turns aside: 'Come, let me come in to you' - HE DOES NOT KNOW SHE IS HIS DAUGHTER-IN-LAW. She: 'What will you give me?' He: a young goat from the flock. She: 'If you give me a pledge until you send it' - 'What pledge shall I give you?' - 'YOUR SIGNET AND YOUR CORD AND YOUR STAFF THAT IS IN YOUR HAND.' He gives them and goes in to her, and she conceives by him. (The negotiation is dialogue in the text and is staged as dialogue, in section 3's forms.)",
+          "dialogue": [
+            {
+              "speaker": "Judah",
+              "line": "Come, let me come in to you... I will send you a young goat from the flock."
+            },
+            {
+              "speaker": "Tamar",
+              "line": "What will you give me, that you may come in to me?... If you give me a pledge, until you send it... Your signet and your cord and your staff that is in your hand."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Deceive"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "She rises, removes the veil, puts on her widow's garments. Judah sends the goat by Hirah to recover the pledge; Hirah asks the men of the place for the cult prostitute who was at Enaim - 'There was no cult prostitute here.' Judah: 'Let her keep the things, lest we be laughed at.'",
+          "dialogue": [
+            {
+              "speaker": "Judah",
+              "line": "Let her keep the things, lest we be laughed at."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 8,
+          "text": "About three months later Judah is told: 'Tamar your daughter-in-law has been immoral; moreover, she is pregnant by immorality.' Judah: 'BRING HER OUT, AND LET HER BE BURNED.'",
+          "dialogue": [
+            {
+              "speaker": "Judah",
+              "line": "Bring her out, and let her be burned."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 9,
+          "text": "As she is brought out, she sends word to her father-in-law: 'By the man to whom these belong, I am pregnant... PLEASE IDENTIFY whether these are yours - the signet, the cord, and the staff.' (Hakker-na again - the formula that convicted Jacob now convicts Judah, section 4. THE TEXT GIVES TAMAR NO DEFENSE SPEECH: the pledge objects make the case, and her message is an identification request, not a plea - staged exactly so, no courtroom speech invented for her.)",
+          "dialogue": [
+            {
+              "speaker": "Tamar (message)",
+              "line": "By the man to whom these belong I am pregnant. Please identify whether these are yours: the signet, the cord, and the staff."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 10,
+          "text": "JUDAH'S VERDICT ON HIMSELF: Judah identifies them and says: 'SHE IS MORE RIGHTEOUS THAN I, SINCE I DID NOT GIVE HER TO MY SON SHELAH.' And he did not know her again. The verdict is spoken by the man who had just ordered her burned, about the woman who deceived him to obtain the duty he had withheld - recorded as presented (section 4), neither expanded into a repentance scene nor trimmed.",
+          "dialogue": [
+            {
+              "speaker": "Judah",
+              "line": "She is more righteous than I, since I did not give her to my son Shelah."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 11,
+          "text": "At her delivery there are TWINS. In labor, one puts out a hand; the midwife ties a scarlet thread on it - 'This one came out first.' He draws the hand back, and his brother comes out first: 'What a breach you have made for yourself!' - named PEREZ ('breach'). Then his brother comes out with the scarlet thread: named ZERAH. (The younger-over-older pattern, at the level of a birth itself - logged as the pattern's recurrence, not preached.)",
+          "dialogue": [
+            {
+              "speaker": "The midwife",
+              "line": "This one came out first."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "ParentOf"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "title": "Joseph in Potiphar's house",
+      "verse_range": "Gen 39:1-23",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Joseph is brought down to Egypt; Potiphar buys him from the Ishmaelites. 'THE LORD WAS WITH JOSEPH, and he became a successful man' - the sentence that structures the whole scene, stated four times in ch. 39.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Potiphar sees that the LORD is with him and that the LORD causes all he does to succeed; Joseph finds favor and is made overseer of the house; all he has is put in Joseph's charge; the LORD blesses the Egyptian's house for Joseph's sake, in house and field. Potiphar 'had no concern with anything except the food he ate.'",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Bless",
+            "Human"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Joseph is handsome in form and appearance. After some time his master's wife casts her eyes on Joseph: 'LIE WITH ME.' (Potiphar's wife is UNNAMED in the text - she is 'his master's wife' throughout, and is never named in narration, titles, or packaging.)",
+          "dialogue": [
+            {
+              "speaker": "Potiphar's wife",
+              "line": "Lie with me."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "JOSEPH REFUSES, IN TWO ARGUMENTS: to the master - 'my master has withheld nothing from me but you, because you are his wife'; and to God - 'HOW THEN CAN I DO THIS GREAT WICKEDNESS AND SIN AGAINST GOD?' She speaks to him day after day; he does not listen, 'so as even to lie beside her or to be with her.' Both arguments are staged - the refusal is argued on both grounds the text gives, neither dropped.",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "Behold, because of me my master has no concern about anything in the house, and he has put everything that he has in my charge. He is not greater in this house than I am, nor has he kept back anything from me except you, because you are his wife. How then can I do this great wickedness and sin against God?"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "God"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "One day Joseph goes into the house to do his work, and none of the men of the house is there. She catches him by his garment: 'Lie with me.' HE LEAVES HIS GARMENT IN HER HAND AND FLEES and gets out of the house.",
+          "dialogue": [
+            {
+              "speaker": "Potiphar's wife",
+              "line": "Lie with me."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "HER FRAMING OF THE STORY, staged as her framing: she calls the men of the house - 'See, he has brought among us a Hebrew to laugh at us. He came in to me to lie with me, and I cried out with a loud voice. And as soon as he heard that I lifted up my voice and cried out, he left his garment beside me and fled.' She keeps the garment until the master comes home, and tells him the same, WITH THE BLAME ON HIM: 'The Hebrew servant, whom you have brought among us, came in to me to laugh at me.' Her account is staged AS her account - the audience has seen the event; the episode does not blur her version into narration.",
+          "dialogue": [
+            {
+              "speaker": "Potiphar's wife (to the household)",
+              "line": "See, he has brought among us a Hebrew to laugh at us. He came in to me to lie with me, and I cried out with a loud voice. And when he heard that I lifted up my voice and cried out, he left his garment beside me and fled and got out of the house."
+            },
+            {
+              "speaker": "Potiphar's wife (to Potiphar)",
+              "line": "The Hebrew servant, whom you have brought among us, came in to me to laugh at me."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Deceive"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "Potiphar's anger is kindled. He puts Joseph in the prison where the king's prisoners are confined. (The text gives Potiphar no speech and no stated doubt - none is staged for him.)",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "King"
+          ]
+        },
+        {
+          "beat": 8,
+          "text": "'BUT THE LORD WAS WITH JOSEPH AND SHOWED HIM STEADFAST LOVE' (hesed again in the narrator's own clause here - see the fidelity flags: ch. 39's refrain is narration, and the extract records it as the text places it, without reopening the registry question) and gave him favor in the sight of the keeper of the prison. The keeper puts Joseph in charge of all the prisoners and whatever is done there; the keeper pays no attention to anything in Joseph's charge, 'because the LORD was with him. And whatever he did, the LORD made it succeed.' GOD'S PRESENCE AND JOSEPH'S CIRCUMSTANCES RUN IN OPPOSITE DIRECTIONS: the refrain stands in the house where he is falsely accused and in the prison where he is forgotten - the text does not treat presence as protection from outcomes, and neither does the episode (section 4).",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Human"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "title": "Two dreams in prison",
+      "verse_range": "Gen 40:1-23",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Pharaoh's chief cupbearer and chief baker offend their lord and are put in custody in the captain of the guard's house - the same prison, under Joseph's attendance.",
+          "dialogue": [],
+          "primitives": [
+            "King",
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Each dreams a DREAM in the same night, 'each dream with its own meaning.' In the morning Joseph sees they are troubled: 'Why are your faces downcast today?' - 'We have dreamed a dream, and there is no one to interpret it.' Joseph: 'DO NOT INTERPRETATIONS BELONG TO GOD? Please tell them to me.' (Joseph's rule is stated in his own words - the Dream card's gloss carries it: the dreams are God's to interpret, Joseph the teller's instrument, as the text presents him.)",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "Why are your faces downcast today?"
+            },
+            {
+              "speaker": "The cupbearer and baker",
+              "line": "We have dreamed a dream, and there is no one to interpret it."
+            },
+            {
+              "speaker": "Joseph",
+              "line": "Do not interpretations belong to God? Please tell them to me."
+            }
+          ],
+          "primitives": [
+            "Dream",
+            "Human",
+            "Speak",
+            "God"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "THE CUPBEARER'S DREAM: a vine with three branches, budding, blossoming, grapes ripening; Pharaoh's cup in his hand; 'I took the grapes and pressed them into Pharaoh's cup and placed the cup in Pharaoh's hand.' Joseph's interpretation: the three branches are three days; within three days Pharaoh will lift up your head and restore you to your office; you will place Pharaoh's cup in his hand as before.",
+          "dialogue": [
+            {
+              "speaker": "The cupbearer",
+              "line": "In my dream there was a vine before me, and on the vine there were three branches. As soon as it budded, its blossoms shot forth, and the clusters ripened into grapes. Pharaoh's cup was in my hand, and I took the grapes and pressed them into Pharaoh's cup and placed the cup in Pharaoh's hand."
+            },
+            {
+              "speaker": "Joseph",
+              "line": "This is its interpretation: the three branches are three days. In three days Pharaoh will lift up your head and restore you to your place, and you shall put Pharaoh's cup in his hand as formerly, when you were his cupbearer."
+            }
+          ],
+          "primitives": [
+            "Dream",
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "JOSEPH'S ONE REQUEST: 'Only remember me, when it is well with you, and please do me the kindness to mention me to Pharaoh, and so get me out of this house. For I was indeed stolen out of the land of the Hebrews, and here also I have done nothing that they should put me into the pit.' (His own account of himself - stolen, innocent - staged as his words.)",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "Only remember me, when it is well with you, and please do me the kindness to mention me to Pharaoh, and so get me out of this house. For I was indeed stolen out of the land of the Hebrews, and here also I have done nothing that they should put me into the pit."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Remember"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "The baker, seeing the interpretation was favorable, tells his dream: three cake baskets on his head, baked goods for Pharaoh in the top basket, and the birds eating them out of the basket. Joseph: the three baskets are three days; within three days Pharaoh will lift up your head - FROM YOU - and hang you on a tree, and the birds will eat your flesh. (The same formula, 'lift up your head,' in its two senses - the text's own wordplay, kept.)",
+          "dialogue": [
+            {
+              "speaker": "The baker",
+              "line": "I also had a dream: there were three cake baskets on my head, and in the uppermost basket there were all kinds of baked food for Pharaoh, but the birds were eating it out of the basket on my head."
+            },
+            {
+              "speaker": "Joseph",
+              "line": "This is its interpretation: the three baskets are three days. In three days Pharaoh will lift up your head - from you - and hang you on a tree. And the birds will eat the flesh from you."
+            }
+          ],
+          "primitives": [
+            "Dream",
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "On the third day, Pharaoh's birthday, he makes a feast, lifts up the heads of both men: the cupbearer restored to his office, the baker hanged - 'AS JOSEPH HAD INTERPRETED TO THEM.'",
+          "dialogue": [],
+          "primitives": [
+            "King",
+            "Human",
+            "Kill"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "THE UNIT'S LAST BEAT, STATED FLATLY: 'Yet the chief cupbearer DID NOT REMEMBER Joseph, BUT FORGOT HIM.' Remember in its NEGATIVE HUMAN FORM - against God's remembering at 8:1, 19:29, 30:22 (section 5: an application with inverted sign, itself evidence the primitive is load-bearing). The unit ends on the forgetting, unresolved - Joseph stays in prison into Unit 15, and no rescue is staged or teased inside this unit's scenes.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Remember"
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogue_inventory": "SEE_SCENES (standing schema for speech-heavy units): lines ride in place per beat; this field gives the section-3 quotation map. QUOTED in section 3 - God's Bethel command (reported with content in section 3's flow); the second giving of the name (quoted in section 3's compressed form); Joseph's dreams as he tells them (quoted in section 3's forms); the brothers' 'Are you going to be king over us?' and the plot speech ('Here comes this dreamer...') in section 3's forms; Reuben's intervention and cry; Judah's sale speech in substance; the identification formula (37:32) in substance; Jacob's identification and refusal of comfort in substance; the road-to-Enaim negotiation (quoted in section 3's dialogue forms); Judah's 'Bring her out and burn her'; Tamar's identification message; Judah's verdict entire; Joseph's refusal (in section 3's substance); the wife's two tellings (in section 3's substance, as her framing); Joseph's 'Don't interpretations belong to God?'; the two dreams and their interpretations (in section 3's forms); Joseph's 'remember me' request in substance. REPORTED in section 3 - Jacob's household command (reported with content); the midwife's word; the messengers and the unnamed man's direction; Hamor-class narration for ch. 38's frame; Potiphar's silence (nothing to report - he is given no speech). TAMAR'S CASE IS SPECIAL: the text gives her dialogue at the roadside and an identification message, and NO defense speech - the pledge objects make her case. Her roadside lines are text dialogue and stage as such; no defense, plea, or explanation speech may be built for her at the burning - the message is all she sends, as written. Direct staging of other REPORTED items follows the standing discipline (flag first, lock when ruled).",
+  "rewrite": "God told Jacob to go up to Bethel and build an altar there, to the God who\nhad appeared to him when he fled from Esau. Jacob ordered his household to put\naway their foreign gods, purify themselves, and change their clothes. They\nhanded over every foreign god they had, and the rings from their ears, and\nJacob buried them under the oak at Shechem. A terror from God fell on the\ncities around them, and no one pursued them. At Bethel Jacob built the altar\nand called the place El-bethel. Rebekah's old nurse Deborah died there and was\nburied under an oak called the Oak of Weeping.\n\nGod appeared to Jacob again and blessed him: \"Your name is Jacob, but you\nwill not be called Jacob anymore — Israel will be your name.\" God Almighty\nwould make him fruitful: a nation, a company of nations, kings from his own\nbody, and the land given to Abraham and Isaac would be his and his\noffspring's. Jacob set up a pillar of stone and poured oil on it.\n\nOn the road from Bethel, Rachel went into hard labor. The midwife told her\nnot to fear — another son. With her last breath Rachel named him Ben-oni, son\nof my sorrow, but his father called him Benjamin. Rachel died and was buried\non the way to Bethlehem, and Jacob set a pillar over her grave, which stands\nthere to this day. Afterward Reuben, the firstborn, lay with Bilhah, his\nfather's concubine — and Israel heard of it. Then Jacob came home to his\nfather Isaac at Mamre. Isaac died at a hundred and eighty, old and full of\ndays, and his sons Esau and Jacob buried him together.\n\nEsau's line is listed next: his wives and sons, his move to the hill country\nof Seir because the land could not hold both brothers' wealth, the people of\nSeir woven into his line, and then the kings of Edom — eight kings who\nreigned in Edom before any king reigned over Israel — and its chiefs.\n\nJoseph was seventeen, tending the flocks with his brothers, and he brought\nhis father a bad report about them. Jacob loved Joseph more than any of his\nother sons, because he was the son of his old age, and he made him a special\nrobe. His brothers saw that their father loved him more than them, and they\nhated him, and could not say a peaceful word to him.\n\nJoseph dreamed a dream and told it to his brothers: \"We were binding sheaves\nin the field, and my sheaf stood up straight, and your sheaves gathered\naround it and bowed down to my sheaf.\" \"Are you going to be king over us?\"\nthey said, and hated him more for his dreams and his words. He dreamed again:\nthe sun, the moon, and eleven stars were bowing down to him. This time he\ntold his father too. Jacob rebuked him — \"Shall I and your mother and your\nbrothers bow to the ground before you?\" — but his brothers were jealous, and\nhis father kept the thing in mind.\n\nJacob sent Joseph from Hebron to check on his brothers pasturing at Shechem.\nA man found him wandering in the fields and told him the brothers had moved\non to Dothan. The brothers saw him coming from far off, in the robe, and\nplotted before he reached them: \"Here comes this dreamer. Let's kill him and\nthrow him in a pit and say a wild animal ate him — and then we'll see what\nbecomes of his dreams.\" Reuben stopped them: no bloodshed — throw him in this\npit in the wilderness, but don't lay a hand on him. Reuben meant to come back\nand rescue him and give him back to their father. When Joseph arrived, they\nstripped off his robe and threw him into the pit, which was empty and dry.\nThen they sat down to eat.\n\nA caravan of Ishmaelite traders came by, heading down to Egypt with gum, balm,\nand myrrh on their camels. Judah said, \"What do we gain by killing our brother\nand covering up his blood? Let's sell him to the Ishmaelites instead, and not\nlay a hand on him — after all, he is our brother, our own flesh.\" His brothers\nlistened. Joseph was pulled up out of the pit and sold for twenty pieces of\nsilver, and taken down to Egypt.\n\nReuben came back to the pit, found it empty, and tore his clothes: \"The boy\nis gone — and me, where can I go?\" The brothers slaughtered a goat and dipped\nthe robe in its blood, and sent it to their father with the words: \"We found\nthis. Please identify whether it is your son's robe or not.\" Jacob knew it:\n\"A wild animal has devoured him. Joseph has been torn to pieces.\" He tore his\nclothes, put sackcloth around his waist, and mourned for his son for many\ndays. All his sons and daughters came to comfort him, and he refused to be\ncomforted: \"I will go down to Sheol to my son, mourning.\" In Egypt, Joseph\nwas sold to Potiphar, Pharaoh's officer, the captain of the guard.\n\nJudah, meanwhile, had left his brothers and married a Canaanite woman, who\nbore him Er, Onan, and Shelah. Judah took a wife for Er named Tamar. Er was\nwicked in God's sight, and God put him to death. Judah told Onan to do a\nbrother's duty and raise up children for Er with Tamar — but Onan knew the\nchildren would not count as his, and whenever he went in to her he spilled\nhis seed on the ground. That displeased God, and God put him to death too.\nJudah told Tamar to stay a widow in her father's house until Shelah grew up —\nthinking, though he didn't say it, that Shelah might die like his brothers.\nTamar went home and waited. Shelah grew up, and she was not given to him.\n\nAfter Judah's own wife died and his mourning was over, he went up to Timnah\nfor the sheep-shearing. Tamar heard. She took off her widow's clothes, veiled\nher face, and sat by the road at the entrance to Enaim. Judah saw her and took\nher for a prostitute, because her face was covered. \"Come, let me come in to\nyou,\" he said — he did not know she was his daughter-in-law. \"What will you\ngive me?\" \"A young goat from the flock.\" \"Then give me a pledge until you\nsend it.\" \"What pledge?\" \"Your signet, your cord, and the staff in your hand.\"\nHe gave them to her, and went in to her, and she became pregnant by him. Then\nshe went home, took off the veil, and put her widow's clothes back on. Judah\nsent the goat with his friend to get the pledge back, but the friend could\nfind no prostitute at Enaim — the men of the place said there had never been\none there. Judah said, \"Let her keep the things. We'd only be laughed at.\"\n\nThree months later Judah was told: \"Your daughter-in-law Tamar has played the\nprostitute, and she is pregnant by it.\" Judah said, \"Bring her out and burn\nher.\" As she was being brought out, she sent her father-in-law a message:\n\"I am pregnant by the man who owns these. Please identify whose these are —\nthe signet, the cord, and the staff.\" Judah recognized them, and said: \"She\nis more righteous than I am, because I did not give her to my son Shelah.\"\nAnd he did not sleep with her again. When her time came, there were twins.\nOne put out a hand, and the midwife tied a scarlet thread around it — \"This\none came out first\" — but he pulled his hand back, and his brother broke out\nfirst: \"What a breach you've made for yourself!\" He was named Perez, Breach.\nThen came the brother with the scarlet thread, named Zerah.\n\nIn Egypt, everything Joseph touched in Potiphar's house prospered, because\nthe LORD was with him — the phrase runs through the chapter like a refrain.\nPotiphar saw it and put Joseph in charge of his whole house, and God blessed\nthe Egyptian's house and fields for Joseph's sake. Potiphar stopped worrying\nabout anything except the food he ate.\n\nJoseph was handsome, and after a while his master's wife looked at him with\ndesire: \"Lie with me.\" Joseph refused: his master had withheld nothing from\nhim except her, because she was his wife — \"How could I do such a great\nwickedness, and sin against God?\" She pressed him day after day, and he would\nnot even stay near her. One day, with no one else in the house, she grabbed\nhis garment — \"Lie with me!\" — and he ran outside, leaving the garment in her\nhand. She called the household servants: \"See — this Hebrew my husband brought\nus has made fools of us. He came in to lie with me, and I screamed, and he ran\nout and left his garment here.\" She kept the garment and told her husband the\nsame story when he came home. Potiphar's anger burned, and he put Joseph in\nthe prison where the king's prisoners were held.\n\nBut the LORD was with Joseph there too, and showed him steadfast love: the\nprison keeper put Joseph in charge of all the prisoners, and stopped\nsupervising anything Joseph handled, because the LORD was with him, and\nwhatever he did, the LORD made it succeed.\n\nPharaoh's chief cupbearer and chief baker offended Pharaoh and were put in\nthe same prison, in Joseph's care. One night both of them dreamed dreams,\neach with its own meaning, and in the morning Joseph found them downcast.\n\"We've had dreams,\" they said, \"and there's no one to interpret them.\"\n\"Don't interpretations belong to God?\" Joseph said. \"Tell me.\" The cupbearer\ntold his: a vine with three branches budding, blossoming, ripening grapes —\nand himself squeezing the grapes into Pharaoh's cup and putting the cup in\nPharaoh's hand. Joseph said: \"The three branches are three days. In three\ndays Pharaoh will lift up your head and put you back in your office, and\nyou'll hand Pharaoh his cup as you used to.\" Then Joseph asked his one favor:\n\"When it goes well with you, remember me. Show me kindness — mention me to\nPharaoh and get me out of this house. I was stolen from the land of the\nHebrews, and here I've done nothing to deserve a pit.\" The baker, encouraged,\ntold his dream: three baskets of baked goods on his head, and birds eating\nPharaoh's food out of the top basket. Joseph said: \"The three baskets are\nthree days. In three days Pharaoh will lift up your head — off of you — and\nhang you on a tree, and the birds will eat your flesh.\"\n\nOn the third day, Pharaoh's birthday, he held a feast and lifted up the heads\nof both men among his servants: the cupbearer got his office back and put the\ncup in Pharaoh's hand, and the baker was hanged — exactly as Joseph had\ninterpreted. But the chief cupbearer did not remember Joseph. He forgot him.",
+  "tensions": [
+    {
+      "name": "Esau's wives do not match across the book",
+      "note": "Ch. 26: Judith daughter of Beeri, and Basemath daughter of Elon. Ch. 28: Mahalath daughter of Ishmael added. Ch. 36: Adah daughter of Elon, Basemath daughter of Ishmael, and Oholibamah daughter of Anah - names and fathers redistributed. All three lists are recorded as given in their units; no merged list is offered - in this episode's genealogy material or anywhere.",
+      "source": "books/genesis/14-joseph-sold-and-in-prison.md section 4"
+    },
+    {
+      "name": "The renaming is spoken twice",
+      "note": "Gen 35:10 repeats 32:28 nearly verbatim, as if new. Whether ch. 35 is a second giving, a confirmation, or a second tradition of the same event, the text presents both in full; the reduction records both and the registry counts one primitive with two provings. The episode stages both givings as the text stages them - Unit 13's at the Jabbok, this unit's at Bethel - without a frame that demotes either.",
+      "source": "books/genesis/14-joseph-sold-and-in-prison.md section 4"
+    },
+    {
+      "name": "Who sold Joseph?",
+      "note": "The beats of 37:25-28 overlap three ways: the brothers agree to sell him to the Ishmaelites at Judah's word; 'Midianite traders passed by' and (in the Hebrew's plain sequence) drew him up and sold him to the Ishmaelites; and 37:36 and 39:1 have the Midianites / the Ishmaelites selling him to Potiphar. Reuben's plan and Judah's plan also sit side by side as two rescues that both fail. The reduction records the actors per verse and does not assign the sale to one party - and the staging keeps the overlap visible rather than casting a single seller.",
+      "source": "books/genesis/14-joseph-sold-and-in-prison.md section 4"
+    },
+    {
+      "name": "'Identify, please' - the formula that convicts twice",
+      "note": "The brothers send Joseph's robe to Jacob with hakker-na, 'please identify' (37:32). Tamar sends Judah's pledge back with the same words (38:25). In both scenes the one addressed is a deceiver being deceived in return, and the identification is the verdict. The repetition is exact in the Hebrew and is logged as one of the book's deliberate echoes - the episode may let the echo sound (same formula, both scenes) without underlining it beyond the text's own repetition.",
+      "source": "books/genesis/14-joseph-sold-and-in-prison.md section 4"
+    },
+    {
+      "name": "Judah's verdict on himself (38:26)",
+      "note": "'She is more righteous than I' is spoken by the man who had just ordered Tamar burned, about the woman who deceived him to obtain the levirate duty he had withheld. The text gives Tamar no defense speech; the pledge objects make it. Recorded as presented - the verdict stands in Judah's mouth, unexpanded; Tamar's case stands on the objects, as the text builds it.",
+      "source": "books/genesis/14-joseph-sold-and-in-prison.md section 4"
+    },
+    {
+      "name": "Joseph's robe",
+      "note": "The Hebrew ketonet passim (37:3) may be a robe of many colors, a long robe with sleeves, or an ornamented tunic; the famous 'many colors' comes through the Greek translation. The narrative weight is the same on any reading - a visible mark of favor - and the uncertainty is logged rather than settled by the rewrite; design copy does not settle it either.",
+      "source": "books/genesis/14-joseph-sold-and-in-prison.md section 4"
+    },
+    {
+      "name": "God's presence and Joseph's circumstances run in opposite directions",
+      "note": "Ch. 39 states 'the LORD was with Joseph' in the house where he is falsely accused and in the prison where he is forgotten. The text does not treat presence as protection from outcomes; the refrain is recorded where the text puts it, including at the bottom of the pit and the prison - the episode keeps the refrain at the bottom, not only at the prospering.",
+      "source": "books/genesis/14-joseph-sold-and-in-prison.md section 4"
+    }
+  ],
+  "fidelity_flags": [
+    "DREAM IS ADDED AT THIS UNIT AND IS ITS CARD - an OBJECT primitive: the candidate was held from Unit 11 until the Joseph material, where dreams stop being only the setting of a speech and become CONTENT THE PLOT TURNS ON. Proved twice here: Joseph's dreams (37:5-10) are the stated cause of the brothers' hatred and the thing the sale is meant to falsify ('we will see what will become of his dreams,' 37:20, in the brothers' own words), and the prisoners' dreams (40:5-8) carry interpretations on which two men's lives turn, with Joseph's rule stated: 'Do not interpretations belong to God?' The card's gloss carries exactly that: dreams as content requiring interpretation, God's to interpret. PHARAOH'S DREAMS (Unit 15, Gen 41) are flagged forward as the third and largest proving - expected, not needed for the addition, and not anticipated in this episode's card.",
+    "RANGE NOTE: this unit's file spans Gen 35:1-40:23 - Bethel, Rachel's and Isaac's deaths, Esau's line, Joseph sold, Judah and Tamar, Potiphar's house, and the prison dreams all belong to ONE unit in the book's division. The episode follows the file's span, not the 35:1-37:1 span of the request that commissioned the extract.",
+    "THE NAME'S SECOND GIVING IS A REPETITION, STAGED AS THE TEXT STAGES IT: 35:10 repeats 32:28 nearly verbatim, as if new. Neither giving is demoted - no 'confirmation ceremony' frame is built around Bethel's, and the Jabbok's is not treated as provisional. The registry counts one primitive, two provings.",
+    "DEBORAH IS NAMED AT HER DEATH (35:8) - the Unit 11 forward flag discharged in the text's own timing: unnamed through ch. 24's episode, named here. Rachel's stolen gods are among the buried foreign gods at 35:2, UNNAMED in the text and unnamed in the episode - the burial is staged without singling them out or staging Rachel's surrender of them, neither of which the text does.",
+    "RACHEL'S DOUBLE NAMING STANDS: Ben-oni in her dying breath, Benjamin from his father - both names in the episode as the text gives them, neither erased, no preference narrated. REUBEN AND BILHAH: 'and Israel heard of it' is the whole beat - no confrontation staged, and the deathbed consequence (49:3-4) NOT imported from Unit 16.",
+    "WHO SOLD JOSEPH IS NOT ASSIGNED: the staging keeps the 37:25-28 overlap visible (Judah's agreed sale to the Ishmaelites; the Midianites drawing him up and selling; 37:36/39:1's sellers) rather than casting a single seller; Reuben's and Judah's plans stand as two rescues that both fail. Jacob's rebuke-and-keeping at the second dream (rebuked him... but kept the saying in mind) stands with both halves staged.",
+    "TAMAR: her roadside negotiation is text dialogue and stages as dialogue; at the burning she sends an IDENTIFICATION MESSAGE AND NO DEFENSE SPEECH - the pledge objects make her case, exactly as the text builds it, and no plea or explanation is invented for her. Er's wickedness is unspecified and stays unspecified. Judah's fear for Shelah is the text's narration, never staged as his speech. Judah's verdict ('She is more righteous than I') is unexpanded - no repentance scene built around it. The 'identify, please' echo (37:32 / 38:25) may sound as the text's own repetition, ununderlined.",
+    "POTIPHAR'S WIFE IS UNNAMED and stays unnamed ('his master's wife'); her account is staged AS her framing - the audience has seen the event - never blurred into narration; Potiphar is given no speech and no staged doubt, the text giving him neither. Joseph's refusal keeps BOTH of the text's arguments (the master's trust; the sin against God). THE REFRAIN STAYS AT THE BOTTOM: 'the LORD was with Joseph' is narrated in the prison as in the prospering house - presence is not staged as protection from outcomes. A registry note for the card-checkers: ch. 39's 'showed him steadfast love' (39:21) is hesed in the NARRATOR's clause, the register the Psalms closure's test watches; the closure's test asks for hesed named as the ground of a divine act in narration - the extract records the instance in place for the registry's file without reopening the candidacy from the show side; the bible2 lane's registry treatment governs, and nothing in the episode's narration builds a hesed motif on it.",
+    "THE UNIT ENDS ON FORGETTING: 'the chief cupbearer did not remember Joseph, but forgot him' - Remember's negative human form, staged flatly as the text states it, Joseph left in prison, no rescue staged or teased inside this unit."
+  ],
+  "registry_snapshot": {
+    "registry_file": "docs/PRIMITIVES.md",
+    "card_primitives": [
+      "Dream"
+    ],
+    "primitives_used": [
+      "God",
+      "Angel",
+      "Human",
+      "King",
+      "Speak",
+      "Bless",
+      "Rename",
+      "Altar",
+      "ParentOf",
+      "Dream",
+      "Kill",
+      "Deceive",
+      "Love",
+      "Remember"
+    ],
+    "candidates_in_play": [
+      "Wrestle (considered at Unit 13, NOT added)",
+      "Test / Provide (still open from Unit 10)"
+    ],
+    "unsettled_identities": [
+      "Who sold Joseph - Ishmaelites / Midianites / the brothers' own handover overlap at 37:25-28 and are not assigned",
+      "The unnamed man who directs Joseph to Dothan (37:15-17)"
+    ]
+  }
+}
