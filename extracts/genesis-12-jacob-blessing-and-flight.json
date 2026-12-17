@@ -1,0 +1,765 @@
+{
+  "book": "genesis",
+  "book_title": "Genesis",
+  "extract_version": 1,
+  "unit": 12,
+  "unit_title": "Jacob: the blessing taken, the ladder, the wives, the flight home",
+  "season": 1,
+  "source_file": "books/genesis/12-jacob-blessing-and-flight.md",
+  "source_range": "Gen 26:1-31:55",
+  "format_note": "Scenes follow the unit file's section-2 structure exactly (7 scenes). NO NEW PRIMITIVES are added in this unit (section 5) - third unit running with NO card primitives designated. Remember receives its THIRD application here (30:22, Rachel) - proved at Unit 9, carded at S1E9, NOT re-carded. Section 3 quotes extensively: the Gerar rebuke in part, the blessing scene's exchanges nearly entire, Esau's cries, the Bethel promise and Jacob's vow, the wedding-morning exchange, the mothers' naming speeches, Rachel's demand and Jacob's answer, and the Mizpah words; the flight negotiations are section-3 reported with content and marked in the dialogue inventory.",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Isaac in Gerar; wells; Esau's wives",
+      "verse_range": "Gen 26:1-35",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Famine (not Abraham's famine). God appears to Isaac: do not go down to Egypt; dwell in the land I tell you; the oath to Abraham will be performed - stars for offspring, these lands, nations blessed - 'because Abraham obeyed my voice and kept my charge, my commandments, my statutes, and my laws' (the covenant history in one verse).",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Do not go down to Egypt; dwell in the land of which I shall tell you. Sojourn in this land, and I will be with you and will bless you, for to you and to your offspring I will give all these lands, and I will establish the oath that I swore to Abraham your father... because Abraham obeyed my voice and kept my charge, my commandments, my statutes, and my laws."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Covenant"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "WIFE-SISTER, THIRD TELLING: Isaac says Rebekah is his sister, fearing death for her beauty. Abimelech, looking out a window, sees Isaac 'LAUGHING' with Rebekah - the Isaac-word again, here in its caressing sense, seen not heard - and rebukes him: someone might have lain with her, bringing guilt on the people. Abimelech charges all his people: whoever touches this man or his wife shall be put to death. (This Abimelech may or may not be Unit 10's - the name can be a throne name; the text does not say. The tellings stay unmerged.)",
+          "dialogue": [
+            {
+              "speaker": "Abimelech",
+              "line": "Behold, she is your wife. How then could you say, 'She is my sister'? ... What is this you have done to us? One of the people might easily have lain with your wife, and you would have brought guilt upon us."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "King",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Isaac sows and reaps a hundredfold; grows rich until the Philistines envy him and stop Abraham's wells with earth. Abimelech sends him away: 'you are much mightier than we.' The wells sequence: Esek (contention), Sitnah (enmity), then REHOBOTH (broad places): 'Now the LORD has made room for us, and we shall be fruitful in the land.'",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "King"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "At Beersheba God appears by night: 'I am the God of Abraham your father. Fear not, for I am with you.' Isaac builds an altar, calls on God's name, pitches his tent; his servants dig a well.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "I am the God of Abraham your father. Fear not, for I am with you. I will bless you and multiply your offspring for my servant Abraham's sake."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Altar",
+            "Fear"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Abimelech comes with his adviser and commander to make a covenant of peace - 'we see plainly that the LORD is with you' - feast, oath, departure in peace. That day Isaac's servants find water: Beersheba. Meanwhile Esau, at 40, marries Judith and Basemath, Hittite women: 'and they made life bitter for Isaac and Rebekah.'",
+          "dialogue": [],
+          "primitives": [
+            "King",
+            "Covenant",
+            "Human"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "The blessing taken",
+      "verse_range": "Gen 27:1-46",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Isaac old, eyes dim. He calls Esau: take your weapons, hunt game, prepare savory food 'such as I love,' so I may bless you before I die. REBEKAH IS LISTENING - and the ORACLE ASYMMETRY (Unit 11's standing flag) is in force: she acts in this scene; Isaac is never staged knowing the oracle, and the text never says he was told.",
+          "dialogue": [
+            {
+              "speaker": "Isaac",
+              "line": "See now, I am old; I do not know the day of my death. Now then, take your weapons, your quiver and your bow, and go out to the field and hunt game for me, and prepare for me delicious food, such as I love, and bring it to me so that I may eat, that my soul may bless you before I die."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Rebekah instructs Jacob: fetch two good young goats; she will prepare the food; Jacob will bring it and receive the blessing. JACOB'S OBJECTION IS PRACTICAL, NOT MORAL: Esau is hairy, I am smooth; my father will feel me, 'and I shall seem to be mocking him and bring a curse on myself, not a blessing.' Rebekah: 'Let your curse be on me, my son; only obey my voice.'",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "Behold, my brother Esau is a hairy man, and I am a smooth man. Perhaps my father will feel me, and I shall seem to be mocking him and bring a curse upon myself and not a blessing."
+            },
+            {
+              "speaker": "Rebekah",
+              "line": "Let your curse be on me, my son; only obey my voice, and go, bring them to me."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Deceive"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Goatskins on Jacob's hands and the smooth of his neck, Esau's best garments on him, the food and bread in his hand. Jacob to Isaac: 'I am Esau your firstborn. I have done as you told me... eat of my game, that your soul may bless me.'",
+          "dialogue": [
+            {
+              "speaker": "Jacob (as Esau)",
+              "line": "I am Esau your firstborn. I have done as you told me; now sit up and eat of my game, that your soul may bless me."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Deceive",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "ISAAC'S CHECKS FAIL ONE BY ONE: 'How is it that you have found it so quickly?' - 'Because the LORD your God granted me success.' 'Come near, that I may feel you.' - 'THE VOICE IS JACOB'S VOICE, BUT THE HANDS ARE THE HANDS OF ESAU.' He blesses him (the preliminary blessing of 27:23 in the text), then asks once more: 'Are you really my son Esau?' - 'I am.' He eats, drinks wine, asks a kiss, smells the garments - 'See, the smell of my son is as the smell of a field that the LORD has blessed' - and speaks THE BLESSING: dew of heaven, fatness of earth, plenty of grain and wine; peoples serve you, nations bow; be lord over your brothers; 'Cursed be everyone who curses you, and blessed be everyone who blesses you' (the Unit 8 promise, now spoken by Isaac over Jacob).",
+          "dialogue": [
+            {
+              "speaker": "Isaac",
+              "line": "How is it that you have found it so quickly, my son?"
+            },
+            {
+              "speaker": "Jacob",
+              "line": "Because the LORD your God granted me success."
+            },
+            {
+              "speaker": "Isaac",
+              "line": "Come near, that I may feel you, my son, to know whether you are really my son Esau or not... The voice is Jacob's voice, but the hands are the hands of Esau... Are you really my son Esau?"
+            },
+            {
+              "speaker": "Jacob",
+              "line": "I am."
+            },
+            {
+              "speaker": "Isaac (the blessing)",
+              "line": "See, the smell of my son is as the smell of a field that the LORD has blessed! May God give you of the dew of heaven and of the fatness of the earth and plenty of grain and wine. Let peoples serve you, and nations bow down to you. Be lord over your brothers, and may your mother's sons bow down to you. Cursed be everyone who curses you, and blessed be everyone who blesses you!"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Bless",
+            "Deceive"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Jacob has barely left when Esau comes in with his food. Isaac TREMBLES VIOLENTLY: 'Who was it then that hunted game and brought it to me... and I blessed him? Yes, and HE SHALL BE BLESSED.' The blessing, once spoken, is not recalled - Isaac himself states its irreversibility.",
+          "dialogue": [
+            {
+              "speaker": "Isaac",
+              "line": "Who was it then that hunted game and brought it to me, and I ate it all before you came, and I blessed him? Yes, and he shall be blessed."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "Esau cries out 'with an exceedingly great and bitter cry': 'Bless me, even me also, O my father!' - 'Your brother came with deceit and has taken away your blessing.' Esau: 'Is he not rightly named Jacob (he cheats/supplants)? He has cheated me these two times: he took away my birthright, and behold, now he has taken away my blessing.' - 'Have you not reserved a blessing for me?' Isaac: 'Behold, I have made him lord over you... What then can I do for you, my son?' Esau lifts his voice and WEEPS.",
+          "dialogue": [
+            {
+              "speaker": "Esau",
+              "line": "Bless me, even me also, O my father!"
+            },
+            {
+              "speaker": "Isaac",
+              "line": "Your brother came with deceit and has taken away your blessing."
+            },
+            {
+              "speaker": "Esau",
+              "line": "Is he not rightly named Jacob? For he has cheated me these two times. He took away my birthright, and behold, now he has taken away my blessing. Have you not reserved a blessing for me?"
+            },
+            {
+              "speaker": "Isaac",
+              "line": "Behold, I have made him lord over you, and all his brothers I have given to him for servants, and with grain and wine I have sustained him. What then can I do for you, my son?"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "Isaac's word over Esau: 'Behold, away from the fatness of the earth shall your dwelling be, and away from the dew of heaven on high. By your sword you shall live, and you shall serve your brother; but when you grow restless you shall break his yoke from your neck.' (THE HEBREW PERMITS THE OPPOSITE FIRST READING - 'OF the fatness of the earth shall your dwelling be.' Translations divide; section 3 uses 'away from,' section 4 carries the other - section 4 data.)",
+          "dialogue": [
+            {
+              "speaker": "Isaac",
+              "line": "Behold, away from the fatness of the earth shall your dwelling be, and away from the dew of heaven on high. By your sword you shall live, and you shall serve your brother; but when you grow restless you shall break his yoke from your neck."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 8,
+          "text": "Esau hates Jacob and plans: when the days of mourning for my father are soon, 'then I will kill my brother Jacob.' Rebekah hears, warns Jacob, sends him to Laban in Haran 'until your brother's anger turns away... Why should I be bereft of you both in one day?' REBEKAH'S STATED REASON TO ISAAC IS DIFFERENT: 'I loathe my life because of the Hittite women. If Jacob marries one of them, what good will my life be to me?' BOTH MOTIVES ARE IN THE TEXT; neither cancels the other (section 4) - and the second produces Isaac's knowing blessing of Scene 3, which the first could not have.",
+          "dialogue": [
+            {
+              "speaker": "Rebekah (to Jacob)",
+              "line": "Behold, your brother Esau comforts himself about you by planning to kill you. Now therefore, my son, obey my voice. Arise, flee to Laban my brother in Haran, and stay with him a while, until your brother's fury turns away... Why should I be bereft of you both in one day?"
+            },
+            {
+              "speaker": "Rebekah (to Isaac)",
+              "line": "I loathe my life because of the daughters of Heth. If Jacob marries one of the daughters of Heth like these, one of the women of the land, what good will my life be to me?"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "Sent with the blessing; the ladder at Bethel",
+      "verse_range": "Gen 28:1-22",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Isaac calls Jacob, BLESSES HIM KNOWINGLY this time, and charges him: no Canaanite wife; go to Paddan-aram, to Bethuel's house, take a wife from Laban's daughters. 'God Almighty bless you and make you fruitful... that you may become a company of peoples... the land of your sojournings, which God gave to Abraham.' Jacob goes. (Two blessings of Jacob stand in the record: the taken one of Scene 2 and this given one - neither is retracted or merged.)",
+          "dialogue": [
+            {
+              "speaker": "Isaac",
+              "line": "You shall not take a wife from the daughters of Canaan. Arise, go to Paddan-aram to the house of Bethuel your mother's father, and take as your wife from there one of the daughters of Laban your mother's brother. God Almighty bless you and make you fruitful and multiply you, that you may become a company of peoples. May he give the blessing of Abraham to you and to your offspring with you, that you may take possession of the land of your sojournings that God gave to Abraham!"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Bless",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Esau, learning that Canaanite women displease Isaac, goes to Ishmael and marries Mahalath, Ishmael's daughter, in addition to his wives.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "ParentOf"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "THE LADDER: Jacob sleeps on the road at a place he does not yet know, a stone for a pillow. He dreams: a stairway set on earth, its top reaching heaven; angels of God ascending and descending on it; and the LORD standing above it - OR BESIDE HIM; the Hebrew permits both (section 4) - speaking the promise WHOLE: the land you lie on, to you and your offspring; offspring as the dust of the earth, spreading west, east, north, south; in you and your offspring all families of earth blessed; 'Behold, I am with you and will keep you wherever you go, and will bring you back to this land. For I will not leave you until I have done what I have promised you.' (Dream here carries a Speak beat, as every instance so far - the Dream candidate remains deferred, section 5.)",
+          "dialogue": [
+            {
+              "speaker": "God (in the dream)",
+              "line": "I am the LORD, the God of Abraham your father and the God of Isaac. The land on which you lie I will give to you and to your offspring. Your offspring shall be like the dust of the earth, and you shall spread abroad to the west and to the east and to the north and to the south, and in you and your offspring shall all the families of the earth be blessed. Behold, I am with you and will keep you wherever you go, and will bring you back to this land. For I will not leave you until I have done what I have promised you."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Human"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Jacob wakes: 'Surely the LORD is in this place, and I did not know it.' Afraid: 'How awesome is this place! This is none other than the house of God, and this is the gate of heaven.' He sets the stone up as a pillar, pours oil on it, names the place BETHEL ('house of God') - the city was Luz.",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "Surely the LORD is in this place, and I did not know it. How awesome is this place! This is none other than the house of God, and this is the gate of heaven."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Fear"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "JACOB'S VOW, STATED AS A CONDITION: 'If God will be with me and will keep me in this way that I go, and will give me bread to eat and clothing to wear, so that I come again to my father's house in peace, THEN the LORD shall be my God, and this stone... shall be God's house. And of all that you give me I will give a full tenth to you.' Against God's UNCONDITIONAL promise of the night before (28:15), the vow keeps its IF - the two speeches stand back to back with different shapes (section 4).",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "If God will be with me and will keep me in this way that I go, and will give me bread to eat and clothing to wear, so that I come again to my father's house in peace, then the LORD shall be my God, and this stone, which I have set up for a pillar, shall be God's house. And of all that you give me I will give a full tenth to you."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Covenant"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "Rachel at the well; Leah given; Rachel given",
+      "verse_range": "Gen 29:1-30",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Jacob comes to the land of the people of the east: a well, three flocks, a GREAT STONE on the well's mouth. The shepherds are from Haran; they know Laban; 'he is well.' Rachel is coming with the sheep - she is a shepherdess.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Rachel arrives; Jacob rolls the stone from the well's mouth ALONE, waters Laban's flock, kisses Rachel, WEEPS ALOUD, and tells her who he is: her father's relative, Rebekah's son. She runs and tells her father.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Love"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Laban runs, embraces, kisses, brings him in: 'Surely you are my bone and my flesh!' A month passes. Laban: name your wages. Jacob: 'I will serve you seven years for your younger daughter Rachel.' (Leah, the elder, has eyes described as weak/soft - section 3 uses 'soft'; Rachel is beautiful in form and face; Jacob loves Rachel.)",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "I will serve you seven years for your younger daughter Rachel."
+            },
+            {
+              "speaker": "Laban",
+              "line": "It is better that I give her to you than that I should give her to any other man; stay with me."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Jacob serves seven years, 'and they seemed to him but a few days because of the love he had for her.'",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Love"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "THE DECEIVER DECEIVED: the wedding feast; in the evening Laban brings LEAH to Jacob, and he goes in to her. In the morning: 'BEHOLD, IT WAS LEAH.' Jacob: 'What is this you have done to me? Did I not serve with you for Rachel? Why then have you DECEIVED me?' Laban: 'It is not so done in our country, to give the younger before the firstborn. Fulfill the week of this one, and we will give you the other also, for another seven years of service.' The symmetry - Jacob displacing a firstborn, then displaced BY the firstborn rule - is the text's construction, logged, NOT PREACHED (section 4). Jacob fulfills the week; Rachel is given; he loves Rachel more than Leah; he serves another seven years.",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "What is this you have done to me? Did I not serve with you for Rachel? Why then have you deceived me?"
+            },
+            {
+              "speaker": "Laban",
+              "line": "It is not so done in our country, to give the younger before the firstborn. Fulfill the week of this one, and we will give you the other also, in return for serving me another seven years."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Deceive",
+            "Speak"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "title": "The children of the two wives and two maids",
+      "verse_range": "Gen 29:31-30:24",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "'When the LORD saw that Leah was HATED, he opened her womb, but Rachel was BARREN.' THE NAMING SPEECHES ARE THE REDUCTION'S DATA - each name is a sentence spoken by its mother, and section 3 quotes them in turn: LEAH: Reuben - 'The LORD has looked upon my affliction; now my husband will love me.' Simeon - 'The LORD has heard that I am hated.' Levi - 'Now this time my husband will be attached to me.' Judah - 'This time I will praise the LORD.'",
+          "dialogue": [
+            {
+              "speaker": "Leah",
+              "line": "The LORD has looked upon my affliction; now my husband will love me. / The LORD has heard that I am hated. / Now this time my husband will be attached to me, because I have borne him three sons. / This time I will praise the LORD."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Human",
+            "Barren",
+            "ParentOf"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Rachel, barren, envies her sister: 'Give me children, or I shall die!' Jacob's anger burns: 'Am I in the place of God, who has withheld from you the fruit of the womb?' She gives her maid BILHAH: 'she shall bear on my knees, that I too may have children through her.' Bilhah: Dan - 'God has judged me and heard my voice' (Rachel's naming). Naphtali - 'With mighty wrestlings I have wrestled with my sister and have prevailed' (Rachel's naming).",
+          "dialogue": [
+            {
+              "speaker": "Rachel",
+              "line": "Give me children, or I shall die!"
+            },
+            {
+              "speaker": "Jacob",
+              "line": "Am I in the place of God, who has withheld from you the fruit of the womb?"
+            },
+            {
+              "speaker": "Rachel (namings)",
+              "line": "God has judged me and also heard my voice and given me a son. / With mighty wrestlings I have wrestled with my sister and have prevailed."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Barren"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Leah gives her maid ZILPAH: Gad - 'Good fortune has come!' Asher - 'Happy am I! Women will call me blessed.' (Leah's namings over Zilpah's sons.)",
+          "dialogue": [
+            {
+              "speaker": "Leah (namings)",
+              "line": "Good fortune has come! / Happy am I, for women will call me blessed."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "ParentOf"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "THE MANDRAKES: Reuben finds mandrakes in the wheat harvest; Rachel asks for some; Leah: 'Is it a small matter that you have taken my husband? And would you take my son's mandrakes also?' Rachel trades: Jacob will lie with Leah that night, for the mandrakes. Leah goes out to meet him: 'You must come in to me, for I have hired you with my son's mandrakes.' Issachar - 'God has given me my wages, because I gave my servant to my husband.' Zebulun - 'God has endowed me with a good endowment; now my husband will honor me.' Then a daughter, DINAH - named WITHOUT a naming speech in the text; none is invented for her.",
+          "dialogue": [
+            {
+              "speaker": "Leah",
+              "line": "Is it a small matter that you have taken my husband? And would you take my son's mandrakes also?"
+            },
+            {
+              "speaker": "Rachel",
+              "line": "Then he may lie with you tonight in exchange for your son's mandrakes."
+            },
+            {
+              "speaker": "Leah",
+              "line": "You must come in to me, for I have hired you with my son's mandrakes."
+            },
+            {
+              "speaker": "Leah (namings)",
+              "line": "God has given me my wages, because I gave my servant to my husband. / God has endowed me with a good endowment; now my husband will honor me, since I have borne six sons."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "ParentOf"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "'Then God REMEMBERED Rachel, and God listened to her and opened her womb' (30:22 - Remember's THIRD application: 8:1 Noah, 19:29 Abraham, here Rachel; the Unit 9 addition proved across three units). Joseph: 'God has taken away my reproach'; and she adds: 'The LORD shall add to me another son.'",
+          "dialogue": [
+            {
+              "speaker": "Rachel",
+              "line": "God has taken away my reproach... The LORD shall add to me another son."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Remember",
+            "Human",
+            "ParentOf"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "title": "Jacob's wages become flocks; Laban's face changes",
+      "verse_range": "Gen 30:25-43",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "After Joseph's birth Jacob asks to go home: 'Give me my wives and my children... you know the service I have given you.' Laban: 'I have learned by divination that the LORD has blessed me because of you. Name your wages.'",
+          "dialogue": [
+            {
+              "speaker": "Laban",
+              "line": "If I have found favor in your eyes, I have learned by divination that the LORD has blessed me because of you. Name your wages, and I will give it."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "The wage agreement: Jacob keeps Laban's flock; every speckled, spotted, and dark sheep and goat is his wage - 'so my honesty will answer for me later.' THAT DAY LABAN HIMSELF removes all the speckled, spotted, and dark animals and puts them in his sons' hands, three days' journey away, leaving Jacob the plain flock.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Deceive"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "THE RODS: Jacob sets peeled rods of poplar, almond, and chestnut - white stripes exposed - in the watering troughs where the flock mates; the strong animals bear speckled, spotted, streaked young; facing the feebler he does not set the rods, 'so the feebler would be Laban's and the stronger Jacob's.' THE TEXT PRESENTS THE MECHANISM WITHOUT COMMENT - and Jacob's own later account (31:7-12) credits God and a dream, not the rods. Both explanations stand, unchosen (section 4).",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Jacob grows exceedingly prosperous. Laban's sons: 'Jacob has taken all that was our father's.' Jacob sees Laban's face: 'it was not toward him as before.'",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "title": "The flight, the pursuit, the covenant at Mizpah",
+      "verse_range": "Gen 31:1-55",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "God: 'Return to the land of your fathers and to your kindred, and I will be with you.' Jacob calls Rachel and Leah to the field and recounts the case: their father's face changed; 'the God of my father has been with me'; Laban changed his wages ten times and God did not permit harm; and in a DREAM the angel of God showed him the mating flock - streaked, speckled, mottled rams - 'for I have seen all that Laban is doing to you... I am the God of Bethel, where you anointed a pillar.'",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Return to the land of your fathers and to your kindred, and I will be with you."
+            },
+            {
+              "speaker": "Jacob (to his wives)",
+              "line": "You know that I have served your father with all my strength, yet your father has cheated me and changed my wages ten times. But God did not permit him to harm me... the angel of God spoke to me in the dream... 'I have seen all that Laban is doing to you. I am the God of Bethel, where you anointed a pillar, where you made a vow to me.'"
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "RACHEL AND LEAH ANSWER TOGETHER: 'Is there any portion or inheritance left to us in our father's house? Are we not regarded by him as foreigners? For he has sold us, and he has indeed devoured our money... All the wealth that God has taken away from our father belongs to us and to our children. Now then, whatever God has said to you, do.' THE WIVES' VERDICT sides with Jacob against their own father (section 4).",
+          "dialogue": [
+            {
+              "speaker": "Rachel and Leah (together)",
+              "line": "Is there any portion or inheritance left to us in our father's house? Are we not regarded by him as foreigners? For he has sold us, and he has indeed devoured our money. All the wealth that God has taken away from our father belongs to us and to our children. Now then, whatever God has said to you, do it."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Jacob rises, sets his children and wives on camels, drives all his livestock ahead, and flees across the Euphrates toward Gilead - WITHOUT TELLING LABAN. RACHEL STEALS HER FATHER'S HOUSEHOLD GODS - Jacob does not know (the knowledge asymmetry of this scene is his).",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Deceive"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "On the third day Laban is told; he pursues seven days and overtakes Jacob in Gilead. But God comes to Laban IN A DREAM BY NIGHT: 'Take care that you say not a word to Jacob, either good or bad.'",
+          "dialogue": [
+            {
+              "speaker": "God (in a dream)",
+              "line": "Take care that you say not a word to Jacob, either good or bad."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "King"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Laban's charges: why did you flee secretly and deceive me; I would have sent you away with mirth and songs; you did not let me kiss my sons and daughters; 'and why did you steal my gods?' Jacob: because I feared you would take your daughters by force. As for the gods: 'ANYONE WITH WHOM YOU FIND YOUR GODS SHALL NOT LIVE' - JACOB DOES NOT KNOW RACHEL HAS THEM. The oath is spoken in ignorance and is not softened by the narration.",
+          "dialogue": [
+            {
+              "speaker": "Laban",
+              "line": "What have you done, that you have tricked me and driven away my daughters like captives of the sword? Why did you flee secretly and trick me, and did not tell me, so that I might have sent you away with mirth and songs, with tambourine and lyre? And why did you not permit me to kiss my sons and my daughters? Now you have done foolishly... and why did you steal my gods?"
+            },
+            {
+              "speaker": "Jacob",
+              "line": "Because I was afraid, for I thought that you would take your daughters by force from me. Anyone with whom you find your gods shall not live."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "Laban searches Jacob's tent, Leah's tent, the two maidservants' tents, then Rachel's. She has put the gods in the camel's saddle and SITS ON THEM: 'Let not my lord be angry that I cannot rise before you, for the way of women is upon me.' He searches and does not find them. Rachel's line is her only speech of the flight - practical, in-scene, and it works.",
+          "dialogue": [
+            {
+              "speaker": "Rachel",
+              "line": "Let not my lord be angry that I cannot rise before you, for the way of women is upon me."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Deceive",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "JACOB'S TWENTY-YEAR LEDGER, now angry, in his own case: fourteen years for the two daughters, six for the flock; torn animals he bore himself; theft by day or night charged to him; heat consumed him by day, cold by night, sleep fled his eyes. 'If the God of my father, the God of Abraham and the FEAR OF ISAAC, had not been on my side, surely now you would have sent me away empty-handed. God has seen my affliction and the labor of my hands and rebuked you last night.'",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "These twenty years I have been with you. Your ewes and female goats have not miscarried, and I have not eaten the rams of your flocks. What was torn by wild beasts I did not bring to you. I bore the loss of it myself. From my hand you required it, whether stolen by day or stolen by night. There I was: by day the heat consumed me, and the cold by night, and my sleep fled from my eyes... If the God of my father, the God of Abraham and the Fear of Isaac, had not been on my side, surely now you would have sent me away empty-handed. God has seen my affliction and the labor of my hands and rebuked you last night."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Fear"
+          ]
+        },
+        {
+          "beat": 8,
+          "text": "Laban: 'These daughters are my daughters... yet what can I do this day?' He proposes a COVENANT. Stones, a heap; Jacob sets up a pillar. Laban names it in Aramaic, Jacob in Hebrew - Jegar-sahadutha / Galeed, 'heap of witness' - and MIZPAH, 'watchpost': 'May the LORD watch between you and me, when we are out of one another's sight. If you oppress my daughters, or if you take other wives... although no man is with us, see, God is witness between you and me.' THE COVENANT IS MADE BETWEEN TWO MEN WHOSE ACCOUNTS OF THE SAME TWENTY YEARS DO NOT AGREE - its central clause is that God, not either of them, will watch (section 4).",
+          "dialogue": [
+            {
+              "speaker": "Laban",
+              "line": "This heap is a witness, and the pillar is a witness... may the LORD watch between you and me, when we are out of one another's sight. If you oppress my daughters, or if you take other wives besides my daughters, although no man is with us, see, God is witness between you and me."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Covenant",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 9,
+          "text": "Jacob swears by the Fear of Isaac, offers a sacrifice on the mountain, calls his kinsmen to eat bread. They eat and spend the night. Early in the morning Laban rises, kisses his grandchildren and daughters, blesses them, and returns home. Jacob goes on his way - and the angels of God meet him; he names the place MAHANAIM, 'two camps.' (The scene opens Unit 13.)",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Sacrifice",
+            "Bless",
+            "Angel"
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogue_inventory": "SEE_SCENES: this unit's speech is inventoried inside the scenes array (each beat's dialogue array), because the unit's speeches are too many and too load-bearing to duplicate safely in a second list. The section-3 quotation map is: QUOTED in section 3 - Abimelech's Gerar rebuke in part; Isaac's summons to Esau; Jacob's objection and Rebekah's 'Let your curse be on me'; the blessing scene's exchanges (the speed question, the voice/hands verdict, 'Are you really my son Esau?' / 'I am,' the smell line and the blessing entire); Isaac's trembling verdict; Esau's cries and Isaac's answers entire; the word over Esau; Rebekah's two speeches (to Jacob, to Isaac); Isaac's knowing blessing and charge; the Bethel promise entire and Jacob's waking words and CONDITIONAL vow entire; Jacob's seven-years offer; the wedding-morning exchange entire; the naming speeches entire (Leah's four, Rachel's two over Bilhah, Leah's two over Zilpah, the mandrake exchange, Leah's two after); Rachel's 'Give me children, or I shall die!' and Jacob's answer; Laban's divination admission in part; the wives' joint answer in substance; Rachel's saddle line in substance; Jacob's twenty-year ledger in substance; the Mizpah words in part. REPORTED in section 3 - God's Gerar word to Isaac (reported with the Abraham-obedience clause quoted in substance); the Beersheba night word (reported with content); Laban's 'bone and flesh' greeting (reported with a quoted fragment in section 3's flow); the shepherds' well-side exchanges; God's flight command (reported, then quoted by Jacob to his wives); Laban's charges (reported in substance); Laban's covenant proposal and parting (reported). Direct staging of any REPORTED item follows the standing reported-to-direct discipline (flag first, lock when ruled).",
+  "rewrite": "When famine came again, God told Isaac not to go down to Egypt, but to stay\nin the land he would be shown: the oath sworn to Abraham would hold — his\noffspring like the stars, these lands given to them, all nations blessed\nthrough them — because Abraham had obeyed God's voice. Isaac settled in\nGerar, and there he did what his father had done: he said Rebekah was his\nsister, fearing he would be killed for her beauty. King Abimelech, looking\nout of a window, saw Isaac caressing Rebekah, and called him in: \"Behold, she\nis your wife! How could you say she is my sister? One of the people might\neasily have lain with her, and you would have brought guilt on us.\" Isaac\nsaid he had feared for his life. Abimelech ordered his whole people: whoever\ntouches this man or his wife will be put to death.\n\nIsaac sowed in that land and reaped a hundredfold the same year, and grew so\nrich that the Philistines envied him and stopped up his father's wells with\nearth. Abimelech asked him to move away — \"you are much mightier than we\" —\nand in the valley Isaac's servants dug again: one well quarreled over, named\nContention; a second, named Enmity; a third with no quarrel, named Rehoboth:\n\"Now the LORD has made room for us.\" At Beersheba God appeared to him by\nnight — \"I am the God of Abraham your father; fear not, for I am with you\" —\nand Isaac built an altar and called on God's name. Abimelech came there to\nmake a covenant of peace, saying, \"We see plainly that the LORD is with you,\"\nand they feasted and swore and parted in peace. Meanwhile Esau, at forty, had\nmarried two Hittite women, and they made life bitter for Isaac and Rebekah.\n\nIsaac was old and his eyes were dim. He called Esau: \"Take your bow and\nquiver, hunt game for me, make me the savory food I love, and bring it to me,\nso that I may bless you before I die.\" Rebekah was listening. She sent Jacob\nfor two young goats and made the food herself, put Esau's best clothes on\nJacob, and covered his smooth hands and neck with goatskins. Jacob objected\nonly that his father might feel him and curse him for mocking. \"Let your\ncurse be on me, my son,\" she said. \"Only obey my voice.\"\n\nJacob went in: \"I am Esau your firstborn. I have done as you told me. Sit up\nand eat of my game, that your soul may bless me.\" Isaac wondered at the speed\nof it. \"Because the LORD your God granted me success,\" said Jacob. Isaac felt\nhim: \"The voice is Jacob's voice, but the hands are the hands of Esau.\" He\nate, and drank, and asked for a kiss, and smelled the clothes — \"the smell of\na field the LORD has blessed\" — and blessed him: dew of heaven, fatness of\nearth, grain and wine in plenty; peoples serving him, nations bowing; lord\nover his brothers; cursed be who curses him, blessed be who blesses him.\n\nJacob had barely gone out when Esau came in with his food. Isaac trembled\nviolently. \"Who was it that hunted game and brought it to me, and I ate it\nall before you came, and I blessed him? Yes — and he shall be blessed.\" Esau\ncried out with a great and bitter cry: \"Bless me — me also, my father!\"\n\"Your brother came in with deceit, and has taken your blessing.\" \"Is he not\nrightly named Jacob — the cheat? He has cheated me twice: he took my\nbirthright, and now he has taken my blessing. Have you not saved a blessing\nfor me?\" \"I have made him lord over you, and given him all his brothers as\nservants, and filled his store with grain and wine. What can I do for you,\nmy son?\" Esau wept aloud. The word Isaac finally spoke over him was a shadow\nof the blessing: far from the fatness of the earth and the dew of heaven his\ndwelling would be; he would live by his sword and serve his brother — but\nwhen he grew restless, he would break the yoke from his neck.\n\nEsau hated Jacob and planned to kill him once their father was mourned.\nRebekah heard it and sent Jacob away to her brother Laban in Haran until the\nanger cooled — \"Why should I lose you both in one day?\" To Isaac she gave a\ndifferent reason: she loathed her life because of the Hittite wives, and if\nJacob married one of them, her life would not be worth living.\n\nSo Isaac himself called Jacob, blessed him knowingly, and sent him to\nPaddan-aram to take a wife from Laban's daughters, with the whole promise\nspoken over him again: fruitfulness, a company of peoples, the land God gave\nAbraham. Esau, seeing that Canaanite women displeased his father, went and\nmarried a daughter of Ishmael besides.\n\nOn the road Jacob slept with a stone for his pillow, in a place he did not\nknow. He dreamed of a stairway standing on the earth with its top in heaven,\nand angels of God going up and down on it, and the LORD standing over it,\nspeaking the promise whole: this land to you and your offspring; your\noffspring like the dust of the earth, spreading in every direction; all\nfamilies of earth blessed in you; \"I am with you and will keep you wherever\nyou go, and will bring you back to this land. I will not leave you until I\nhave done what I promised.\" Jacob woke up afraid: \"Surely the LORD is in\nthis place, and I did not know it. How awesome is this place — this is the\nhouse of God, and the gate of heaven.\" He set up the stone, poured oil on it,\nand named the place Bethel, house of God. Then he made a vow, and the vow was\na condition: \"If God will be with me, and keep me on this road, and give me\nbread to eat and clothes to wear, and I come back to my father's house in\npeace — then the LORD shall be my God, this stone shall be God's house, and\nof everything you give me, I will give you a tenth.\"\n\nIn Haran, at a well covered by a great stone, Jacob met shepherds who knew\nLaban — and then Rachel came with her father's sheep, for she was a\nshepherdess. Jacob rolled the stone away by himself, watered the flock,\nkissed Rachel, and wept out loud, and told her he was her relative, Rebekah's\nson. Laban ran to meet him: \"Surely you are my bone and my flesh!\" After a\nmonth Laban asked his wages. Jacob said: \"I will serve you seven years for\nyour younger daughter Rachel.\" Rachel was beautiful; her elder sister Leah's\neyes were soft. Laban agreed — better to give her to Jacob than to another\nman. Jacob served the seven years, and they seemed to him only a few days,\nbecause he loved her.\n\nAt the wedding feast, in the evening, Laban brought Leah to him instead. In\nthe morning, behold — it was Leah. \"What is this you have done to me?\" Jacob\nsaid. \"Didn't I serve you for Rachel? Why have you deceived me?\" Laban\nanswered: \"It is not done in our place, to give the younger before the\nfirstborn. Finish this one's week, and we will give you Rachel too — for\nseven more years.\" Jacob did so, and married Rachel, and loved Rachel more\nthan Leah, and served another seven years.\n\nGod saw that Leah was hated, and opened her womb; Rachel was barren. Leah\nbore Reuben — \"The LORD has seen my affliction; now my husband will love me.\"\nThen Simeon — \"The LORD has heard that I am hated.\" Then Levi — \"Now my\nhusband will be attached to me.\" Then Judah — \"This time I will praise the\nLORD.\" Rachel, desperate, said to Jacob, \"Give me children, or I die!\" Jacob\nwas angry: \"Am I in the place of God, who has kept children from you?\" She\ngave him her maid Bilhah, who bore Dan — \"God has judged me and heard my\nvoice\" — and Naphtali — \"I have wrestled mightily with my sister, and won.\"\nLeah gave her maid Zilpah, who bore Gad — \"Good fortune!\" — and Asher —\n\"Happy am I; women will call me blessed.\" When Reuben brought home mandrakes\nfrom the wheat field, Rachel bargained for some of them with a night of\nJacob's company, and Leah met him at evening: \"You must come in to me — I\nhave hired you with my son's mandrakes.\" She bore Issachar — \"God has given\nme my wages\" — and Zebulun — \"God has given me a good gift; now my husband\nwill honor me\" — and a daughter, Dinah. Then God remembered Rachel, and\nlistened to her, and opened her womb. She bore Joseph: \"God has taken away my\nreproach — may the LORD add another son to me.\"\n\nJacob asked to go home. Laban begged him to name his wages, admitting he had\nlearned by divination that God had blessed him because of Jacob. The bargain\nwas struck: every speckled, spotted, or dark animal born to Laban's flock\nwould be Jacob's wage. That same day Laban removed every animal already\nspeckled, spotted, or dark and put them three days' journey away in his sons'\ncare. Jacob set peeled rods — poplar, almond, chestnut, striped white — in\nthe watering troughs where the strong animals mated, and the strong bore\nspeckled and spotted young, and Jacob grew immensely rich, with flocks,\nservants, camels, and donkeys. Laban's sons began to say Jacob had taken\neverything that was their father's, and Laban's face toward Jacob was not as\nit had been.\n\nGod said: \"Return to the land of your fathers, and I will be with you.\" Jacob\ncalled Rachel and Leah out to the field and laid out the whole case — their\nfather's changed face, the wages changed ten times, the dream at the troughs\nin which God showed him the streaked and speckled rams and said, \"I have seen\nall that Laban is doing to you.\" His wives answered together: their father\nhad treated them as foreigners, sold them, and used up their money; whatever\nGod had said, Jacob should do. So Jacob loaded his wives and children on\ncamels, drove his livestock ahead, and crossed the river toward Gilead\nwithout a word to Laban. Rachel, unknown to Jacob, stole her father's\nhousehold gods.\n\nLaban pursued for seven days. The night before he caught them, God came to\nhim in a dream: \"Take care you say nothing to Jacob, good or bad.\" Laban's\ncharges poured out anyway — the secret flight, the stolen farewell, the\nstolen gods. Jacob answered the flight charge (he had feared Laban would take\nhis daughters by force) and, not knowing about Rachel, swore that whoever had\nthe gods would not live. Laban searched tent after tent and found nothing:\nRachel had hidden the gods in her camel's saddle and was sitting on them,\napologizing that she could not rise, because the way of women was upon her.\nThen Jacob turned accuser, and read out twenty years: fourteen for the\ndaughters, six for the flock; every torn animal charged to him; heat by day,\ncold by night, sleep gone from his eyes. \"If the God of my father — the God\nof Abraham and the Fear of Isaac — had not been with me, you would have sent\nme away empty. God saw my affliction and the work of my hands, and rebuked\nyou last night.\"\n\nLaban answered: the daughters are my daughters, the children my children —\n\"yet what can I do to them today?\" They made a covenant instead: a heap of\nstones and a pillar, named in two languages — Galeed, heap of witness;\nMizpah, watchpost: \"May the LORD watch between you and me when we are out of\neach other's sight. If you mistreat my daughters, or take other wives —\nthough no man is with us, God is witness between you and me.\" Jacob swore by\nthe Fear of Isaac, sacrificed on the mountain, and fed his kinsmen. In the\nmorning Laban kissed his daughters and grandchildren, blessed them, and went\nhome. Jacob went on his way, and the angels of God met him, and he called the\nplace Mahanaim — two camps.",
+  "tensions": [
+    {
+      "name": "Wife-sister, third telling (26:7-11)",
+      "note": "The same device, now with Isaac - and this Abimelech may or may not be Unit 10's (the name can be a throne name; the text does not say, and the episode does not settle it). Isaac's version is the only one caught BEFORE the woman is taken, and the only one where the king's rebuke is backed by a death-penalty protection order. Three tellings, three different shapes; all three stay unmerged.",
+      "source": "books/genesis/12-jacob-blessing-and-flight.md section 4"
+    },
+    {
+      "name": "The deceiver deceived",
+      "note": "Jacob takes the blessing by Deceive (ch. 27) and is taken by Deceive in the marriage bed (29:25 - his own word to Laban: 'why have you deceived me?'). Laban's defense is custom - 'not the younger before the firstborn' - aimed at the man who displaced a firstborn. The symmetry is the text's construction, logged, NOT PREACHED: the episode presents both deceptions in the text's terms and draws no moral over them in narration or beat beyond the text's own words.",
+      "source": "books/genesis/12-jacob-blessing-and-flight.md section 4"
+    },
+    {
+      "name": "Isaac's word over Esau (27:39-40)",
+      "note": "The Hebrew preposition permits opposite readings: 'AWAY FROM the fatness of the earth shall your dwelling be' and 'OF the fatness of the earth shall your dwelling be.' Translations divide. Section 3 uses 'away from'; this tension carries the other. The episode speaks section 3's reading in-scene and keeps the fork in the beat - it does not stage both or silently pick without record.",
+      "source": "books/genesis/12-jacob-blessing-and-flight.md section 4"
+    },
+    {
+      "name": "Rebekah's two reasons for sending Jacob away",
+      "note": "To Jacob: Esau will kill him (27:42-45). To Isaac: she loathes the Hittite wives (27:46). The second produces Isaac's willing, knowing blessing and charge (28:1-5), which the first could not have. Both motives are stated in the text; neither cancels the other - the episode gives both, in their own scenes, without reconciling her strategy into a single stated motive.",
+      "source": "books/genesis/12-jacob-blessing-and-flight.md section 4"
+    },
+    {
+      "name": "Jacob's conditional vow against God's unconditional promise",
+      "note": "God at Bethel promises presence, keeping, and return WITHOUT conditions (28:15). Jacob's answering vow is structured as an IF: if God keeps him, feeds him, clothes him, and brings him home in peace, THEN the LORD shall be his God (28:20-21). The two speeches stand back to back with different shapes, and section 3 keeps the if - the episode quotes the vow WITH its condition, never flattened into a simple pledge of faith.",
+      "source": "books/genesis/12-jacob-blessing-and-flight.md section 4"
+    },
+    {
+      "name": "Who stands at the top of the stairway",
+      "note": "'The LORD stood above it' and 'the LORD stood beside him' are both permitted by the Hebrew of 28:13. Section 3 says 'standing over it'; this tension carries the alternative. Staging follows section 3's form; the fork is beat data, not a design decision to be settled silently.",
+      "source": "books/genesis/12-jacob-blessing-and-flight.md section 4"
+    },
+    {
+      "name": "The rods at the troughs (30:37-42)",
+      "note": "The narrative presents Jacob's peeled-rod breeding practice as effective, and Jacob's own later account (31:7-12) credits God and a dream, not the rods. The text holds both explanations without choosing; so does the episode - the rods are shown as the narrative shows them, the dream account given as Jacob gives it, and no mechanism is endorsed in narration or beat.",
+      "source": "books/genesis/12-jacob-blessing-and-flight.md section 4"
+    },
+    {
+      "name": "The twenty years, both ledgers true",
+      "note": "Jacob's account (31:38-42) and Laban's (31:43: 'all that you see is mine') are both given in full, and the wives' verdict (31:14-16) sides with Jacob against their own father. The covenant at Mizpah is made between two men whose accounts of the same years do not agree, and its central clause is that God, not either of them, will watch. Recorded as the text's own resolution: a witness invoked precisely where the records conflict - the episode gives both ledgers whole and lets the covenant's clause stand as the scene's settlement.",
+      "source": "books/genesis/12-jacob-blessing-and-flight.md section 4"
+    }
+  ],
+  "fidelity_flags": [
+    "THE ORACLE ASYMMETRY IS IN FORCE (standing flag from Unit 11): the oracle was spoken to Rebekah; Isaac is NEVER staged knowing it, being told it, or acting from it - not in the blessing scene, not at the knowing sending (28:1-5, which the text motivates by Rebekah's Hittite-wives speech), not anywhere. Rebekah acts; the text gives her two stated reasons for the flight (to Jacob: the murder plot; to Isaac: the wives) and BOTH are staged in their own scenes, neither reconciled into one motive.",
+    "JACOB'S OBJECTION IS PRACTICAL, NOT MORAL: he fears being felt and cursed for mocking - he raises no moral objection to the deception, and none is staged for him (no hesitation-of-conscience beat, no reluctance invented). Rebekah's 'Let your curse be on me, my son; only obey my voice' is section-3 quoted and stands as the scene's answer.",
+    "THE BLESSING, ONCE SPOKEN, IS NOT RECALLED: Isaac's trembling verdict - 'Yes, and he shall be blessed' - is the text's own statement of irreversibility, staged as such. Esau's cries and Isaac's answers are section-3 quoted entire and are not trimmed for comfort; Esau's word over him is spoken in section 3's 'away from' reading with the Hebrew fork carried in the beat (see tensions).",
+    "THE DECEIVER DECEIVED IS LOGGED, NOT PREACHED: the ch. 27 / ch. 29 symmetry is the text's construction. The episode presents both deceptions in the text's own terms (Jacob's 'why have you deceived me?' is his line, quoted) and draws no narrator's moral over them - no 'he got what he deserved' framing in narration, beat, or packaging.",
+    "JACOB'S VOW KEEPS ITS IF: God's Bethel promise is unconditional; Jacob's answer is a stated condition (28:20-21). The vow is quoted WITH the condition - never flattened into a pledge, never framed as a faith-summit the text doesn't frame. The stairway's LORD stands as section 3 places him ('standing over it'); the beside-him reading is beat data.",
+    "THE NAMING SPEECHES ARE DATA AND ARE KEPT WHOLE: each child's name is its mother's sentence, section-3 quoted in turn - Leah's four, Rachel's two over Bilhah's sons, Leah's two over Zilpah's, the mandrake bargain and Leah's two after. They are the mothers' own theology of their situations (affliction, hatred, attachment, praise; judgment, wrestling; fortune, happiness; wages, endowment) and are not paraphrased into neutral announcements. DINAH IS NAMED WITHOUT A SPEECH - the text gives her none, and none is invented. The mandrake bargain is narrated in the text's plain terms. Leah is 'hated' in the text's word (29:31, 33) - kept, not softened to 'less loved' in narration.",
+    "RACHEL'S THEFT AND JACOB'S OATH: Rachel steals the household gods; Jacob, NOT KNOWING, swears 'anyone with whom you find your gods shall not live.' The asymmetry is the scene's: Jacob is never staged suspecting her, and the oath is not softened, foreshadowed away, or paid off inside this unit (its shadow falls later in the canon, outside this episode). Rachel's saddle line is her only flight speech - practical, in-scene, effective - kept in section 3's substance.",
+    "BOTH LEDGERS STAND AT MIZPAH: Jacob's twenty-year account and Laban's counter-claim are both given; the wives' joint verdict (sold, devoured money, 'whatever God has said to you, do') is section-3 carried and staged as the wives' own answer, together. The covenant's witness clause - God watches where the records conflict - is the scene's settlement, not either man's version.",
+    "THE RODS ARE SHOWN, NOT ENDORSED: the narrative's presentation (rods set, strong bearing speckled) and Jacob's own dream-account (God showed him; God has seen) both stand; no mechanism is endorsed in narration or beat. Laban's same-day removal of the marked animals is staged as the text stages it - his move first, in the open.",
+    "NO NEW PRIMITIVES, NO CARDS - third unit running: this unit adds none (section 5). Remember's third application (30:22) is an APPLICATION - the card belongs to S1E9 and is not re-carded. DREAM remains a candidate, decision deferred to the Joseph units (instances here: 28:12; 31:11; 31:24 - every one carrying a Speak beat). RENAME remains a candidate, held: Jacob receives no new name in this unit - the renaming it waits for is Unit 13's (Gen 32)."
+  ],
+  "registry_snapshot": {
+    "registry_file": "docs/PRIMITIVES.md",
+    "card_primitives": [],
+    "primitives_used": [
+      "God",
+      "Angel",
+      "Human",
+      "King",
+      "Speak",
+      "Bless",
+      "Covenant",
+      "Altar",
+      "Fear",
+      "Deceive",
+      "Love",
+      "Barren",
+      "ParentOf",
+      "Remember",
+      "Sacrifice"
+    ],
+    "candidates_in_play": [
+      "Dream (candidate continued - 28:12; 31:11; 31:24; decided in the Joseph units)",
+      "Rename / Renaming as covenant act (held - Jacob's renaming is Unit 13, Gen 32)",
+      "Test / Provide (still open from Unit 10)"
+    ],
+    "unsettled_identities": [
+      "Abimelech of ch. 26 - the same king as Unit 10's or a throne name; the text does not say"
+    ]
+  }
+}
