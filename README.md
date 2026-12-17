@@ -240,7 +240,12 @@ primitives. John opens: Units 1–2
 `books/john/`; Units 3–4 (John 9:1 –
 17:26) follow; Unit 5 (John 18:1 –
 21:25) and the book close complete
-John. Acts is next.
+John. Acts opens: Units 1–2 (Acts
+1:1 – 9:31) are under `books/acts/`;
+Unit 3 (Acts 9:32 – 12:25) is next.
+`MASTER-SUMMARY.md` at the root
+compiles all 43 completed books'
+closing summaries.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
