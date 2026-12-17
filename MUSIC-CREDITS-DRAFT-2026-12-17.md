@@ -27,24 +27,27 @@ Credit, in the channel's format, for each of the five:
 > Artist: **Resurrecting Beats**
 > Produced with **Hymnmania** by Bob & Lum.
 
-| # | Title of record (verification manifest) | Suno ID | Page attribution (verbatim) | Genre (page, verbatim) |
-|---|---|---|---|---|
-| 362 | Joy To The World 125 05x psytrance_A_generated.mp3 | `2a729994-8a9b-4f15-8db5-0e080e11be3a` | Made from "hymn" (another Resurrecting Beats track) | psytrance |
-| 363 | Joy To The World 125 05x psytrance_B_generated.mp3 | `2b0347eb-c48b-4790-9846-551df76116b0` | Made from "hymn" (another Resurrecting Beats track) | psytrance |
-| 365 | Joy To The World 125 05x psytrance_D_generated.mp3 | `41e2dc87-7696-44a2-978d-180b2ed7c8cd` | Made from "hymn" (another Resurrecting Beats track) | psytrance |
-| 368 | Joy To The World 125 10x psytrance_A_generated.mp3 | `39e88d5f-9457-43fb-a80e-a1bd639e511f` | Made from "hymn" (another Resurrecting Beats track) | psytrance |
-| 369 | Joy To The World 125 10x psytrance_B_generated.mp3 | `9df59ce7-7930-4f85-b6e9-0909640f4e0c` | Made from "hymn" (another Resurrecting Beats track) | psytrance |
+| # | Page title (Suno page) | Title of record (verification manifest) | Suno ID | Page attribution (verbatim) | Styles (page, verbatim) | Date / duration (page) |
+|---|---|---|---|---|---|---|
+| 362 | Psychedelic Hymn | Joy To The World 125 05x psytrance_A_generated.mp3 | `2a729994-8a9b-4f15-8db5-0e080e11be3a` | Made from "hymn" (another Resurrecting Beats track) | psytrance, electronic dance music (EDM), glitch/electro-inspired trance… | Jun 29, 2026 / 2:36 |
+| 363 | Psychedelic Hymn | Joy To The World 125 05x psytrance_B_generated.mp3 | `2b0347eb-c48b-4790-9846-551df76116b0` | Made from "hymn" (another Resurrecting Beats track) | psytrance, electronic dance music (EDM), glitch/electro-inspired trance… | Jun 29, 2026 / 2:49 |
+| 365 | Psychedelic Hymn | Joy To The World 125 05x psytrance_D_generated.mp3 | `41e2dc87-7696-44a2-978d-180b2ed7c8cd` | Made from "hymn" (another Resurrecting Beats track) | psytrance, acid trance, psychedelic trance… | not captured |
+| 368 | Psytrance Hymn | Joy To The World 125 10x psytrance_A_generated.mp3 | `39e88d5f-9457-43fb-a80e-a1bd639e511f` | Made from "hymn" (another Resurrecting Beats track) | psytrance, goa trance, psychedelic electronic… | not captured |
+| 369 | Psytrance Hymn | Joy To The World 125 10x psytrance_B_generated.mp3 | `9df59ce7-7930-4f85-b6e9-0909640f4e0c` | Made from "hymn" (another Resurrecting Beats track) | psytrance, goa trance, psychedelic electronic… | not captured |
 
-Notes on the evidence, kept with the credit: the titles above are the titles
-of record in the verification manifest (the local Hymnmania file titles);
-the Suno pages' own display titles were not preserved in the distilled
-verification summary on file. For positions 365, 368, and 369 the pages'
-date/duration fields were not captured in the verification run (page
-loading/masked); the pages resolve, and generation, attribution, and genre
-were verified per page for all five. The source track named in the page
-attribution is credited exactly as the page credits it — "hymn," another
-Resurrecting Beats track; no hymn title beyond what the page states is
-asserted here.
+Notes on the evidence, kept with the credit: each track is credited with BOTH
+its page display title (from the full 373-row Suno browser table, held by
+main; the distilled verification summary on file in the lane had dropped the
+display titles, and an earlier draft of this section said so — corrected
+Dec 17, 2026 on main's evidence) and its title of record in the verification
+manifest (the local Hymnmania file title). The Styles strings are the pages'
+own, as the browser table records them (truncated with "…" where the table
+itself truncates). For positions 365, 368, and 369 the pages' date/duration
+fields were not captured in the verification run (page loading/masked); the
+pages resolve, and generation, attribution, and genre were verified per page
+for all five. The source track named in the page attribution is credited
+exactly as the page credits it — "hymn," another Resurrecting Beats track;
+no hymn title beyond what the page states is asserted here.
 
 ## 2. Approved pairings — Bibley seasons (book = season)
 
