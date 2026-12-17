@@ -1,0 +1,643 @@
+{
+  "book": "genesis",
+  "book_title": "Genesis",
+  "extract_version": 1,
+  "unit": 11,
+  "unit_title": "Rebekah, and the twins born",
+  "season": 1,
+  "source_file": "books/genesis/11-rebekah-and-the-twins.md",
+  "source_range": "Gen 24:1-25:34",
+  "format_note": "Scenes follow the unit file's section-2 structure exactly (7 scenes). NO NEW PRIMITIVES are added in this unit (section 5) - for the second unit running this extract designates NO card primitives. Section 3 quotes the servant's prayer in part, Laban's greeting, Laban and Bethuel's answer, the servant's 'Do not delay me,' the question put to Rebekah and her 'I will go,' her family's blessing over her, the oracle (25:23), and the stew scene's exchanges; the servant's oath-charge, his well-side speeches, and the ch. 24 retelling are section-3 reported and marked in the dialogue inventory.",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "The servant's oath and errand",
+      "verse_range": "Gen 24:1-9",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Abraham is old; God has blessed him in all things. He charges his oldest servant - THE SERVANT IS NEVER NAMED IN THE TEXT (tradition's Eliezer identification is not in Genesis; the Eliezer of Gen 15 was a different notice) - hand under Abraham's thigh, swear by the LORD: no wife for Isaac from the Canaanites' daughters; go to Abraham's country and kindred.",
+          "dialogue": [
+            {
+              "speaker": "Abraham",
+              "line": "Put your hand under my thigh, that I may make you swear by the LORD, the God of heaven and God of the earth, that you will not take a wife for my son from the daughters of the Canaanites, among whom I dwell, but will go to my country and to my kindred, and take a wife for my son Isaac."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "God",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "The servant's question: if the woman will not follow, must Isaac go back there? Abraham: on no account. God, who took him from his father's house and swore him the land, 'will send his angel before you.' If she refuses, the servant is free of the oath. ISAAC MUST NOT RETURN - the one absolute of the errand.",
+          "dialogue": [
+            {
+              "speaker": "the servant",
+              "line": "Perhaps the woman may not be willing to follow me to this land. Must I then take your son back to the land from which you came?"
+            },
+            {
+              "speaker": "Abraham",
+              "line": "See to it that you do not take my son back there. The LORD, the God of heaven, who took me from my father's house and from the land of my kindred, and who spoke to me and swore to me, 'To your offspring I will give this land,' he will send his angel before you, and you shall take a wife for my son from there. But if the woman is not willing to follow you, then you will be free from this oath of mine. Only you must not take my son back there."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Angel"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "The well; the prayer and the sign",
+      "verse_range": "Gen 24:10-27",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "The servant takes ten camels and gifts and comes to Nahor's city in Mesopotamia, kneels the camels at the well outside at evening - the time women come out to draw water.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "THE SERVANT'S PRAYER AND HIS SELF-SET SIGN: 'Let the young woman to whom I say, \"Please let down your jar that I may drink,\" and who says, \"Drink, and I will water your camels\" - let her be the one you have appointed for your servant Isaac.' THE SIGN HERE IS THE SERVANT'S OWN INVENTION, proposed by him and asked of God - NOT a covenant Sign in the registry's sense (Gen 9:13; 17:11). Same word, different function; the two senses are never merged (section 4).",
+          "dialogue": [
+            {
+              "speaker": "the servant (prayer)",
+              "line": "O LORD, God of my master Abraham, please grant me success today and show steadfast love to my master Abraham... Let the young woman to whom I shall say, 'Please let down your jar, that I may drink,' and who shall say, 'Drink, and I will water your camels' - let her be the one whom you have appointed for your servant Isaac."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "God"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "BEFORE HE FINISHES SPEAKING, Rebekah comes out - Bethuel's daughter, Nahor's granddaughter, beautiful, a virgin. She fills her jar; at his request she gives him drink, then says, UNASKED, 'I will draw water for your camels also, until they have finished drinking,' and runs back and forth to the well for all ten camels.",
+          "dialogue": [
+            {
+              "speaker": "Rebekah",
+              "line": "Drink, my lord... I will draw for your camels also, until they have finished drinking."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "'The man gazed at her in silence to learn whether the LORD had prospered his journey or not.' Then a gold ring and two bracelets, and his questions: whose daughter, and room in her father's house? She answers - Bethuel's daughter, Nahor's granddaughter - and ADDS straw, fodder, and room, and runs to tell her mother's household.",
+          "dialogue": [
+            {
+              "speaker": "Rebekah",
+              "line": "I am the daughter of Bethuel the son of Milcah, whom she bore to Nahor... We have plenty of both straw and fodder, and room to spend the night."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "The servant bows and blesses God: 'Blessed be the LORD, the God of my master Abraham, who has not forsaken his STEADFAST LOVE and his faithfulness toward my master. As for me, the LORD has led me in the way to the house of my master's kinsmen.' (The hesed word in a servant's blessing - speech register, as the registry's Hesed record has it throughout Genesis.)",
+          "dialogue": [
+            {
+              "speaker": "the servant",
+              "line": "Blessed be the LORD, the God of my master Abraham, who has not forsaken his steadfast love and his faithfulness toward my master. As for me, the LORD has led me in the way to the house of my master's kinsmen."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Bless",
+            "God"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "Laban's house; the errand told and settled",
+      "verse_range": "Gen 24:28-61",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Laban, Rebekah's brother, sees the ring and bracelets, hears her words, runs to the spring: 'Come in, O blessed of the LORD' (quoted in section 3). Camels fed, feet washed, food set out.",
+          "dialogue": [
+            {
+              "speaker": "Laban",
+              "line": "Come in, O blessed of the LORD. Why do you stand outside? For I have prepared the house and a place for the camels."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "The servant refuses to eat before telling his errand - and RETELLS THE WHOLE SEQUENCE (oath, prayer, sign, the well) in full, nearly word for word. THE RETELLING IS ITSELF A BEAT OF THE TEXT: in this book, a story retold inside the story is how an event is ratified (section 4). The small shifts between the narrator's account and the servant's are the text's own.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Laban and Bethuel answer TOGETHER: 'The thing has come from the LORD; we cannot speak to you bad or good. Behold, Rebekah is before you; take her and go' (quoted in section 3).",
+          "dialogue": [
+            {
+              "speaker": "Laban and Bethuel",
+              "line": "The thing has come from the LORD; we cannot speak to you bad or good. Behold, Rebekah is before you. Take her and go, and let her be the wife of your master's son, as the LORD has spoken."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "God"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "The servant bows to the ground; gold and silver jewelry and garments for Rebekah; costly gifts for her brother and mother. Feast; the night spent.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Morning: the servant asks to be sent back. Her brother and mother propose delay - 'let the young woman remain with us a while, at least ten days.' The servant: 'Do not delay me, since the LORD has prospered my way' (quoted in section 3). THEY CALL REBEKAH AND ASK HER: 'Will you go with this man?' SHE SAYS, 'I WILL GO' (quoted in section 3). The marriage is arranged by oath, gifts, and family agreement - and the ONE DIRECT QUESTION of the unit is put to Rebekah herself, and her answer settles the departure against her family's wish. The text gives her exactly this line of decision and makes it the hinge (section 4).",
+          "dialogue": [
+            {
+              "speaker": "her brother and mother",
+              "line": "Let the young woman remain with us a while, at least ten days; after that she may go."
+            },
+            {
+              "speaker": "the servant",
+              "line": "Do not delay me, since the LORD has prospered my way. Send me away that I may go to my master."
+            },
+            {
+              "speaker": "they (to Rebekah)",
+              "line": "Will you go with this man?"
+            },
+            {
+              "speaker": "Rebekah",
+              "line": "I will go."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "They BLESS Rebekah as she leaves: 'Our sister, may you become thousands of ten thousands, and may your offspring possess the gate of those who hate him!' - THE BLESSING-FORM OF GEN 22:17, spoken now by her family over the bride. Rebekah and her young women ride the camels and follow the man; her nurse goes with her - NAMED ONLY LATER, at her death (Deborah, 35:8); in this unit she is unnamed, and the episode does not name her here.",
+          "dialogue": [
+            {
+              "speaker": "her family",
+              "line": "Our sister, may you become thousands of ten thousands, and may your offspring possess the gate of those who hate him!"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Bless",
+            "Speak"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "Isaac and Rebekah meet",
+      "verse_range": "Gen 24:62-67",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "ISAAC IS COMING FROM BEER LAHAI ROI - Hagar's well (Units 9-10; the 22:19 gap's forward thread, discharged here as section 4 of Unit 10 logged it) - and lives in the Negeb. He goes out to meditate in the field in the evening, lifts his eyes, and sees camels coming. ISAAC SPEAKS NO LINE in ch. 24 - the quiet center of his own marriage unit: meditating, listening to a report, taking Rebekah into his mother's tent (section 4).",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Rebekah lifts her eyes, sees Isaac, dismounts, asks the servant, 'Who is that man?' - 'It is my master.' She takes her veil and covers herself.",
+          "dialogue": [
+            {
+              "speaker": "Rebekah",
+              "line": "Who is that man, walking in the field to meet us?"
+            },
+            {
+              "speaker": "the servant",
+              "line": "It is my master."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "The servant tells Isaac all the things he had done (the retelling pattern again). Isaac brings Rebekah into the tent of Sarah his mother, takes her as wife, LOVES her - 'and Isaac was comforted after his mother's death.'",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Love"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "title": "Abraham's other family; Abraham dies",
+      "verse_range": "Gen 25:1-11",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Abraham takes another wife, Keturah: six sons, among them Midian; the lines listed briefly, in the genealogy form.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "ParentOf"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Abraham gives ALL he has to Isaac. To the sons of his concubines he gives gifts while he lives, and sends them eastward, away from Isaac.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "ChosenBy"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Abraham dies at 175, 'an old man and full of years,' gathered to his people. ISAAC AND ISHMAEL TOGETHER bury him in the cave of Machpelah, where Sarah is buried - the two sons of the divided house at one grave, stated without comment.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Die"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "After Abraham's death, God blesses Isaac, who lives by Beer Lahai Roi.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Bless",
+            "Human"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "title": "Ishmael's line",
+      "verse_range": "Gen 25:12-18",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "The genealogy form: Ishmael's TWELVE SONS, named as twelve princes according to their tribes - the Unit 9 promise (17:20) recorded as fulfilled in list form (table data, per the standing discipline).",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf",
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Ishmael dies at 137, gathered to his people. His descendants dwell from Havilah to Shur, 'over against all his kinsmen' - the Unit 9 oracle over Ishmael (16:12) restated as geography.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Die"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "title": "The twins; the birthright sold",
+      "verse_range": "Gen 25:19-34",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Isaac is 40 when he takes Rebekah. REBEKAH IS BARREN - the standing obstacle of Units 7-10 inherited by the next generation. Isaac prays for his wife; God grants his prayer; Rebekah conceives.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Barren",
+            "God"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "The children struggle together inside her. Rebekah: 'If it is thus, why is this happening to me?' - and she goes to inquire of the LORD. (Her inquiry is section-3 reported; the oracle is quoted.)",
+          "dialogue": [
+            {
+              "speaker": "Rebekah",
+              "line": "If it is thus, why is this happening to me?"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "God"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "THE ORACLE, BEFORE ANY BIRTH (quoted in section 3): 'Two nations are in your womb, and two peoples from within you shall be divided; the one shall be stronger than the other, THE OLDER SHALL SERVE THE YOUNGER.' Spoken TO REBEKAH before the twins are born - before the birthright sale, before Unit 12's stolen blessing. Every later Jacob scene is read against a word the parents already had: REBEKAH KNOWS IT; WHETHER ISAAC DOES IS NEVER STATED (section 4 - an open fact with long reach, carried into Units 12-13 as a standing flag).",
+          "dialogue": [
+            {
+              "speaker": "God (the LORD)",
+              "line": "Two nations are in your womb, and two peoples from within you shall be divided. The one shall be stronger than the other, the older shall serve the younger."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Human"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Birth: the first comes out red, all his body like a hairy cloak - named ESAU. Afterward his brother comes out with his hand HOLDING ESAU'S HEEL - named JACOB. Isaac is 60.",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf",
+            "Human"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "The boys grow: Esau a skillful hunter, a man of the field; Jacob a quiet man, dwelling in tents. ISAAC LOVES ESAU, BECAUSE HE EATS OF HIS GAME; REBEKAH LOVES JACOB. Both loves are stated - only Isaac's is given a reason. The asymmetry is the text's and is kept.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Love"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "THE STEW: Jacob cooking; Esau in from the field, exhausted: 'Let me eat some of that red stew, for I am exhausted!' (Esau is also named EDOM, 'red,' from this scene.) Jacob: 'Sell me your birthright now.' Esau: 'I am about to die; of what use is a birthright to me?' Jacob: 'Swear to me first.' Esau swears, sells his birthright, eats bread and lentil stew, drinks, rises, and goes his way. The exchange is section-3 quoted throughout, in section 3's compressed forms.",
+          "dialogue": [
+            {
+              "speaker": "Esau",
+              "line": "Let me eat some of that red stew, for I am exhausted!"
+            },
+            {
+              "speaker": "Jacob",
+              "line": "Sell me your birthright now."
+            },
+            {
+              "speaker": "Esau",
+              "line": "I am about to die; of what use is a birthright to me?"
+            },
+            {
+              "speaker": "Jacob",
+              "line": "Swear to me first."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "THE NARRATOR'S VERDICT, STATED IN THE TEXT: 'Thus Esau despised his birthright.' The verdict is the NARRATOR'S, not either brother's - the scene itself shows a hungry man exaggerating ('I am about to die') and a brother setting a price on the moment. Later tradition divides over the verdict's weight. Recorded as the text's own verdict, LABELED AS NARRATION (section 4).",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogue_inventory": [
+    {
+      "speaker": "Abraham",
+      "verse_range": "Gen 24:2-4",
+      "line": "The oath-charge entire: hand under thigh, swear by the LORD, no Canaanite wife, go to my country and kindred.",
+      "in_rewrite": "reported with a quoted fragment",
+      "rewrite_form": "Section 3 reports the charge and quotes Abraham's angel word inside its own flow: '\"The God who took me from my father's house,\" Abraham said, \"will send his angel before you.\"'"
+    },
+    {
+      "speaker": "the servant / Abraham",
+      "verse_range": "Gen 24:5-8",
+      "line": "The servant's 'perhaps she will not follow' question; Abraham's answer entire, incl. the oath-release and the absolute: Isaac must not go back.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'If the woman would not come, the servant would be free of the oath - but Isaac himself was never to go back there.'"
+    },
+    {
+      "speaker": "the servant (prayer)",
+      "verse_range": "Gen 24:12-14",
+      "line": "O LORD, God of my master Abraham, please grant me success today and show steadfast love to my master Abraham... let her be the one whom you have appointed for your servant Isaac.",
+      "in_rewrite": "partly quoted",
+      "rewrite_form": "Section 3: 'He prayed: \"LORD, God of my master Abraham, let the woman you have appointed for Isaac be the one who, when I ask for a drink, says, 'Drink - and I will water your camels too.'\"'"
+    },
+    {
+      "speaker": "Rebekah",
+      "verse_range": "Gen 24:18-19",
+      "line": "Drink, my lord... I will draw for your camels also, until they have finished drinking.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'She gave him drink, and then, unasked, said she would draw for his camels until they had finished drinking.'"
+    },
+    {
+      "speaker": "Rebekah",
+      "verse_range": "Gen 24:24-25",
+      "line": "I am the daughter of Bethuel the son of Milcah, whom she bore to Nahor... We have plenty of both straw and fodder, and room to spend the night.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'She answered - Bethuel's daughter, Nahor's granddaughter - and added that there was straw and fodder and room, and ran home to tell it.'"
+    },
+    {
+      "speaker": "the servant (blessing)",
+      "verse_range": "Gen 24:27",
+      "line": "Blessed be the LORD, the God of my master Abraham, who has not forsaken his steadfast love and his faithfulness toward my master. As for me, the LORD has led me in the way to the house of my master's kinsmen.",
+      "in_rewrite": "reported with content",
+      "rewrite_form": "Section 3: 'The servant bowed his head and blessed the LORD, who had not forsaken his steadfast love for Abraham, and had led him straight to his master's own family.'"
+    },
+    {
+      "speaker": "Laban",
+      "verse_range": "Gen 24:31",
+      "line": "Come in, O blessed of the LORD. Why do you stand outside?",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3: 'Her brother Laban ran out to the spring: \"Come in, O blessed of the LORD.\"'"
+    },
+    {
+      "speaker": "the servant (the retelling)",
+      "verse_range": "Gen 24:34-49",
+      "line": "The errand retold entire to Laban's household - oath, prayer, sign, well - nearly word for word with the narrator's account, with small shifts.",
+      "in_rewrite": "reported (as a retelling)",
+      "rewrite_form": "Section 3: 'the servant would not eat until he had told his errand - the oath, the prayer, the sign, the well, all of it, in order.' The episode's own handling of the retelling follows section 4's note: the retelling is a beat, not a repetition to be silently cut without record."
+    },
+    {
+      "speaker": "Laban and Bethuel",
+      "verse_range": "Gen 24:50-51",
+      "line": "The thing has come from the LORD; we cannot speak to you bad or good. Behold, Rebekah is before you. Take her and go.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3."
+    },
+    {
+      "speaker": "her brother and mother",
+      "verse_range": "Gen 24:55",
+      "line": "Let the young woman remain with us a while, at least ten days; after that she may go.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'In the morning her family asked for ten days' delay.'"
+    },
+    {
+      "speaker": "the servant",
+      "verse_range": "Gen 24:56",
+      "line": "Do not delay me, since the LORD has prospered my way. Send me away that I may go to my master.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3 in its first clause: 'The servant said, \"Do not delay me, since the LORD has prospered my way.\"'"
+    },
+    {
+      "speaker": "they / Rebekah",
+      "verse_range": "Gen 24:58",
+      "line": "'Will you go with this man?' - 'I will go.'",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3 as the exchange entire."
+    },
+    {
+      "speaker": "her family (blessing)",
+      "verse_range": "Gen 24:60",
+      "line": "Our sister, may you become thousands of ten thousands, and may your offspring possess the gate of those who hate him!",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3."
+    },
+    {
+      "speaker": "Rebekah / the servant",
+      "verse_range": "Gen 24:65",
+      "line": "'Who is that man, walking in the field to meet us?' - 'It is my master.'",
+      "in_rewrite": "reported with a quoted fragment",
+      "rewrite_form": "Section 3: 'slipped down from her camel, and asked the servant who that man was. \"It is my master,\" he said.'"
+    },
+    {
+      "speaker": "Rebekah",
+      "verse_range": "Gen 25:22",
+      "line": "If it is thus, why is this happening to me?",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'the children struggled inside her, and she cried out and went to ask the LORD why.'"
+    },
+    {
+      "speaker": "God (the LORD)",
+      "verse_range": "Gen 25:23",
+      "line": "Two nations are in your womb, and two peoples from within you shall be divided. The one shall be stronger than the other, the older shall serve the younger.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3."
+    },
+    {
+      "speaker": "Esau",
+      "verse_range": "Gen 25:30",
+      "line": "Let me eat some of that red stew, for I am exhausted!",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3 in its compressed direct form: '\"Quick - let me eat some of that red stew. I'm about to die of hunger.\"' Script dialogue uses section 3's wording."
+    },
+    {
+      "speaker": "Jacob",
+      "verse_range": "Gen 25:31",
+      "line": "Sell me your birthright now.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3: 'Jacob said, \"Sell me your birthright, now.\"'"
+    },
+    {
+      "speaker": "Esau",
+      "verse_range": "Gen 25:32",
+      "line": "I am about to die; of what use is a birthright to me?",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3: 'Esau said, \"I'm about to die - what use is a birthright to me?\"'"
+    },
+    {
+      "speaker": "Jacob",
+      "verse_range": "Gen 25:33",
+      "line": "Swear to me first.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3."
+    }
+  ],
+  "rewrite": "Abraham was old, and blessed by God in everything. He made his oldest servant swear by the LORD - hand under his thigh - that he would not take a wife for Isaac from the Canaanites around them, but from Abraham's own country and family. If the woman would not come, the servant would be free of the oath - but Isaac himself was never to go back there. \"The God who took me from my father's house,\" Abraham said, \"will send his angel before you.\"\n\nThe servant took ten camels loaded with his master's goods and came to Nahor's city in Mesopotamia, kneeling the camels by the well outside the city at evening, when the women come out to draw water. He prayed: \"LORD, God of my master Abraham, let the woman you have appointed for Isaac be the one who, when I ask for a drink, says, 'Drink - and I will water your camels too.'\"\n\nBefore he had finished speaking, Rebekah came out with her jar on her shoulder - beautiful, a virgin, and, though the servant did not yet know it, Abraham's own great-niece. She gave him drink, and then, unasked, said she would draw for his camels until they had finished drinking - and ran back and forth to the well until all ten had drunk. The man watched her in silence, waiting to learn whether God had prospered his journey or not. Then he gave her a gold ring and bracelets, and asked whose daughter she was, and whether her father's house had room for them. She answered - Bethuel's daughter, Nahor's granddaughter - and added that there was straw and fodder and room, and ran home to tell it. The servant bowed his head and blessed the LORD, who had not forsaken his steadfast love for Abraham, and had led him straight to his master's own family.\n\nHer brother Laban ran out to the spring: \"Come in, O blessed of the LORD.\" In the house, the servant would not eat until he had told his errand - the oath, the prayer, the sign, the well, all of it, in order. Laban and Bethuel answered: \"The thing has come from the LORD; we cannot speak bad or good. Rebekah is before you. Take her and go.\" The servant bowed to the ground and brought out gold and silver and garments for Rebekah, and costly gifts for her brother and mother, and they feasted.\n\nIn the morning her family asked for ten days' delay. The servant said, \"Do not delay me, since the LORD has prospered my way.\" So they called Rebekah and asked her: \"Will you go with this man?\" She said, \"I will go.\" They blessed her as she left - \"Our sister, may you become thousands of ten thousands, and may your offspring possess the gate of those who hate him!\" - and she rode away on the camels with her nurse and her young women.\n\nIsaac, who lived in the Negeb near Beer Lahai Roi, had gone out into the field in the evening to meditate. He looked up and saw camels coming. Rebekah looked up and saw Isaac, slipped down from her camel, and asked the servant who that man was. \"It is my master,\" he said. She took her veil and covered herself. The servant told Isaac everything he had done. Isaac brought Rebekah into his mother Sarah's tent, and took her as his wife, and loved her - and Isaac was comforted after his mother's death.\n\nAbraham took another wife, Keturah, and had more sons - Midian among them - but he gave everything he had to Isaac, and sent the concubines' sons east with gifts while he still lived. He died at a hundred and seventy-five, an old man and full of years. Isaac and Ishmael together buried him in the cave of Machpelah, beside Sarah. After his death God blessed Isaac.\n\nIshmael's twelve sons are listed as twelve princes, just as God had said. Ishmael died at a hundred and thirty-seven, and his people lived from Havilah to Shur, over against all their kinsmen - as the word over him had said.\n\nIsaac was forty when he married Rebekah, and Rebekah was barren. Isaac prayed for her, and God granted his prayer, and she conceived. But the children struggled inside her, and she cried out and went to ask the LORD why. The answer came before the birth: \"Two nations are in your womb, and two peoples from within you will be divided. One will be stronger than the other - and the older will serve the younger.\" The first twin came out red and covered in hair like a cloak: Esau. The second came out gripping Esau's heel: Jacob. Isaac was sixty years old.\n\nEsau became a skillful hunter, a man of the open field. Jacob was a quiet man, staying among the tents. Isaac loved Esau, because he ate the game Esau brought. Rebekah loved Jacob.\n\nOne day Jacob was cooking stew when Esau came in from the field, exhausted. \"Quick - let me eat some of that red stew. I'm about to die of hunger.\" That is why Esau is also called Edom - Red. Jacob said, \"Sell me your birthright, now.\" Esau said, \"I'm about to die - what use is a birthright to me?\" Jacob said, \"Swear to me first.\" Esau swore, and sold his birthright to Jacob, and ate the bread and lentil stew, and drank, and got up and left. So Esau despised his birthright.",
+  "tensions": [
+    {
+      "name": "The servant's sign is a sign the servant invents",
+      "note": "At the well (24:14) the servant proposes the test himself and asks God to meet it; it is NOT a covenant Sign in the registry primitive's sense (Gen 9:13; 17:11). The word is the same, the function is different - a requested indicator, not a covenant mark. Logged so the two senses are never merged in the map - the episode keeps them unmerged: the well-sign is never carded, glossed, or framed as a covenant Sign.",
+      "source": "books/genesis/11-rebekah-and-the-twins.md section 4"
+    },
+    {
+      "name": "Rebekah's consent is asked - once, and decisively",
+      "note": "The marriage is arranged by oath, gifts, and family agreement; the one direct question in the unit is put to Rebekah herself ('Will you go with this man?') and her 'I will go' settles the departure against her family's wish for delay. The text gives her exactly one line of decision and makes it the hinge - the episode stages it as the hinge, neither expanding her consent into a negotiation nor shrinking it into a formality.",
+      "source": "books/genesis/11-rebekah-and-the-twins.md section 4"
+    },
+    {
+      "name": "The retelling in ch. 24 is nearly verbatim",
+      "note": "The servant's account to Laban's household repeats the narrator's account with small shifts (the prayer quoted back, details reordered). The reduction treats the retelling as its own beat: in this book, a story being retold inside the story is how an event is ratified. The episode may compress for runtime, but the retelling's EXISTENCE is a beat - the errand is told in the house, in order, before food - and is not silently deleted as redundancy.",
+      "source": "books/genesis/11-rebekah-and-the-twins.md section 4"
+    },
+    {
+      "name": "Isaac, the quiet center",
+      "note": "In his own marriage unit Isaac does not speak until the next generation's scenes; his recorded acts are meditating in a field, listening to a report, and taking Rebekah into his mother's tent. The patriarch of chs. 24-25 is mostly acted around. Noted, not corrected: no lines are invented for Isaac in ch. 24, and his silence is not filled with reaction dialogue at the meeting.",
+      "source": "books/genesis/11-rebekah-and-the-twins.md section 4"
+    },
+    {
+      "name": "The oracle precedes everything (25:23)",
+      "note": "'The older shall serve the younger' is spoken to Rebekah before the twins are born - before the birthright sale, before the stolen blessing of Unit 12. Every later Jacob scene is read against a word the parents already had. Rebekah knows it; whether Isaac does is never stated. Logged as an open fact with long reach - the episode states who received the oracle (Rebekah) and leaves Isaac's knowledge unstated, here and in Units 12-13.",
+      "source": "books/genesis/11-rebekah-and-the-twins.md section 4"
+    },
+    {
+      "name": "Esau 'despised' his birthright - the narrator's word",
+      "note": "The scene shows a hungry man exaggerating ('I am about to die') and a brother setting a price on the moment. The verdict sentence is the narrator's, not either brother's, and later tradition divides over how much weight it bears. Recorded as the text's own verdict, LABELED AS NARRATION - the episode delivers it as the narrator's sentence (Bibley/narration register), never as a line of dialogue or a character's judgment staged in-scene.",
+      "source": "books/genesis/11-rebekah-and-the-twins.md section 4"
+    }
+  ],
+  "fidelity_flags": [
+    "THE SERVANT IS NEVER NAMED IN THE TEXT: tradition calls him Eliezer, but Genesis does not - and the Eliezer of Gen 15 was named in a different notice, as a household heir, not identified with this servant. The episode never names him, in narration, dialogue attribution, titles, or packaging. He is 'the servant' / 'the oldest servant' throughout, as the text keeps him.",
+    "THE WELL-SIGN IS NOT THE COVENANT SIGN: the servant invents his test and asks God to meet it; the registry's Sign (bow, circumcision) is a covenant mark God institutes. Same word, different function - never merged, and the well-sign is never carded or glossed with Sign's language.",
+    "ISAAC SPEAKS NO LINE IN CH. 24: the quiet center of his own marriage unit. No invented lines for him at the meeting or elsewhere in the chapter - his acts are meditation, listening, and the tent. (His first speech in the canon belongs to later units.) The 24:62 thread is discharged on screen: Isaac first appears coming from BEER LAHAI ROI, Hagar's well - the place the narrative left him unaccounted for after Moriah (Unit 10's gap) - stated as the text states it, without filling the intervening years.",
+    "REBEKAH'S 'I WILL GO' IS THE HINGE AND STANDS ALONE: the unit's one direct question, put to her, settling the departure against her family's delay. It is not expanded into further consent dialogue, not preceded by invented deliberation, and not undercut - the text gives her exactly this line of decision. Her other speeches keep their section-3 forms (the well words reported; the identity answer reported; 'Who is that man?' as report-with-fragment).",
+    "THE ORACLE'S KNOWLEDGE IS ASYMMETRIC AND STAYS SO: spoken to Rebekah (25:23) before the births. Rebekah knows; whether Isaac knows is NEVER STATED - the episode does not stage Isaac hearing it, being told it, or acting from it, in this unit or (by standing flag) in Units 12-13, where the asymmetry does its work.",
+    "THE PARENTS' LOVES KEEP THEIR ASYMMETRY: 'Isaac loved Esau, BECAUSE he ate of his game; Rebekah loved Jacob' - a reason for one, none for the other. Neither narration nor beat supplies Rebekah's reason (the oracle is on the record as the audience's knowledge, not stated as her motive in the text's sentence).",
+    "'ESAU DESPISED HIS BIRTHRIGHT' IS NARRATION, LABELED: delivered in the narrator's register as the text's verdict - never staged as dialogue, never put in Jacob's mouth, never softened into 'Esau didn't care much' or hardened into a courtroom finding in-scene. Esau's own words are hunger and exaggeration, kept as his.",
+    "DEBORAH IS NOT NAMED HERE: Rebekah's nurse goes with her unnamed in this unit; her name arrives at her death notice (35:8, a later unit). The episode follows the text's timing - 'her nurse,' unnamed.",
+    "NO NEW PRIMITIVES, NO CARDS - second unit running: this unit adds none (section 5). Remember's third proof (Gen 30:22, Rachel) is forward-noted for Unit 12, not claimed here. DREAM is a candidate raised and DEFERRED (dreams so far are a setting for Speak - 20:3; the candidate is decided in the Joseph units, 14-15, where dreams drive the plot) - never carded here."
+  ],
+  "registry_snapshot": {
+    "registry_file": "docs/PRIMITIVES.md",
+    "card_primitives": [],
+    "primitives_used": [
+      "God",
+      "Angel",
+      "Human",
+      "Speak",
+      "Bless",
+      "Love",
+      "ParentOf",
+      "Die",
+      "Barren",
+      "ChosenBy"
+    ],
+    "candidates_in_play": [
+      "Dream (candidate raised, decision deferred to the Joseph units - Gen 20:3 so far a setting for Speak)",
+      "Renaming as covenant act (still open from Unit 9)",
+      "Test / Provide (still open from Unit 10)"
+    ],
+    "unsettled_identities": [
+      "The servant of Abraham - unnamed in the text (tradition's Eliezer identification is not Genesis's)"
+    ]
+  }
+}
