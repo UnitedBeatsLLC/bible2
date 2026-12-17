@@ -2907,3 +2907,47 @@ itself; 5:12 is neither cut nor dwelt on — spoken once, as
 written, and the episode moves on. The season ends on the
 large letters: the camera on the hand and the marks, the
 boast in the cross, and the grace.
+
+## Ephesians
+
+Ephesians is complete: 3 units, the whole letter reduced
+and rewritten. The canon's most architectural letter held
+its architecture under the reduction: the eulogy's inventory
+of every spiritual blessing, humanity re-storied in one
+sentence that turns on "But God," the dividing wall broken
+and the two made one new man, the temple growing stone by
+stone, the mystery disclosed and the church set as the
+cosmos's exhibit, the walk prescribed rule by grounded rule,
+the household ordered inside its mutual frame, and the armor
+issued to the whole congregation for a war whose enemy is
+no human. Love is the letter's foundation and its final
+word: predestined in love, made alive because of the great
+love, rooted and grounded in love, built up in love,
+walking in love — and the benediction's last phrase is love
+incorruptible. Forgive stands inside the eulogy as the
+redemption's content (1:7) and inside the walk as the
+imitation's measure (4:32); Believe inside the gift's
+definition (2:8). The letter's kept data include the
+address variant (logged at Unit 1 §4, received text kept)
+and the household code's reception tension (Unit 3 §4,
+kept whole, measures untrimmed). Registry: no additions;
+the registry stands at 27 beyond the seed set.
+
+For the show (book = season, unit = episode): the season of
+the building — three episodes at architectural scale.
+Standing lines: the eulogy is delivered as one breath, as
+the Greek runs it, the inventory unbroken; the wall is
+shown coming down in the flesh of the peacemaker, never as
+an abstraction; the prayer's four dimensions are staged as
+measurement that fails upward — the camera pulls back four
+times and the love is still larger. Protected beats: the
+household code is presented inside its frame (5:21 spoken
+first, on screen), with the husband's measure — the cross —
+given the episode's weight, per the letter's own proportion
+(five verses to the wife's submission, eleven to the
+husband's love and its ground); the armor is issued piece
+by piece to the whole congregation, never to a lone hero,
+and the enemy is never given a human face — the letter
+forbids it (6:12). The season ends on the double
+benediction, peace and love with faith, and the word
+incorruptible held as the final frame.
