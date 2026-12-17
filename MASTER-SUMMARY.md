@@ -2819,3 +2819,50 @@ alive, because the letter means them as witnesses. The season
 ends with the own-hand close: anathema and maranatha in the
 same breath, and "my love be with you all" as the last line,
 unsoftened and unexpanded.
+
+## 2 Corinthians
+
+2 Corinthians is complete: 4 units, the whole letter reduced
+and rewritten. The canon's most personal letter held its
+emotional architecture under the reduction: comfort received
+in order to be given, the promises' Yes grounding the
+apostle's own word, the punished man re-gathered before
+sorrow could finish him, the aroma and the veil and the jars
+of clay, the new creation and the embassy, the wide heart
+and the two griefs, the collection run as grace, and the
+fool's speech ending where the thorn's answer puts it — power
+perfected in weakness — before the canon's fullest benediction
+closes the file. Its heavy primitives are Love and Forgive in
+their most interpersonal forms in the canon: Love as the
+ministry's compulsion ("the love of Christ controls us"), as
+the grief's motive and the restoration's command ("reaffirm
+your love for him"), and as the giving's ground (the rich one
+made poor); Forgive as the church's act toward its own
+disciplined member, with unforgiveness named among Satan's
+designs — the Exodus addition completing its longest arc,
+from Moses's "forgive, I pray" to a congregation ordered to
+forgive lest the sorrow win. Harden's file gains this letter's
+passing contribution (the god of this world blinding, 4:4)
+beside Romans' statement, the variable standing. The letter's
+tensions are kept: the offender unnamed, the thorn
+unidentified, the unity question logged with the seam real
+and the division an inference. Registry: no additions; the
+registry stands at 27 beyond the seed set.
+
+For the show (book = season, unit = episode): the season of
+the defense — a founder writing to the church that is deciding
+whether he is still theirs. Standing lines: the letter is
+read as a letter, its tears and its irony both in the voice;
+the catalogues are delivered whole (the pressures, the
+paradoxes, the sufferings) as litanies, never excerpted into
+highlights; the collection episodes are played as the
+letter's practical middle, Macedonia's poverty given its full
+weight against Corinth's wealth. Protected beats: the
+offender is never named or shown on screen — the text does
+not name him, and the restoration is staged as the church's
+act, not his biography; the thorn is never visualized or
+diagnosed — three prayers, the answer verbatim, and the
+embrace; the basket at Damascus is played plainly, as the
+boasting's chosen exhibit, its indignity the point. The
+season ends on the benediction spoken entire, the three
+names in order, as the letter ends.
