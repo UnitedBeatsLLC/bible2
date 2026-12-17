@@ -265,7 +265,9 @@ Galatians Units 1–2 (Gal 1:1 –
 4:31) follow; Unit 3 (Gal 5:1 –
 6:18) and the book close
 complete Galatians. Ephesians
-is next.
+Units 1–2 (Eph 1:1 – 5:21)
+follow; Unit 3 (Eph 5:22 –
+6:24) is next.
 `MASTER-SUMMARY.md` at the root
 compiles all 48 completed books'
 closing summaries.
