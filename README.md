@@ -242,7 +242,9 @@ primitives. John opens: Units 1–2
 21:25) and the book close complete
 John. Acts opens: Units 1–2 (Acts
 1:1 – 9:31) are under `books/acts/`;
-Unit 3 (Acts 9:32 – 12:25) is next.
+Units 3–4 (Acts 9:32 – 15:35)
+follow; Unit 5 (Acts 15:36 – 19:41)
+is next.
 `MASTER-SUMMARY.md` at the root
 compiles all 43 completed books'
 closing summaries.
