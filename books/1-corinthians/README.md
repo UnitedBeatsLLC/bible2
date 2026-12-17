@@ -18,6 +18,6 @@ a case, this letter runs a docket.
 |---|-------|--------|--------|
 | 1 | The factions; the folly of the cross; the builders' fire | 1 Corinthians 1:1 – 4:21 | reduced + rewritten |
 | 2 | The discipline cases; the body's ethics; marriage | 1 Corinthians 5:1 – 7:40 | reduced + rewritten |
-| 3 | Food, idols, and the surrendered rights | 1 Corinthians 8:1 – 11:1 | pending |
-| 4 | The assembly ordered; the body; the love hymn | 1 Corinthians 11:2 – 14:40 | pending |
+| 3 | Food, idols, and the surrendered rights | 1 Corinthians 8:1 – 11:1 | reduced + rewritten |
+| 4 | The assembly ordered; the body; the love hymn | 1 Corinthians 11:2 – 14:40 | reduced + rewritten |
 | 5 | The resurrection; the collection; the maranatha | 1 Corinthians 15:1 – 16:24 | pending |

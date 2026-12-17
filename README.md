@@ -252,8 +252,9 @@ Acts. Romans Units 1–2
 (Rom 12:1 – 16:27) and the book
 close complete Romans.
 1 Corinthians Units 1–2
-(1 Cor 1:1 – 7:40) follow; Unit 3
-(1 Cor 8–11:1) is next.
+(1 Cor 1:1 – 7:40) follow; Units
+3–4 (1 Cor 8:1 – 14:40) follow;
+Unit 5 (1 Cor 15–16) is next.
 `MASTER-SUMMARY.md` at the root
 compiles all 45 completed books'
 closing summaries.
