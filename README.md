@@ -246,7 +246,9 @@ Units 3–4 (Acts 9:32 – 15:35)
 follow; Units 5–6 (Acts 15:36 –
 23:35) follow; Unit 7 (Acts 24:1 –
 28:31) and the book close complete
-Acts. Romans is next.
+Acts. Romans Units 1–2
+(Rom 1:1 – 5:21) follow; Unit 3
+(Rom 6–8) is next.
 `MASTER-SUMMARY.md` at the root
 compiles all 43 completed books'
 closing summaries.
