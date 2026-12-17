@@ -27,6 +27,6 @@ textual questions as data, as elsewhere.
 |---|-------|--------|--------|
 | 1 | The gospel stated; the world indicted | Romans 1:1 – 3:20 | reduced + rewritten |
 | 2 | Righteousness by faith; Abraham; Adam and Christ | Romans 3:21 – 5:21 | reduced + rewritten |
-| 3 | The new life; the Spirit; the unbreakable love | Romans 6:1 – 8:39 | pending |
-| 4 | Israel: the choosing, the hardening, the olive tree | Romans 9:1 – 11:36 | pending |
+| 3 | The new life; the Spirit; the unbreakable love | Romans 6:1 – 8:39 | reduced + rewritten |
+| 4 | Israel: the choosing, the hardening, the olive tree | Romans 9:1 – 11:36 | reduced + rewritten |
 | 5 | The living sacrifice; the greetings; the doxology | Romans 12:1 – 16:27 | pending |
