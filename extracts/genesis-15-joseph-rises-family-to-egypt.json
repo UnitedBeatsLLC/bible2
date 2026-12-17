@@ -1,0 +1,868 @@
+{
+  "book": "genesis",
+  "book_title": "Genesis",
+  "extract_version": 1,
+  "unit": 15,
+  "unit_title": "Joseph rises; the brothers come; the family moves to Egypt",
+  "season": 1,
+  "source_file": "books/genesis/15-joseph-rises-family-to-egypt.md",
+  "source_range": "Gen 41:1-47:31",
+  "format_note": "Scenes follow the unit file's section-2 structure exactly (8 scenes); dialogue rides in place per beat (standing speech-heavy schema) with the dialogue_inventory field giving the section-3 quotation map. NO NEW PRIMITIVES are added in this unit (section 5): Dream receives its third proving (Gen 41, application/confirmation of Unit 14's addition); Remember receives applications on both sides (41:9; 42:9); FORGIVE is a candidate RAISED AND NOT ADDED here - ch. 45 conspicuously contains no forgiveness formula, and the candidate is decided at Unit 16 (Gen 50), not here. No card primitives are designated for this unit.",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Pharaoh's dreams; Joseph brought up",
+      "verse_range": "Gen 41:1-36",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "TWO FULL YEARS pass (after Unit 14's last beat, the forgetting). Pharaoh dreams, twice in one night. DREAM 1: he stands by the Nile; seven cows, attractive and plump, come up and feed; seven cows, ugly and thin, come up after them and eat the plump ones. DREAM 2: seven ears of grain, plump and good, on one stalk; seven ears, thin and blighted by the east wind, sprout after them and swallow the plump ears. (Object:Dream, THIRD PROVING - the largest instance yet; application of Unit 14's addition, not a new one.)",
+          "dialogue": [],
+          "primitives": [
+            "Dream",
+            "King",
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "In the morning Pharaoh's spirit is troubled; he sends for all the magicians and wise men of Egypt; NONE can interpret.",
+          "dialogue": [],
+          "primitives": [
+            "King"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "THE CUPBEARER REMEMBERS - Remember in its human and belated form: 'I REMEMBER MY OFFENSES TODAY.' He recounts the prison, the dreams, the young Hebrew servant of the captain of the guard, and the interpretations that came true exactly. (Two years late - the text's own timing, stated flatly, as Unit 14's ending set it.)",
+          "dialogue": [
+            {
+              "speaker": "The chief cupbearer",
+              "line": "I remember my offenses today. When Pharaoh was angry with his servants and put me and the chief baker in custody in the house of the captain of the guard, we dreamed on the same night, he and I, each having a dream with its own interpretation... And as he interpreted to us, so it came about."
+            }
+          ],
+          "primitives": [
+            "Remember",
+            "Human",
+            "Speak",
+            "King"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Pharaoh sends and calls Joseph. Joseph is brought quickly out of the pit, shaves himself, changes his clothes, and comes in before Pharaoh.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "King"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Pharaoh: 'I hear that you understand a dream, to interpret it.' Joseph: 'IT IS NOT IN ME; GOD WILL GIVE PHARAOH A FAVORABLE ANSWER.' (Joseph's rule from the prison, restated at the throne: interpretations belong to God.)",
+          "dialogue": [
+            {
+              "speaker": "Pharaoh",
+              "line": "I have had a dream, and there is no one who can interpret it. I have heard it said of you that when you hear a dream you can interpret it."
+            },
+            {
+              "speaker": "Joseph",
+              "line": "It is not in me; God will give Pharaoh a favorable answer."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "King",
+            "Speak",
+            "God"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "Pharaoh retells both dreams. Joseph: 'THE DREAMS OF PHARAOH ARE ONE.' Seven good cows and seven good ears are seven years of great plenty; seven thin cows and thin ears are seven years of famine that will consume the land until the plenty is forgotten. 'AND THE DOUBLING OF PHARAOH'S DREAM MEANS THAT THE THING IS FIXED BY GOD, AND GOD WILL SHORTLY BRING IT ABOUT' - the book's own rule for doubled dreams, recorded as such (section 5).",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "The dreams of Pharaoh are one; God has revealed to Pharaoh what he is about to do... The seven good cows are seven years, and the seven good ears are seven years; the dreams are one. The seven lean and ugly cows that came up after them are seven years, and the seven empty ears blighted by the east wind are also seven years of famine... And the doubling of the dream to Pharaoh in two forms means that the thing is fixed by God, and God will shortly bring it about."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Dream"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "JOSEPH'S COUNSEL FOLLOWS THE INTERPRETATION UNASKED: let Pharaoh select a discerning and wise man and set him over Egypt; appoint overseers; take a fifth of the produce in the seven plentiful years; store the grain under Pharaoh's authority in the cities, 'that the land may not perish through the famine.' (The counsel is Joseph's addition to the interpretation - the text presents both in his one audience; the episode keeps them in his voice, in sequence.)",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "Now therefore let Pharaoh select a discerning and wise man, and set him over the land of Egypt. Let Pharaoh proceed to appoint overseers over the land and take one-fifth of the produce of the land of Egypt during the seven plentiful years... that the land may not perish through the famine."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "Joseph over Egypt; the storehouses; two sons",
+      "verse_range": "Gen 41:37-57",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "The proposal pleases Pharaoh and his servants: 'Can we find a man like this, in whom is the Spirit of God?... Since God has shown you all this, there is none so discerning and wise as you.'",
+          "dialogue": [
+            {
+              "speaker": "Pharaoh",
+              "line": "Can we find a man like this, in whom is the Spirit of God? Since God has shown you all this, there is none so discerning and wise as you."
+            }
+          ],
+          "primitives": [
+            "King",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Pharaoh sets Joseph over his house and all Egypt: 'ONLY AS REGARDS THE THRONE WILL I BE GREATER THAN YOU.' He takes his signet ring and puts it on Joseph's hand, arrays him in fine linen, puts a gold chain about his neck, makes him ride in his second chariot - 'BOW THE KNEE' cried before him - and rules: 'I am Pharaoh, and without your consent no one shall lift up hand or foot in all the land of Egypt.'",
+          "dialogue": [
+            {
+              "speaker": "Pharaoh",
+              "line": "You shall be over my house, and all my people shall order themselves by your word. Only as regards the throne will I be greater than you... See, I have set you over all the land of Egypt... I am Pharaoh, and without your consent no one shall lift up hand or foot in all the land of Egypt."
+            }
+          ],
+          "primitives": [
+            "King",
+            "Speak",
+            "Human"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "A RENAMING BY A KING, NOT BY GOD: Pharaoh gives Joseph a new name, ZAPHENATH-PANEAH, and a wife, Asenath, daughter of Potiphera, priest of On. The renaming pattern in this book has so far been GOD'S act at covenant turns; here a foreign king renames the covenant-bearer at his elevation, and THE TEXT RECORDS NO RESISTANCE AND NO COMMENT. Joseph continues to name his sons in Hebrew sentences about his own story (beat 5). Both facts stand (section 4) - the episode stages the king's renaming as the text stages it, without framing it as a covenant renaming or as a loss the text names.",
+          "dialogue": [],
+          "primitives": [
+            "King",
+            "Rename",
+            "Human"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Joseph is 30 years old when he stands before Pharaoh. Through the seven plentiful years he gathers grain 'like the sand of the sea, until he stopped counting, for it was beyond measure.'",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Before the famine, two sons are born to Joseph, and THEIR NAMES CARRY HIS ACCOUNT OF HIS LIFE: MANASSEH - 'God has made me forget all my hardship and all my father's house'; EPHRAIM - 'God has made me fruitful in the land of my affliction.' (Joseph's own sentences about himself - including the forgetting of his father's house, stated by him, in the naming; the episode keeps both names' meanings as his account, unglossed.)",
+          "dialogue": [
+            {
+              "speaker": "Joseph (namings)",
+              "line": "God has made me forget all my hardship and all my father's house. / God has made me fruitful in the land of my affliction."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "ParentOf",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "The seven years of famine begin, in all lands; in Egypt there is bread. The people cry to Pharaoh; Pharaoh sends all Egypt to Joseph: 'What he says to you, do.' Joseph opens the storehouses and sells grain to the Egyptians - 'and all the earth came to Egypt to Joseph to buy grain, because the famine was severe over all the earth.'",
+          "dialogue": [
+            {
+              "speaker": "Pharaoh",
+              "line": "Go to Joseph. What he says to you, do."
+            }
+          ],
+          "primitives": [
+            "King",
+            "Human"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "The brothers' first journey; Simeon held",
+      "verse_range": "Gen 42:1-38",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Jacob sees there is grain in Egypt and sends TEN of Joseph's brothers down to buy, keeping BENJAMIN back: 'for he said, Lest some disaster happen to him.'",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "Behold, I have heard that there is grain for sale in Egypt. Go down and buy grain for us there, that we may live and not die."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "THE TEN COME AND BOW DOWN BEFORE JOSEPH with their faces to the earth. Joseph recognizes his brothers; THEY DO NOT RECOGNIZE HIM. 'And JOSEPH REMEMBERED THE DREAMS that he had dreamed of them' (42:9 - the Dream primitive and Remember meeting in one beat; the text's own note, in the narration - the bowing's relation to the dreams is the text's observation here, stated where the text states it, and the episode does not underline it beyond the text's own sentence).",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Dream",
+            "Remember"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "JOSEPH SPEAKS ROUGHLY TO THEM, THROUGH AN INTERPRETER (they do not know he understands their speech - a detail the text gives at 42:23, in the middle of the scene it changes): 'YOU ARE SPIES; you have come to see the nakedness of the land.' THE CHARGE IS FALSE AND JOSEPH KNOWS IT; the money and later the cup are planted; the harshness is A TEST THE BROTHERS CANNOT SEE, and the text lets it run three chapters with NO NARRATOR'S VERDICT on Joseph's methods (section 4). The episode stages the test as the text stages it - neither excusing Joseph in narration nor condemning him; his own account of the whole sequence comes only at 45:5-8, in his words.",
+          "dialogue": [
+            {
+              "speaker": "Joseph (through the interpreter)",
+              "line": "You are spies; you have come to see the nakedness of the land."
+            },
+            {
+              "speaker": "The brothers",
+              "line": "No, my lord, your servants have come to buy food. We are all sons of one man. We are honest men. Your servants have never been spies."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Deceive"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Their defense is the family record: twelve brothers, servants of your servant, sons of one man in Canaan; the youngest is with their father, 'AND ONE IS NO MORE.'",
+          "dialogue": [
+            {
+              "speaker": "The brothers",
+              "line": "We, your servants, are twelve brothers, the sons of one man in the land of Canaan, and behold, the youngest is this day with our father, and one is no more."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "JOSEPH'S TEST: their words will be proved by the youngest brother's being brought; one of them will fetch him while the rest are confined. After THREE DAYS in custody Joseph revises it, ON A STATED GROUND: 'Do this and you will live, FOR I FEAR GOD: if you are honest men, let one of your brothers remain confined... but you, go, carry grain for the famine of your households, and bring your youngest brother to me, so your words will be verified, and you shall not die.'",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "Do this and you will live, for I fear God: if you are honest men, let one of your brothers remain confined in your guardhouse, but let the rest go and carry grain for the famine of your households, and bring your youngest brother to me, so your words will be verified, and you shall not die."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Fear"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "THE BROTHERS TO ONE ANOTHER, IN HIS HEARING (he understands; the interpreter has hidden it): 'IN TRUTH WE ARE GUILTY CONCERNING OUR BROTHER, IN THAT WE SAW THE DISTRESS OF HIS SOUL WHEN HE BEGGED US AND WE DID NOT LISTEN. THAT IS WHY THIS DISTRESS HAS COME UPON US.' Reuben: 'Did I not tell you not to sin against the boy? But you did not listen. So now there comes a reckoning for his blood.' THE GUILT SPEECH IS THE BROTHERS' OWN READING OF EVENTS - recorded as theirs (section 4), while the audience knows the 'requirement' is staged. JOSEPH TURNS AWAY FROM THEM AND WEEPS; he returns, speaks to them, and takes Simeon and binds him before their eyes.",
+          "dialogue": [
+            {
+              "speaker": "The brothers (to one another)",
+              "line": "In truth we are guilty concerning our brother, in that we saw the distress of his soul, when he begged us and we did not listen. That is why this distress has come upon us."
+            },
+            {
+              "speaker": "Reuben",
+              "line": "Did I not tell you not to sin against the boy? But you did not listen. So now there comes a reckoning for his blood."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "Joseph orders their sacks filled with grain, EVERY MAN'S MONEY RESTORED TO HIS SACK, and provisions for the journey. At the lodging place one brother opens his sack to feed his donkey and finds his money: 'WHAT IS THIS THAT GOD HAS DONE TO US?'",
+          "dialogue": [
+            {
+              "speaker": "The brother at the lodging place",
+              "line": "My money has been put back; here it is in the mouth of my sack!"
+            },
+            {
+              "speaker": "The brothers",
+              "line": "What is this that God has done to us?"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 8,
+          "text": "They report everything to Jacob in Canaan. As they empty their sacks, every man's bundle of money is in his sack, and they and their father are afraid.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Fear"
+          ]
+        },
+        {
+          "beat": 9,
+          "text": "Jacob: 'YOU HAVE BEREAVED ME OF MY CHILDREN: JOSEPH IS NO MORE, AND SIMEON IS NO MORE, AND NOW YOU WOULD TAKE BENJAMIN. ALL THIS HAS COME AGAINST ME.' Reuben offers his two sons' lives as pledge: 'Kill my two sons if I do not bring him back to you.' Jacob refuses: 'My son shall not go down with you, for his brother is dead, and he is the only one left. If harm should happen to him on the journey, you would bring down my gray hairs with sorrow to Sheol.' (REUBEN'S OFFER AND ITS REFUSAL stand as given - and against JUDAH'S later self-pledge, Scene 4, which Jacob accepts; the contrast is the text's sequence, not a narrator's comment.)",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "You have bereaved me of my children: Joseph is no more, and Simeon is no more, and now you would take Benjamin. All this has come against me."
+            },
+            {
+              "speaker": "Reuben",
+              "line": "Kill my two sons if I do not bring him back to you. Put him in my hands, and I will bring him back to you."
+            },
+            {
+              "speaker": "Jacob",
+              "line": "My son shall not go down with you, for his brother is dead, and he is the only one left. If harm should happen to him on the journey that you are to make, you would bring down my gray hairs with sorrow to Sheol."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "The second journey; the table at Joseph's house",
+      "verse_range": "Gen 43:1-34",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "The famine is severe; the grain from Egypt is eaten. Jacob: 'Go again, buy us a little food.' Judah answers with the terms: the man solemnly warned them, 'You shall not see my face unless your brother is with you.' 'Send the boy with me... that we may live and not die.' JUDAH TAKES THE BOY AS HIS OWN SURETY: 'I WILL BE A PLEDGE OF HIS SAFETY. FROM MY HAND YOU SHALL REQUIRE HIM.'",
+          "dialogue": [
+            {
+              "speaker": "Judah",
+              "line": "The man solemnly warned us, saying, 'You shall not see my face unless your brother is with you.' If you will send our brother with us, we will go down and buy you food... Send the boy with me, and we will arise and go, that we may live and not die, both we and you and also our little ones. I will be a pledge of his safety. From my hand you shall require him. If I do not bring him back to you and set him before you, then let me bear the blame forever."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Jacob yields - 'If it must be so, then do this' - and sends a present for the man: balm, honey, gum, myrrh, pistachio nuts, almonds; double the money, including the money returned ('it was perhaps an oversight'); and Benjamin. His blessing on the journey: 'MAY GOD ALMIGHTY GIVE YOU MERCY BEFORE THE MAN... IF I AM BEREAVED OF MY CHILDREN, I AM BEREAVED.'",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "If it must be so, then do this: take some of the choice fruits of the land in your bags, and carry a present for the man, a little balm and a little honey, gum, myrrh, pistachio nuts, and almonds. Take double the money with you. Carry back with you the money that was returned in the mouth of your sacks, perhaps it was an oversight. Take also your brother, and arise, go again to the man. May God Almighty give you mercy before the man, and may he send back your other brother and Benjamin. And as for me, if I am bereaved of my children, I am bereaved."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "In Egypt they are brought into Joseph's house - WHICH FRIGHTENS THEM MORE than the summons comforts them: they expect to be seized over the money in their sacks. They make their case to Joseph's steward at the door. The steward: 'PEACE TO YOU. DO NOT BE AFRAID. YOUR GOD AND THE GOD OF YOUR FATHER HAS PUT TREASURE IN YOUR SACKS FOR YOU. I RECEIVED YOUR MONEY.' He brings Simeon out to them, gives them water, washes their feet, feeds their donkeys.",
+          "dialogue": [
+            {
+              "speaker": "The steward",
+              "line": "Peace to you; do not be afraid. Your God and the God of your father has put treasure in your sacks for you. I received your money."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Joseph comes home; they present the gift and bow to the ground. He asks after their welfare, and after 'your father, the old man of whom you spoke - IS HE STILL ALIVE?' 'Your servant our father is healthy; he is still alive.' They bow their heads and prostrate themselves.",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "Is your father well, the old man of whom you spoke? Is he still alive?"
+            },
+            {
+              "speaker": "The brothers",
+              "line": "Your servant our father is healthy; he is still alive."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Joseph lifts his eyes and sees BENJAMIN, his mother's son: 'Is this your youngest brother, of whom you spoke to me? GOD BE GRACIOUS TO YOU, MY SON!' Joseph hurries out, 'FOR HIS COMPASSION GREW WARM FOR HIS BROTHER,' enters his chamber, and WEEPS THERE. He washes his face, comes out, controls himself, and orders the meal served.",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "Is this your youngest brother, of whom you spoke to me? God be gracious to you, my son!"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Love"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "They serve him by himself, the brothers by themselves, and the Egyptians by themselves, 'because the Egyptians could not eat with the Hebrews, for that is an abomination to the Egyptians.' The brothers are seated before him IN BIRTH ORDER, firstborn to youngest, and they look at one another in amazement. Portions are taken to them from Joseph's table; BENJAMIN'S PORTION IS FIVE TIMES any of theirs. 'And they drank and were merry with him.'",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "title": "The cup in Benjamin's sack; Judah's speech",
+      "verse_range": "Gen 44:1-34",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Joseph commands his steward: fill the men's sacks with food, put each man's money in the mouth of his sack - 'AND PUT MY CUP, THE SILVER CUP, IN THE MOUTH OF THE SACK OF THE YOUNGEST, WITH HIS MONEY FOR THE GRAIN.' Done; at dawn the men are sent away with their donkeys. (The cup is planted, as the money was - the test's last stage, staged as Joseph's order, in his voice to his steward.)",
+          "dialogue": [
+            {
+              "speaker": "Joseph (to the steward)",
+              "line": "Fill the men's sacks with food, as much as they can carry, and put each man's money in the mouth of his sack, and put my cup, the silver cup, in the mouth of the sack of the youngest, with his money for the grain."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Deceive"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "They have gone a short distance when the steward overtakes them with the charge: 'Why have you repaid evil for good? Is it not from this that my lord drinks, and by this that he practices divination? You have done evil in so doing.' Their protest is absolute: 'Far be it from your servants to do such a thing... GOD FORBID; WHOEVER OF YOUR SERVANTS IS FOUND WITH IT SHALL DIE, AND WE ALSO WILL BE MY LORD'S SERVANTS.' The steward moderates: 'He who is found with it shall be my servant, and the rest of you shall be innocent.'",
+          "dialogue": [
+            {
+              "speaker": "The steward",
+              "line": "Why have you repaid evil for good? Is it not from this that my lord drinks, and by this that he practices divination? You have done evil in so doing."
+            },
+            {
+              "speaker": "The brothers",
+              "line": "Why does my lord speak such words as these? Far be it from your servants to do such a thing... How then could we steal silver or gold from your lord's house? Whichever of your servants is found with it shall die, and we also will be my lord's servants."
+            },
+            {
+              "speaker": "The steward",
+              "line": "Let it be as you say: he who is found with it shall be my servant, and the rest of you shall be blameless."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "The sacks are searched, beginning with the eldest and ending with the youngest. THE CUP IS FOUND IN BENJAMIN'S SACK.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "They tear their clothes, load their donkeys, and RETURN TO THE CITY - ALL OF THEM, THOUGH ONLY BENJAMIN STANDS ACCUSED. They fall before Joseph on the ground. Judah speaks for them: 'What shall we say to my lord?... GOD HAS FOUND OUT THE GUILT OF YOUR SERVANTS; behold, we are my lord's servants, both we and he also in whose hand the cup has been found.' (Judah's 'God has found out the guilt' names the OLD guilt under the new charge - the brothers' own reading again, in their spokesman.)",
+          "dialogue": [
+            {
+              "speaker": "Judah",
+              "line": "What shall we say to my lord? What shall we speak? Or how can we clear ourselves? God has found out the guilt of your servants; behold, we are my lord's servants, both we and he also in whose hand the cup has been found."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Joseph: 'Far be it from me that I should do so! ONLY THE MAN IN WHOSE HAND THE CUP WAS FOUND SHALL BE MY SERVANT. But as for you, go up in peace to your father.'",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "Far be it from me that I should do so! Only the man in whose hand the cup was found shall be my servant. But as for you, go up in peace to your father."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "JUDAH'S SPEECH (44:18-34) - THE LONGEST SPEECH IN THE BOOK. Its structure is the reduction: he retells the whole history as Joseph already knows it - the old father, the child of his old age, the brother dead, the boy alone of his mother, the father's love, the warning that the father would die if the boy did not return - and HIS OWN SURETYSHIP: 'your servant became a pledge of safety for the boy to my father, saying, If I do not bring him back to you, then I shall bear the blame before my father all my life.' Then THE OFFER: 'PLEASE LET YOUR SERVANT REMAIN INSTEAD OF THE BOY AS A SERVANT TO MY LORD, AND LET THE BOY GO BACK WITH HIS BROTHERS. For how can I go back to my father if the boy is not with me? I fear to see the evil that would find my father.' (The man who proposed the sale in ch. 37 offers himself as slave in the sold brother's place for the other favored son - the text builds the arc in his speeches; the episode stages the speech whole and lets the arc stand in it, without a narrator's underline.)",
+          "dialogue": [
+            {
+              "speaker": "Judah",
+              "line": "Oh my lord, please let your servant speak a word in my lord's ears, and let not your anger burn against your servant, for you are like Pharaoh himself... Your servant became a pledge of safety for the boy to my father, saying, 'If I do not bring him back to you, then I shall bear the blame before my father all my life.' Now therefore, please let your servant remain instead of the boy as a servant to my lord, and let the boy go up with his brothers. For how can I go back to my father if the boy is not with me? I fear to see the evil that would find my father."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Love"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "title": "Joseph makes himself known",
+      "verse_range": "Gen 45:1-28",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Joseph cannot control himself before his attendants; he sends everyone out, weeps aloud - the Egyptians hear it, and Pharaoh's household hears it - and says: 'I AM JOSEPH. IS MY FATHER STILL ALIVE?' His brothers cannot answer him, 'for they were dismayed at his presence.'",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "Make everyone go out from me... I am Joseph! Is my father still alive?"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "'Come near to me, please.' - 'I AM YOUR BROTHER, JOSEPH, WHOM YOU SOLD INTO EGYPT. AND NOW DO NOT BE DISTRESSED OR ANGRY WITH YOURSELVES BECAUSE YOU SOLD ME HERE, FOR GOD SENT ME BEFORE YOU TO PRESERVE LIFE. For the famine has been in the land these two years, and there are yet five years in which there will be neither plowing nor harvest. And God sent me before you to preserve for you a remnant on earth, and to keep alive for you many survivors. SO IT WAS NOT YOU WHO SENT ME HERE, BUT GOD. He has made me a father to Pharaoh, and lord of all his house and ruler over all the land of Egypt.' THE PAIR STANDS AS A PAIR (section 4): this sentence stands beside the brothers' REAL GUILT, WHICH JOSEPH NEVER DENIES and which they themselves state (42:21; 44:16) - the unit holds both sentences without merging them. AND NOTE WHAT CH. 45 DOES NOT CONTAIN: NO FORGIVENESS FORMULA. Joseph gives a theological account ('God sent me'), provisions, and kisses - he does not say 'I forgive you,' and the episode does not put it in his mouth or in narration. THE FORGIVE CANDIDATE IS DECIDED AT UNIT 16 (ch. 50, where the brothers ask in so many words) - not here (section 5).",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "Come near to me, please. I am your brother, Joseph, whom you sold into Egypt. And now do not be distressed or angry with yourselves because you sold me here, for God sent me before you to preserve life. For the famine has been in the land these two years, and there are yet five years in which there will be neither plowing nor harvest. And God sent me before you to preserve for you a remnant on earth, and to keep alive for you many survivors. So it was not you who sent me here, but God. He has made me a father to Pharaoh, and lord of all his house and ruler over all the land of Egypt."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "God"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "The commission: hurry to my father - you shall dwell in the land of GOSHEN, you and your children and your children's children, flocks and herds and all you have; there I will provide for you, for five years of famine remain, 'lest you and your household, and all that you have, come to poverty.'",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "Hurry and go up to my father and say to him, 'Thus says your son Joseph, God has made me lord of all Egypt. Come down to me; do not tarry. You shall dwell in the land of Goshen, and you shall be near me, you and your children and your children's children, and your flocks, your herds, and all that you have. There I will provide for you, for there are yet five years of famine, lest you and your household, and all that you have, come to poverty.'"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "He falls on Benjamin's neck and weeps; Benjamin weeps on his neck. He kisses all his brothers and weeps upon them. 'AFTER THAT HIS BROTHERS TALKED WITH HIM.' (The talking follows the kisses - the text's order; no conversation is invented for the interval before it.)",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Love"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "The report pleases Pharaoh and his servants. Pharaoh's own command joins Joseph's: take wagons from Egypt for your little ones and wives; bring your father; 'do not have regard for your goods, for the best of all the land of Egypt is yours.' Gifts: changes of clothes to each brother; TO BENJAMIN, THREE HUNDRED SHEKELS OF SILVER AND FIVE CHANGES OF CLOTHES; to his father, ten donkeys loaded with the good things of Egypt and ten female donkeys loaded with grain, bread, and provision. Joseph sends his brothers away with one charge: 'DO NOT QUARREL ON THE WAY.'",
+          "dialogue": [
+            {
+              "speaker": "Pharaoh",
+              "line": "Say to your brothers, 'Do this: load your beasts and go back to the land of Canaan, and take your father and your households, and come to me. I will give you the best of the land of Egypt, and you shall eat the fat of the land... Do not have regard for your goods, for the best of all the land of Egypt is yours.'"
+            },
+            {
+              "speaker": "Joseph",
+              "line": "Do not quarrel on the way."
+            }
+          ],
+          "primitives": [
+            "King",
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "They come to Jacob and tell him: 'JOSEPH IS STILL ALIVE, and he is ruler over all the land of Egypt.' Jacob's heart becomes numb, for he does not believe them. They tell him all Joseph's words and show him the wagons; 'AND THE SPIRIT OF THEIR FATHER JACOB REVIVED': 'It is enough; Joseph my son is still alive. I will go and see him before I die.'",
+          "dialogue": [
+            {
+              "speaker": "The brothers",
+              "line": "Joseph is still alive, and he is ruler over all the land of Egypt."
+            },
+            {
+              "speaker": "Jacob",
+              "line": "Enough! Joseph my son is still alive. I will go and see him before I die."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "title": "The descent; the seventy",
+      "verse_range": "Gen 46:1-34",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Israel sets out with all he has, comes to Beersheba, and offers sacrifices to the God of his father Isaac. God speaks to Israel IN VISIONS OF THE NIGHT: 'Jacob, Jacob... I am God, the God of your father. DO NOT BE AFRAID TO GO DOWN TO EGYPT, FOR THERE I WILL MAKE YOU INTO A GREAT NATION. I MYSELF WILL GO DOWN WITH YOU TO EGYPT, AND I WILL ALSO BRING YOU UP AGAIN, AND JOSEPH'S HAND SHALL CLOSE YOUR EYES.' (A night vision carrying a speech - Dream remains the speech's setting here, as the registry's candidacy history recorded; no new question is opened by it.)",
+          "dialogue": [
+            {
+              "speaker": "God (night visions)",
+              "line": "Jacob, Jacob... I am God, the God of your father. Do not be afraid to go down to Egypt, for there I will make you into a great nation. I myself will go down with you to Egypt, and I will also bring you up again, and Joseph's hand shall close your eyes."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Fear"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "The sons carry their father, their little ones, and their wives in Pharaoh's wagons; they take their livestock and goods from Canaan and come to Egypt - Jacob and all his offspring with him.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "THE LIST OF THOSE WHO CAME (46:8-27), by the four mothers, WITH ITS STATED TOTALS: Leah's line 33; Zilpah's 16; Rachel's 14; Bilhah's 7 - 'all the persons belonging to Jacob who came into Egypt... were SIXTY-SIX,' and 'all the persons of the house of Jacob who came into Egypt were SEVENTY.' THE COUNTS AND THEIR BASES DIFFER INSIDE THE PASSAGE (section 4): the 66 excludes the sons' wives and counts those who came with Jacob; the 70 counts the whole house including Joseph's family already in Egypt; the subgroup counts require counting decisions the text does not spell out. RECORDED AS STATED, WITH BASES NOTED - the arithmetic is the text's own and is not forced; the list may ride as data presentation with both totals and their bases, never as a single harmonized number.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "ParentOf"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Judah is sent ahead to Joseph to get directions to Goshen. Joseph makes ready his chariot and goes up to meet his father; he presents himself to him, falls on his neck, and WEEPS ON HIS NECK A GOOD WHILE. Israel: 'NOW LET ME DIE, SINCE I HAVE SEEN YOUR FACE AND KNOW THAT YOU ARE STILL ALIVE.'",
+          "dialogue": [
+            {
+              "speaker": "Israel",
+              "line": "Now let me die, since I have seen your face and know that you are still alive."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Love"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "JOSEPH'S STAGING OF THE AUDIENCE: he will tell Pharaoh his brothers have come; when Pharaoh asks their occupation, THEY ARE TO SAY 'Your servants have been keepers of livestock from our youth even until now' - so that they may dwell in Goshen, 'for every shepherd is an abomination to the Egyptians.' (The scripting is Joseph's, stated by him - staged as scripting, as the text presents it, without a verdict on it.)",
+          "dialogue": [
+            {
+              "speaker": "Joseph",
+              "line": "When Pharaoh calls you and says, 'What is your occupation?' you shall say, 'Your servants have been keepers of livestock from our youth even until now, both we and our fathers,' in order that you may dwell in the land of Goshen, for every shepherd is an abomination to the Egyptians."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 8,
+      "title": "Goshen; the famine policy",
+      "verse_range": "Gen 47:1-31",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Five brothers are presented to Pharaoh and say exactly what Joseph scripted; Pharaoh gives 'the best of the land' - Goshen - and asks for competent men as chief herdsmen over his own livestock.",
+          "dialogue": [
+            {
+              "speaker": "The five brothers",
+              "line": "Your servants are shepherds, as our fathers were... We have come to sojourn in the land, for there is no pasture for your servants' flocks, for the famine is severe in the land of Canaan. And now, please let your servants dwell in the land of Goshen."
+            },
+            {
+              "speaker": "Pharaoh",
+              "line": "The land of Egypt is before you. Settle your father and your brothers in the best of the land. Let them dwell in the land of Goshen, and if you know any competent men among them, put them in charge of my livestock."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "King",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Joseph presents Jacob. Pharaoh: 'How many are the days of the years of your life?' Jacob: 'THE DAYS OF THE YEARS OF MY SOJOURNING ARE 130 YEARS. FEW AND EVIL HAVE BEEN THE DAYS OF THE YEARS OF MY LIFE, AND THEY HAVE NOT ATTAINED TO THE DAYS OF THE YEARS OF THE LIFE OF MY FATHERS IN THE DAYS OF THEIR SOJOURNING.' JACOB BLESSES PHARAOH - TWICE, COMING IN AND GOING OUT (47:7, 10): the sojourner who calls his own years few and evil blesses the king of the world's superpower, and Pharaoh receives it without recorded comment. The direction of blessing is left exactly where the text puts it (section 4) - no later tradition's assumption about greater and lesser is staged over it.",
+          "dialogue": [
+            {
+              "speaker": "Pharaoh",
+              "line": "How many are the days of the years of your life?"
+            },
+            {
+              "speaker": "Jacob",
+              "line": "The days of the years of my sojourning are 130 years. Few and evil have been the days of the years of my life, and they have not attained to the days of the years of the life of my fathers in the days of their sojourning."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "King",
+            "Bless",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Joseph provides for his father, brothers, and all his father's household with bread, 'according to the number of their dependents.'",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "THE FAMINE POLICY, IN THE STAGES THE TEXT ITSELF LAYS OUT: (1) the money of Egypt and Canaan is gathered to Pharaoh's house in exchange for grain, until the money fails; (2) the people offer their livestock; Joseph gives bread in exchange for horses, flocks, herds, and donkeys for that year; (3) the next year they offer the only things left: 'BUY US AND OUR LAND FOR BREAD, AND WE WITH OUR LAND WILL BE SERVANTS TO PHARAOH. AND GIVE US SEED, THAT WE MAY LIVE AND NOT DIE, AND THAT THE LAND MAY NOT BE DESOLATE.' Joseph buys all the land of Egypt for Pharaoh - THE PRIESTS' LAND ALONE IS NOT SOLD, because the priests have a fixed allowance from Pharaoh - and gives seed on terms: at the harvests, A FIFTH TO PHARAOH, four fifths for seed and food. The people: 'YOU HAVE SAVED OUR LIVES; MAY IT PLEASE MY LORD, WE WILL BE SERVANTS TO PHARAOH.' The text records it as a statute 'to this day.' THE POLICY'S MORAL SHAPE IS NOT COMMENTED ON BY THE TEXT (section 4): whether rescue, state-building, or the machinery Exodus 1 will reuse, Genesis does not say - the reduction records stages, terms, and the people's own words, and NO EVALUATION IS ADDED, in narration, beat framing, or packaging. (Population-transfer details vary among ancient versions - section 4's note; the episode follows the received text's form.)",
+          "dialogue": [
+            {
+              "speaker": "The people (year three)",
+              "line": "Buy us and our land for bread, and we with our land will be servants to Pharaoh. And give us seed, that we may live and not die, and that the land may not be desolate."
+            },
+            {
+              "speaker": "The people",
+              "line": "You have saved our lives; may it please my lord, we will be servants to Pharaoh."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "King",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "'Thus Israel settled in the land of Egypt, in the land of Goshen. And they gained possessions in it, and were fruitful and multiplied greatly.' (The Unit 8 prophecy's shape, running in reverse: the sojourn that ends in slavery begins as increase - the reduction's observation, recorded in section 2; the episode may carry it in the beat, not as narration over the settlement.)",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "Jacob lives in Egypt seventeen years; his days are 147 years. When the time draws near for Israel to die, he calls Joseph and puts his hand under Joseph's thigh: swear you will not bury me in Egypt; 'when I lie down with my fathers, you shall carry me out of Egypt and bury me in their burying place.' Joseph: 'I will do as you have said.' - 'Swear to me.' He swears. AND ISRAEL BOWS HIMSELF UPON THE HEAD OF HIS BED - OR STAFF: the Hebrew words differ by vowels alone, and Hebrews 11:21 follows the 'staff' reading (section 4). Section 3 says 'bed,' following the Masoretic vowels; the fork is carried here and in the beat, and staging follows section 3.",
+          "dialogue": [
+            {
+              "speaker": "Jacob",
+              "line": "If I have found favor in your sight, put your hand under my thigh and promise to deal kindly and truly with me. Do not bury me in Egypt, but when I lie down with my fathers, you shall carry me out of Egypt and bury me in their burying place."
+            },
+            {
+              "speaker": "Joseph",
+              "line": "I will do as you have said."
+            },
+            {
+              "speaker": "Jacob",
+              "line": "Swear to me."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Covenant"
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogue_inventory": "SEE_SCENES (standing schema for speech-heavy units): lines ride in place per beat; this field gives the section-3 quotation map. QUOTED in section 3 (in section 3's forms, some compressed) - the cupbearer's 'Today I am reminded of my offenses' and his account in substance; 'It is not in me; God will give Pharaoh a favorable answer'; the interpretation entire in substance, with the doubling rule; the counsel in substance; Pharaoh's elevation speeches in substance; the namings of Manasseh and Ephraim (quoted as Joseph's sentences); the spy charge and the brothers' defense in substance; Joseph's revised test ('Do this and live, for I fear God') in substance; the guilt speech and Reuben's answer in substance; the money discovery in substance; Jacob's bereavement speech, Reuben's offer, and Jacob's refusal in substance; Judah's surety speech in substance; Jacob's yielding speech ('If it must be... if I am bereaved, I am bereaved') in substance; the steward's 'Peace to you' in substance; 'Is he still alive?' and Benjamin's blessing in substance; the cup charge and protests in substance; Judah's 'God has found out the guilt' in substance; Joseph's 'Far be it from me' in substance; JUDAH'S GREAT SPEECH in section 3's shaped retelling (its suretyship and offer quoted in substance); 'I am Joseph. Is my father still alive?'; the 45:5-8 speech in section 3's near-full form; 'Do not quarrel on the way'; 'Joseph is still alive' and Jacob's 'Enough'; the Beersheba night speech in substance; 'Now let me die'; Jacob's 'few and evil' answer in substance; the people's two speeches in substance; the burial oath exchange in substance. REPORTED in section 3 - Pharaoh's retelling of the dreams (reported - the dreams themselves are section 2 content, staged as Pharaoh's telling in substance); the brothers' table conversation; Pharaoh's Goshen grants in substance. Direct staging of any REPORTED item follows the standing discipline (flag first, lock when ruled). ONE ABSOLUTE: no forgiveness formula may be staged for Joseph in ch. 45 in ANY form - quoted, converted, or paraphrased into narration ('Joseph forgave his brothers' is not a sentence this unit's text supports; section 5 defers the candidate to Unit 16).",
+  "rewrite": "Two years went by. Then Pharaoh dreamed. He stood by the Nile, and seven fat,\nhandsome cows came up out of the river and fed in the reeds — and seven more\ncows, ugly and gaunt, came up after them and ate the fat ones. He woke, slept\nagain, and dreamed of grain: seven ears, plump and good, on a single stalk —\nand seven thin ears, scorched by the east wind, sprouting after them and\nswallowing the good ones. In the morning his mind was troubled. He sent for\nevery magician and wise man in Egypt, and none of them could interpret the\ndreams.\n\nThen the chief cupbearer spoke up: \"Today I am reminded of my offenses.\" He\ntold Pharaoh about the prison — the two dreams, the young Hebrew servant who\ninterpreted them, and how it had all happened exactly as he said. Pharaoh\nsent for Joseph at once. They hurried him out of the pit; he shaved, changed\nhis clothes, and came before Pharaoh. \"I have had a dream, and no one can\ninterpret it,\" said Pharaoh. \"But I hear you can.\" Joseph answered: \"It is\nnot in me. God will give Pharaoh a favorable answer.\"\n\nPharaoh told him both dreams. Joseph said: \"Pharaoh's dreams are one dream.\nGod has shown Pharaoh what he is about to do. The seven good cows and the\nseven good ears are seven years of great plenty across Egypt. The seven gaunt\ncows and the seven scorched ears are seven years of famine that will follow\nand consume the land, until the plenty is forgotten. The dream was doubled\nbecause the thing is fixed by God, and God will bring it about soon. So let\nPharaoh choose a discerning, wise man and put him over Egypt. Let him appoint\noverseers to take a fifth of the harvest through the seven good years and\nstore the grain in the cities, held under Pharaoh's hand, so the land does\nnot perish in the famine.\"\n\nThe plan pleased Pharaoh and all his servants. \"Can we find anyone like this\nman, in whom is the Spirit of God? Since God has shown you all this, no one\nis as discerning and wise as you. You will be over my house, and all my people\nwill order themselves by your word. Only on the throne will I be greater than\nyou.\" He took the signet ring off his own hand and put it on Joseph's. He\ndressed him in fine linen and put a gold chain around his neck and set him in\nhis second chariot, with men crying \"Bow the knee!\" before him. \"I am\nPharaoh,\" he said, \"and without your word no one in all Egypt will lift a hand\nor a foot.\" He gave Joseph an Egyptian name, Zaphenath-paneah, and an Egyptian\nwife, Asenath, the daughter of a priest of On.\n\nJoseph was thirty years old when he stood before Pharaoh. In the seven years\nof plenty he gathered grain like the sand of the sea, city by city, until he\nstopped counting — there was too much to measure. Before the famine came, two\nsons were born to him: Manasseh, because \"God has made me forget all my\nhardship and my father's house,\" and Ephraim, because \"God has made me\nfruitful in the land of my suffering.\" Then the famine began, in every land —\nbut in Egypt there was bread. When the people cried out to Pharaoh, he said,\n\"Go to Joseph. Do what he tells you.\" Joseph opened the storehouses and sold\ngrain to the Egyptians, and all the earth came to Egypt to buy from Joseph,\nbecause the famine was severe everywhere.\n\nBack in Canaan, Jacob heard there was grain in Egypt, and sent ten of his\nsons down to buy it. Benjamin he kept home: \"Something might happen to him.\"\nThe ten came and bowed before the governor of the land — Joseph — faces to\nthe ground. Joseph knew them. They did not know him. And Joseph remembered\nthe dreams he had dreamed about them.\n\nHe spoke harshly: \"You are spies. You have come to see where the land is\nunguarded.\" They protested: twelve brothers, sons of one man in Canaan,\nservants of yours; the youngest is with their father, and one brother is no\nmore. Joseph set the test: they would not leave until the youngest was\nbrought. After three days locked up together, he changed the terms — \"Do this\nand live, for I fear God\": one brother would stay bound; the rest could carry\ngrain home, if they brought the youngest back to prove their word. Then the\nbrothers said to each other, not knowing he understood every word: \"We are\nguilty about our brother. We saw how he begged us, and we did not listen.\nThat's why this trouble has come on us.\" Reuben said, \"Didn't I tell you not\nto sin against the boy? You wouldn't listen. Now his blood is being required\nof us.\" Joseph turned away and wept. Then he came back, spoke to them, and\nhad Simeon tied up in front of them. He filled their sacks with grain, put\nevery man's money back in his sack, and gave them food for the road. At the\nnight's lodging, one brother opened his sack for his donkey and found his\nmoney sitting in the mouth of it: \"My money has been put back! Here it is!\"\nTheir hearts sank. \"What is this that God has done to us?\"\n\nThey told Jacob everything. As they emptied their sacks, every man's money\nwas there. Jacob said: \"You have taken my children from me. Joseph is no\nmore. Simeon is no more. And now you would take Benjamin. Everything is\nagainst me.\" Reuben offered: \"Kill my two sons if I don't bring him back.\"\nJacob would not hear it: \"My son will not go down with you. His brother is\ndead, and he alone is left. If anything happened to him on the road, you\nwould send my gray head down to Sheol in sorrow.\"\n\nThe famine did not lift, and the grain ran out. Judah finally spoke: the man\nhad warned them solemnly — \"You will not see my face unless your brother is\nwith you.\" \"Send the boy with me, and we'll go, so we can live and not die —\nwe, you, and our children too. I myself will stand surety for him. Hold me\nresponsible: if I don't bring him back and set him before you, I'll bear the\nblame before you all my life. If we hadn't delayed, we'd have gone and\nreturned twice by now.\" Jacob gave in. \"If it must be, do this\": a present\nfor the man — balm, honey, spices, nuts, almonds — double the money, and the\nmoney that came back in the sacks, in case it was a mistake. \"And take your\nbrother. May God Almighty give you mercy before the man, so he sends back\nyour other brother, and Benjamin. And if I am bereaved, I am bereaved.\"\n\nIn Egypt the brothers were taken straight into Joseph's house, and that\nfrightened them — surely they were being seized over the money, to be made\nslaves with their donkeys. They explained it all to the steward at the door.\nHe answered: \"Peace. Don't be afraid. Your God, the God of your father, put\ntreasure in your sacks. I received your money.\" He brought Simeon out to\nthem, gave them water and washed their feet, and fed their donkeys. Joseph\ncame home at noon. They gave him the present and bowed to the ground. He\nasked after them, and then: \"Is your father well — the old man you spoke of?\nIs he still alive?\" \"Your servant our father is well. He is still alive.\"\nThey bowed low. Then Joseph saw Benjamin, his own mother's son: \"Is this your\nyoungest brother, the one you told me about? God be gracious to you, my son.\"\nAnd Joseph had to hurry out of the room, because his love for his brother\noverwhelmed him, and he wept in his private room. He washed his face, mastered\nhimself, came back, and said, \"Serve the food.\" They served him by himself,\nthe brothers by themselves, and the Egyptians by themselves — Egyptians did\nnot eat with Hebrews; it was an abomination to them. The brothers found\nthemselves seated in exact birth order, eldest to youngest, and stared at one\nanother. Portions came from Joseph's own table, and Benjamin's portion was\nfive times the rest. And they drank, and were merry with him.\n\nThen Joseph gave his steward a secret order: fill the men's sacks with as\nmuch food as they can carry, put every man's money in the mouth of his sack —\n\"and put my silver cup in the mouth of the youngest one's sack, with his\ngrain money.\" At dawn the men were sent off. They had barely left the city\nwhen the steward overtook them: \"Why have you repaid good with evil? This is\nthe cup my master drinks from, and uses for divination. What you have done is\nevil.\" They protested: they had brought back money found in their own sacks —\nwould they steal silver or gold from his master's house? \"Whoever is found\nwith it, let him die, and the rest of us will be your slaves.\" The steward\nsoftened it: the one found with it would be his slave; the rest would be\nblameless. Sack by sack, eldest to youngest, they searched. The cup was in\nBenjamin's sack.\n\nThey tore their clothes. Every one of them loaded his donkey and went back to\nthe city — though only one of them stood accused. They fell to the ground\nbefore Joseph. Judah said: \"What can we say to my lord? How can we clear\nourselves? God has found out your servants' guilt. Here we are — your slaves,\nall of us, and the one in whose sack the cup was found.\" Joseph said: \"Far be\nit from me. Only the man who had the cup will be my slave. The rest of you,\ngo up in peace to your father.\"\n\nThen Judah stepped right up to him and spoke. He retold the whole story, as\nJoseph already knew it: the old father; the child of his old age; the brother\nwho was dead; the mother who had no other son left; the father's life bound\nup in the boy's life. \"When I came to your servant my father and told him your\nwords, he said: you know my wife bore me two sons; one went out from me and\nwas torn to pieces, and I have never seen him since; if you take this one\nfrom me too and harm comes to him, you will send my gray head down to Sheol\nin sorrow. So if I return to your servant my father and the boy is not with\nus — and his life is bound up in the boy's life — when he sees the boy is not\nthere, he will die, and we will have sent our father's gray head down in\nsorrow. And I, your servant, guaranteed the boy to my father. I said: if I do\nnot bring him back, I will bear the blame before my father all my life. So\nplease — let your servant stay here instead of the boy, as my lord's slave,\nand let the boy go back up with his brothers. How could I go back to my\nfather without the boy? I could not bear to see the disaster that would come\non my father.\"\n\nJoseph could not control himself any longer in front of all his attendants.\n\"Everyone out,\" he cried — and no Egyptian stood there when Joseph made\nhimself known to his brothers. He wept so loudly the Egyptians heard it, and\nPharaoh's whole household heard it. \"I am Joseph,\" he said. \"Is my father\nstill alive?\" His brothers could not answer him; they were stunned into\nsilence by him. \"Come closer to me,\" he said, and they came closer. \"I am\nJoseph, your brother — the one you sold into Egypt. And now: do not be\ndistressed, and do not be angry with yourselves for selling me here. God sent\nme ahead of you to preserve life. The famine has been in the land two years,\nand there are five more years coming with no plowing and no harvest. God sent\nme ahead of you to keep a remnant of you alive on earth, and to save many\nsurvivors. So it was not you who sent me here. It was God. He has made me a\nfather to Pharaoh, master of his whole household, ruler over all Egypt.\"\n\n\"Hurry back to my father and tell him: your son Joseph says, God has made me\nlord of all Egypt. Come down to me; don't delay. You will live in the land of\nGoshen, close to me — you, your children, your grandchildren, your flocks and\nherds and everything you have. I will provide for you there. Five years of\nfamine are left, and I will not let you and your household fall into poverty.\"\nHe threw his arms around Benjamin and wept, and Benjamin wept on his neck. He\nkissed every one of his brothers and wept over them. After that, his brothers\ntalked with him.\n\nThe news pleased Pharaoh. Pharaoh himself gave the order: load your animals,\ngo to Canaan, take your father and your households, come to me; I will give\nyou the best of the land of Egypt, and you will eat the fat of the land. Take\nwagons for your children and your wives. Don't worry about your belongings —\nthe best of all Egypt is yours. Joseph gave them wagons, and food for the\nroad, and a change of clothes for each brother — and for Benjamin, three\nhundred pieces of silver and five changes of clothes. To his father he sent\nten donkeys loaded with Egypt's best goods, and ten more loaded with grain,\nbread, and provisions. He sent his brothers off with one warning: \"Don't\nquarrel on the way.\"\n\nThey arrived and told Jacob: \"Joseph is still alive. He is ruler over all\nEgypt.\" Jacob's heart went numb; he did not believe them. But they told him\neverything Joseph had said, and he saw the wagons Joseph had sent to carry\nhim, and his spirit came back to life. \"Enough,\" said Israel. \"Joseph my son\nis still alive. I will go and see him before I die.\"\n\nIsrael set out with everything he had. At Beersheba he offered sacrifices to\nthe God of his father Isaac, and God spoke to him in visions of the night:\n\"Jacob. Jacob.\" \"Here I am.\" \"I am God, the God of your father. Do not be\nafraid to go down to Egypt. I will make you a great nation there. I myself\nwill go down with you to Egypt, and I myself will bring you up again. And\nJoseph's hand will close your eyes.\" His sons carried him, and their children\nand wives, in Pharaoh's wagons, with all their livestock and goods, down to\nEgypt. The record lists everyone who came, mother by mother — Leah's line,\nZilpah's, Rachel's, Bilhah's — sixty-six persons who came with Jacob, seventy\nin all counting the whole house. Joseph rode out to Goshen to meet his\nfather, fell on his neck, and wept on his neck for a long time. Israel said\nto Joseph: \"Now I can die, since I have seen your face, and you are still\nalive.\" Joseph told his brothers exactly what to say to Pharaoh — that they\nwere shepherds, keepers of livestock from their youth — so that they would be\nsettled in Goshen, because shepherds were an abomination to Egyptians.\n\nPharaoh met five of the brothers, heard their scripted answer, and gave them\nthe best of the land — Goshen — and offered the ablest of them charge of his\nown livestock. Then Joseph brought in his father. Pharaoh asked, \"How old are\nyou?\" Jacob answered: \"The years of my pilgrimage are a hundred and thirty.\nFew and hard have been the years of my life. They do not reach the years of my\nfathers in their pilgrimages.\" And Jacob blessed Pharaoh, and went out from\nhis presence.\n\nJoseph settled his father and brothers in Goshen and fed the whole household\nwith bread, down to the smallest child. Meanwhile the famine ground on. Joseph\ngathered all the money in Egypt and Canaan in payment for grain, and brought\nit into Pharaoh's house. When the money ran out, the Egyptians came: \"Give us\nbread. Why should we die in front of you because the money is gone?\" Joseph\ntook their livestock instead — horses, sheep, cattle, donkeys — and fed them\nfor that year. The next year they came again: \"We cannot hide it from my lord.\nOur money is gone, our livestock is gone. Nothing is left before my lord but\nour bodies and our land. Buy us and our land for bread, and we and our land\nwill be slaves to Pharaoh. Give us seed, so we can live and not die, and the\nland not go to waste.\" So Joseph bought all the land of Egypt for Pharaoh —\nonly the priests' land was exempt, because Pharaoh gave the priests a fixed\nallowance. He gave the people seed on terms: a fifth of every harvest to\nPharaoh; four fifths for them, for seed and food. \"You have saved our lives,\"\nthey said. \"Let us find favor with my lord. We will be Pharaoh's slaves.\" And\nit became a law in Egypt to this day: a fifth belongs to Pharaoh.\n\nAnd Israel settled in Goshen, gained property there, and was fruitful and\nmultiplied greatly — inside the very sojourn that had been foretold as\nslavery, the family first grew. Jacob lived seventeen years in Egypt, reaching\na hundred and forty-seven. When his time to die came near, he called Joseph,\nput Joseph's hand under his thigh, and made him swear: \"Do not bury me in\nEgypt. When I rest with my fathers, carry me out of Egypt and bury me in\ntheir tomb.\" Joseph said, \"I will do as you say.\" \"Swear to me.\" Joseph swore\nto him. And Israel bowed at the head of his bed.",
+  "tensions": [
+    {
+      "name": "Joseph's harshness is a test the brothers cannot see, and the text lets it run for three chapters",
+      "note": "The 'spy' charge is false and Joseph knows it; the money in the sacks is planted; the cup is planted. The narrative's own framing is Joseph remembering his dreams (42:9) and, at the end, his own interpretation of the whole sequence as God's sending (45:5-8). No verdict on Joseph's methods is given by the narrator. The brothers' guilt speech (42:21) is recorded as their own reading of events - 'his blood is being required of us' - while the reader knows the 'requirement' is staged. The episode stages the test without a narrator's verdict in either direction.",
+      "source": "books/genesis/15-joseph-rises-family-to-egypt.md section 4"
+    },
+    {
+      "name": "'It was not you who sent me here, but God' (45:8) stands beside the brothers' real guilt",
+      "note": "Joseph never denies the guilt, and they themselves state it (42:21; 44:16). The unit holds both sentences without merging them; Unit 16 returns to the same pair in Joseph's last recorded theological words (50:20). The map records the pair as a pair - the episode keeps both sentences standing, in their speakers' mouths, and merges neither into the other (no 'it was all fine really' and no 'the theology is a cover').",
+      "source": "books/genesis/15-joseph-rises-family-to-egypt.md section 4"
+    },
+    {
+      "name": "Zaphenath-paneah (41:45)",
+      "note": "Pharaoh renames Joseph and gives him a priest's daughter, as Pharaoh earlier took his name, freedom, and years. The renaming primitive in this book has so far been God's act at covenant turns; here a foreign king renames the covenant-bearer at his elevation, and the text records no resistance and no comment. Joseph continues to name his sons in Hebrew sentences about his own story. Both facts stand - the episode stages the king's renaming without framing it as a covenant renaming or as a named loss.",
+      "source": "books/genesis/15-joseph-rises-family-to-egypt.md section 4"
+    },
+    {
+      "name": "The seventy and the sixty-six (46:26-27)",
+      "note": "The passage gives both totals in adjacent verses, with different bases (those who came with Jacob, excluding sons' wives: 66; the whole house including Joseph's family already in Egypt: 70). The subgroup counts (33 for Leah's line) also require counting decisions the text does not spell out. Recorded as stated, with bases noted - the arithmetic is the text's own and is not forced; any data presentation carries both totals with their bases, never one harmonized number.",
+      "source": "books/genesis/15-joseph-rises-family-to-egypt.md section 4"
+    },
+    {
+      "name": "The famine policy's moral shape is not commented on by the text",
+      "note": "Joseph takes Egypt's money, then its livestock, then its land and its people's service, for Pharaoh - and the Egyptians thank him: 'You have saved our lives.' The priests are exempt by Pharaoh's allowance. Whether the policy is rescue, state-building, or the machinery that will later enslave Israel itself (Exodus 1 will reuse the structure with a new king), Genesis does not say. The reduction records stages, terms, and the people's own words, and no evaluation is added - in narration, beat, or packaging.",
+      "source": "books/genesis/15-joseph-rises-family-to-egypt.md section 4"
+    },
+    {
+      "name": "Bed or staff (47:31)",
+      "note": "The Hebrew consonants for 'bed' and 'staff' are identical; the vowel traditions divide, and Hebrews 11:21 follows the 'staff' reading. The rewrite says 'bed,' following the Masoretic vowels; the alternative is carried here - staging follows section 3 ('bed'), the fork lives in the beat.",
+      "source": "books/genesis/15-joseph-rises-family-to-egypt.md section 4"
+    },
+    {
+      "name": "Jacob blesses Pharaoh - twice (47:7, 10)",
+      "note": "The sojourner who calls his own years 'few and evil' blesses the king of the world's superpower, coming in and going out, and Pharaoh receives it without recorded comment. The direction of blessing (the lesser blessed by the greater is the usual assumption later tradition makes of such scenes) is left exactly where the text puts it.",
+      "source": "books/genesis/15-joseph-rises-family-to-egypt.md section 4"
+    }
+  ],
+  "fidelity_flags": [
+    "NO FORGIVENESS FORMULA IN CH. 45 - THE UNIT'S HARDEST LINE: Joseph's self-disclosure gives a theological account ('God sent me before you to preserve life... it was not you who sent me here, but God'), provisions, and kisses - he does NOT say 'I forgive you,' and no forgiveness sentence may be staged for him in any form: not quoted (there is nothing to quote), not converted, not paraphrased into narration ('Joseph forgave his brothers' is not a sentence this unit's text supports, in scene, beat, or packaging). THE FORGIVE CANDIDATE IS RAISED AND NOT ADDED HERE (section 5) - it is decided at Unit 16, where the brothers ask in so many words (50:15-21). Equally: the pair stands as a pair - 45:8 beside the brothers' real guilt, which Joseph never denies and they themselves state; neither sentence is merged into the other.",
+    "JOSEPH'S TEST IS STAGED WITHOUT A VERDICT: the spy charge is false and he knows it; the money and the cup are planted; the harshness runs three chapters. The narrator gives no verdict on his methods and the episode gives none - neither excusing (no 'he had to be sure they had changed' narration) nor condemning. The brothers' guilt speech (42:21) is THEIR reading, staged as theirs; the audience knows the requirement is staged, and that knowledge is the scene's tension, not a cue for narration to adjudicate. Joseph's weeping (42:24; 43:30) is staged where the text puts it - turned away, in his chamber - not moved into the brothers' sight.",
+    "DREAM'S THIRD PROVING IS AN APPLICATION, NOT A NEW CARD EVENT: Pharaoh's doubled dream confirms Unit 14's addition, with the doubling rule ('the thing is fixed by God,' 41:32) recorded as the book's own. Dream is not re-carded here. REMEMBER'S TWO APPLICATIONS are staged as the text places them: the cupbearer's belated 'I remember my offenses today' (41:9) and Joseph remembering the dreams at the bowing (42:9) - the second is the TEXT's narration, stated where the text states it; the bowing itself is staged plainly, without the production underlining the dreams' fulfillment beyond the text's own sentence.",
+    "PHARAOH'S RENAMING OF JOSEPH IS A KING'S ACT, STAGED WITHOUT COVENANT FRAMING: Zaphenath-paneah is given at the elevation with the priest's daughter; no resistance, no comment, in the text - and none staged. Joseph's Hebrew namings of his sons (Manasseh's forgetting, Ephraim's fruitfulness) stand as HIS account of his life, both meanings kept, neither glossed - including 'all my father's house' in Manasseh's sentence, unsoftened.",
+    "JUDAH'S ARC STANDS IN HIS SPEECHES, UNUNDERLINED: the man who proposed the sale (37:26-27) takes Benjamin as his own surety (43:9, accepted where Reuben's two-sons offer was refused) and offers himself as slave in the boy's place (44:33). The episode stages the speeches whole - Judah's great speech (44:18-34) in its structure (the history retold, the suretyship, the offer) - and lets the arc stand in them; no narrator's 'Judah has changed' line is added. ALL THE BROTHERS RETURN for Benjamin (44) though only he stands accused - staged as the text stages it.",
+    "THE COUNTS ARE NOT FORCED: the descent list rides as data presentation with BOTH totals (66 who came with Jacob; 70 the whole house) and their bases, never one harmonized number; the subgroup counts as the text gives them. THE FAMINE POLICY IS RECORDED WITHOUT EVALUATION: stages (money, livestock, land-and-service), terms (a fifth), the priests' exemption, and the people's own thanks are staged as the text records them - no evaluation added in narration, beat framing, or packaging, in either direction (neither 'Joseph the savior of Egypt' as a verdict nor 'Joseph the enslaver' as one; the people's 'You have saved our lives' is THEIR sentence, in their mouths).",
+    "JACOB BLESSES PHARAOH TWICE, AND THE DIRECTION STANDS: coming in and going out (47:7, 10), the sojourner's 'few and evil' speech whole, Pharaoh's reception uncommented - no later tradition's greater/lesser assumption staged over it. THE BED/STAFF FORK: staging follows section 3 ('bed,' Masoretic vowels); the staff reading (Hebrews 11:21) lives in the beat. JOSEPH'S SCRIPTING of the brothers' occupation answer is staged as scripting, as the text presents it, without a verdict."
+  ],
+  "registry_snapshot": {
+    "registry_file": "docs/PRIMITIVES.md",
+    "card_primitives": [],
+    "primitives_used": [
+      "God",
+      "King",
+      "Human",
+      "Speak",
+      "Dream",
+      "Remember",
+      "Fear",
+      "Bless",
+      "Rename",
+      "Love",
+      "ParentOf",
+      "Deceive",
+      "Covenant"
+    ],
+    "candidates_in_play": [
+      "Forgive (candidate raised at this unit, NOT added - decided at Unit 16, Gen 50)",
+      "Wrestle (considered at Unit 13, NOT added)",
+      "Test / Provide (still open from Unit 10)"
+    ],
+    "unsettled_identities": []
+  }
+}
