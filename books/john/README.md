@@ -25,6 +25,6 @@ as data.
 |---|-------|--------|--------|
 | 1 | The Word, the witness, the first signs: Cana, the temple, Nicodemus, the Samaritan | John 1:1 – 4:54 | reduced + rewritten |
 | 2 | Signs and discourses: the Bread of Life, the feasts, the light of the world | John 5:1 – 8:59 | reduced + rewritten |
-| 3 | The blind man, the Shepherd, Lazarus, the anointing, the entry | John 9:1 – 12:50 | pending |
-| 4 | The footwashing, the farewell discourses, the prayer | John 13:1 – 17:26 | pending |
+| 3 | The blind man, the Shepherd, Lazarus, the anointing, the entry | John 9:1 – 12:50 | reduced + rewritten |
+| 4 | The footwashing, the farewell discourses, the prayer | John 13:1 – 17:26 | reduced + rewritten |
 | 5 | The passion as coronation, the resurrection, the epilogue | John 18:1 – 21:25 | pending |
