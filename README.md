@@ -261,7 +261,9 @@ Units 1–2 (2 Cor 1:1 – 5:21)
 follow; Units 3–4 (2 Cor 6:1 –
 13:14) and the book close
 complete 2 Corinthians.
-Galatians is next.
+Galatians Units 1–2 (Gal 1:1 –
+4:31) follow; Unit 3 (Gal 5–6)
+is next.
 `MASTER-SUMMARY.md` at the root
 compiles all 47 completed books'
 closing summaries.
