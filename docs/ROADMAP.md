@@ -36,6 +36,32 @@ phase approaches:
   are handled where the Quran directly engages biblical material
   (there, §4 disagreements will be between books, not only within one).
 
+## Standing release rule — "The Holier <Book>" (recorded Dec 16, 2026)
+
+Robert's release order, Dec 16, 2026 (~10:45 PM EST): "please release
+the bible summary as The Holier Bible" — executed the same evening:
+`THE-HOLIER-BIBLE.md` at this repo's root, assembled from
+`MASTER-SUMMARY.md` exactly as it stands (49 book sections, faithful
+extraction, no rewriting) under a release header carrying the title,
+a subtitle identifying it as the bible2 book-by-book summary, and an
+honest edition line (49 of 66 books complete — full Old Testament +
+Matthew through Ephesians — a living edition, dated Dec 16, 2026);
+published as a GitHub Release ("The Holier Bible", tag
+the-holier-bible-v1).
+
+Robert's addendum, same evening, verbatim: **"same for the others."**
+Standing rule, effective from that addendum: **every canon's
+completed summary gets the same release treatment.** When a canon's
+summary is complete — the Quran next, then each phase-3 holy book in
+the sequence Robert rules — assemble its master summary into a
+titled release document at that repo's root (or the repo Robert
+designates for that canon), with an honest edition header (what it
+contains, its completeness, the date), commit locally in the lane's
+normal flow, and main pushes and creates the GitHub Release. Title
+pattern: **"The Holier <Book>"** (e.g. *The Holier Quran*) unless
+Robert names a volume otherwise. The trigger is each canon's
+completion; no action on future volumes before their canon closes.
+
 ## Status at recording
 
 Eleven books closed (Genesis through First Kings); Second Kings in
