@@ -1,0 +1,375 @@
+{
+  "book": "genesis",
+  "book_title": "Genesis",
+  "extract_version": 1,
+  "unit": 4,
+  "unit_title": "Cain and Abel, and Cain's line",
+  "season": 1,
+  "source_file": "books/genesis/04-cain-and-abel.md",
+  "source_range": "Gen 4:1-26",
+  "format_note": "Scenes follow the unit file's section-2 scene headings exactly (4 scenes). Dialogue lines are quoted from the source text (ESV); the dialogue_inventory states, for every line of speech in the unit, whether and in what form section 3's rewrite carries it - script dialogue derives from section 3 only, per standing rule. Abel speaks no line anywhere in this unit (or in the canon); that absence is itself a fidelity item and is flagged as a hard line.",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Two brothers, two offerings",
+      "verse_range": "Gen 4:1-5",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Adam and Eve have two sons: Cain first (Eve's naming speech at 4:1 is not carried in section 3 - see inventory), then Abel.",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf",
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Abel keeps flocks; Cain works the ground.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Earth"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "In the course of time both bring offerings: Cain from the fruit of the ground; Abel from the firstborn of his flock and their fat portions. The offerings' contents are text; no evaluation of them is given.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Sacrifice",
+            "God"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "God regards Abel's offering and does not regard Cain's. NO REASON IS STATED in the text.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Sacrifice"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Cain is very angry; his face falls.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "Warning, murder, sentence",
+      "verse_range": "Gen 4:6-16",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Before anything else happens, God speaks to Cain: the warning. Why are you angry? If you do well, will you not be accepted? If you do not do well, sin is crouching at the door - it wants you, but you must rule over it.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Why are you angry, and why has your face fallen? If you do well, will you not be accepted? And if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Teach"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Cain speaks to his brother Abel - THE WORDS ARE NOT RECORDED in the received Hebrew text (some ancient versions supply an invitation to the field; the gap is data, not a line to stage). In the field, Cain rises against Abel and kills him.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Kill"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "God asks: 'Where is Abel your brother?' Cain answers: 'I do not know. Am I my brother's keeper?' God says Abel's blood cries out from the ground.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Where is Abel your brother?"
+            },
+            {
+              "speaker": "Cain",
+              "line": "I do not know; am I my brother's keeper?"
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Human"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Sentence: Cain is cursed from the ground, which opened its mouth to receive his brother's blood; the ground will no longer yield its strength to him; he is a fugitive and a wanderer on the earth. Carried in section 3 as reported narration.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "What have you done? The voice of your brother's blood is crying to me from the ground. And now you are cursed from the ground, which has opened its mouth to receive your brother's blood from your hand. When you work the ground, it shall no longer yield to you its strength. You shall be a fugitive and a wanderer on the earth."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Judge",
+            "Curse",
+            "Earth"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Cain says his punishment is greater than he can bear, and that whoever finds him will kill him. God protects him inside the curse: a mark set on Cain so no one who finds him strikes him down, and sevenfold vengeance on anyone who kills Cain. The mark's nature is never described.",
+          "dialogue": [
+            {
+              "speaker": "Cain",
+              "line": "My punishment is greater than I can bear. Behold, you have driven me today away from the ground, and from your face I shall be hidden. I shall be a fugitive and a wanderer on the earth, and whoever finds me will kill me."
+            },
+            {
+              "speaker": "God",
+              "line": "Not so! If anyone kills Cain, vengeance shall be taken on him sevenfold."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "God",
+            "Bless",
+            "Mark"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "Cain goes away from God's presence and dwells in the land of Nod, east of Eden.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Exiled"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "Cain's line, Lamech's song",
+      "verse_range": "Gen 4:17-24",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Cain's line descends: Enoch (Cain builds a city and names it for him), Irad, Mehujael, Methushael, Lamech.",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf",
+            "City"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "The line is marked by firsts: Jabal - tents and livestock; Jubal - lyre and pipe (music); Tubal-cain - the forge, bronze and iron tools.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Lamech sings his boast to his two wives: he has killed a man for wounding him; if Cain's revenge is sevenfold, Lamech's is seventy-sevenfold. Carried in section 3 as reported narration - the canon's first song is a boast of vengeance, escalating the unit's own number.",
+          "dialogue": [
+            {
+              "speaker": "Lamech",
+              "line": "Adah and Zillah, hear my voice; you wives of Lamech, listen to what I say: I have killed a man for wounding me, a young man for striking me. If Cain's vengeance is sevenfold, then Lamech's is seventy-sevenfold."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Kill"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "A third son, calling begins",
+      "verse_range": "Gen 4:25-26",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Adam and Eve have a third son, Seth - Eve's reported word: God has appointed another offspring instead of Abel, for Cain killed him.",
+          "dialogue": [
+            {
+              "speaker": "Eve",
+              "line": "God has appointed for me another offspring instead of Abel, for Cain killed him."
+            }
+          ],
+          "primitives": [
+            "ParentOf",
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Seth has a son, Enosh.",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "At that time people begin to call upon the name of the LORD - the unit's last beat, set against Lamech's song as the line of Seth opens.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "God"
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogue_inventory": [
+    {
+      "speaker": "Eve",
+      "verse_range": "Gen 4:1",
+      "line": "I have gotten a man with the help of the LORD.",
+      "in_rewrite": false,
+      "rewrite_form": "NOT carried in section 3 (the rewrite narrates the births without her naming speech or its wordplay on Cain's name). Do not stage as dialogue without a bible2-lane flag."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 4:6-7",
+      "line": "Why are you angry, and why has your face fallen? If you do well, will you not be accepted? And if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.",
+      "in_rewrite": true,
+      "rewrite_form": "Carried as quoted speech in section 3, in the rewrite's compressed wording: 'Why are you angry? If you do well, will you not be accepted? If you do not do well, sin is crouching at the door. It wants you - but you must rule over it.' Script dialogue uses the section-3 wording."
+    },
+    {
+      "speaker": "Cain (to Abel)",
+      "verse_range": "Gen 4:8",
+      "line": "[words not recorded in the received Hebrew text; some ancient versions supply: 'Let us go out to the field.']",
+      "in_rewrite": "event only",
+      "rewrite_form": "Section 3 carries the speech EVENT without words: 'Then Cain spoke to his brother.' The supplied invitation from the ancient versions is a transmission variant logged in section 4 - it is NOT Cain's recorded line and must not be staged as his dialogue. Stage the speaking, not words."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 4:9a",
+      "line": "Where is Abel your brother?",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3 ('God asked, \"Where is Abel your brother?\"')."
+    },
+    {
+      "speaker": "Cain",
+      "verse_range": "Gen 4:9b",
+      "line": "I do not know; am I my brother's keeper?",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3 ('Cain answered, \"I do not know. Am I my brother's keeper?\"')."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 4:10-12",
+      "line": "What have you done? The voice of your brother's blood is crying to me from the ground. And now you are cursed from the ground...",
+      "in_rewrite": "reported",
+      "rewrite_form": "Reported in section 3 ('God said Abel's blood was crying out from the ground. Cain was cursed from that ground: it would no longer give him its strength, and he would be a fugitive and a wanderer on the earth')."
+    },
+    {
+      "speaker": "Cain",
+      "verse_range": "Gen 4:13-14",
+      "line": "My punishment is greater than I can bear...",
+      "in_rewrite": "reported",
+      "rewrite_form": "Reported in section 3 ('Cain said his punishment was more than he could bear, and that whoever found him would kill him')."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 4:15",
+      "line": "Not so! If anyone kills Cain, vengeance shall be taken on him sevenfold.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Reported in section 3 (the mark set 'so that anyone who found him would not kill him,' and the sevenfold vengeance promised)."
+    },
+    {
+      "speaker": "Lamech",
+      "verse_range": "Gen 4:23-24",
+      "line": "Adah and Zillah, hear my voice; you wives of Lamech, listen to what I say: I have killed a man for wounding me, a young man for striking me. If Cain's vengeance is sevenfold, then Lamech's is seventy-sevenfold.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Reported in section 3 ('Lamech, who boasted in song to his wives that he had killed a man for wounding him, and that his revenge would be seventy-sevenfold to Cain's seven'). Section 3 does not name the wives (the text names them Adah and Zillah at 4:19/23); staging the song as direct performance requires building from the report and a flag to this lane, same rule as prior reported lines."
+    },
+    {
+      "speaker": "Eve",
+      "verse_range": "Gen 4:25",
+      "line": "God has appointed for me another offspring instead of Abel, for Cain killed him.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Reported in section 3 ('Eve said God had given her another child instead of Abel')."
+    }
+  ],
+  "rewrite": "Eve bore two sons. The first, Cain, worked the ground. The second, Abel, kept sheep. In time both brought offerings to God: Cain from the fruit of his ground, Abel from the firstborn of his flock, with their fat portions. God regarded Abel's offering, and did not regard Cain's. The story gives no reason. Cain was very angry, and his face fell.\n\nGod spoke to him before anything else happened: \"Why are you angry? If you do well, will you not be accepted? If you do not do well, sin is crouching at the door. It wants you - but you must rule over it.\"\n\nThen Cain spoke to his brother, and when they were in the field Cain rose up against Abel and killed him. God asked, \"Where is Abel your brother?\" Cain answered, \"I do not know. Am I my brother's keeper?\" God said Abel's blood was crying out from the ground. Cain was cursed from that ground: it would no longer give him its strength, and he would be a fugitive and a wanderer on the earth.\n\nCain said his punishment was more than he could bear, and that whoever found him would kill him. So God put a mark on Cain - so that anyone who found him would not kill him - and promised sevenfold vengeance on anyone who did. Then Cain went away from God's presence and lived in the land of Nod, east of Eden.\n\nCain's line built and invented: his son Enoch, for whom Cain named a city; descendants who first lived in tents with livestock, who first made music with lyre and pipe, who first forged tools of bronze and iron. The line ends its scene with Lamech, who boasted in song to his wives that he had killed a man for wounding him, and that his revenge would be seventy-sevenfold to Cain's seven.\n\nThen Adam and Eve had a third son, Seth - Eve said God had given her another child instead of Abel. Seth had a son, Enosh. And at that time, people began to call on the name of the LORD.",
+  "tensions": [
+    {
+      "name": "The offering's regard - no reason stated",
+      "note": "Why Abel's offering was regarded and Cain's was not is NOT stated in Gen 4. Later texts supply reasons (Hebrews 11:4 cites Abel's faith; 1 John 3:12 cites Cain's evil deeds); Gen 4 itself does not, and section 3 says so plainly ('The story gives no reason'). The episode must not stage a reason - no visual or verbal explanation of the preference (including presenting Abel's offering as simply 'better' as the explanation; the offerings' contents are text, the reason for the regard is not). The later texts' reasons belong to their own episodes' sections 4.",
+      "source": "books/genesis/04-cain-and-abel.md section 4"
+    },
+    {
+      "name": "Cain's words to Abel - a gap in the text",
+      "note": "Cain's speech to Abel at 4:8 is absent from the received Hebrew text; several ancient versions supply an invitation to the field. The gap is data about the text's transmission, kept rather than silently filled: the supplied words are not staged as Cain's line.",
+      "source": "books/genesis/04-cain-and-abel.md section 4"
+    },
+    {
+      "name": "Who could kill Cain?",
+      "note": "Cain fears 'whoever finds me' (4:14) and takes a wife (4:17), though the narrative has so far named only his parents and his dead brother. The text does not explain the wider population. Not harmonized: no invented crowd, clan, or explanation is staged.",
+      "source": "books/genesis/04-cain-and-abel.md section 4"
+    },
+    {
+      "name": "The mark of Cain - protection, and its later reception",
+      "note": "In the text the mark is PROTECTION - a sign that Cain is not to be killed. Later readings treating it as a visible curse (or tying it to skin color) contradict the function Gen 4 states. Logged as a disagreement between the passage and its reception. Staging: the mark's nature is never described in the text; do not design a specific visible mark and present it as textual.",
+      "source": "books/genesis/04-cain-and-abel.md section 4"
+    },
+    {
+      "name": "Protection inside a curse",
+      "note": "God curses Cain and, in the same scene, protects his life. As with Unit 3's exile-as-prevention, judgment and protection are both present and neither is removed. The episode keeps both standing.",
+      "source": "books/genesis/04-cain-and-abel.md section 4"
+    }
+  ],
+  "fidelity_flags": [
+    "ABEL SPEAKS NO LINE - HARD LINE, FULL STOP: Abel has no speech in this unit or anywhere in the canon. No invented dialogue, no interiority voiceover, no dying words, in any scene. His beats are action and offering only. (This is the standing protected-silence discipline at its clearest case.)",
+    "CAIN'S WORDS TO ABEL ARE A TEXTUAL GAP: the received Hebrew records that Cain spoke to his brother and records no words. The ancient versions' supplied invitation ('let us go out to the field') is a transmission variant, not a line - do not stage it as dialogue. Stage the speaking; the words are the text's silence.",
+    "NO REASON FOR THE REGARD: the episode offers no explanation - visual, verbal, or musical - for why Abel's offering was regarded and Cain's was not. God's warning to Cain (4:6-7) is staged in section 3's quoted wording and is about Cain's anger and the crouching sin, not a retroactive explanation of the offerings.",
+    "THE MARK IS UNDESCRIBED AND PROTECTIVE: its nature is never given; its function is protection from being killed. No designed mark presented as textual, and the later curse/skin-color reception is contradicted by the text and must not be echoed in design or packaging.",
+    "POPULATION GAP KEPT: Cain's fear of 'whoever finds me' and his marriage are staged as the text gives them, with no invented population, relatives, or explanations.",
+    "EVE'S 4:1 SPEECH ('I have gotten a man with the help of the LORD') is NOT carried in section 3 - do not stage it as dialogue without flagging this lane. Her 4:25 word is section-3 reported speech. NOTE on names: by this unit the text and section 3 both use the names Adam and Eve (Gen 3:20's naming has happened); the Unit 2-3 naming cautions no longer apply.",
+    "LAMECH'S SONG is section-3 reported narration. If it is staged as performed song, its words must be built from section 3's report and flagged to this lane first (the S1E3 precedent for reported-to-direct conversion, with its lock conditions). Section 3 does not name his wives.",
+    "Card primitives designated by this extract: Kill (this unit's registry addition, Gen 4:8, 23) and Sacrifice (the offerings' act, section 2's own beat term). Mark is a CANDIDATE ONLY (Gen 4:15) - never carded or named as a primitive. The 'younger over older' pattern (Abel over Cain) is a cross-unit pattern logged in the book index, deliberately NOT a primitive - do not card it."
+  ],
+  "registry_snapshot": {
+    "registry_file": "docs/PRIMITIVES.md",
+    "card_primitives": [
+      "Kill",
+      "Sacrifice"
+    ],
+    "primitives_used": [
+      "God",
+      "Human",
+      "ParentOf",
+      "Earth",
+      "Sacrifice",
+      "Speak",
+      "Teach",
+      "Kill",
+      "Judge",
+      "Curse",
+      "Bless",
+      "Mark",
+      "Exiled",
+      "City"
+    ],
+    "candidates_in_play": [
+      "Mark (candidate only, Gen 4:15 - nature never described, no clear recurrence; not added)"
+    ],
+    "unsettled_identities": []
+  }
+}
