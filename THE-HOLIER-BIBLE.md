@@ -1,0 +1,2971 @@
+# The Holier Bible
+
+### The bible2 book-by-book summary
+
+*The closing summary of every completed book of bible2 — the project
+that reduces the Bible to hierarchical primitives and rewrites it to
+make sense (github.com/robertpelloni/bible2) — compiled book by book,
+in canonical order, exactly as each summary was recorded at that
+book's close.*
+
+**Edition:** First release, December 16, 2026. This edition contains
+49 of 66 books complete: the full Old Testament (39 books) and the
+New Testament from Matthew through Ephesians (10 books). It is a
+living edition: it grows as each remaining book closes, Philippians
+next, until the canon is complete.
+
+---
+
+# bible2 — Master Summary
+
+bible2 reduces the Bible to hierarchical primitives and rewrites
+it to make sense: every book is worked unit by unit in canonical
+order, each unit in five sections — (1) source range, (2) a
+reduction of the text into scenes, beats, and the primitives
+those beats are built from, (3) a rewrite built only from the
+reduction, (4) the disagreements and tensions in the text, kept
+as data and never silently harmonized, and (5) any new primitives
+the passage proves are missing. The primitive registry
+(`docs/PRIMITIVES.md`) began from a seed set — Actor, Action,
+Place, Object, Relation, State — and stands at 27 additions
+beyond the seed, each admitted only when a passage proved the
+category missing, each with its proving passage recorded.
+
+The mandate (Robert, December 16, 2026): the whole Bible, book
+by book — the Old Testament is complete and the New Testament is
+underway — then the Quran by the same method, then other famous
+holy books. The full roadmap is in `docs/ROADMAP.md`.
+
+This file compiles each completed book's closing summary — the
+finding recorded at that book's close in its own index — in
+canonical order, faithful to the recorded summaries. It is
+maintained as part of each book close from its creation onward:
+when a book closes, its section is added here.
+
+---
+
+## Genesis
+
+- **Coverage:** 16 of 16 narrative units reduced and rewritten, Gen 1:1 –
+  50:26, every unit in the 5-section format (source range / reduction /
+  rewrite / disagreements kept as data / new primitives with proving
+  passages). Unit 1 is the founding worked example at
+  `examples/genesis-1.md`; Units 2–16 live in this folder.
+- **Registry growth across the book:** 21 primitives added beyond the seed
+  set, each with a proving passage in `docs/PRIMITIVES.md` — Separate, Fill,
+  Rest, Form, Eat, Animal, Dust, JoinedTo, Unashamed, Deceive, Kill,
+  WalksWith, Corrupt, Scatter, Barren, Priest, Altar, Sign, Remember, Rename,
+  Dream. Four of them (Sign, Remember, Rename, Dream) were held as candidates
+  across multiple units and added only when their predicted second proving
+  arrived.
+- **Candidates carried into Exodus, still NOT added** (each with its reason
+  and its reopening test in the registry's candidate table): Breathe/Breath,
+  Hide, Mark, Take, Tower, Promise (as distinct from Covenant), Believe,
+  Test, Provide, Wrestle, and Forgive — the last closed without addition on
+  Genesis evidence at Unit 16, reopening only if a later book shows forgiving
+  as a stated act (first test: Ex 34:9).
+- **Pattern ledger for the book:** Separate/Fill; blessing narrowing and
+  persisting in damaged form; younger over older (Abel, Isaac, Jacob,
+  Joseph, Ephraim — completed at the crossed hands, 48:14); the genealogy
+  and table forms; creation blessing restated after judgment; narrowing to
+  one family through whom all families are blessed; the barrenness obstacle
+  (Sarah → Rebekah → Rachel, each resolved by an opening of the womb);
+  laughter around Isaac; the deceiver deceived; "identify, please"; the
+  oracle before the acts; remembering and forgetting.
+- **The book's own ending is the hand-off:** Genesis closes with a coffin in
+  Egypt and a twice-stated promise — "God will visit you… carry up my bones"
+  (50:24–25). Exodus opens inside that promise. The Exodus lane work begins
+  at Exodus Unit 1 with the registry exactly as Genesis left it.
+
+---
+
+## Exodus
+
+Coverage: all 12 units reduced and rewritten, Ex 1:1 – 40:38, in the
+approved five-section format. The book opens on a king who did not know
+Joseph and closes on a glory that travels; between them, the registry's
+most productive book so far.
+
+Registry growth in Exodus: 4 additions beyond Genesis's 21, for 25 total
+beyond the seed set — and all four were resolutions of candidacies opened
+earlier, not new coinages: **Harden** (Unit 5, at the plagues close, on the
+complete 14-instance table; agent a recorded variable), **Test** (Unit 7,
+on the bidirectional evidence of Ex 15:25 / 16:4 / 17:7 completing
+Gen 22:1), **Fear** (Unit 8, at Sinai, on Ex 20:20's own distinction
+between the terror told to stop and the fear told to stay), and **Forgive**
+(Unit 11 — the registry's first reversed closure: closed without addition
+at the Genesis close on Genesis's evidence, reopened by its own stated
+test, and added on Ex 32:32 / 34:7 / 34:9 with the covenant renewed at
+34:10). Exodus opened no new candidates. Carried forward: Believe (next
+proving ground Num 14:11), Hide (next test Josh 2), Provide, Wrestle,
+Breathe, Mark, Tower, Promise.
+
+Pattern ledger, book level: the book's stated problem and its answer —
+Pharaoh's "I do not know the LORD" (5:2) answered by "the Egyptians shall
+know that I am the LORD" (7:5) and completed for Israel at 29:46 ("they
+shall know that I am the LORD their God… that I might dwell among them");
+Remember at the hinge of the plot (2:24; 6:5; and predicated of God on
+Moses' appeal at 32:13); the hardening pattern closing at the sea (14:4,
+8, 17 — all God-subject after the plagues); consent before content (19:8)
+and after (24:3, 7); the distinction (Goshen set apart, from the fourth
+sign onward); the two gold collections (32:2–3; 35:22) commenting on each
+other without commentary; and the specification/execution double telling
+of the tabernacle (Units 10 and 12), with variances recorded, not
+harmonized.
+
+Ending hand-off: Exodus ends with the presence housed and moving — the
+cloud on the tabernacle by day, fire by night, "throughout all their
+journeys" (40:38) — and with one open physical problem: Moses cannot
+enter the tent the glory fills (40:35). Leviticus opens inside that
+problem, with a voice calling from the tent. The next book's work begins
+there.
+
+---
+
+## Leviticus
+
+Coverage: all 12 units reduced and rewritten, Lev 1:1 – 27:34, in the
+approved five-section format. The book opens with a voice from a tent
+Moses cannot enter and closes with two colophons on Mount Sinai; between
+them, almost pure speech — the canon’s most law-dense book, and the
+registry’s quietest.
+
+Registry growth in Leviticus: ZERO additions — the only book so far to add
+none. Its four candidacy events were all closures or holds, each decided
+on scheduled evidence: Clean/Unclean considered at Unit 4 and not added
+(a classification assigned to existing things; its hardest tests in
+chs. 13–15 and the land passages of ch. 18 run at Units 5, 6, and 8 and
+recorded as not met); Atonement watched from Unit 1, closed without
+addition at Unit 7 on its strongest chapter (Lev 16), and confirmed
+against its hardest verse at Unit 8 (17:11); Silence considered at Unit 3
+(Aaron, 10:3) and left unproposed, its first instance logged; Love
+considered at Unit 9 (19:18, 34) and left unproposed, its first instances
+logged. The registry stands at 25 additions beyond the seed set, exactly
+where Exodus left it. A book of this density forcing no new category is
+itself the finding: the sacrificial, purity, and holiness systems compose
+from the Genesis–Exodus primitives without residue.
+
+Confirmations logged in Leviticus: Forgive in ordinary operation (the
+refrain "and he shall be forgiven," Lev 4–6, in the narrator’s voice —
+the evidence class Genesis never supplied); Fear applied as the motive
+of social and commercial statutes (19:14; 25:17, 36); Remember predicated
+of God as the mechanism of return from exile (26:42, 45); Sign carried
+by the calendar.
+
+Pattern ledger, book level: the sliding scale reaches everyone (birds
+for the poor, flour for the poorest, one lamb where two are prescribed —
+1:14–17; 5:7–11; 12:8; 14:21–32; 27:8); the same fire in acceptance and
+in judgment (9:24; 10:2); the dwelling as the system’s stake (15:31;
+16:16); the land as a party — resting (25:2), reacting (18:25, 28),
+collecting its Sabbaths in exile (26:34–35); the two love sentences
+traveling together (19:18, 34); one law for native and sojourner in both
+directions (19:34; 24:22); and the asymmetries recorded at full strength
+wherever the code states them (12:5; 21:7–14; 25:44–46; 27:3–7), with the
+text’s silences beside them.
+
+Ending hand-off: Leviticus ends at Sinai, the camp ordered around a
+dwelling, the calendar set, the covenant’s two ways stated — and the
+people still in the wilderness of Sinai, uncounted and unjourneyed since
+Exodus. Numbers opens with the count: “Take a census of all the
+congregation” (Num 1:2), a year and a month after the exodus, in the
+same wilderness. The next book’s work begins with the muster — and with
+the Believe candidacy’s named proving ground ahead at Num 14:11.
+
+---
+
+## Numbers
+
+**State:** Numbers is complete — 13 of 13 units reduced and rewritten
+(Num 1:1 – 36:13), under `books/numbers/`.
+
+**What the book turned out to be, in the reduction:** the census book —
+but the censuses are its argument, not its filler. A generation is counted
+at the start (603,550) and its replacement at the end (601,730), and the
+postscript states the thesis as bookkeeping: not one of the first count
+remained, except Caleb and Joshua. Between the two counts the book tells
+how the first generation spent its sentence — complaints, ordeals,
+rebellions, a hired curse that became blessing — and how the second was
+prepared: laws spoken to the unborn entry, cases amending the code,
+boundaries drawn for a land not yet entered. The book ends at the
+threshold, in statute. Its last dated death is Aaron's, in the itinerary;
+its last act is five sisters marrying within the tribe so the land stays
+put.
+
+**Registry movement in Numbers:** one addition — **Believe** (State), at
+Unit 6, decided at Num 14:11, the proving ground named in advance at the
+candidacy's narrowing (Exodus Unit 11). The registry's longest-running
+candidacy (opened Gen 15:6) closed by addition. Its first application came
+one unit later, predicated of Moses and Aaron at Meribah (20:12), and the
+definition held without adjustment. No other candidate was promoted in
+Numbers; the registry stands at 26 additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The pardon that does not cancel the sentence (14:20–23) — Forgive's
+  pardon-with-consequence form, held as one speech's consecutive
+  sentences.
+- Miriam struck and Aaron not (12:10) — the distribution unexplained, the
+  nation's seven-day wait recorded beside it.
+- The two Balaams — the seer of chs. 22–24 who blessed under the Spirit
+  and went home unpaid, and the Balaam of 31:8, 16, killed among Midian's
+  kings with Peor's counsel assigned to him — standing side by side,
+  unmerged, as the book's sharpest unresolved portrait.
+- The permission and the anger of 22:20/22 — God permits the journey at
+  night and opposes it in the morning, unreconciled in adjacent verses.
+- The cleanser defiles (ch. 19) — the red heifer's water purifies the
+  unclean and renders its handlers unclean, stated as mechanics.
+- Korah's slogan (16:3) — the holiness charter's true sentence put to a
+  use the narrative rejects, adjudicated by ordeal, not argument.
+- The thirty-eight years unnarrated — the sentenced years are the ones
+  the book does not tell; the elision is its own accounting.
+- The war's orders in Moses' voice (31:17–18) — recorded with their voice
+  attribution as given, neither upgraded nor downgraded.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- Believe enters the vocabulary at Num 14 — its refusal is the
+  generation's diagnosis in God's own words; do not retroject the word's
+  weight into the wilderness complaints of Exodus or Numbers 11, where the
+  text does not use it.
+- Balaam is two portraits in one book; a season that merges them invents
+  a third man. The donkey's grievance is played straight — the text
+  conducts it as an ordinary one.
+- The star and scepter (24:17) stay at the oracle's own distance — "not
+  now, not near" — unidentified on screen, as in the text.
+- Miriam's death is one sentence (20:1); the text's economy there is the
+  fact. The seven-day wait of ch. 12 and the one sentence of ch. 20 are
+  both the record.
+- The book's ending is a threshold, not an arrival: the season ends
+  facing the river, in statute, with the land bounded and unentered.
+
+---
+
+## Deuteronomy
+
+**State:** Deuteronomy is complete — 14 of 14 units reduced and rewritten
+(Deut 1:1 – 34:12), under `books/deuteronomy/`. With it, the Torah is
+complete: Genesis, Exodus, Leviticus, Numbers, Deuteronomy.
+
+**What the book turned out to be, in the reduction:** a retelling that
+knows it is one. One speaker, one audience, one hour — the fortieth
+year's eleventh month — and a whole history re-voiced for the generation
+that did not live it. Its differences from the first telling are not its
+defects but its substance: a speech act's selections. The book's own
+integrity formula ("you shall not add to it, nor take from it," 4:2)
+stands at the head of a book whose genre is explanation, and the
+reduction lets that stand as the book's working question rather than
+answering it. Deuteronomy ends where Numbers ended — at the threshold —
+but facing the other way: Numbers closes in statute on the plains;
+Deuteronomy closes with a song taught against the future, a blessing,
+and a grave no one can find.
+
+**Registry movement in Deuteronomy:** one addition — **Love** (Action),
+at Unit 6, met at the narrowed test stated at Unit 5 (Deut 10:18–19).
+The registry stands at 27 additions beyond the seed set.
+
+**The retelling differences, as a set (all kept as data):**
+- #1 The spies' initiative reassigned to the people (1:22 vs Num 13:1–2).
+- #2 Moses' exclusion moved to Kadesh and re-caused, "on your account"
+  (1:37; 3:26; 4:21 vs Num 20:12) — and the book's own last word on it
+  sides with the first telling, in God's voice (32:51). The book
+  contains its own correction, unmerged.
+- #3 The Sabbath's ground moved from creation to the exodus (5:15 vs
+  Ex 20:11).
+- #4 Aaron's peril added, his excuse and the Levites' sword omitted
+  (9:20 vs Ex 32).
+- #5 The ark's making moved to the second ascent, in Moses' hands
+  (10:1–5 vs Ex 25/37).
+- #6 Aaron's death at Moserah, not Mount Hor (10:6 vs Num 20/33).
+- #7 The Passover centralized (16:5–6 vs Ex 12).
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The heart-gap in three voices: wished (5:29), commanded (10:16),
+  promised as God's own act (30:6) — agency unassigned.
+- "No poor among you" and "there will never cease to be poor" (15:4, 11),
+  legislated eleven verses apart.
+- "Each will die for his own sin" (24:16) against the Words' visiting
+  formula (5:9), in their separate registers.
+- Forgive refused once (29:20), held beside Num 14's pardon.
+- The allotment of the host of heaven (4:19) against "there is no other
+  besides him" (4:35), in one chapter, in one voice.
+- The sanctions' ratio: fourteen verses of blessing, fifty-four of curse.
+- The prophet like Moses: promised (18:15) and, by the epilogue's own
+  verdict, unrisen (34:10).
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- Deuteronomy is one man talking. The season's form is a speech, not a
+  chronicle: Moses' voice carries the book, and the retelling
+  differences are his emphases — a season that silently corrects him
+  against Numbers falsifies its source.
+- The "because of you" account of Moses' exclusion is his telling, three
+  times; God's closing word (32:51) is the book's other account. Both
+  are playable; neither may be cut to make the other comfortable.
+- The song is a witness for the prosecution, taught to the defendants'
+  children. Play it as the artifact it is.
+- Simeon is not in the blessing. Do not add him.
+- The Torah ends with an unknown grave and an unfilled office. The
+  season ends there: no shrine, no successor at Moses' standard — Joshua
+  is filled with wisdom, and the epilogue still says none has arisen
+  like Moses.
+
+---
+
+## Joshua
+
+**State:** Joshua is complete — 12 of 12 units reduced and rewritten
+(Josh 1:1 – 24:33), under `books/joshua/`. It is the sixth book closed,
+and the first of the Former Prophets.
+
+**What the book turned out to be, in the reduction:** the Torah's
+promises executed by the Torah's successor — and a book that keeps two
+registers at once and declines to merge them. In one register, the total
+one: whole land taken, enemies all given into Israel's hand, "not one
+word of all the good promises… had failed; all came to pass" (21:45),
+repeated by Joshua himself in farewell (23:14). In the other, the record
+itself: very much land remaining at the division's head (13:1),
+Jerusalem unheld (15:63), the plain Canaanites in forced labor rather
+than driven out (17:12–13), seven tribes rebuked for delay (18:3), a
+conquest that was "a long time" (11:18) against its own "at one time"
+(10:42). The reduction's finding is that these are not a claim and its
+refutation but the book's two native units of account — the verdict and
+the ledger — and Joshua's own farewell holds them in one speech: not one
+word failed, and the remnant among you will be a snare and thorns until
+you perish from the good land. The book's confidence and the book's
+warning are the same sentence's two halves.
+
+**Registry movement in Joshua:** no additions; one candidacy closed —
+**Hide**, without addition, on its named test (Josh 2), read in full at
+Unit 1. The registry stands at 27 additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The summary against the record (21:43–45; 23:14 vs 13:1; 15:63;
+  17:12–13; 18:3) — logged above as the book's two registers.
+- Achan's household stoned with him (7:24–25) against "each will die for
+  his own sin" (Deut 24:16), unadjudicated.
+- The fraud-obtained oath held above the devotion command (ch. 9) — the
+  book's enacted hierarchy, never overturned in the narrative.
+- The hardening universalized (11:20), with Gibeon's exception in the
+  same paragraph.
+- The hornet of the farewell recital (24:12) against the campaigns' own
+  mechanisms, unmerged.
+- "You are not able to serve the LORD" (24:19) as the founding term of
+  the Shechem covenant, made over its maker's stated doubt — with
+  Forgive's starkest negative ("he will not forgive your transgressions")
+  in the same sentence.
+- Jerusalem, three ways: king hanged (10), king counted (12:10), people
+  not driven out (15:63; 18:28 lists the city as Benjamin's paper).
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- Joshua is Deuteronomy's charge performed by a man who speaks in
+  Deuteronomy's sentences. His authority on screen is quotation — do not
+  give him a voice the book doesn't.
+- The two registers are the season's spine: every total summary must
+  keep its qualification in the same episode or the next — the book
+  never lets the verdict run far from the ledger.
+- Rahab stays inside the people "to this day" (6:25). Her household is
+  not a guest appearance.
+- The book's last battle is the war that does not happen (ch. 22) —
+  averted by an explanation and an altar named Witness. Play the
+  averted war as the climax it is.
+- The canon's oldest open commitment closes in the last paragraph:
+  Joseph's bones, under oath since Gen 50:25, buried at Shechem in the
+  field Jacob bought. The season ends with the burials, all three.
+
+---
+
+## Judges
+
+**State:** Judges is complete — 10 of 10 units reduced and rewritten
+(Judg 1:1 – 21:25), under `books/judges/`. It is the seventh book closed.
+
+**What the book turned out to be, in the reduction:** Joshua's farewell
+warning, run as an experiment to its end. The cycle (2:11–19) is real but
+not stable: it degrades. The oppressions lengthen, the rests shorten,
+the deliverers arrive with more of the disease in them than the last —
+Othniel without a line of dialogue; Ehud the assassin; Deborah the one
+judge shown judging; Gideon refusing the crown and building the idol;
+Jephthah the exile whose vow the text refuses to verdict; Samson, sent
+without a cry, whose deliverance is outtotaled by his death. And then
+the cycle stops producing judges at all, and the appendix (chs. 17–21)
+shows the country without one: a shrine of stolen silver staffed by
+Moses' grandson, a tribe migrating behind a stolen god, a concubine on
+a threshold, and Israel devoting Israel with the conquest's own verbs.
+The book's two refrains are its whole commentary: "the people of Israel
+again did what was evil in the sight of the LORD" at the top of every
+turn, and "in those days there was no king in Israel; everyone did what
+was right in his own eyes" at the bottom of the descent. The second
+refrain is a diagnosis the book makes and a prescription it does not
+fill — the kingship it points toward will be given its own books, and
+its own audit.
+
+**Registry movement in Judges:** no additions, no candidacies opened or
+closed. The registry stands at 27 additions beyond the seed set. The
+book is, however, the registry's stress test: Love appears as appetite
+(Judg 16:4), Test as the stated purpose of the unfinished conquest
+(2:21–22), Harden's class extended to a sent spirit (9:23) and a desire
+assigned to God (14:4), Believe nowhere named — the primitives held
+under the canon's darkest conditions without amendment.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- Jerusalem burned (1:8) and its people undriven-out (1:21), same
+  chapter.
+- The rescue clause revoked (10:13) and the rescue proceeding, grounded
+  in God's impatience over misery (10:16).
+- The vow's four silences (11:30–40): no divine speech, no narrator
+  verdict, the act unnarrated, the memorial a lament.
+- The crown refused and the ephod built (8:23, 27), in adjacent verses'
+  reach.
+- The Levite's edited testimony (20:4–7) against the narration it edits
+  (19:25–27), unremarked by the book.
+- The consultations answered "go up" and 40,000 dead before the
+  promised third day (20:18–28).
+- The fork at 19:2 (Hebrew / Greek) on the concubine's leaving,
+  unsettled.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The cycle must visibly degrade. Do not let the season reset: each
+  deliverer carries more of the disease, and the rests shorten. The
+  audience should be able to graph it.
+- The concubine gets no invented dialogue and no name — the text gives
+  her neither, and her silence at the threshold ("there was no answer")
+  is the book's loudest line. Protected class, same as Dinah's.
+- Jephthah's daughter likewise: her speech is given, in full, and it is
+  the most composed in the book. Do not add a divine voice anywhere in
+  the vow arc — the text's silence is the content.
+- Gideon's refusal and his ephod are both his. Do not resolve him into
+  hero or hypocrite; the book doesn't.
+- The refrain is the season's closing card, verbatim, and the book's
+  end is not a cliffhanger for a king — it is a diagnosis left standing.
+  Ruth follows in the canon's order and answers it with a household,
+  not a throne; the season break should honor that.
+
+---
+
+## Ruth
+
+**State:** Ruth is complete — 2 of 2 units reduced and rewritten
+(Ruth 1:1 – 4:22), under `books/ruth/`. It is the eighth book closed,
+and the shortest.
+
+**What the book turned out to be, in the reduction:** the canon's
+control experiment. Same era as Judges ("in the days when the judges
+ruled"), same country, same famine-economics — and none of Judges'
+machinery: no judge, no prophet, no oracle, no battle, no word from God
+spoken aloud. God's direct acts in the narrator's voice number exactly
+two — the famine's end (1:6) and the conception (4:13) — and everything
+between them is human kindness operating inside human law: the gleaning
+provision, the redemption custom, the gate's witnessed negotiation. The
+book's engine-word is *hesed*, and it completes a circuit in three
+speeches: Naomi predicates it of the daughters (1:8), then of God
+(2:20), and Boaz predicates it of Ruth (3:10) — kindness traveling from
+person to God and back to person, each time as enacted practice, never
+as sentiment. The book's providence is registered in the narrator's own
+chosen word: Ruth "happened" to come to Boaz's field (2:3). The
+reduction keeps that register. Ruth does not deny Judges' world; it
+answers it at household scale — the refrain "everyone did what was right
+in his own eyes" met by people doing right in each other's eyes, and a
+king produced at the end not by the throne's logic but by a genealogy
+the book saves for its last paragraph.
+
+**Registry movement in Ruth:** no additions. One candidate logged —
+**Hesed**, considered at Unit 2 and not proposed: every instance is
+carried by Love as enacted practice and the covenant-relation; it
+reopens if a passage names hesed as the ground of a divine act in
+narration rather than in a character's blessing (tests ahead in
+2 Samuel and the Psalms). The registry stands at 27 additions beyond
+the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The Moabite in David's line at three generations (Ruth 1:4; 4:17–22)
+  against Moab's exclusion "to the tenth generation… forever"
+  (Deut 23:3–6) — neither text mentions the other.
+- The gate's composite law (4:5) — redemption and levirate combined
+  into a negotiated package neither statute states — and the sandal
+  ceremony with Deuteronomy's shame edited out (4:7–8 vs Deut 25:9–10).
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- Ruth is a chamber piece after Judges' noise: two widows, a landowner,
+  a field, a floor, a gate. Do not scale it up. Its power is the scale.
+- "Happened" is the book's providence: no voice from heaven, no angel,
+  no narrator upgrade. God's two acts (1:6; 4:13) are the only ones —
+  do not add interventions.
+- Ruth's boldest line is an interpretation: she returns Boaz's own
+  metaphor to him as a claim ("spread your wings over your servant,
+  for you are a redeemer," 3:9). Play it as the hinge it is — the
+  heroine argues the book's theology, in its own image, at midnight.
+- Orpah is not a villain. She obeys the sensible word and is recorded
+  without blame; the contrast is clinging, not wickedness.
+- The genealogy is the last paragraph and lands flat, on purpose.
+  Do not foreshadow David through the episodes; the book doesn't.
+
+---
+
+## 1 Samuel
+
+**State:** First Samuel is complete — 12 of 12 units reduced and
+rewritten (1 Sam 1:1 – 31:13), under `books/first-samuel/`. It is the
+ninth book closed, and the longest book so far.
+
+**What the book turned out to be, in the reduction:** the audit of a
+kingship that was granted as a rejection and audited from its second
+year. Its two registers are Hannah's song and ch. 8 — the king as God's
+own future act, sung before any asking, and the asking diagnosed as
+apostasy by the God who grants it — and the book never resolves the
+double register; it plays it out. Saul is neither villain nor victim in
+the reduction: the book gives him a genuine anointing, a genuine
+transformation ("another man"), genuine victories, and a genuine
+clemency at Jabesh — and then audits him against two texts, one of
+which (the constitution of 10:25) the reader is never shown. The
+rejection's grounds are two acts (the offering at Gilgal, the spared
+best at Amalek), both committed under pressures the book states in
+full, in the king's own words, and never calls invented. And the
+succession runs as the book's long counter-melody: anointed in secret
+at Bethlehem, proven at the court that hunts him, kept by a covenant
+with the heir who renounces, and educated in the wilderness — where
+the oracle answers the fugitive and the king gets silence, dreams
+refused, Urim refused, prophets refused, until the king who expelled
+the mediums kneels at Endor to the prophet he lost. The book ends with
+its two kingships in two places: the uncrowned one distributing spoil
+to Judah's elders as gifts, the crowned one on Beth-shan's wall — and
+its final act is Jabesh-gilead's, repaying a twenty-year-old rescue
+with an all-night march and a seven-day fast.
+
+**Registry movement in First Samuel:** no additions. One candidate
+instance logged — Hesed in Jonathan's covenant speech (1 Sam 20:14–15),
+the insufficient form (a character's speech), recorded in the
+candidate row at Unit 9; the candidacy stands unchanged, its test
+still ahead. The registry stands at 27 additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The regret that is and is not (15:11, 29, 35) — asserted as fact and
+  denied as doctrine in one chapter; the canon's sharpest
+  single-chapter tension so far.
+- The double register of the kingship itself (2:10 against 8:7) —
+  gift and rejection in one grant.
+- Saul not knowing David (17:55–58 against 16:18–23), and Goliath's
+  measure — textual conditions recorded, unrepaired.
+- The lot and the people delivering opposite verdicts at Michmash
+  (14:39–45); the men's unrecorded "word of the LORD" in the cave
+  (24:4); Saul's two confessions, sincere and ineffective, kept in
+  separate columns.
+- Endor's apparition, its mechanism withheld by the book and by the
+  lane; and David's unanswered question at Aphek (29:8) — what he
+  would have done in that battle, the text leaves unspoken.
+- Saul's death awaits its second telling (2 Sam 1), logged forward.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- Saul is played whole: the transformation and the clemency are real,
+  and so are Gilgal and Amalek. Do not flatten him into a villain to
+  make David's rise cleaner — the book's audit only works if the king
+  was worth grieving, and Samuel's grief is the season's spine.
+- The regret tension (ch. 15) is presented as the book presents it:
+  both assertions in their places, no narrator reconciliation. It is
+  the season's theological climax, not an error to be smoothed.
+- The proverb frames the reign: "Is Saul also among the prophets?"
+  asked in wonder at the anointing and in derision at Ramah. Both
+  askings, verbatim, in their places.
+- Endor: no mechanism. The scene plays as written — the medium sees,
+  Saul hears, the sentence is Samuel's and it lands on schedule. Do
+  not add fraud, hallucination, or explanation.
+- David's intention at Aphek is a protected ambiguity: the question
+  is asked on screen, the dismissal moots it, and no episode answers
+  what he would have done. Likewise the men's cave-quotation is
+  theirs, never upgraded to a real oracle.
+- The season ends at Jabesh, with the fast — not on Gilboa. The
+  repayment is the book's final word and the season's.
+
+---
+
+## 2 Samuel
+
+**State:** Second Samuel is complete — 11 of 11 units reduced and
+rewritten (2 Sam 1:1 – 24:25), under `books/second-samuel/`. It is the
+tenth book closed.
+
+**What the book turned out to be, in the reduction:** a reign in two
+halves joined by a sentence. The rise (chs. 1–10) is built of covenants
+kept — to Jonathan's house, to Jabesh, even to the dead king's memory —
+and of an innocence publicly maintained at real cost; its summit is
+ch. 7, where the covenant is given in its exact structure: tenure
+unconditional, experience conditional, the rod promised and the removal
+refused. The fall (chs. 11–24) is that sentence executing: Nathan's
+"the sword shall never depart from your house" runs its schedule
+through Amnon, Absalom, Sheba, and the appendix's famine, and the
+book's second half is the first half's king living inside it — judging
+others instantly and his sons not at all, pardoning on the road home
+what he cannot repair, and ending as a buyer of a threshing floor,
+paying full price to stop a plague his own act brought. David in the
+reduction is neither the song's blameless man nor a simple villain: he
+is the canon's most fully audited king, and the audit is the book. Its
+last word is not the audit but the altar — the ground bought honestly,
+at full price, where the temple will stand.
+
+**Registry movement in Second Samuel:** no additions. The Hesed
+candidacy was worked harder in this book than in any since Ruth: it
+reached its current frontier at 7:15 (God's own speech in an oracle,
+"my steadfast love will not depart from him" — recorded in the
+registry row at Unit 4) and accumulated instances in David's speech
+(2:5; 9:1, 3) and reported motive (10:2), none meeting the test's
+narration requirement. The candidacy stands narrowed, the Psalms
+ahead. The registry stands at 27 additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The two tellings of Saul's death (1 Sam 31 against 2 Sam 1), David
+  judging the confession and not the facts.
+- David's innocence of Saul-house blood, maintained with care, beside
+  Joab's impunity — the king's own weakness stated by the king
+  (3:39), the reckoning deferred to 1 Kings 2.
+- Ziba against Mephibosheth (16; 19), adjudicated by neither king nor
+  book, closed by division.
+- Absalom's sons (14:27) against his "no son" (18:18); the head at
+  the oak (18:9) against the tradition's hair.
+- The song's blamelessness (22:21–25) against chs. 11–12, with the
+  superscription as the reader's only placement tool.
+- The census's inciter (24:1) against 1 Chr 21:1; Elhanan's Goliath
+  (21:19) against 1 Sam 17; Merab/Michal (21:8) — the parallels kept
+  as separate witnesses, neither used to repair the other.
+- Bathsheba's and Tamar's silences: recorded, protected, unexplained
+  by the book and by the lane.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- David is played whole, like Saul before him: the covenant-keeper of
+  the rise and the audited king of the fall are one man, and the
+  season breaks at the rooftop, not before. Do not pre-darken the
+  rise or soften the fall.
+- Nathan's sentence is the second half's structure: the episodes of
+  chs. 13–20 play as its schedule, in order, without the show
+  announcing the mechanism more than the book does.
+- Bathsheba gets no invented speech or interiority in the ch. 11
+  material; Tamar speaks entire in her scene and nothing after. Both
+  silences are protected class.
+- Joab is never resolved: loyal, indispensable, murderous, and right
+  in both his great rebukes. The king's inability to punish him is a
+  standing fact of the season, not a problem an episode fixes.
+- The census plays with this book's sentence (24:1) as written — the
+  harder reading. Chronicles' Satan is another season's witness and
+  does not appear here to soften it.
+- The book ends on the purchased threshing floor: "I will not offer
+  burnt offerings that cost me nothing" is the season's last doctrine,
+  spoken by the audited king at his last act.
+
+---
+
+## 1 Kings
+
+**State:** First Kings is complete — 10 of 10 units reduced and
+rewritten (1 Kings 1:1 – 22:53), under `books/first-kings/`. It is the
+eleventh book closed.
+
+**What the book turned out to be, in the reduction:** the audit book.
+It opens with the reckonings David deferred collected in blood, builds
+the house Deuteronomy left unnamed, and then weighs the kingdom's
+greatest king against Deuteronomy's king-law line by line — horses,
+gold, wives — and finds the splendor and the violations in the same
+ledgers, uncommented, until the verdict chapter quotes the statute
+against the life. The tearing, when it comes, is double-caused in the
+narrator's own gloss (the folly Rehoboam's, the turn God's), and the
+rest of the book is the two kingdoms living inside the decree: the
+south audited reign by reign with its *nevertheless* clauses, the
+north churning through dynasties, each coup both a crime and an
+execution of the last prophet's sentence. Against that machinery the
+book sets its counter-figures: a widow in Jezebel's own country
+feeding the prophet out of her last meal; a man of God destroyed by a
+colleague's lie, unexplained; Elijah answered at Horeb not with
+consolation but with work and arithmetic; Naboth's refusal standing
+as the land-law's last honest sentence; Micaiah alone against four
+hundred, staking everything on a wager the random arrow settles. The
+book's deepest pattern is the word's custody: oaths exist in mouths,
+prophecies in torn garments and iron horns and visions of the
+council, and every one of them — Joshua's curse, Ahijah's sentence,
+Elijah's vineyard word — arrives. The book ends in formulas, at the
+steady state the word has made: two kingdoms, and the audit running.
+
+**Registry movement in First Kings:** no additions. The book is dense
+with material for the open candidates and closes none of them: Hesed
+appears in the dream's memoir (3:6, David's hesed remembered in
+Solomon's speech) and in the dedication's formula (8:23, "keeping
+covenant and showing steadfast love" — liturgical speech, in a
+prayer), neither meeting the candidacy's narration test; the Psalms
+remain the named test field. The registry stands at 27 additions
+beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The unrecorded oath of ch. 1, ratified by a dying king, never
+  questioned by the book that rests a succession on it.
+- The three conditionalities — 2 Sam 7's unconditional tenure,
+  David's charge (2:4), the dream (3:14) — in their three voices.
+- The audit's uncommented juxtapositions (the 666 talents, the
+  Egyptian horses) against its quoted verdict (ch. 11); the one-tribe
+  arithmetic against the schism's two.
+- The man of God's death for believing a lie told in God's name —
+  unexplained by the book, preserved unexplained.
+- Ahab's sackcloth answered with deferral (21:29) beside the book's
+  superlative verdict on the same man (21:25–26).
+- Micaiah's lying spirit — heaven's commissioned deception, reported
+  and not harmonized; and Ahab's knowledge, oath, and disguise, his
+  interior left in the chapter's silence.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The audit is conducted the book's way: splendor first, in full,
+  with the violations visible inside the success ledgers for anyone
+  counting — the verdict chapter lands because the evidence was
+  shown, not summarized. Do not pre-judge Solomon in the building
+  seasons.
+- The schism is double-caused and stays double: Rehoboam's folly
+  played as folly, the narrator's gloss spoken as written. No episode
+  resolves the two into one.
+- The old prophet's lie gets no motive and no punishment, on screen
+  as in the text. The man of God's death is not explained, softened,
+  or avenged.
+- Elijah's Horeb complaint is answered with work and arithmetic, not
+  comfort: the whisper does not console. Play the scene's asymmetry.
+- Ahab is played whole — the sulks, the sackcloth, the demand for
+  Micaiah's truth on oath, and the disguise — one man, unreconciled.
+- The formulas are the book's drumbeat: let the reign-notices land in
+  their flat register, bronze shields and all.
+
+---
+
+## 2 Kings
+
+**State:** Second Kings is complete — 11 of 11 units reduced and
+rewritten (2 Kings 1:1 – 25:30), under `books/second-kings/`. It is the
+twelfth book closed.
+
+**What the book turned out to be, in the reduction:** the fall,
+narrated at two speeds. At household speed, the Elisha cycle runs the
+double portion through widows' oil, a great woman's roof chamber, a
+captive girl's sentence, a blinded army fed and sent home — the
+kingdom's true life carried on in kitchens and guild halls while the
+formulas grind above it. At the formulas' speed, everything the
+prophets said arrives: Horeb's three commissions execute across
+generations, Jehu's revolution fulfills every sentence on Ahab's
+house and is itself audited in adjacent verses (commended by God,
+failed by the narrator's whole-heart standard), Samaria falls under
+its own autopsy, and Jerusalem — reprieved by Hezekiah's tears and
+Josiah's whole heart, both real — falls under a sentence grounded in
+Manasseh that no reform was permitted to offset. The book's theology
+of history is its bookkeeping: words are kept, in a ledger, until
+they are paid — Joshua's curse, Ahijah's sentence, Elijah's vineyard
+word, Isaiah's Babylon prophecy, Huldah's disaster — and the mercy is
+kept in the same ledger: the unnamed savior, the reluctance of
+14:26–27, Ahab's deferral, Josiah's exemption from seeing. The last
+entry in the ledger is the smallest: a deposed king's daily portion
+at a foreign table, above the other kings, as long as he lived. The
+book ends there because the lamp, at its smallest, is still lit.
+
+**Registry movement in Second Kings:** no additions. The book's
+densest registry-relevant material — Believe's verb doing its work in
+the autopsy's charge (17:18, "who did not believe in the LORD their
+God") — is application, not extension. The registry stands at 27
+additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The she-bears of Bethel (2:23–24), unexplained between a healing
+  and a war; the great wrath of 3:27 with no owner assigned.
+- Jehu commended and failed in adjacent verses (10:30–31), with
+  Hosea's coming objection to Jezreel's blood logged forward.
+- The two Manassehs — Kings' unrepentant ground of the sentence,
+  Chronicles' penitent reformer — as the two witnesses' standing
+  disagreement.
+- "In peace" (22:20) against Megiddo (23:29); the superlative of
+  23:25 against the refusal of 23:26, in adjacent verses.
+- "The LORD would not pardon" (24:4) against the canon's
+  pardon-texts, unreconciled, at full weight.
+- The ending's register — hope, irony, or annals — unassigned by the
+  book and by the lane.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The two speeds are the season's structure: Elisha's households
+  played at full warmth in the same episodes where the formulas
+  grind. Neither speed comments on the other more than the book does.
+- Jehu is played at the book's two voices: the commendation and the
+  verdict both spoken, neither blended into a mixed grade.
+- The she-bears and the great wrath get no explanation on screen.
+  They are presented at the text's weight, in the text's sequence.
+- Josiah's reform is played as genuinely the greatest — and the
+  sentence stands anyway. The hinge of 23:25–26 is the season's
+  thesis; do not soften it with an explanation.
+- The fall ends at the table in Babylon, not at the burning. The
+  last shot is a portion given daily, as long as he lived.
+
+---
+
+## 1 Chronicles
+
+**State:** First Chronicles is complete — 8 of 8 units reduced and
+rewritten (1 Chr 1:1 – 29:30), under `books/first-chronicles/`. It is
+the thirteenth book closed.
+
+**What the book turned out to be, in the reduction:** the second
+witness's testimony, and its method is selection. The genealogies
+rebuild Israel's memory as a roll — Adam to the returnees, the line
+certified continuous through the exile — and the David who follows is
+Samuel's king audited by omission and emphasis: no Bathsheba, no
+Absalom, no succession crisis, no deathbed charge; instead the
+founder — temple-planner, liturgist, organizer — whose one great sin,
+the census, exists in this telling to purchase the temple's site, and
+who is barred from building not for any narrated crime but for the
+blood of the wars the same book celebrates. The Chronicler is not
+correcting Samuel's facts; he is refusing Samuel's sequel, and the
+reduction keeps the two witnesses whole in their books: Samuel's
+David the most fully audited king in the canon, Chronicles' David its
+most fully *established* one — "Solomon sat on the throne of the
+LORD," the kingdom God's, the king its tenant. Where the witnesses
+diverge in a fact — the census's inciter, its totals, the floor's
+price, Elhanan's giant — the divergence is recorded in both books'
+§4, unresolved, as the canon's standing testimony that it carries
+two accounts and harmonizes neither.
+
+**Registry movement in First Chronicles:** no additions. The registry
+stands at 27 additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The inciter: Satan (1 Chr 21:1) against God's anger (2 Sam 24:1) —
+  the canon's hardest two-witness divergence, kept at full weight in
+  both books.
+- "But David remained at Jerusalem" (20:1) with its sequel unwritten;
+  Uriah named in the list (11:41) with his story untold; Michal in
+  one verse (15:29).
+- The prohibition's reason (blood of the wars) against the same
+  book's celebration of those wars.
+- The succession in one verse (23:1) and the death in honor (29:28)
+  against 1 Kings 1–2's whole register.
+- The plan "in writing from the hand of the LORD" (28:19) — the
+  temple's blueprint as received revelation, David as its Moses —
+  recorded as the Chronicler's claim, neither extended nor reduced.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- Chronicles is a separate season's telling, not a corrected rerun of
+  Samuel's: play the founder. The omissions are not gaps to fill from
+  Samuel — no Bathsheba material enters a Chronicles episode, ever.
+- The genealogies are the season's frame: the roll read as memory
+  being rebuilt, names as people the returnees needed to know they
+  still had.
+- The census plays in Chronicles' reading: Satan named, the fire
+  from heaven shown, the price in gold. The Samuel season played it
+  the other way; both stand.
+- David's prayer (ch. 29) is the book's summit and is played whole:
+  "of your own have we given you."
+- The throne is the LORD's. Every accession beat in this season
+  carries that possessive.
+
+---
+
+## 2 Chronicles
+
+**State:** Second Chronicles is complete — 10 of 10 units reduced
+and rewritten (2 Chr 1:1 – 36:23), under `books/second-chronicles/`.
+It is the fourteenth book closed.
+
+**What the book turned out to be, in the reduction:** the audit
+run on David's charge — seeking and forsaking, with the
+consequences arriving inside the reign that earned them. Where
+Kings audits by formula and deferred sentence, Chronicles audits
+by mechanism: forsake → sentence → humble → mitigate, worked first
+at Rehoboam and last at Hezekiah, with the prophets as the
+mechanism's officers — Shemaiah, Azariah, Hanani, Jehu son of
+Hanani, Jahaziel, Zechariah son of Jehoiada — each reign receiving
+its word and its reckoning in its own lifetime. The temple is the
+book's continuous character: built by the plan David received,
+dedicated with fire, plundered by Shishak, repaired by Joash,
+defiled by Ahaz, cleansed and reopened by Hezekiah, defiled by
+Manasseh, cleansed by Josiah, burned at the end — and the book's
+last word is not the burning but a Persian king's decree and an
+open door: "Let him go up." The north exists only as Judah's
+tempter, invader, and mirror — except once, when its prophet Oded
+shows its army the mercy Judah's king would not show his own
+captives' kin. And the falls differ, finally, because the books do:
+Kings grounds Jerusalem's fall in Manasseh and a pardon refused;
+Chronicles repents Manasseh, restores him, and grounds the fall in
+the mocked messengers and the compassion refused until there was
+no remedy. The canon carries both falls. The lane reconciles
+neither.
+
+**Registry movement in Second Chronicles:** no additions. The
+choir war's hesed (20:21–22) was logged as the Hesed candidacy's
+nearest point yet — narration's causal chain running through the
+singing of the refrain — and the stated test was not met and not
+amended; the dedication refrain at 5:13 was logged at the frontier
+in its liturgical form. The registry stands at 27 additions beyond
+the seed set, and the Psalms remain the candidacy's named test
+field.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The two Manassehs, and with them the two falls (2 Chr 33; 36
+  against 2 Kings 21; 24:3–4) — the canon's largest disagreement
+  in the historical books.
+- The two Abijahs (2 Chr 13 against 1 Kings 15:3): the covenant's
+  preacher against the father's-sins formula.
+- The founders' exemption: David's and Solomon's falls unaudited
+  in this witness (1 Kings 11 and 2 Sam 11–20 absent entire), the
+  audit beginning with their heirs.
+- The supplied causes where Kings leaves silence: Joash's
+  apostasy and Zechariah's blood; Uzziah's sacrilege; Josiah's
+  refusal of Neco's word "from the mouth of God."
+- Elijah's letter (21:12), delivered unexplained, fulfilled
+  itemized.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The mechanism is the season's rhythm: every reign gets its
+  prophet, its word, and its reckoning inside its own lifetime.
+  Play the proportions exactly — humbling mitigates, distress
+  does not excuse, and "yet more faithless" is Ahaz's whole arc.
+- The temple is a character. Its state at each reign's opening —
+  open, shut, plundered, repaired, defiled — is the season's
+  standing visual ledger.
+- Manasseh's repentance is played in this season at full weight,
+  as Kings' season played the sentence at full weight. Neither
+  season comments on the other's Manasseh.
+- The choir is the army's vanguard. The dedication refrain is
+  the book's recurring weapon and is never scored as decoration.
+- The season ends on the decree, not the burning: the last
+  sound is a foreign king's voice saying "Let him go up."
+
+---
+
+## Ezra
+
+**State:** Ezra is complete — 4 of 4 units reduced and rewritten
+(Ezra 1:1 – 10:44), under `books/ezra/`. It is the fifteenth book
+closed.
+
+**What the book turned out to be, in the reduction:** the second
+exodus told as administration — its miracles a stirred royal
+spirit, an archive that vindicates, a king's heart turned, a fast
+answered on a road — and its community certified by lists: the
+vessels counted out of Babylon and weighed back in at Jerusalem,
+the returnees rolled, the guilty listed at the end. The book's
+theology is its formula, "the hand of the LORD his God was on
+him," and its drama is documentary: the work is stopped by a
+letter and restarted by a prophecy, vindicated by a scroll in a
+fortress at Ecbatana, funded by the empire that tried to stop it.
+Its two great sounds frame it: at the foundation, joy and weeping
+indistinguishable; at the end, an assembly trembling in the rain.
+And its crisis closes without a verdict: the marriages covenant is
+made in a layman's hope ("even now there is hope for Israel in
+spite of this"), executed by courts over three months, and the
+book ends on the names — the wives and children sent away
+unnamed and unheard anywhere in the record, their silence
+preserved as the text's own boundary.
+
+**Registry movement in Ezra:** no additions. The hesed instances
+at 7:27–28 and 9:9 — the love named as the ground of the king's
+favor and of the remnant's survival, in the memoirist's own
+first-person doxology — were logged as the Hesed candidacy's
+hardest case: narrator and character in one person, the ground
+stated in thanksgiving rather than in the history's own voice.
+The stated test was not ruled met, the reasoning shown in Unit
+3's §4, and the candidacy remains open with the Psalms ahead as
+its named test field. The registry stands at 27 additions beyond
+the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The wives' silence (chs. 9–10): unnamed, unheard, their fate
+  unrecorded — preserved, not filled.
+- The letters' dislocation (ch. 4): the wall-era dossier set
+  inside the temple stoppage, the seam flagged in place.
+- Sheshbazzar and Zerubbabel: both names kept, their relation
+  unstated by the book and unassigned by the lane.
+- The decree in its two forms (chs. 1 and 6): proclamation and
+  archive memorandum, recorded as two documents.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The paperwork is the drama. Letters are read aloud, archives
+  are searched on screen, inventories are counted — the season
+  does not dramatize around the documents; it dramatizes them.
+- The mingled sound at the foundation is the season's signature:
+  joy and weeping in one shout, never sorted for the audience.
+- Ezra's shame at the Ahava is played straight: he will not ask
+  for the escort because of what he told the king. The fast is
+  the escort.
+- The marriages crisis ends on the list of names, read plainly.
+  No invented voices for the wives; the silence is the record,
+  and the season does not soften the ending with a summary the
+  book does not give.
+
+---
+
+## Nehemiah
+
+**State:** Nehemiah is complete — 4 of 4 units reduced and
+rewritten (Neh 1:1 – 13:31), under `books/nehemiah/`. It is the
+sixteenth book closed.
+
+**What the book turned out to be, in the reduction:** the archive
+answered by a voice. Ezra's book is documents; Nehemiah's is a
+man — fasting and planning in one act, praying in asides
+mid-sentence, inspecting ruins alone at night, auditing himself
+at his own table, and asking, as the book's refrain and final
+verdict, to be remembered for good. The wall is its famous work,
+built in fifty-two days out of assigned sections and a garrison's
+rhythm; but the book's own center is the double reform — the
+sealed covenant of ch. 10 ("We will not neglect the house of our
+God") and its failure in the governor's absence, itemized in
+ch. 13 and answered with furniture thrown into the street, gates
+shut by order, and the author's own hands on the offenders. The
+memoir does not hide that its reforms did not hold; it ends on
+the second cleanup, incomplete by its own showing, and a prayer
+for remembrance as the only verdict it claims. Together the two
+memoirs are the return's complete record: Ezra certifies the
+community by its lists; Nehemiah testifies to what the lists cost
+to keep.
+
+**Registry movement in Nehemiah:** no additions. The great
+confession's hesed (9:17, 32) — the most comprehensive
+characterization of God as abounding in steadfast love yet
+encountered — is liturgical speech, and was logged at the
+frontier on the standing test without a ruling change. The
+registry stands at 27 additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The memoirs' chronological fold: Ezra reading the Law in
+  Nehemiah's governorship, thirteen years after his own book's
+  arrival date — unreconciled by the texts, unassigned by the
+  lane.
+- The escort under the one formula: Ezra's shame at asking,
+  Nehemiah's officers and horsemen accepted — both confessed as
+  the hand of God.
+- The governor's hands (13:25): the reform's violence in the
+  author's own first person, undefended and unregretted in the
+  record.
+- The covenant's failure (ch. 13 against ch. 10): the sealed
+  scroll's standing qualification, recorded by the book itself.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The memoir is a voice, not a chronicle: the prayer-asides are
+  played as asides — mid-scene, mid-sentence — never gathered
+  into sermons.
+- The night ride is played silent. The governor tells no one,
+  and neither does the episode, until the announcement.
+- The self-audit at the governor's table is played as apologia:
+  the audience is allowed to notice who is keeping the record.
+- The last chapter is not a victory lap. The reforms failed
+  once; the season ends on the second cleanup and "Remember me,
+  O my God, for good" — the petition, not a summary.
+
+---
+
+## Esther
+
+**State:** Esther is complete — 4 of 4 units reduced and rewritten
+(Esth 1:1 – 10:3), under `books/esther/`. It is the seventeenth
+book closed.
+
+**What the book turned out to be, in the reduction:** the canon's
+purest machine. A story built entirely of devices introduced and
+returned inverted — the gallows, the signet, the decree, the fast,
+the feast — in which every deliverance arrives as paperwork,
+coincidence, or timing, and the agent is never named: not in
+Mordecai's "another place," not in the king's sleepless night, not
+at the chronicle opened at the needed page. The reduction held the
+book's discipline as the project's strictest: what the text does
+not say, the rewrite does not supply — and found that the
+discipline is the book's meaning as much as its method. This is
+the diaspora's theology written for a world where God does not
+appear: identity concealed and then risked, deliverance asserted
+without its source, a festival instituted by letters and named
+for the enemy's dice. Its moral record is kept whole: the plunder
+refused three times, and the second day and the hanged sons
+recorded beside the refusal, unadjudicated, in the heroine's own
+request. The book ends where it began, in an empire's archive,
+with a vizier's greatness defined by the welfare of his people and
+the peace he spoke to them.
+
+**Registry movement in Esther:** no additions — and the book is
+the registry's negative control: a whole canonical book in which
+the reduction's divine-action vocabulary is exercised by its
+absence. Every primitive that names God's acts (Provide, and the
+Hesed candidacy above all) is present only as the shape of what
+the text withholds. Nothing was added to fill the silence; the
+silence is the finding.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The unnamed agent (4:14; 6:1): deliverance asserted, its source
+  withheld — the book's defining silence, never filled by the lane.
+- Vashti's refusal: no speech, no reason, no sequel — the vacancy
+  that starts everything, unexplained.
+- Mordecai's refusal of the bow: law, pride, or the old feud —
+  the text leaves all three open.
+- The second day and the hanged sons (9:13–15): the reversal's
+  excess recorded beside its justice, unadjudicated.
+- The Greek additions: the second witness that names what the
+  Hebrew withholds — noted throughout, never imported.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- God is not a character in this season and is never named, in
+  dialogue or narration. The machinery is shown; the timing is
+  allowed to speak for itself, exactly as the book allows it.
+- Vashti gets no invented defense or motive. Her refusal is an
+  act, not a speech.
+- The parade is played in full, Haman heralding his own ceremony
+  for the man he came to hang. The comedy is the text's; do not
+  soften it and do not underline it.
+- The second day is not cut. The season keeps the book's whole
+  moral record — the plunder refused three times and the request
+  Esther makes — and lets both stand.
+
+---
+
+## Job
+
+**State:** Job is complete — 4 of 4 units reduced and rewritten
+(Job 1:1 – 42:17), under `books/job/`. It is the eighteenth book
+closed.
+
+**What the book turned out to be, in the reduction:** the audit
+theology put on trial by its own witnesses and found, in God's
+own verdict, to be wrong speech about God. The frame gives the
+reader what no speaker has — the council, the wager, and God's
+admission that Job was destroyed "without reason" — and the
+debate then runs thirty chapters in that ignorance, the friends'
+mechanism hardening from comfort to consolation to fabricated
+charges, Job's protest rising from curse to oath to a signed
+demand for the indictment. The whirlwind answers the demand with
+exhibits, not reasons, and Job accepts the seeing in place of the
+explanation. Then the book's only verdict lands, and it is on the
+speeches: the comforters' orthodoxy is ruled wrong, the sufferer's
+protests ruled right, and the sufferer is made the comforters'
+priest. The restoration closes the folktale without closing the
+question: Job dies full of days, never told of the wager, the
+children replaced at the same number while the livestock double —
+the asymmetry standing in the record unrepaired. Reduced as
+arguments, the book's finding is procedural: the question "why do
+the innocent suffer" is never answered; the question "who spoke
+rightly of God" is answered completely.
+
+**Registry movement in Job:** no additions. Job 6:14's hesed —
+the word in the sufferer's mouth for what friends owe the
+fainting — is human-directed speech, logged without advancing
+the candidacy. The registry stands at 27 additions beyond the
+seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- "Without reason" (2:3) against every reason the debate
+  supplies: the reader holds the frame; the speakers never do.
+- The whirlwind's refusal: demand for reasons, reply of exhibits
+  — theodicy or evasion left as the book's permanent open
+  question, Job's acceptance recorded, the lane's verdict
+  withheld.
+- Elihu: unannounced, unanswered, unjudged by 42:7 — reduced
+  in place as received, his provenance question noted, not
+  settled.
+- The Redeemer crux (19:25–27): the declaration kept in its
+  received form, its textual uncertainty recorded, neither
+  doctrine assigned.
+- The children's arithmetic (42:13): replacement, not doubling,
+  unrepaired.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The audience knows about the wager; no character ever learns
+  of it, on screen as in the book. The council scenes are played
+  as the frame stages them, and never referenced again.
+- The friends are not villains and are not played as such. Their
+  theology is the earlier books' own audit, argued in good faith
+  until it hardens — the hardening is the arc.
+- The seven days of silence are played at length. It is the best
+  thing the friends do.
+- The whirlwind speech is not abridged into an answer. The
+  questions and the creatures are the content; Job's "now my eye
+  sees you" is the resolution the season plays, without a narrator
+  explaining what he saw.
+
+---
+
+## Psalms
+
+**State:** Psalms is complete — 5 of 5 units reduced and rewritten
+(Ps 1:1 – 150:6), under `books/psalms/`, in the format adaptation
+recorded at the head of this index. It is the nineteenth book
+closed.
+
+**What the book turned out to be, in the reduction:** the canon's
+interior — the same history the narratives tell from outside, kept
+here as it was prayed from inside. Its architecture is its
+argument: the gateway pair (Torah and king) at the door; David's
+laments filling the first two books; the covenant's crisis at the
+Psalter's center, where Ps 89 recites the promise and charges it
+broken in one act of worship; the answer given not by restoring
+the king but by reaching behind him — Moses' psalm, the dwelling
+place older than the throne, and the LORD's own reign sung over
+the wreckage; and the long ascent of Book Five to the Hallelujah
+chorus, the songbook ending not with a doctrine but with an
+orchestra. Its genres are its theology's range: the lament that
+turns and the one that doesn't (Ps 88 stands unrescued among the
+songs), the audit argued (Ps 44's innocence, Ps 73's near-fall)
+and answered by presence rather than explanation, the history
+told twice in adjacent psalms as praise and as confession. A
+reduction of arguments found, in the songbook, the canon's most
+complete record of what the events of the other books felt like
+to the people inside them.
+
+**Registry movement in Psalms — the Hesed disposition (the
+registry's major ruling of this book, recorded in full at Unit
+5 §5 and in the candidate table of `docs/PRIMITIVES.md`):** the
+candidacy opened at Ruth is **CLOSED without addition**. The
+stated test — hesed named as the ground of a divine act in
+narration — was run across its named test field in full and is
+not met anywhere in the canon so far, and the lane did not
+rewrite it at the finish line. Psalm 136 stands as the ruling's
+hardest exhibit: the acts narrated, the ground named after every
+one, in the congregation's answering voice — liturgy's way of
+narrating, not the narrator's. The closure records a positive
+finding about the word: across the whole canon, hesed is
+something *said* — blessed, prayed, sung, pleaded, recited,
+charged, confessed — by characters, congregations, and kings;
+the histories' narrators ground God's acts in his anger, his
+remembrance of the covenant, his name's sake, his glory — never
+in hesed. The word belongs to the people's speech about God,
+and the registry honors that distribution. The reopening test
+stands for the remainder of the canon, the New Testament
+included. No other additions; the registry stands at 27
+additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- Psalm 89's charge against 2 Samuel 7's promise: recited and
+  indicted in one psalm; Book Four's answer is the collection's
+  editorial act, not the psalm's resolution.
+- Psalm 88's missing turn: the one lament that ends in darkness,
+  kept unrescued.
+- Psalm 137's imprecation: recorded whole, unadjudicated.
+- Psalms 105 and 106: the same history as praise and as
+  confession, bound adjacently, the collection declining to
+  choose.
+- The superscriptions and the great cruxes (Ps 22's pierced/lion;
+  Ps 45:6; Ps 110's lord): recorded with their reception as data,
+  their settlement left to the readers' history.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The Psalter is a season of songs, not a plot: episodes are
+  built on the poems' own forms (lament, hymn, refrain), and the
+  five-book architecture is the season's shape — gateway,
+  crisis at the center, ascent to the chorus.
+- Psalm 88 is played without a turn. The season does not rescue
+  it, soften it, or pair it with an answer inside its episode.
+- Psalm 137's final verse is not cut and not underlined. It
+  stands in the exile's voice, as the book keeps it.
+- Hesed, in the show as in the registry, belongs to the people's
+  mouths: it is sung, pleaded, and charged — never spoken by a
+  narrator as an explanation. The refrains are sung by the
+  congregation, antiphonally, as written.
+
+---
+
+## Proverbs
+
+**State:** Proverbs is complete — 3 of 3 units reduced and
+rewritten (Prov 1:1 – 31:31), under `books/proverbs/`, in the
+format adaptation recorded at the head of this index. It is the
+twentieth book closed.
+
+**What the book turned out to be, in the reduction:** the canon's
+operating manual, taught before the trials that test it. Its
+mechanism — diligence prospers, sloth impoverishes, the tongue
+builds and destroys, righteousness delivers — is stated as a
+father's curriculum and a public sermon, grounded in a Wisdom who
+was present at the creation and delighted in it, and the book
+itself supplies the manual's own limits: the internal
+qualifications (better a little with righteousness; the rich and
+poor meeting in their Maker), the comforter's warning (songs to
+a heavy heart are vinegar on soda), the sage who opens his oracle
+by disclaiming wisdom, and above all the editors' paired
+contradiction — answer a fool, answer not a fool, set back to
+back — by which the book declares its own genre: these are tools
+for situations, and the wisdom is in the choosing. The reduction
+kept the book at full strength on its own terms and kept its
+standing collision with Job and Psalm 44 as data on both sides:
+the canon teaches the rule here, and tries the rule there, and
+does not reconcile the two in either place. The anthology's last
+editorial act is its first figure answered: Wisdom, who preached
+as a woman in the streets of ch. 1, is met at the close by the
+woman of strength practicing the whole syllabus in a household —
+the curriculum's final portrait is not the king on his throne
+but her, laughing at the time to come, her works praising her in
+the gates.
+
+**Registry movement in Proverbs:** no additions. Prov 3:3's
+hesed (the father's curriculum, human conduct commanded) was
+noted for the trail's completeness; the candidacy is closed and
+its reopening test was not engaged. The registry stands at 27
+additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The discipline clause (3:11–12) against Job 42:7: the same
+  sentence as a father's pedagogy and as a sufferer's diagnosis —
+  the difference of use recorded, the texts unharmonized.
+- The mechanism against Job 21 and Psalm 44: rule and
+  counter-evidence, both at full weight, in their own books.
+- 26:4–5: the paired contradiction, the book's own refusal to
+  be flattened into rules about rules.
+- Wisdom's person (ch. 8): created, first, delighting — her
+  later theological careers logged as reception, not read back.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The season is a classroom and a street: the father's voice
+  and Wisdom's preaching are the two recurring registers, and
+  episodes are built from the curriculum's own scenes — the
+  gang, the corner at twilight, the sluggard's field.
+- The paired contradiction is played as a pair, in one episode,
+  unseparated. The show does not pick one.
+- Agur's confession opens his material exactly as written:
+  the sage who says he has not learned wisdom is not corrected
+  by a narrator.
+- The season ends on the woman of strength, at length, as the
+  book ends: the syllabus embodied, her works praising her in
+  the gates.
+
+---
+
+## Ecclesiastes
+
+**State:** Ecclesiastes is complete — 2 of 2 units reduced and
+rewritten (Eccl 1:1 – 12:14), under `books/ecclesiastes/`. It is
+the twenty-first book closed.
+
+**What the book turned out to be, in the reduction:** the canon's
+experiment, honestly reported. A king with unlimited resources
+runs the manual's promises to their ends — wisdom, pleasure,
+building, wealth — and files the result under one word: *hevel*,
+vapor. What survives the experiment is not a doctrine but a
+refrain: eat, drink, find enjoyment in the toil — "this is the
+gift of God" — repeated under the dissent like a ground bass,
+never argued and never withdrawn. And what the experiment
+formally establishes is the mechanism's negation as guarantee:
+"time and chance happen to them all," the righteous treated as
+the wicked and the wicked as the righteous, the poor wise man
+unremembered by the city he saved. The book does not rage at
+this, as Job does; it observes, counsels prudence without
+illusion, addresses the young with the canon's most beautiful
+poem of aging, and stops. The community that preserved it then
+framed it — commending the Preacher's honesty in one breath and
+correcting him in the next — and the reduction keeps the
+two-voice ending as the book's structure: the dissent preserved
+by the community it dissents within, under a frame that judges
+it, neither voice granted the last word over the other. With
+Proverbs and Job, the wisdom corpus is the canon's own internal
+trial of its operating manual: the rule taught, the rule
+cross-examined, the rule experimented on — all three bound, none
+reconciled.
+
+**Registry movement in Ecclesiastes:** no additions. The
+registry stands at 27 additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The epilogue against the experiment: the frame's verdict and
+  the Preacher's refrain, both kept, neither retracting the
+  other.
+- "Time and chance" (9:11) against the mechanism: the wisdom
+  corpus's standing internal trial, unreconciled in all three
+  books.
+- The catalogue of times (3:1–8) against its own frame: the
+  seasons beautiful, the pattern invisible to the one living
+  them.
+- The persona: the experiment requires a king's resources, and
+  the book borrows the king without quite signing his name.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The season is an experiment, staged as one: the trials are
+  run in order, with a king's resources, and the results are
+  reported in the Preacher's own flat register. No despair
+  theatrics; the tone is an auditor's.
+- The enjoyment refrain is never cut and never explained. It
+  recurs, as written, under everything.
+- The epilogue is a second voice and is played as one —
+  a different speaker, after the refrain, framing the season
+  the audience has just watched. It does not get to summarize
+  the experiment away.
+- The aging poem (ch. 12) is played whole. It is the book's
+  summit and the season's close before the frame speaks.
+
+---
+
+## Song of Songs
+
+**State:** Song of Songs is complete — 2 of 2 units reduced and
+rewritten (Song 1:1 – 8:14), under `books/song-of-songs/`. It is
+the twenty-second book closed.
+
+**What the book turned out to be, in the reduction:** the canon's
+one book of pure mutuality. Every other book's love is commanded,
+covenanted, blessed, or broken; this one is simply sung — two
+voices, neither ranked, trading praise in a garden the poem keeps
+returning to, with the refrain's caution as its only law: do not
+stir up love until it pleases. Its drama is seeking: two night
+searches, one answered past the watchmen and one punished by
+them, the poem's shadow kept in the record. Its theology, if the
+word applies, is a single absolute sentence near the end — love
+strong as death, unquenchable by waters, unpurchasable by all
+the wealth of a house — and the possible whisper of the divine
+name inside that sentence's flame, the canon's most reticent
+book naming God, if at all, only inside its strongest word for
+love. The reduction read the poem in its plain sense throughout,
+as the index states, and logged its allegorical afterlife as
+reception: the reason the poem survived, not a key imposed on
+its lines. Placed where the canon places it — after the
+Preacher's vapor and before the prophets' thunder — it stands
+as the wisdom corpus's fourth voice: the manual, the trial, the
+experiment, and the garden.
+
+**Registry movement in Song of Songs:** no additions. The
+registry's Love — added at Deuteronomy as commanded covenant
+loyalty — is not this poem's word; the Song's love is desire and
+delight, carried by the existing primitives' staging and by the
+poem's own imagery, and the lane adds nothing to domesticate it.
+The registry stands at 27 additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The plain sense against the allegorical afterlife: both
+  recorded; the poem reduced in the first, its survival credited
+  to the second.
+- The watchmen's two faces (3:3; 5:7): the same streets, the
+  opposite outcome, unexplained.
+- 8:6's flame: the divine name possibly present exactly once,
+  inside the book's most absolute sentence — noted, not settled.
+- The lovers' status: never stated by the poem, never stated
+  for it.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The season is a dialogue, not a plot: two voices and a
+  chorus, the garden recurring, the searches as its two night
+  episodes. No allegory is staged, explained, or winked at.
+- The watchmen's violence in the second search is played as
+  written — the poem's shadow is not lit away.
+- The refrain is spoken to the audience's daughters of
+  Jerusalem each time, unchanged: the season's only law is
+  the poem's.
+- 8:6–7 is the season's summit and is played entire, at the
+  end, without commentary: love weighed against death,
+  water, and money, and outweighing all three.
+
+---
+
+## Isaiah
+
+**State:** Isaiah is complete — 6 of 6 units reduced and rewritten
+(Isa 1:1 – 66:24), under `books/isaiah/`. It is the twenty-third
+book closed, and the first of the major prophets.
+
+**What the book turned out to be, in the reduction:** the canon's
+largest single argument, run in three tenses. The first movement
+argues with a kingdom still standing: the cult indicted, the
+vineyard judged by its own audience, a prophet commissioned to a
+message commanded to fail, and through the Assyrian crisis a
+politics of trust stated against every alliance — the child-signs
+as its pledges, the stump as its hope. The second movement argues
+from inside the catastrophe the first predicted: comfort spoken
+to exiles, monotheism argued as consolation, an idol dissected
+log by log, a pagan emperor named God's anointed, and at the
+center the servant — named Israel, and more than Israel — whose
+song of vicarious suffering is the canon's summit of the theme,
+its speakers confessing what its sufferer never says. The third
+movement argues with the returned and relapsed: the gate widened
+past the old boundaries, the fast redefined as justice, and the
+vision widening to new heavens and a new earth — before closing,
+deliberately, not on the feast but on the view outside the gate,
+the worm that does not die. Through all three movements the
+book's own constants hold: the Holy One of Israel; the remnant
+that returns; the word that does not return void; and the
+instrument-doctrine — empires as axes and rods, used and judged
+— inverted at Cyrus, the instrument who is commissioned without
+knowing, for the people's sake. The reduction followed the book
+as received, recording its seams (the exilic audience of chs.
+40+, Cyrus named across a century and a half) as the text's own
+data, and its famous readings (the virgin's son, the day-star,
+the suffering servant) with their near horizons in place and
+their reception logged as reception.
+
+**Registry movement in Isaiah:** no additions. Believe did heavy
+registry work (7:9; 28:16). Two Hesed instances (54:8, 10;
+63:7) were logged to the candidacy's trail and ruled not meeting
+the standing test — divine speech and communal prayer, the
+registers where hesed has always lived; the disposition from
+Psalms stands.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The commission to fail (6:9–10) against the comfort of ch. 40:
+  the same book commands the dullness and announces its end.
+- The servant's identity: Israel named, and a figure with a
+  mission to Israel who suffers for the speakers — the
+  oscillation kept, the referent unsettled in the rewrite.
+- The widened gate (56:3–7) against the earlier assembly
+  exclusions: the canon arguing with itself across its
+  centuries, neither text rescinded.
+- The ending: worship from Sabbath to Sabbath, and the final
+  verse's view outside the gate — the book refusing a
+  comfortable close.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The season is an argument in three tenses and is staged as
+  one: the standing kingdom, the exile, the return — the seams
+  are the season's acts, not problems to hide.
+- The servant is never cast. The songs are sung by the people
+  they are about; ch. 53 is a confession, spoken by the "we,"
+  and no actor is assigned the role the text leaves oscillating.
+- Cyrus is played as written: the pagan anointed, commissioned
+  without knowing — the scandal is the point and is not
+  explained away.
+- The last verse is not cut. The season ends where the book
+  ends: the worship, and then the view outside the gate.
+
+---
+
+## Jeremiah
+
+**State:** Jeremiah is complete — 6 of 6 units reduced and
+rewritten (Jer 1:1 – 52:34), under `books/jeremiah/`. It is the
+twenty-fourth book closed, and the second of the major prophets.
+
+**What the book turned out to be, in the reduction:** the canon's
+prophet as participant — the only book where the messenger's life
+is itself the message's longest illustration. Jeremiah is called
+to announce a disaster he will live inside for forty years: he
+may not marry, may not mourn, may not intercede; he is beaten,
+stocked, lowered into a cistern to die, rescued by a foreign
+eunuch's rags, carried to Egypt by the people who swore to obey
+him. His confessions are the book's second voice — the Psalms'
+grammar turned on the office itself, charges against God left in
+the record unanswered except by harder assignments — and his
+acts are its third: a loincloth ruined, a yoke worn, a scroll
+burned and rewritten longer, a field bought under siege with the
+deed sealed in a jar. Against the life stands the argument, and
+the argument is conditional to the end: the potter's house gives
+the book its own hermeneutic (threat and promise alike revocable
+on repentance), the temple sermon its ethics, the letter its
+theology of exile as residence, and ch. 31 its summit — the new
+covenant, the failure of the old diagnosed as a location problem
+and remedied by relocation, the law written on the heart, the
+mediation of "know the LORD" retired by universal knowledge and
+total forgiveness. The book that contains the canon's most
+personal prophet also contains its most impersonal hope: the
+future does not depend on Jeremiah's survival, the kings'
+repentance, or the remnant's obedience — all three fail in the
+narrative — but on the fixed order of sun and moon and a deed in
+a jar. And its editors close it with history, not prophecy:
+Jehoiachin at Babylon's table, the Davidic line alive on a daily
+allowance, the book of the intercessor-who-could-not ending on a
+meal.
+
+**Registry movement in Jeremiah:** no additions. Three Hesed
+instances logged to the candidacy's trail (9:24, God's speech;
+31:3, divine speech; 63:7's Isaiah parallel noted) — all in the
+speech registers; the standing test unmet, the disposition
+unchanged.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The confessions against the commission: the prophet argues
+  with God for himself while forbidden to plead for the people;
+  both facts are the office's shape.
+- The remnant's oath (42) against their refusal (43): the
+  consultation designed as a test, failed on arrival, Baruch
+  blamed.
+- The Queen of Heaven sermon (44): the mechanism read backwards
+  from the same data, spoken by the congregation at full length,
+  answered but not deleted.
+- The two editions: the Masoretic book reduced; the shorter,
+  differently ordered Greek Jeremiah recorded as the book's
+  standing textual fact.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The season is the life as much as the oracles: the
+  confessions are played as scenes, not narration — the
+  prophet arguing with God in the Psalms' grammar, and God
+  answering with harder races.
+- The sign-acts are staged literally and without explanation
+  beyond the text's own: the loincloth, the yoke, the scroll
+  in the brazier column by column, the deed in the jar.
+- Ebed-melech's rescue is played with the rags: the padding
+  between the armpits and the ropes is the season's emblem of
+  how this book's mercy actually arrives.
+- The Queen of Heaven sermon is not cut or mocked. The
+  congregation's counter-theology is spoken whole, in their
+  words, and the season lets it stand in the record as the
+  book does.
+- The final scene is the appendix's: a captive king's head
+  lifted, prison garments changed, bread at a foreign table —
+  played after the prophet's words are formally closed.
+
+---
+
+## Lamentations
+
+**State:** Lamentations is complete — 1 of 1 units reduced and
+rewritten (Lam 1:1 – 5:22), under `books/lamentations/`. It is
+the twenty-fifth book closed.
+
+**What the book turned out to be, in the reduction:** the canon's
+grief, given form — literally: four acrostics spelling the
+sorrow out letter by letter, as if grief that is not ordered
+cannot be survived, and the fifth poem letting the form lapse
+into a prayer whose count is kept but whose order is gone. The
+poems hold three registers simultaneously and refuse to
+synthesize them: confession ("The LORD is in the right"),
+protest ("Look, O LORD, and see! With whom have you dealt
+thus?"), and — at the exact center, in the mouth of the man who
+has seen affliction — hope ("great is your faithfulness"). The
+reduction keeps the hope in its context: it is a minority
+report inside its own book, spoken from the gravel and the
+ashes, and the poems descend again after it — into ch. 4's
+siege inventory and ch. 5's "unless." The book ends with the
+restoration asked and the rejection entertained as a live
+possibility, no answer given: the canon's liturgy for the worst
+day does not include a resolution, because on the worst day
+there isn't one. Its God is addressed throughout and answers
+nowhere in the book — the prayers' grammar intact, the silence
+kept — and the enemy who matters in ch. 2 is not Babylon but
+God himself, bow bent like a foe. Placed between Jeremiah and
+Ezekiel, Lamentations is the fall's own voice: the event the
+prophets announced, mourned in the first person by the city it
+happened to.
+
+**Registry movement in Lamentations:** no additions. The
+candidacy's most famous instance (3:22, "the steadfast love of
+the LORD never ceases") was logged and ruled under the standing
+test — the sufferer's speech inside a lament; hesed's native
+register at its supreme pitch; the disposition stands.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- Confession against accusation, hope between them: the poems'
+  three registers simultaneous, unsynthesized.
+- The ending's "unless" (5:22): restoration asked, utter
+  rejection left open, no answer in the book.
+- The inviolability refuted (4:12): the temple-chant Jeremiah
+  answered, falsified by the event the poems mourn.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The season is five poems and keeps their shape: the
+  acrostics' ordering of grief is the season's structure, and
+  the fifth poem's broken order is played as broken.
+- "Great is your faithfulness" is staged where the poem puts
+  it — at the center, from the ashes, surrounded by the
+  affliction — never extracted as the season's moral.
+- God does not speak in this season. The prayers are addressed
+  into the silence the book records; no answering voice is
+  invented.
+- The season ends on the "unless," unresolved, as written.
+
+---
+
+## Ezekiel
+
+**State:** Ezekiel is complete — 6 of 6 units reduced and
+rewritten (Ezek 1:1 – 48:35), under `books/ezekiel/`. It is the
+twenty-sixth book closed, and the third of the major prophets.
+
+**What the book turned out to be, in the reduction:** the canon's
+theology of the mobile God, written by the prophet the message
+cost the most after Jeremiah. Ezekiel's founding vision puts the
+throne in Babylon before the book narrates its leaving Jerusalem:
+the glory was never the temple's prisoner, and the departure in
+stages (threshold, court, gate, mountain) is matched at the end
+by the return through the same east gate and a city renamed for
+the presence. Between those poles the book runs its three
+registers: the sign-acts, in which the prophet's body, rations,
+hair, baggage, dumbness, and finally his wife's death become the
+message's medium; the doctrinal arguments — the watchman's
+liability, ch. 18's individual accounting against the sour-grapes
+alibi, the name's-sake motive that grounds grace in the giver
+rather than the receiver; and the restoration visions, in which
+the book that itemized the sentence itemizes the reversal: the
+shepherd who is God and the shepherd who is David, the heart
+surgery and the Spirit, the bones prophesied to and breathed on,
+Gog destroyed without an Israelite army, and a river flowing from
+a measured temple to heal the Dead Sea. Its refrain is its
+epistemology: knowledge comes through event — "then they shall
+know that I am the LORD" — and its success-condition for the
+prophet is the bleakest and most durable in the canon: not that
+they repent, but that they will know a prophet has been among
+them. The reduction kept the book's hardness where the book is
+hard (the marked and the unmarked of ch. 9; the wife's unnamed
+death; the pardon that retains its shame) and its excess where
+the book exceeds itself (the river that outgrows the temple that
+sources it; the sojourner allotted inheritance as native-born).
+
+**Registry movement in Ezekiel:** no additions. The registry
+stands at 27 additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- Ch. 18's individual accounting against the canon's corporate
+  texts: the standing internal argument about justice, both
+  sides kept.
+- The name's sake (36:22) against the new heart (36:26):
+  restoration grounded in the giver's reputation, producing a
+  people who loathe themselves for the past — grace and memory
+  together, unreconciled with any merit reading.
+- The measured temple's status: specification, pattern, or
+  symbol — the vision's own stated purpose (the people's
+  shame) recorded; the readings unsettled.
+- Gog's referent: the oracle in its own terms; identifications
+  are reception.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The season is staged between the canal and the name: it
+  opens with the throne in exile and closes with the city
+  renamed. The departure is played in its stages — threshold,
+  court, gate, mountain — never in one cut.
+- The sign-acts are literal and unexplained beyond the text's
+  own glosses; the wife's death is played with the mourning
+  withheld, as commanded, and no word is invented for her.
+- The bones are prophesied to in the vision's own two stages
+  — structure first, breath second — and the prophet's answer
+  ("O Lord GOD, you know") is the season's epistemic motto,
+  kept verbatim.
+- The temple tour is measured, not built: the season ends on
+  the river outgrowing the architecture and the name spoken
+  over the city, not on a dedication ceremony.
+
+---
+
+## Daniel
+
+**State:** Daniel is complete — 4 of 4 units reduced and
+rewritten (Dan 1:1 – 12:13), under `books/daniel/`. It is the
+twenty-seventh book closed, and the last of the four major
+prophets.
+
+**What the book turned out to be, in the reduction:** the canon's
+book of empire — the tales teaching how the faithful live inside
+it and the visions teaching what it is and how it ends. The tales
+give the ethics: serve excellently, refuse the worship; let the
+resistance be a table declined, a prayer routine unchanged, a
+"but if not" spoken without bargaining — and let kings, not
+saints, do the marveling. The visions give the doctrine the tales
+presuppose: times and seasons are changed by another hand; kings
+are removed and set up; the beasts rise from the sea in sequence
+and are answered not by a better beast but by a court in session
+and a human figure on the clouds; persecution runs on a bounded
+arithmetic — a time, times, and half a time — and the end is not
+an empire at all but a resurrection, in which the wise shine like
+stars. The book holds its own questions open with a discipline
+the reduction kept: its arithmetic is given unreconciled, its
+seer ends not understanding, and its history — the tales'
+chronology against the cuneiform record, ch. 11's precision
+against the dating debate — is logged in §4 rather than settled,
+because the book's own posture toward its mysteries is Daniel's:
+"I heard, but I did not understand," answered with "go your way
+till the end."
+
+**Registry movement in Daniel:** no additions. The registry
+stands at 27 additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The son of man and the saints: the vision's image gives the
+  kingdom to the one; the vision's own interpretation gives it
+  to the other; the chapter holds both.
+- The seventy weeks and the book's several numbers: given, not
+  harmonized; the systems built on them are reception.
+- Ch. 11's correspondence and the dating fork: recorded,
+  unsettled, per the book index.
+- The tales' chronology against the external record: court
+  tale, not chronicle — the genre is the reduction's answer,
+  not an adjudication of the history.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- Two registers, one season: the tales played as court drama —
+  the faithfulness small, daily, and unbargained ("but if
+  not" entire) — and the visions played as the tales' ceiling
+  opens: beasts, court, clouds.
+- The fourth figure in the furnace is never named beyond the
+  king's own words; the kings' conversions are played at the
+  length the text gives them and no longer — each lasts a
+  chapter.
+- The visions' arithmetic is spoken as given and never
+  diagrammed into a system; the season ends on Daniel's
+  dismissal, not on a chart: rest, and standing, at the end
+  of the days.
+
+---
+
+## Hosea
+
+**State:** Hosea is complete — 3 of 3 units reduced and
+rewritten (Hos 1:1 – 14:9), under `books/hosea/`. It is the
+twenty-eighth book closed, and the first of the twelve minor
+prophets.
+
+**What the book turned out to be, in the reduction:** the canon's
+marriage-theology, performed before it is preached. Hosea's
+household is the sermon: the covenant read as a marriage, its
+breach as adultery, its economics as a wife crediting the gifts
+to her lovers, its sentence as the gifts withdrawn, and its
+restoration as a courtship restarted in the wilderness — the
+valley of trouble renamed a door of hope. The oracles then run
+the lawsuit through every department of the kingdom's life
+(priesthood, cult, kingship, alliance, market) and mint the
+mechanism into proverbs — sow the wind, reap the whirlwind —
+before the book's center of gravity arrives: not the sentence
+but the recoil from it. "How can I give you up?" is the canon's
+most exposed divine interior, and its ground inverts expectation:
+mercy is what God's not being a man means. The book ends with
+the sacrifice redefined as words, the three idolatries renounced
+in a single verse, and an orchard where the courtroom stood —
+plus the colophon that hands the book to the wise reader, the
+same reader Daniel's close will address.
+
+**Registry movement in Hosea:** no additions. The registry
+stands at 27 additions beyond the seed set. Hesed's trail gained
+five instances (2:19; 4:1; 6:6; 10:12; and the trail's prophetic
+summit in speech, 6:6), all in speech registers, as the Psalms
+closure predicted.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- Jehu's blood: commended as zeal in 2 Kings 10:30, charged as
+  bloodguilt in Hosea 1:4. Both judgments stand.
+- The death-taunt of 13:14: ambivalent in Hosea's sentence,
+  triumphant in Paul's quotation. Context and career both kept.
+- The sparing of 11:8–9 and the fall of 13:16: mercy as refusal
+  of annihilation, not cancellation of consequence.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The marriage is the season's spine and is played as the
+  text gives it: Gomer has no invented voice or defense; the
+  buy-back is played at its price, in silver and barley,
+  without romance added.
+- The children's names are spoken with their reasons attached,
+  and un-named in the same places the text un-names them.
+- Ch. 11's recoil is the season's summit and is played in
+  God's own words entire; the season ends on the orchard and
+  the colophon, not on Samaria's fall.
+
+---
+
+## Joel
+
+**State:** Joel is complete — 1 of 1 units reduced and rewritten
+(Joel 1:1 – 3:21), under `books/joel/`. It is the twenty-ninth
+book closed, and the second of the twelve minor prophets.
+
+**What the book turned out to be, in the reduction:** the day of
+the LORD taught from a plague of insects. Joel's method is
+liturgical: the catastrophe is not explained but answered — with
+a fast, a gathered assembly, and priests weeping in the one place
+the book assigns for it, between the porch and the altar. The
+repentance it demands is defined by its interiority (hearts, not
+garments), its ground is a quotation of God's own self-description
+at Sinai (gracious and merciful, slow to anger, abounding in
+steadfast love — hesed on the prophet's lips, quoting the
+proclamation), and its outcome is left genuinely open in the
+book's boldest word: "Who knows whether he will not turn and
+relent?" (2:14) — the potter-doctrine as a question the liturgy
+asks rather than a promise it claims. The Spirit promise then
+breaks the book's frame open: what begins as rain for a stripped
+land ends with prophecy democratized past every boundary the
+canon has kept — gender, age, and slavery — and the nations
+gathered to a valley named for God's judgment, their plowshares
+beaten back into swords at their own demand.
+
+**Registry movement in Joel:** no additions. The registry stands
+at 27 additions beyond the seed set. Hesed instance logged
+(2:13, the Exodus 34 self-description quoted in prophetic
+speech), not engaging the standing test.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The promise's career: Joel's Spirit-outpouring is, in its own
+  frame, for Israel restored after the plague; Peter's use at
+  Pentecost (Acts 2) declares it fulfilled on a morning Joel's
+  audience could not have pictured. Context and career both
+  kept, as the lane's standing practice.
+- "Who knows" (2:14) against the restoration's certainty in
+  the same chapter: the book's liturgy holds contingency and
+  promise together, unreconciled by design.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The season is a liturgy, not a lecture: the fast is
+  gathered on screen — elders, children, infants, bride and
+  bridegroom out of their chambers — and the priests' prayer
+  is spoken where the book puts it, between porch and altar.
+- "Rend your hearts" is played as the book's center, and
+  "who knows" is not upgraded to a promise.
+- The Spirit promise is spoken in Joel's own frame; its
+  Pentecost career belongs to the Acts season, where it will
+  be logged as the quotation it is.
+
+---
+
+## Amos
+
+**State:** Amos is complete — 3 of 3 units reduced and rewritten
+(Amos 1:1 – 9:15), under `books/amos/`. It is the thirtieth book
+closed, and the third of the twelve minor prophets.
+
+**What the book turned out to be, in the reduction:** the canon's
+charter of justice as worship's criterion, delivered by the
+canon's least credentialed prophet. Amos's argument is that the
+covenant is audited in the gate, not the sanctuary: the needy
+sold for sandals and the pledged garment at the altar are not
+social failures beside the religion, they are the religion's
+verdict — and the cult that continues over them is refused in
+the strongest terms any prophet is given ("I hate, I despise
+your feasts"). The book's machinery is as notable as its message:
+the tightening circle of the nations' oracles, the fivefold
+litany of disciplines that did not return the people, the day of
+the LORD inverted for its eager desirers, the intercessions that
+work twice and then stop working, and the deepest sentence in
+the Twelve — not sword or exile but a famine of hearing, the
+word withdrawn from the nation that had ordered it silent. Its
+ending — the booth of David raised and a people planted never
+to be uprooted — stands in a register the sentence does not
+prepare, and the reduction receives it as the book's ending
+with the seam kept visible, as the canon received it.
+
+**Registry movement in Amos:** no additions. The registry stands
+at 27 additions beyond the seed set. Hesed: a negative instance
+logged (the word does no work in Amos; his register is the gate).
+
+**Tensions the book leaves standing (kept as data, by design):**
+- Election as liability (3:2): privilege stated as the ground
+  of punishment.
+- The prophets' idealized wilderness (5:25) against the
+  Torah's sacrificial wilderness record.
+- The relenting that exhausts itself (ch. 7) against Jeremiah's
+  forbidden intercession and Ezekiel's clause: three books,
+  three intercession-rules, unreconciled.
+- The booth ending's authorship: seam recorded, ending received.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The oracles' circle is played in order, at full length: the
+  audience must be allowed to applaud the neighbors' sentences
+  before the formula lands at home.
+- "Let justice roll down" is never excerpted as the season's
+  slogan without its context — the feasts refused in the same
+  breath; the line is a verdict, not a poster.
+- Amos's non-credential is spoken plainly ("I was no prophet")
+  and Amaziah's order is played as a licensing decision, not
+  villainy; the famine of the word is the season's darkest
+  scene and is staged as silence, not spectacle.
+
+---
+
+## Obadiah
+
+**State:** Obadiah is complete — 1 of 1 units reduced and
+rewritten (Obad 1–21), under `books/obadiah/`. It is the
+thirty-first book closed, and the fourth of the twelve minor
+prophets.
+
+**What the book turned out to be, in the reduction:** the canon's
+smallest book is a single indictment with a single principle.
+Edom's sin is not what it did to a stranger but what it failed
+to do — and then did — to a brother: the gloating, the looting,
+the crossroads ambush of fugitives are charged as violence
+("because of the violence done to your brother Jacob"), and the
+book's moral physics is stated as exact reciprocity: your deeds
+return on your own head. Around that core the book keeps two
+larger frames: the pride of the clefts of the rock answered by
+the God who brings eagles' nests down, and the closing vision in
+which the judgment of one brother-nation opens into the day of
+the LORD against all nations and a kingdom that is the LORD's.
+Twenty-one verses, and the Genesis feud — Jacob and Esau, the
+heel and the blessing — reaches its prophetic settlement: the
+houses themselves become the actors, fire and stubble, and the
+reconciliation Genesis never staged is replaced by a verdict.
+
+**Registry movement in Obadiah:** no additions. The registry
+stands at 27 additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The double witness: Obadiah 1–9 and Jeremiah 49 share their
+  material nearly verse for verse; neither book's priority is
+  settled, and the reduction treats them as the canon's two
+  filings of one oracle.
+- The day answered: 586 (the fall Obadiah's verbs fit best) or
+  an earlier Edomite raid; the book itself names no date.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- A single-episode season: the whole book played at its own
+  scale, no padding invented to fill a longer arc.
+- The charge is played as fraternity's failure, in the book's
+  own sequence of "do not" verbs addressed to Edom's day of
+  gloating; the reciprocity proverb is spoken once, as written,
+  and not turned into the show's slogan.
+- The Genesis feud is background the episode may cite but not
+  re-stage: Jacob and Esau appear here as houses, not boys.
+
+---
+
+## Jonah
+
+**State:** Jonah is complete — 2 of 2 units reduced and rewritten
+(Jonah 1:1 – 4:11), under `books/jonah/`. It is the thirty-second
+book closed, and the fifth of the twelve minor prophets.
+
+**What the book turned out to be, in the reduction:** the canon's
+examination of the messenger's heart, staged as a comedy of
+inversions in which everyone in the book — sailors, fish,
+Ninevites, king, cattle, plant, worm — obeys God more readily
+than the prophet does. Jonah's flight is the canon's only case of
+a prophet running from a commission he understands perfectly:
+he flees not from fear of failure but from certainty of success,
+because the success is mercy for the empire that will destroy
+his own country. The book's theology is therefore the Twelve's
+sharpest: the Exodus 34 confession ("gracious and merciful, slow
+to anger, abounding in steadfast love") quoted by the prophet as
+his complaint — the creed as an accusation — and answered not
+with an argument but with a plant, a worm, and a question the
+book leaves open: pity for a plant he did not labor for, set
+against pity for a city of a hundred and twenty thousand who do
+not know their right hand from their left, "and also much
+cattle." The last word of the book belongs to the cattle, and
+the prophet never answers. The reduction kept the book's
+unresolved ending unresolved: Jonah is the canon's one prophet
+whose final recorded state is anger at grace, and the book
+refuses to say whether he learned.
+
+**Registry movement in Jonah:** no additions. The registry
+stands at 27 additions beyond the seed set. Hesed instance
+logged (4:2, the Exodus 34 self-description in the prophet's
+own mouth — as complaint), not engaging the standing test.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The genre question: the book's claim is narrative; its
+  shaping is satirical and parabolic; the lane records the
+  book as the story it tells and the debate as standing, as
+  with Daniel's tales.
+- The unanswered question (4:11): the book ends mid-argument,
+  deliberately; no reply by Jonah exists and none is supplied.
+- Nineveh's repentance and its sequel: the empire that
+  repented in sackcloth is the empire Nahum will address as
+  irredeemable; both books stand in the Twelve, unreconciled
+  by the collection itself.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The comedy is played straight: the sailors' piety, the
+  king's decree, and the cattle in sackcloth are staged as
+  written, never winked at — the satire lands by fidelity.
+- Jonah's psalm in the fish is played whole and in place,
+  and the fish is staged as rescue, not punishment: the
+  text's word is "appointed."
+- The season ends on the question, unanswered, with the
+  cattle in frame: no final scene of Jonah relenting is
+  invented, and his anger is never resolved for him.
+
+---
+
+## Micah
+
+**State:** Micah is complete — 3 of 3 units reduced and rewritten
+(Mic 1:1 – 7:20), under `books/micah/`. It is the thirty-third
+book closed, and the sixth of the twelve minor prophets.
+
+**What the book turned out to be, in the reduction:** the Twelve's
+complete argument in miniature — indictment, vision, and pardon
+in three cycles, from the village prophet who saw both capitals
+with one eye. Micah's distinctives held through the reduction:
+the sin located in the seats of power; the land-grab as the
+concrete form of covenant breach; prophecy audited by its
+economics (the oracle for hire against the man filled with power
+and justice and might, unpaid); the remnant assembled from the
+lame; security redefined as the removal of horses, sorceries,
+and pillars; and the requirement stated as something already
+told — justice done, hesed loved, the walk kept humble — against
+the cult's ascending bid that ends at the firstborn. The book's
+arc is its own best summary: it begins with the mountains melting
+at God's approach to judge, and ends with the mountains called
+as witnesses while God asks what he has done wrong — and the
+final answer to the trial is not a verdict but a pardon, the
+sins in the depths of the sea, the prosecutor become the
+defendant's advocate. "Who is a God like you?" is both the
+prophet's name and the book's conclusion, and the reduction
+kept it as the last word.
+
+**Registry movement in Micah:** no additions. The registry
+stands at 27 additions beyond the seed set. Hesed's trail gained
+the requirement (6:8) and the closing hymn (7:18, 20) — beloved
+instances, in instruction and doxology, the test not engaged.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- Micah's unconditional plowing of Zion (3:12) and its
+  Hezekiah-era deferral (Jer 26): the potter-doctrine's case
+  file, kept across both books.
+- The mountain oracle shared with Isaiah 2: double witness,
+  neither subordinated.
+- Bethlehem's ruler: the siege's near horizon and the ancient
+  days in one oracle, unsettled as the text leaves them.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The three cycles are played in the book's order — sentence,
+  vision, pardon — never re-sorted into a single descent and
+  rescue; the alternation is the book's rhythm.
+- The requirement (6:8) is played inside its trial, as an
+  answer to the ascending bid — including the firstborn line,
+  uncut — not lifted out as a motto before its scene.
+- The season ends on the name-pun and the sea: the pardon
+  hymn entire, the prosecutor-advocate turn played as the
+  book's final movement.
+
+---
+
+## Nahum
+
+**State:** Nahum is complete — 2 of 2 units reduced and rewritten
+(Nah 1:1 – 3:19), under `books/nahum/`. It is the thirty-fourth
+book closed, and the seventh of the twelve minor prophets.
+
+**What the book turned out to be, in the reduction:** the canon's
+purest book of vengeance, and deliberately so — Nahum (whose
+name means *comfort*) comforts Judah by sentencing its torturer,
+and the book makes no apology for the comfort. Its theology is
+the creed read whole: the God who is slow to anger is the God who
+will by no means clear the guilty, and the same hymn that opens
+the sentence holds the stronghold for those who take refuge in
+him. The reduction kept the book's two hard edges undisguised:
+the sentence is rendered with relish (the siege in present
+tense, the plunder invited, the corpse-piles counted) because
+that relish is the book's pastoral act toward the empire's
+victims; and the mercy of Jonah's chapter is neither recalled
+nor revoked — it simply is not Nineveh's portion this time, the
+repentance generation a century gone. The Twelve's two Nineveh
+books are the canon's own diptych of the potter-doctrine's two
+outcomes: the threat relented from, and the sentence executed —
+each true in its day, neither canceling the other.
+
+**Registry movement in Nahum:** no additions. The registry
+stands at 27 additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- Jonah's Nineveh and Nahum's: mercy accepted then, sentence
+  executed now — the diptych unreconciled inside the Twelve,
+  as recorded at Jonah.
+- The creed's two halves (Ex 34:6–7): Jonah quotes the mercy
+  half as complaint; Nahum's hymn runs both halves as warrant.
+  The canon's one confession, read in two directions by two
+  prophets, both readings kept.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The season is played as Jonah's diptych-panel, in sequence
+  with it: the same city, the creed's other half, no call to
+  repent invented for Nineveh and no apology added for Judah's
+  comfort.
+- The siege is staged in the book's present tense; the
+  taunt-song and the applause are played as written — the
+  show does not soften the book's relish, which is its
+  pastoral point.
+- Thebes' precedent (3:8–10) is kept in the season: even the
+  city that seemed eternal went into exile — Nahum's argument
+  to Nineveh is history, not wish.
+
+---
+
+## Habakkuk
+
+**State:** Habakkuk is complete — 2 of 2 units reduced and
+rewritten (Hab 1:1 – 3:19), under `books/habakkuk/`. It is the
+thirty-fifth book closed, and the eighth of the twelve minor
+prophets.
+
+**What the book turned out to be, in the reduction:** the canon's
+theodicy conducted as an argument the prophet is allowed to have.
+Habakkuk's questions are the Psalms' laments sharpened into
+jurisprudence: not "how long" only, but "why do you look on the
+treacherous, and remain silent when the wicked swallows up the
+man more righteous than he?" — and God's answers never rebut the
+premise. The Chaldeans are God's raised instrument and God's
+sentenced criminals in the same book, the instrument-doctrine of
+Isaiah 10 and Daniel 29 run as a dialogue instead of a doctrine:
+the axe is raised, the axe boasts, the axe is filed for the fire
+— and the prophet's part is to write the vision plain, wait for
+its appointed time, and live, in the interval, by faithfulness.
+The book's last movement is the answer's human form: a man who
+has heard the theophany coming, whose body trembles, and who
+pre-decides his joy against the evidence of the fields — the
+canon's most deliberate act of trust, stated as a resolve before
+the stripping, not a relief after it.
+
+**Registry movement in Habakkuk:** no additions. The registry
+stands at 27 additions beyond the seed set. Believe's family does
+heavy work here (2:4 — the righteous living by his faith/
+faithfulness, the verse's triple career in Paul and Hebrews
+logged as reception); the primitive itself was already in the
+registry from Numbers, and the lane added nothing.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The instrument and its sentence: Babylon raised by God (1:6)
+  and woe'd to destruction (ch. 2) — the doctrine held in
+  dialogue form, neither side retracted.
+- "The righteous shall live by his faithfulness" (2:4): the
+  Hebrew's faithfulness against the Greek's and Paul's faith —
+  the verse's fork recorded with its careers, none imposed.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The season is an argument, staged as one: two complaints,
+  two answers, a watchtower, and a song — the prophet is never
+  shown rebuked for asking, and his questions are played at
+  full strength.
+- The woes are sung as the taunt they are, against the empire
+  God raised — the season does not resolve the scandal, it
+  stations the prophet on the tower inside it.
+- The finale is the psalm entire, and the rejoicing is played
+  as a decision made before the fields are stripped — not
+  as relief after rescue; the land stays bare in the last
+  scene and the joy is real anyway.
+
+---
+
+## Zephaniah
+
+**State:** Zephaniah is complete — 2 of 2 units reduced and
+rewritten (Zeph 1:1 – 3:20), under `books/zephaniah/`. It is the
+thirty-sixth book closed, and the ninth of the twelve minor
+prophets.
+
+**What the book turned out to be, in the reduction:** the day of
+the LORD in its fullest single statement — and the canon's
+clearest proof that the day has two faces in one book. Zephaniah
+opens with uncreation and ends with a song: between them, the
+sentence runs on the complacent who say "The LORD will not do
+good, nor will he do ill" (the book's true target — not the
+defiant but the settled), the meek are given the Twelve's
+gentlest conditional, the nations are swept in their circuit and
+then, astonishingly, given purified lips to call on the name
+they were sentenced for ignoring — and the last word belongs to
+God's own singing over a people gathered lame and outcast, their
+shame turned to praise. The reduction kept the book's scale
+honest: the universal sweep and the remnant's tenderness are the
+same oracle, and neither is the other's footnote.
+
+**Registry movement in Zephaniah:** no additions. The registry
+stands at 27 additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The day's two faces: the sweep leaves no remainder in ch. 1's
+  terms; the remnant is nonetheless the book's ending. The
+  canon's standing structure (sentence total, remnant real) is
+  recorded, not systematized.
+- The nations' purified lips (3:9) against their sentences in
+  ch. 2: conversion and judgment both prophesied of the same
+  peoples, in the book's own order, unreconciled by the text.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The sweep is played in its uncreation order and at full
+  scope; the Dies Irae litany is spoken entire, not excerpted
+  into a trailer line.
+- The meek's "it may be" is the season's hinge and is not
+  strengthened into a promise; the complacent, not the
+  defiant, are staged as the day's true addressees.
+- The season ends with the singing: God's voice over the
+  gathered people, the shame turned to praise — the only
+  ending the book has, played without irony.
+
+---
+
+## Haggai
+
+**State:** Haggai is complete — 1 of 1 units reduced and
+rewritten (Hag 1:1 – 2:23), under `books/haggai/`. It is the
+thirty-seventh book closed, and the tenth of the twelve minor
+prophets.
+
+**What the book turned out to be, in the reduction:** the canon's
+most practical prophecy — a building project audited by the
+covenant's own bookkeeping, and the one prophetic book whose
+success is recorded in its own pages and confirmed by its
+neighbors (Ezra 5–6). Haggai's argument is diagnostic, not
+visionary: read your own harvests as a ledger; the shortage has
+an address. Its tenderness is equally specific: the old men
+weeping at the foundation (Ezra's record) are answered in this
+book with a promise pitched exactly to their grief — the latter
+glory greater, not because the building will match Solomon's,
+but because God will fill it and give peace in this place. And
+its last word restores, in a single sentence, what Jeremiah's
+sentence had discarded: the signet ring is put back on. The
+reduction kept the book's scale — four months, one building,
+two named leaders, one reversed curse — as its own kind of
+grandeur: after the Twelve's cosmic days, the kingdom advances
+by timber and tithes and a governor's encouraged hands.
+
+**Registry movement in Haggai:** no additions. The registry
+stands at 27 additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The latter glory's measure (2:9): the second temple's history
+  (Ezra's weeping elders, its modest scale, its long centuries)
+  against the promise's terms — the book states the promise;
+  its verification the canon leaves to the reader's horizon,
+  as with Ezekiel's unbuilt temple.
+- The signet's sequel: Zerubbabel disappears from the record
+  with the temple unfinished in his governorate's reports;
+  the promise's career runs through the genealogies, not the
+  histories. Both facts kept.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The season is played at the book's own scale: four dated
+  oracles, one building site, a community's ledger read aloud
+  — no cosmic machinery imported to enlarge it.
+- The bag with holes and the paneled houses are staged as the
+  diagnosis they are; the people's repentance and the work's
+  resumption (twenty-three days) are played as the book's
+  proof, the canon's one on-page prophetic success.
+- The signet sentence is spoken once, to Zerubbabel, without
+  underlining: the audience that remembers Jeremiah 22 will
+  hear it; the show does not explain the echo.
+
+---
+
+## Zechariah
+
+**State:** Zechariah is complete — 4 of 4 units reduced and
+rewritten (Zech 1:1 – 14:21), under `books/zechariah/`. It is the
+thirty-eighth book closed, and the eleventh of the twelve minor
+prophets.
+
+**What the book turned out to be, in the reduction:** the
+restoration's imagination at full stretch — a book that begins
+with a building committee's discouragement and ends with the
+LORD king over all the earth, and earns the distance by refusing
+to separate them. The night visions translate the empire's whole
+machinery (patrols, reports, courts, censuses of power) into
+heaven's, and find heaven's verdict inverted: the nations at
+ease are the problem, the filthy priest is acquitted, the city
+needs no wall, the temple's light feeds itself. The second half
+then runs the same city through its whole future in one oracle —
+the humble king, the priced shepherd, the pierced mourned, the
+shepherd struck, the mountain split, the river running summer
+and winter — and lands the Twelve's argument where Zephaniah
+pointed: the nations, sentenced in every book since Amos,
+finally going up to worship, and holiness inscribed where only
+a horse's bell had been. The reduction kept the book's two
+halves in their own voices and its cruxes open (the crown's
+wearer, the pierced one's pronouns) — Zechariah is the canon's
+most contested prophetic book precisely where it is most
+generative, and the lane left the generativity in place.
+
+**Registry movement in Zechariah:** no additions. The registry
+stands at 27 additions beyond the seed set.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The crown on the priest (6:11) with the ruler's oracle: the
+  two offices held toward one figure, the union deferred into
+  the promise, the textual question logged at Unit 2.
+- The pierced one (12:10): God's own sentence carrying both
+  pronouns, its Gospel careers logged at Unit 3 — the fork
+  unsettled, as the book leaves it.
+- The wall of fire (2:5) against Nehemiah's wall: the vision's
+  city and the memoir's city, both Jerusalem, neither corrected
+  by the other.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The night visions are staged as one night, in order, with
+  the interpreting angel as the season's guide; the visions
+  are not decoded into narration — the audience learns them
+  as Zechariah did, by asking.
+- Joshua's reclothing is played as a courtroom, the
+  prosecution unheard; "not by might" is spoken over the
+  building site, not excerpted as a motto; the day of small
+  things is the first half's pastoral note and is kept.
+- The second half is a change of voice, staged as one: the
+  donkey, the thirty pieces, the mourning house by house,
+  the struck shepherd, the split mountain — and the season
+  ends on the horse-bells' inscription and the trader's
+  absence, the quietest verse last.
+
+---
+
+## Malachi
+
+**State:** Malachi is complete — 2 of 2 units reduced and
+rewritten (Mal 1:1 – 4:6), under `books/malachi/`. It is the
+thirty-ninth book closed, and the twelfth of the twelve minor
+prophets — **and with it the Old Testament is complete: all 39
+books reduced and rewritten, Genesis through Malachi, in this
+repository.** The lane proceeds to the New Testament under the
+standing full-canon mandate, Matthew first.
+
+**What the book turned out to be, in the reduction:** the canon's
+last word before the silence, and deliberately an unfinished one.
+Malachi's community is the restoration grown old: the temple
+built, the sacrifices running, the zeal gone — and God's method
+with them is neither vision nor sign-act but cross-examination,
+their own questions quoted back as the charges. The book's
+theology is memory against cynicism: loved from the beginning
+(Jacob against Esau, the choosing restated without apology), the
+Levi covenant remembered as a walk, the fathers' faithlessness
+itemized in the present tense — and against the cynics' ledger
+("it is vain to serve God; the arrogant are the blessed") God
+keeps a ledger of his own, a book of remembrance for those who
+feared him and spoke to one another, whose names are the book's
+answer to the arithmetic. It ends with the whole Old Testament's
+tension held in three verses: remember Moses, expect Elijah,
+and know the day is coming that will burn like an oven and rise
+like a sun — the curse named as the alternative the messenger is
+sent to prevent. The reduction kept the door as the book leaves
+it: open, with the messenger still on the road.
+
+**Registry movement in Malachi:** no additions. The registry
+closes the Old Testament at 27 additions beyond the seed set —
+and the lane notes the symmetry it did not plan: the Old
+Testament's last book, like its most legal one, needed nothing
+the Torah's first books had not already supplied.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- Loved and hated (1:2–3): the choosing of Jacob stated in the
+  canon's starkest comparative, Esau's desolation as its
+  evidence — recorded in its own terms; the New Testament's own
+  use of the verse (Rom 9) will be logged when the lane reaches
+  it.
+- The divorce sayings (2:14–16): the text's own crux — the
+  Hebrew at 2:16 supports both the traditional "I hate divorce"
+  and the alternative renderings — recorded as the book's open
+  file, the covenant charge against faithlessness standing on
+  either reading.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The season is a cross-examination: each disputation staged
+  as charge and quoted question, the people's "How…?" spoken
+  in their own incredulous register, never paraphrased away.
+- The priests' audit (the blind and lame on the altar, the
+  governor's-table test) is played as the book's comedy of
+  contempt: try presenting that to your governor.
+- The finale holds the Old Testament's own ending: the book
+  of remembrance opened, the sun promised, Elijah on the
+  road, and the curse left as the last word — the season
+  does not close what the canon leaves open.
+
+---
+
+## Matthew
+
+**State:** Matthew is complete — 8 of 8 units reduced and
+rewritten (Matt 1:1 – 28:20), under `books/matthew/`. It is the
+fortieth book closed, and the first of the New Testament.
+
+**What the book turned out to be, in the reduction:** the bridge
+Gospel, built to be crossed in both directions — its genealogy
+runs Abraham to Christ, its last sentence runs Christ back out
+to all nations, and everything between is the traffic between
+the Testaments: the formula-quotations carrying the Old into the
+New, Hosea's mercy sentence assigned as homework twice, the
+Sermon re-founding the law on the mountain, the parables veiling
+and unveiling by Isaiah's own commission, the woes auditing the
+custodians by the Sermon's standard of doing, and the passion
+narrated as the scriptures' convergence — Zechariah's shepherd
+struck and his price weighed again in the temple treasury,
+Jeremiah's covenant poured at a table, Daniel's Son of Man
+confessed before the court that condemned him. Matthew's Jesus
+is the teacher whose authority the crowds register before they
+understand it, and the book's own arc is the widening it records:
+from "the lost sheep of the house of Israel" to "all nations,"
+from the genealogy's first name to the last sentence's promise —
+"I am with you always" — Haggai's credential become a Gospel's
+close. The reduction kept the book's frictions standing (the
+exception clause, the two animals, the Son's unknowing, the
+doubting worshipers on the mountain) as the record of a witness,
+not a system.
+
+**Registry movement in Matthew:** no additions. The registry
+stands at 27 additions beyond the seed set. The Old Testament
+primitives carried the New Testament's first book without
+residue — Believe, Love, Forgive, Test, Harden, and Fear all do
+heavy work here in their registered senses.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The mission's restriction (10:5–6) and the commission's
+  universality (28:19): the book's own arc, both commands in
+  place.
+- "His blood be on us and on our children" (27:25): recorded in
+  place with its catastrophic reception history named, at
+  Unit 8 §4 — the lane's standing treatment: the verse is the
+  narrative's line, not the book's verdict.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- The season is structured as Matthew structures it: five
+  discourses as the season's pillars, the deeds between them;
+  the formula-quotations are spoken as the book speaks them,
+  the Old Testament audible inside the New.
+- The silences are protected as cast: Joseph speaks no recorded
+  word in this Gospel and is given none; the unnamed woman of
+  Bethany is memorialized unnamed, as the sentence that
+  memorializes her leaves her.
+- The season ends on the mountain with the doubt inside the
+  worship — "but some doubted" is played, not cut — and the
+  last line is the promise, spoken plainly: I am with you
+  always.
+
+---
+
+## Mark
+
+**State:** Mark is complete — 4 of 4 units reduced and rewritten
+(Mark 1:1 – 16:8, the longer ending logged in Unit 4 §4), under
+`books/mark/`. It is the forty-first book closed, and the second
+of the New Testament.
+
+**What the book turned out to be, in the reduction:** the Gospel
+of the secret and the staged seeing. Mark withholds what Matthew
+proclaims: the title is on the demons' lips and silenced, in
+heaven's voice to the Son alone, in the centurion's mouth only at
+the death — the book's whole economy of recognition arranged so
+that the confession arrives where the cross is. Its disciples see
+in stages, like the blind man at Bethsaida whom Mark places at
+the confession's threshold: the confession itself true and
+immediately rebuked, the predictions heard and not understood,
+the hearts diagnosed as hardened by the narrator in the
+prophecies' own language. Against that slowness Mark sets the
+outsiders' speed: the Gerasene sent to publish, the Syrophoenician
+arguing her way to the crumbs, the father praying the book's most
+honest prayer ("I believe; help my unbelief"), Bartimaeus
+following on the way while the twelve are still arguing about
+seats. And the book ends the way its seeing works — unfinished in
+the witnesses' hands: the message given, the women fleeing, the
+silence and the fear as the last word the earliest text allows.
+The reduction closed the book at 16:8 and logged the longer
+ending as the tradition's addition, marked as the tradition
+itself marks it.
+
+**Registry movement in Mark:** no additions. The registry stands
+at 27 additions beyond the seed set. Mark's heavy primitive is
+Harden — applied by his narrator to the disciples themselves
+(6:52; 8:17), the registry entry's most uncomfortable instance,
+kept at full weight.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The secret itself: the truth suppressed from demons and the
+  healed, commanded to a Gentile, resolved only at the cross.
+- The ending: 16:8 against 16:9–20, both in the record, the
+  lane's treatment stated in Unit 4 §4.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- Mark's season runs at Mark's pace — the "immediately"s are
+  staging instructions, not filler; the season is half the
+  length of Matthew's and feels faster for it.
+- The secret is the season's suspense engine and is never
+  broken early for the audience's comfort: the title is not
+  spoken by a human being until the centurion speaks it at
+  the cross.
+- The season ends at 16:8 — the flight, the silence, the fear,
+  held — with the longer ending, if used at all, presented as
+  the tradition's postscript, visibly marked as such.
+
+---
+
+## Luke
+
+**State:** Luke is complete — 6 of 6 units reduced and rewritten
+(Luke 1:1 – 24:53), under `books/luke/`. It is the forty-second
+book closed, and the third of the New Testament. The story
+continues in Acts, the same author's second volume; the lane
+treats the two as one work across the book boundary.
+
+**What the book turned out to be, in the reduction:** the Gospel
+of the visited margins and the praying center. Luke's Jesus is
+found at prayer at every hinge — baptized praying, choosing after
+a night of prayer, transfigured praying, teaching prayer with the
+Spirit as the gift, praying in the garden, praying from the cross
+— and the prayer's traffic runs outward: to the poor blessed
+without qualification, to Samaritans who carry the mercy and
+return to give thanks, to women who fund the movement and receive
+its first resurrection report, to tax collectors who go down
+justified and host salvation at their tables, to a criminal
+promised Paradise from the adjacent cross. The book's architecture
+is a road: Nazareth's manifesto rejected at home, the face set,
+the long way up through the parables of the lost and the found,
+the weeping over the city that missed its visitation, and the
+arrival — at a cross where the first word is forgiveness and the
+verdict is innocence, spoken three times by the governor and once
+by the executioner. Its resurrection is a recognition story: eyes
+opened at a table in Emmaus, scriptures opened twice, a piece of
+broiled fish eaten against ghost-fears, and a map drawn for the
+sequel — repentance for the forgiveness of sins proclaimed to all
+nations, beginning from Jerusalem.
+
+**Registry movement in Luke:** no additions. The registry stands
+at 27 additions beyond the seed set. Luke's heavy primitives are
+Believe (his persistent question: will the Son of Man find faith
+on earth?) and Forgive — whose summit instance in the Gospels,
+"Father, forgive them, for they know not what they do," Luke
+carries with its textual state logged in Unit 6 §4.
+
+**Tensions the book leaves standing (kept as data, by design):**
+- The census dating (2:1–2) and the two genealogies: logged at
+  Unit 1 §4, unharmonized.
+- The elder brother's unanswered door (15:32) and Luke's
+  death-and-unperishing-hair paradox (21:16–18): kept in place.
+
+**Standing lines for the show (season-bible material, in the lane's
+ruling class):**
+- Luke's season is the road season: structure it as a journey,
+  the parables arriving as roadside teaching, the songs (all
+  three) sung in full where Luke places them.
+- Protected silences and absences: Herod gets no answer — the
+  scene is played as a silence, not filled; the elder brother's
+  reply is never written; Peter's appearance by the risen Jesus
+  (24:34) is reported, never staged, as Luke reports it.
+- The season ends in the temple blessing God, with the camera
+  already pointed at Acts: the last scene of Luke is the first
+  movement of the sequel, and the production treats it so.
+
+---
+
+## John
+
+John is complete: 5 units, the whole Gospel reduced and
+rewritten. The fourth Gospel proved to be the canon's most
+self-interpreting book: it carries its hermeneutic inside itself
+(delayed understanding as a principle, the Advocate as its
+mechanism, the purpose statement as its own colophon), and the
+reduction's work was mostly to let its structures stand visible —
+the hour's clock set in ch. 2 and struck by the Greeks' request
+in ch. 12; the signs numbered by the narrator; the confessions
+distributed where the Synoptics place other things (Nathanael's
+titles in ch. 1, Peter's "Holy One of God" at the defection,
+Martha's full confession at a grave, Thomas's "My Lord and my
+God" as the summit the Prologue's first verse was traveling
+toward). Its divergences from the Synoptics are structural and
+are logged structurally: the temple action at the front, the
+crucifixion dated to the lambs' afternoon, the footwashing where
+the institution stands in the others, no exorcisms, no agony —
+a passion narrated as a coronation, its king presented by his
+enemies ("Behold the man!"), its priesthood abdicating to Caesar,
+its last word a completion. Its heavy primitives are Believe —
+given its Johannine grammar throughout, from the signs' program
+note in ch. 2 to the purpose statement's "so that you may
+believe" — and Love, at 3:16's scale, at the commandment's
+measure, and at the charcoal fire's pastoral form: feed my sheep.
+The Baptist's denial of Elijah stands logged against Matthew and
+Luke in Unit 1 §4, unharmonized; the pericope adulterae stands in
+its received place with its status logged in Unit 2 §4; the
+discourse's seam and the double ending stand visible in Units 4
+and 5 §4. Registry: no additions; the registry stands at 27
+beyond the seed set.
+
+For the show (book = season, unit = episode): the Gospel of
+signs and seeing. Standing lines: John's pace is discursive —
+the long conversations played whole, not trimmed to aphorisms;
+the misunderstandings are the drama's engine (Nicodemus hearing
+the wrong meaning, the woman at the well, the disciples at every
+"little while") and are never cut for pace. Protected beats: the
+delay at Bethany is never explained on screen — the "so" of
+11:5–6 stands as the text gives it; "Jesus wept" is held, not
+underscored; the officers' report ("No one ever spoke like this
+man!") is played straight; Herod-figures and councils keep their
+politics legible (Caiaphas's calculus spoken as expediency, the
+prophecy left to the audience's knowledge); Pilate's "What is
+truth?" is asked and left unanswered in the room, as the text
+leaves it. The two charcoal fires are one motif — the courtyard
+and the shore — and the restoration is measured in feedings,
+never in an apology scene the text does not contain. The season
+ends on the attestation: the witness named, the testimony sworn,
+the world's uncontainable books — John's hyperbole played as the
+show's own humility about its source.
+
+---
+
+## Acts
+
+Acts is complete: 7 units, the whole book reduced and
+rewritten. Luke's second volume kept its first volume's map as
+its plot — Jerusalem, Judea and Samaria, the end of the earth —
+and the reduction's through-line was the widening itself, each
+step taken by the person the previous step would have excluded:
+refugees preaching to Greeks at Antioch, a eunuch carrying the
+gospel to Africa unescorted, a persecutor carrying it to kings,
+a centurion's household receiving the Spirit mid-sermon, a
+businesswoman's house becoming Europe's base. The book's heavy
+primitives are Believe and Forgive in their mission forms —
+forgiveness of sins proclaimed as the sermons' landing in
+Jerusalem, Pisidian Antioch, and the Damascus commission alike,
+and Stephen's forgiveness prayer standing at the head of the
+whole expansion, answered from Luke's cross. Its refrains held
+the structure: the word increasing, the churches strengthened,
+the reports rendered one by one to Jerusalem. Its tensions were
+kept standing, as the canon keeps them: the seam with Luke 24,
+Timothy's circumcision beside the council's decree, the Spirit
+warning and constraining in the same chapters, Lysias's
+varnished letter, Agrippa's ambiguous courtesy, the three
+Damascus tellings side by side. And its famous non-ending is
+the close the book chose for itself: the trial unnarrated, the
+verdict unrecorded, the witness chained and the word
+unhindered — the last word an adverb. Registry: no additions;
+the registry stands at 27 beyond the seed set.
+
+For the show (book = season, unit = episode): the season of the
+widening. Standing lines: geography is the plot — each episode
+ends one map-ring further out than it began, and the refrains
+("the word of God increased") are the season's episode buttons,
+spoken by the narration, not invented for characters. Protected
+beats: the Ananias and Sapphira judgment is played at the text's
+own severity, unsoftened and unexplained beyond Peter's words;
+James's death gets its two verses' weight — brief, unmourned on
+screen, its brevity the point; the breach between Paul and
+Barnabas is never reconciled on screen, because the text never
+reconciles it — both men keep working, and the camera does not
+choose; Rhoda leaves Peter knocking for exactly as long as the
+text leaves him; the shipwreck is staged as procedure (soundings,
+anchors, the meal) rather than spectacle, with the promise's
+arithmetic exact — all 276 brought safely to land. The season
+ends as the book ends: mid-sentence in history, the lodging in
+Rome, the door open, the chain on the wrist and the word
+unhindered — no verdict, no death scene, no curtain line
+invented to close what Luke left open.
+
+## Romans
+
+Romans is complete: 5 units, the whole letter reduced and
+rewritten. The canon's most sustained argument held its shape
+under the reduction: the indictment that stops every mouth, the
+righteousness manifested apart from the law and witnessed by
+it, Abraham as the exhibit and Adam as the type, baptism's
+death and the slavery transfer, the divided I, the Spirit's
+summit, Israel's choosing and hardening and olive tree, and
+the therefore that cashes eleven chapters of argument as a
+living sacrifice. Its heavy primitives are the registry's own:
+Believe, whose proving passage (Gen 15:6) becomes the
+argument's foundation stone and whose grammar the letter
+writes out in full — through faith, for all who believe,
+counted, confessed, and finally the measure of every act of
+conscience ("whatever does not proceed from faith is sin");
+Love, defined by its object at its least lovable (5:8), poured
+out by the Spirit (5:5), stated as unbreakable at the summit
+(8:38–39), and cashed as the law's fulfillment in the ethics
+(13:8–10); Forgive, standing inside the justifier's own
+description ("him who justifies the ungodly") and David's
+blessed man cited as its evidence; and Harden, whose agent the
+Exodus registry left a variable and which this letter states
+at its strongest ("he hardens whomever he wills") while
+governing it as partial, purposeful, and temporary — the
+variable updated by the letter's testimony, not closed by it.
+Its tensions are kept as the letter keeps them: Habakkuk read
+in Greek, the I unidentified, the authorities unqualified,
+Junia's name and station double in the transmission, the
+doxology traveling among the manuscripts. Registry: no
+additions; the registry stands at 27 beyond the seed set.
+
+For the show (book = season, unit = episode): the season of
+the argument — a courtroom season, the camera in the room
+where the case is made. Standing lines: the objector is a real
+presence, given Paul's own objections in Paul's words and
+answered in them; the proof-texts arrive as exhibits, each
+named from the book it closes; no visual softening of the
+indictment (Unit 1's catalogue is delivered as written) and no
+triumphalism over Israel in Unit 4 — the grief oath opens that
+episode and governs its tone, and the olive-tree warning is
+addressed to the grafted, as Paul addresses it. Protected
+beats: ch. 7's I is played by one actor throughout, unnamed as
+to identity, because the text leaves him so; the ch. 8 finale
+is staged as interrogation, the questions asked in order and
+the Psalm 44 complaint heard inside the triumph, not cut for
+pace; the greetings episode keeps every name — the list is the
+letter's social map and its evidence that the argument was
+always about a community — and Phoebe carries the letter on
+screen, as she carried it in fact. The season ends with the
+doxology read over the departing letter, Tertius's signature
+left in the frame.
+
+## 1 Corinthians
+
+1 Corinthians is complete: 5 units, the whole letter reduced
+and rewritten. The casebook held its docket order under the
+reduction: the factions answered by the folly of the cross,
+the discipline case purged with its purpose clause attached,
+the courts rebuked, the marriage rulings given with their
+warrants marked, the idol-food question resolved into the
+conscience of the weak, the apostle's rights itemized and
+waived, the assembly's table corrected by the institution
+narrated, the body anatomized, the hymn placed at the center,
+and the resurrection defended against the church's own
+deniers. Its heavy primitives are Believe and Love in their
+pastoral forms: Believe as the tradition received and held
+fast — the creed of ch. 15 is the letter's ground, and its
+chain of consequences shows what collapses when the holding
+fails — and Love as the measure of every other good: knowledge
+puffs up but love builds up; the brother's conscience outranks
+the strong's liberty; the gifts without love are noise and
+nothing; and the hymn's triad gives Love the permanence the
+gifts lack ("the greatest of these is love"), the letter's
+last ethical word being that all things be done in it. The
+letter's tensions are kept standing: Sosthenes's identity
+inferred, not stated; the lost first letter known only by its
+correction; the twenty-three thousand against Numbers'
+twenty-four; the silence passage beside the prophesying
+women; baptism for the dead unexplained. Registry: no
+additions; the registry stands at 27 beyond the seed set.
+
+For the show (book = season, unit = episode): the season of
+the docket — a port-city church arguing with its founder by
+letter, each episode a case opened by a report or a question.
+Standing lines: the slogans are heard in the congregation's
+own voices before they are answered; the answers come in
+Paul's words, at Paul's length, with the warrants marked on
+screen as he marks them ("not I but the Lord" / "I, not the
+Lord") — the audience should always know which authority is
+speaking; the hymn episode slows the season down and is staged
+plainly, one voice, no spectacle, the itemized character read
+against the congregation the audience has watched for four
+episodes. Protected beats: the discipline sentence is delivered
+with its purpose clause — the camera does not cut before "so
+that his spirit may be saved"; the Supper episode keeps the
+disorder and the institution in that order, the narration of
+the night of betrayal spoken over the divided table it was
+written to correct; Apollos's refusal is reported straight, as
+Paul reports it, with no invented rivalry scene; the creed of
+ch. 15 is spoken as a list, the five hundred named as still
+alive, because the letter means them as witnesses. The season
+ends with the own-hand close: anathema and maranatha in the
+same breath, and "my love be with you all" as the last line,
+unsoftened and unexpanded.
+
+## 2 Corinthians
+
+2 Corinthians is complete: 4 units, the whole letter reduced
+and rewritten. The canon's most personal letter held its
+emotional architecture under the reduction: comfort received
+in order to be given, the promises' Yes grounding the
+apostle's own word, the punished man re-gathered before
+sorrow could finish him, the aroma and the veil and the jars
+of clay, the new creation and the embassy, the wide heart
+and the two griefs, the collection run as grace, and the
+fool's speech ending where the thorn's answer puts it — power
+perfected in weakness — before the canon's fullest benediction
+closes the file. Its heavy primitives are Love and Forgive in
+their most interpersonal forms in the canon: Love as the
+ministry's compulsion ("the love of Christ controls us"), as
+the grief's motive and the restoration's command ("reaffirm
+your love for him"), and as the giving's ground (the rich one
+made poor); Forgive as the church's act toward its own
+disciplined member, with unforgiveness named among Satan's
+designs — the Exodus addition completing its longest arc,
+from Moses's "forgive, I pray" to a congregation ordered to
+forgive lest the sorrow win. Harden's file gains this letter's
+passing contribution (the god of this world blinding, 4:4)
+beside Romans' statement, the variable standing. The letter's
+tensions are kept: the offender unnamed, the thorn
+unidentified, the unity question logged with the seam real
+and the division an inference. Registry: no additions; the
+registry stands at 27 beyond the seed set.
+
+For the show (book = season, unit = episode): the season of
+the defense — a founder writing to the church that is deciding
+whether he is still theirs. Standing lines: the letter is
+read as a letter, its tears and its irony both in the voice;
+the catalogues are delivered whole (the pressures, the
+paradoxes, the sufferings) as litanies, never excerpted into
+highlights; the collection episodes are played as the
+letter's practical middle, Macedonia's poverty given its full
+weight against Corinth's wealth. Protected beats: the
+offender is never named or shown on screen — the text does
+not name him, and the restoration is staged as the church's
+act, not his biography; the thorn is never visualized or
+diagnosed — three prayers, the answer verbatim, and the
+embrace; the basket at Damascus is played plainly, as the
+boasting's chosen exhibit, its indignity the point. The
+season ends on the benediction spoken entire, the three
+names in order, as the letter ends.
+
+## Galatians
+
+Galatians is complete: 3 units, the whole letter reduced and
+rewritten. The canon's angriest letter held its shape under
+the reduction: a thesis stated inside a confrontation (Peter
+at Antioch, before the argument from Abraham is ever made),
+proved from the apostle's biography as exhibit A, argued
+from the patriarch, the curse, the covenant's chronology,
+and an allegory offered on the law's own ground — and cashed
+as a walk: freedom stood in, served through love, sown and
+reaped. Its two heavy primitives meet in a single clause at
+5:6 — "faith working through love" — the canon's most
+compact statement of Believe and Love together, the thesis
+and its ethic in one breath; and Love carries two of its
+greatest stations here: its most singular form ("who loved
+me and gave himself for me," 2:20) and Leviticus 19:18's
+fourth station (the whole law fulfilled in the one word,
+5:14). The letter's kept data include the Titus discharge
+(Titus uncircumcised at Jerusalem, Timothy circumcised at
+Lystra — accommodation and requirement, the texts
+unharmonized), the oath over the biography, the rawest line
+in the corpus kept as written (5:12), and the marks of Jesus
+produced as the final credential. Registry: no additions;
+the registry stands at 27 beyond the seed set.
+
+For the show (book = season, unit = episode): the season of
+the argument — three episodes, no softening. Standing lines:
+the anger is the letter's own and is played at the letter's
+own pitch; the anathema is spoken twice, as written; the
+biography episode carries the itinerary as its spine (Arabia,
+fifteen days, fourteen years) with the oath delivered to
+camera as Paul swears it. Protected beats: Peter at Antioch
+is confronted with the letter's own words and given no reply
+— the text records none; the allegory is presented as Paul's
+argument, flagged in his own framing ("which things are
+spoken allegorically"), never as Genesis's own claim about
+itself; 5:12 is neither cut nor dwelt on — spoken once, as
+written, and the episode moves on. The season ends on the
+large letters: the camera on the hand and the marks, the
+boast in the cross, and the grace.
+
+## Ephesians
+
+Ephesians is complete: 3 units, the whole letter reduced
+and rewritten. The canon's most architectural letter held
+its architecture under the reduction: the eulogy's inventory
+of every spiritual blessing, humanity re-storied in one
+sentence that turns on "But God," the dividing wall broken
+and the two made one new man, the temple growing stone by
+stone, the mystery disclosed and the church set as the
+cosmos's exhibit, the walk prescribed rule by grounded rule,
+the household ordered inside its mutual frame, and the armor
+issued to the whole congregation for a war whose enemy is
+no human. Love is the letter's foundation and its final
+word: predestined in love, made alive because of the great
+love, rooted and grounded in love, built up in love,
+walking in love — and the benediction's last phrase is love
+incorruptible. Forgive stands inside the eulogy as the
+redemption's content (1:7) and inside the walk as the
+imitation's measure (4:32); Believe inside the gift's
+definition (2:8). The letter's kept data include the
+address variant (logged at Unit 1 §4, received text kept)
+and the household code's reception tension (Unit 3 §4,
+kept whole, measures untrimmed). Registry: no additions;
+the registry stands at 27 beyond the seed set.
+
+For the show (book = season, unit = episode): the season of
+the building — three episodes at architectural scale.
+Standing lines: the eulogy is delivered as one breath, as
+the Greek runs it, the inventory unbroken; the wall is
+shown coming down in the flesh of the peacemaker, never as
+an abstraction; the prayer's four dimensions are staged as
+measurement that fails upward — the camera pulls back four
+times and the love is still larger. Protected beats: the
+household code is presented inside its frame (5:21 spoken
+first, on screen), with the husband's measure — the cross —
+given the episode's weight, per the letter's own proportion
+(five verses to the wife's submission, eleven to the
+husband's love and its ground); the armor is issued piece
+by piece to the whole congregation, never to a lone hero,
+and the enemy is never given a human face — the letter
+forbids it (6:12). The season ends on the double
+benediction, peace and love with faith, and the word
+incorruptible held as the final frame.
