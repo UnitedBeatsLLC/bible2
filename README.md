@@ -288,7 +288,7 @@ follow; Unit 3 (Eph 5:22 –
 complete Ephesians.
 Philippians is next.
 `MASTER-SUMMARY.md` at the root
-compiles all 49 completed books'
+compiles all 50 completed books'
 closing summaries.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
