@@ -1,0 +1,735 @@
+{
+  "book": "genesis",
+  "book_title": "Genesis",
+  "extract_version": 1,
+  "unit": 9,
+  "unit_title": "Hagar, circumcision, Sodom",
+  "season": 1,
+  "source_file": "books/genesis/09-hagar-circumcision-sodom.md",
+  "source_range": "Gen 16:1-19:38",
+  "format_note": "Scenes follow the unit file's section-2 structure exactly (5 scenes). NAMES SWITCH INSIDE THIS UNIT: scenes 1 uses Abram/Sarai; at Gen 17 (Scene 2) God renames them ABRAHAM and SARAH, and the text uses the new names from that point. Section 3 quotes the angel's address to Hagar (16:7), parts of the Ishmael promise (16:11-12), Hagar's naming of God (16:13), God's 17:1 word, Abraham's plea for Ishmael (17:18), the visitor's promise (18:10), the laugh exchange (18:15), and the two ends of the intercession (18:25/32-33 in part); all other speech is section-3 reported and marked in the dialogue inventory.",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Hagar and Ishmael",
+      "verse_range": "Gen 16:1-16",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Ten years in Canaan; Sarai still BARREN. Sarai gives her Egyptian slave Hagar to Abram as a wife - 'it may be that I shall obtain children by her.' Abram listens to the voice of Sarai (the same Hebrew phrasing as Adam listening to his wife, Unit 3 - logged in section 4).",
+          "dialogue": [
+            {
+              "speaker": "Sarai",
+              "line": "Behold now, the LORD has prevented me from bearing children. Go in to my servant; it may be that I shall obtain children by her."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Barren",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Hagar conceives; Sarai is lowered in her eyes. Sarai blames Abram and calls on God to judge between them; Abram hands Hagar back - 'Your servant is in your power; do to her as you please.' Sarai deals harshly with her; Hagar flees. The chain of responsibility is recorded WITHOUT A VERDICT (section 4).",
+          "dialogue": [
+            {
+              "speaker": "Sarai",
+              "line": "May the wrong done to me be on you! I gave my servant to your embrace, and when she saw that she had conceived, she looked on me with contempt. May the LORD judge between you and me!"
+            },
+            {
+              "speaker": "Abram",
+              "line": "Behold, your servant is in your power; do to her as you please."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Judge"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "The angel of the LORD finds Hagar by a spring on the way to Shur - and speaks to her FIRST, by name and status: 'Hagar, servant of Sarai, where have you come from and where are you going?' (quoted in section 3). Her answer (16:8, 'I am fleeing from my mistress Sarai') is not carried in section 3.",
+          "dialogue": [
+            {
+              "speaker": "the angel of the LORD",
+              "line": "Hagar, servant of Sarai, where have you come from, and where are you going?"
+            }
+          ],
+          "primitives": [
+            "Angel",
+            "Speak",
+            "Human"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "The angel's command: return to your mistress and submit to her. The angel's promise: offspring multiplied beyond counting; a son, ISHMAEL ('God hears'), because the LORD has listened to her affliction; he will be 'a wild donkey of a man,' his hand against everyone, dwelling over against all his kinsmen. The angel sends her BACK to the harsh mistress - with a promise, and with NO rebuke of Sarai or Abram recorded (section 4).",
+          "dialogue": [
+            {
+              "speaker": "the angel of the LORD",
+              "line": "Return to your mistress and submit to her... Behold, you are pregnant and shall bear a son. You shall call his name Ishmael, because the LORD has listened to your affliction. He shall be a wild donkey of a man, his hand against everyone and everyone's hand against him, and he shall dwell over against all his kinsmen."
+            }
+          ],
+          "primitives": [
+            "Angel",
+            "Command",
+            "Speak",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "HAGAR NAMES GOD: 'You are a God of seeing' (El Roi) - 'Truly here I have seen him who looks after me.' She is the ONLY person in Genesis who gives God a name, and she is an Egyptian slave; the text presents it without comment. The well is named Beer Lahai Roi. Hagar returns; Ishmael is born; Abram is 86.",
+          "dialogue": [
+            {
+              "speaker": "Hagar",
+              "line": "You are a God of seeing. Truly here I have seen him who looks after me."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "God",
+            "ParentOf"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "Covenant of circumcision, names changed",
+      "verse_range": "Gen 17:1-27",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Abram 99. God appears as God Almighty (El Shaddai): 'Walk before me, and be blameless, that I may make my covenant between me and you' (quoted in section 3). WalksWith, the Enoch/Noah relation, is now a COMMAND - and the covenant now carries a human obligation, against Unit 8's one-sided ceremony (section 4 there).",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "I am God Almighty; walk before me, and be blameless, that I may make my covenant between me and you, and may multiply you greatly."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "WalksWith",
+            "Covenant"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "THE RENAMINGS: Abram becomes ABRAHAM, 'father of a multitude of nations'; kings shall come from him; the land given to him and his offspring as an everlasting possession; 'I will be their God.' From this verse the text - and the episode - uses Abraham.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Behold, my covenant is with you, and you shall be the father of a multitude of nations. No longer shall your name be called Abram, but your name shall be Abraham, for I have made you the father of a multitude of nations."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Covenant",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "THE SIGN: circumcision - every male, at eight days old, throughout the generations, born in the house OR BOUGHT with money from a foreigner - 'a sign of the covenant' (17:11; the unit's new Object, Sign - proved by its second instance after the bow, Gen 9). The uncircumcised male 'shall be cut off from his people; he has broken my covenant.' The scope - binding people who did not choose the covenant - is recorded AS WRITTEN, not softened (section 4).",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "This is my covenant, which you shall keep, between me and you and your offspring after you: Every male among you shall be circumcised... and it shall be a sign of the covenant between me and you... Any uncircumcised male who is not circumcised in the flesh of his foreskin shall be cut off from his people; he has broken my covenant."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Command",
+            "Sign",
+            "Covenant"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Sarai becomes SARAH; God will bless her: she will bear a son, and become nations, kings of peoples. From here the text uses Sarah.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "As for Sarai your wife, you shall not call her name Sarai, but Sarah shall be her name. I will bless her, and moreover, I will give you a son by her. I will bless her, and she shall become nations; kings of peoples shall come from her."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Bless"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Abraham falls on his face and LAUGHS: a child to a man of 100 and a woman of 90? 'Oh that Ishmael might live before you!' (quoted in section 3). NO REBUKE of Abraham's laugh is recorded - against Sarah's laugh in Scene 3, which is questioned and corrected by name (the asymmetry is section-4 data).",
+          "dialogue": [
+            {
+              "speaker": "Abraham",
+              "line": "Oh that Ishmael might live before you!"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "God: 'No, but Sarah your wife shall bear you a son, and you shall call his name ISAAC ('he laughs'). I will establish my covenant with Isaac... at this time next year.' Ishmael is ALSO blessed - fruitful, multiplied, father of twelve princes, a great nation - 'but I will establish my covenant with Isaac.' Both halves stand; the blessing of Ishmael is not withdrawn by the covenant's line.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "No, but Sarah your wife shall bear you a son, and you shall call his name Isaac. I will establish my covenant with him as an everlasting covenant for his offspring after him. As for Ishmael, I have heard you; behold, I have blessed him and will make him fruitful and multiply him greatly. He shall father twelve princes, and I will make him into a great nation. But I will establish my covenant with Isaac, whom Sarah shall bear to you at this time next year."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Bless",
+            "Covenant"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "That same day Abraham circumcises Ishmael (13), himself (99), and every male of his house, born and bought alike.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Sign"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "Three visitors; Sarah laughs; Sodom debated",
+      "verse_range": "Gen 18:1-33",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "The LORD appears by the oaks of Mamre in the heat of the day: THREE MEN stand before Abraham. (Ch. 18 opens 'the LORD appeared' and shows three men; 19:1 will send 'two angels' to Sodom. The reduction follows each passage's own wording per scene and settles the visitation's arithmetic NOWHERE - section 4.) Abraham runs to meet them, bows, and offers hospitality - water, rest under the tree, bread - then produces a full meal: cakes from Sarah, a calf from a servant, curds and milk.",
+          "dialogue": [
+            {
+              "speaker": "Abraham",
+              "line": "My lord, if I have found favor in your sight, do not pass by your servant. Let a little water be brought, and wash your feet, and rest yourselves under the tree, while I bring a morsel of bread, that you may refresh yourselves, and after that you may pass on."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "'Where is Sarah your wife?' - 'I will surely return to you about this time next year, and Sarah your wife shall have a son' (quoted in section 3). Sarah, listening at the tent door, laughs TO HERSELF: after she is worn out and her lord is old, shall she have pleasure? Her laugh is interior speech in the text.",
+          "dialogue": [
+            {
+              "speaker": "the visitor",
+              "line": "I will surely return to you about this time next year, and Sarah your wife shall have a son."
+            },
+            {
+              "speaker": "Sarah (to herself)",
+              "line": "After I am worn out, and my lord is old, shall I have pleasure?"
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Human"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "God: 'Why did Sarah laugh?... Is anything too hard for the LORD?' Sarah, afraid, denies it: 'I did not laugh.' - 'No, but you did laugh' (the exchange quoted in section 3). Isaac's name was assigned in ch. 17, BEFORE this laugh - the name answers both laughters and is dated to the earlier scene.",
+          "dialogue": [
+            {
+              "speaker": "Sarah",
+              "line": "I did not laugh."
+            },
+            {
+              "speaker": "God",
+              "line": "No, but you did laugh."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Human"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "The men turn toward Sodom. God speaks - to himself, in Abraham's hearing: 'Shall I hide from Abraham what I am about to do?' The outcry against Sodom and Gomorrah is great, their sin very grave; God will go down and see. Section 3 also carries God's stated ground: Abraham is to command his children to keep the way of the LORD by doing righteousness and justice.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Shall I hide from Abraham what I am about to do, seeing that Abraham shall surely become a great and mighty nation, and all the nations of the earth shall be blessed in him?... The outcry against Sodom and Gomorrah is great and their sin is very grave; I will go down to see whether they have done altogether according to the outcry that has come to me."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "Judge"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "THE INTERCESSION: Abraham draws near - 'Will you indeed sweep away the righteous with the wicked? Far be it from you... Shall not the Judge of all the earth do what is just?' The negotiation descends 50, 45, 40, 30, 20, 10 - and at each step God agrees; at ten: 'For the sake of ten, I will not destroy it.' Abraham does NOT ask below ten. God departs; Abraham returns to his place.",
+          "dialogue": [
+            {
+              "speaker": "Abraham",
+              "line": "Will you indeed sweep away the righteous with the wicked? Suppose there are fifty righteous within the city. Will you then sweep away the place and not spare it for the fifty righteous who are in it? Far be it from you to do such a thing, to put the righteous to death with the wicked, so that the righteous fare as the wicked! Far be that from you! Shall not the Judge of all the earth do what is just?"
+            },
+            {
+              "speaker": "God",
+              "line": "For the sake of ten, I will not destroy it."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "God",
+            "Judge"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "Sodom destroyed; Lot taken out",
+      "verse_range": "Gen 19:1-29",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "TWO ANGELS (of the three visitors - the text's own wording here) come to Sodom at evening. Lot, at the city gate, bows and presses them to his house; a feast, unleavened bread.",
+          "dialogue": [
+            {
+              "speaker": "Lot",
+              "line": "My lords, please turn aside to your servant's house and spend the night and wash your feet."
+            }
+          ],
+          "primitives": [
+            "Angel",
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Before they lie down, the men of Sodom - young and old, 'all the people to the last man' - surround the house: 'Bring them out to us, that we may know them.'",
+          "dialogue": [
+            {
+              "speaker": "the men of Sodom",
+              "line": "Where are the men who came to you tonight? Bring them out to us, that we may know them."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "LOT'S OFFER: Lot goes out, shuts the door, pleads - and offers his two virgin daughters instead: 'do to them as you please; only do nothing to these men, for they have come under the shelter of my roof.' THE TEXT RECORDS THE OFFER WITH NO COMMENT from the narrator and NO REBUKE from the angels, who simply act past it (section 4). The daughters speak no line. The mob turns on Lot: 'This one came to sojourn, and he has become the judge!' - and presses to break the door.",
+          "dialogue": [
+            {
+              "speaker": "Lot",
+              "line": "I beg you, my brothers, do not act so wickedly. Behold, I have two daughters who have not known any man. Let me bring them out to you, and do to them as you please. Only do nothing to these men, for they have come under the shelter of my roof."
+            },
+            {
+              "speaker": "the mob",
+              "line": "Stand back! This one came to sojourn, and he must be the judge! Now we will deal worse with you than with them."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "The angels pull Lot inside and strike the men at the door with blindness, small and great. Command: flee with everyone who is his - sons-in-law, sons, daughters. The sons-in-law think he is jesting. At dawn the angels urge him; LOT LINGERS; the angels seize his hand, his wife's, his daughters' - 'the LORD being merciful to him' - and set them outside the city.",
+          "dialogue": [
+            {
+              "speaker": "the angels",
+              "line": "Have you anyone else here? Sons-in-law, sons, daughters, or anyone you have in the city, bring them out of the place. For we are about to destroy this place... Up! Take your wife and your two daughters who are here, lest you be swept away in the punishment of the city."
+            }
+          ],
+          "primitives": [
+            "Angel",
+            "Command",
+            "Judge"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "'Escape for your life. Do not look back or stop anywhere in the valley.' Lot negotiates a nearer refuge: Zoar - 'is it not a little one?' Granted; the destruction is held until he arrives. LOT'S WIFE speaks no line in the canon.",
+          "dialogue": [
+            {
+              "speaker": "the angels",
+              "line": "Escape for your life. Do not look back or stop anywhere in the valley. Escape to the hills, lest you be swept away."
+            },
+            {
+              "speaker": "Lot",
+              "line": "Behold, this city is near enough to flee to, and it is a little one. Let me escape there - is it not a little one? - and my life shall be saved."
+            }
+          ],
+          "primitives": [
+            "Angel",
+            "Command",
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "The sun has risen: God rains on Sodom and Gomorrah sulfur and fire 'from the LORD out of heaven,' overthrowing the cities, the valley, all the inhabitants, and what grew on the ground. No count of the righteous found in the city is ever given (section 4).",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Judge"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "Lot's wife, behind him, LOOKS BACK, and becomes a pillar of salt. No word, no reason given beyond the act.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 8,
+          "text": "Abraham, early, at the place where he had stood before God, sees the smoke of the land going up 'like the smoke of a furnace.'",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 9,
+          "text": "The summary beat: 'God REMEMBERED Abraham and sent Lot out of the midst of the overthrow' (19:29) - Remember's second proving instance (the unit's new Action): the rescue is credited to God's remembering Abraham, NOT to the negotiation of Scene 3. Whether ten righteous were lacking, or the bargaining was never the mechanism, the text does not say (section 4).",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Remember",
+            "Judge"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "title": "Lot in the cave",
+      "verse_range": "Gen 19:30-38",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Lot leaves Zoar - he fears to live there - and lives in a cave in the hills with his two daughters.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "The elder daughter's plan, spoken to the younger (reported in section 3): 'Our father is old, and there is not a man on earth to come in to us after the manner of all the earth. Come, let us make our father drink wine, and we will lie with him, that we may preserve offspring from our father.' Their premise is FALSE - Zoar and its people were spared nearby - and the text gives their reasoning and its flaw side by side, passing NO SENTENCE on them (section 4). Done on two successive nights; Lot 'did not know when she lay down or when she arose.'",
+          "dialogue": [
+            {
+              "speaker": "the elder daughter",
+              "line": "Our father is old, and there is not a man on earth to come in to us after the manner of all the earth. Come, let us make our father drink wine, and we will lie with him, that we may preserve offspring from our father."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "The elder bears MOAB, 'father of the Moabites to this day'; the younger bears BEN-AMMI, 'father of the Ammonites to this day.' Both nations recur through the canon with mixed relations to Israel. The unit ends on the two names.",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf",
+            "Human"
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogue_inventory": [
+    {
+      "speaker": "Sarai",
+      "verse_range": "Gen 16:2",
+      "line": "Behold now, the LORD has prevented me from bearing children. Go in to my servant; it may be that I shall obtain children by her.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'She gave Abram her Egyptian slave Hagar as a wife, hoping to build a family through her.' (Her 'it may be that I shall obtain children by her' survives as section 3's 'hoping to build a family through her.')."
+    },
+    {
+      "speaker": "Sarai",
+      "verse_range": "Gen 16:5",
+      "line": "May the wrong done to me be on you! I gave my servant to your embrace, and when she saw that she had conceived, she looked on me with contempt. May the LORD judge between you and me!",
+      "in_rewrite": "reported with a quoted fragment",
+      "rewrite_form": "Section 3: 'Sarai blamed Abram - \"May the LORD judge between you and me\" - and Abram put Hagar back in Sarai's power.'"
+    },
+    {
+      "speaker": "Abram",
+      "verse_range": "Gen 16:6",
+      "line": "Behold, your servant is in your power; do to her as you please.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'Abram put Hagar back in Sarai's power.'"
+    },
+    {
+      "speaker": "the angel of the LORD",
+      "verse_range": "Gen 16:7-8 (question)",
+      "line": "Hagar, servant of Sarai, where have you come from, and where are you going?",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3."
+    },
+    {
+      "speaker": "Hagar",
+      "verse_range": "Gen 16:8 (answer)",
+      "line": "I am fleeing from my mistress Sarai.",
+      "in_rewrite": "not carried",
+      "rewrite_form": "Section 3 moves from the angel's question directly to his command and promise. Hagar's spoken lines carried in section 3 are her naming of God (16:13) only."
+    },
+    {
+      "speaker": "the angel of the LORD",
+      "verse_range": "Gen 16:9-12",
+      "line": "Return to your mistress and submit to her... I will surely multiply your offspring so that they cannot be numbered for multitude... Behold, you are pregnant and shall bear a son. You shall call his name Ishmael, because the LORD has listened to your affliction. He shall be a wild donkey of a man, his hand against everyone and everyone's hand against him, and he shall dwell over against all his kinsmen.",
+      "in_rewrite": "partly quoted",
+      "rewrite_form": "Section 3 reports the return command and the multiplication, and quotes: 'You shall call his name Ishmael, because the LORD has listened to your affliction. He shall be a wild donkey of a man, his hand against everyone and everyone's hand against him.'"
+    },
+    {
+      "speaker": "Hagar",
+      "verse_range": "Gen 16:13",
+      "line": "You are a God of seeing. Truly here I have seen him who looks after me.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3: 'You are a God of seeing - truly here I have seen him who looks after me.'"
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 17:1-2",
+      "line": "I am God Almighty; walk before me, and be blameless, that I may make my covenant between me and you, and may multiply you greatly.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 17:5-8, 15-16, 19-21",
+      "line": "The covenant speech entire: the renamings, the everlasting possession, 'I will be their God,' Sarah's blessing, the Isaac word, the Ishmael blessing.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3 reports the speech's contents in full; the only section-3 quotation from ch. 17 besides 17:1 is Abraham's plea (17:18). Staging God's ch. 17 words as direct speech is a conversion under the standing discipline."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 17:9-14",
+      "line": "The circumcision command entire, incl. 'it shall be a sign of the covenant' (17:11) and the cut-off penalty (17:14).",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'The sign of the covenant would be circumcision: every male, at eight days old, born in the household or bought into it, in every generation - and the uncircumcised male would be cut off from his people.' Scope carried whole, unsoftened."
+    },
+    {
+      "speaker": "Abraham",
+      "verse_range": "Gen 17:18",
+      "line": "Oh that Ishmael might live before you!",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3."
+    },
+    {
+      "speaker": "Abraham",
+      "verse_range": "Gen 18:3-5",
+      "line": "My lord, if I have found favor in your sight, do not pass by your servant. Let a little water be brought, and wash your feet, and rest yourselves under the tree, while I bring a morsel of bread, that you may refresh yourselves, and after that you may pass on.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'Abraham ran to them, bowed to the ground, and begged them to stay: water for their feet, rest under the tree, bread - and then produced a feast...'"
+    },
+    {
+      "speaker": "the visitor",
+      "verse_range": "Gen 18:9-10",
+      "line": "Where is Sarah your wife?... I will surely return to you about this time next year, and Sarah your wife shall have a son.",
+      "in_rewrite": "partly quoted",
+      "rewrite_form": "Section 3 reports the question ('They asked for Sarah') and quotes the promise: 'I will surely return to you about this time next year, and Sarah your wife shall have a son.'"
+    },
+    {
+      "speaker": "Sarah (to herself)",
+      "verse_range": "Gen 18:12",
+      "line": "After I am worn out, and my lord is old, shall I have pleasure?",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'Sarah, listening at the tent door behind him, laughed to herself - worn out, her husband old, and now pleasure?' Interior speech in the text; section 3 keeps it interior (narration), not staged dialogue."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 18:13-14",
+      "line": "Why did Sarah laugh and say, 'Shall I indeed bear a child, now that I am old?' Is anything too hard for the LORD? At the appointed time I will return to you, about this time next year, and Sarah shall have a son.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'The LORD asked why Sarah laughed, and whether anything was too hard for him.'"
+    },
+    {
+      "speaker": "Sarah / God",
+      "verse_range": "Gen 18:15",
+      "line": "Sarah: 'I did not laugh.' God: 'No, but you did laugh.'",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3 as an exchange: 'Sarah, afraid, denied it: \"I did not laugh.\" He said, \"No, but you did laugh.\"'"
+    },
+    {
+      "speaker": "God (to himself, in Abraham's hearing)",
+      "verse_range": "Gen 18:17-21",
+      "line": "Shall I hide from Abraham what I am about to do?... The outcry against Sodom and Gomorrah is great and their sin is very grave; I will go down to see whether they have done altogether according to the outcry that has come to me.",
+      "in_rewrite": "reported with content",
+      "rewrite_form": "Section 3 reports the self-question and the outcry, and carries the righteousness-and-justice ground ('Abraham, who was to become a great nation and to command his children to keep the way of the LORD by doing righteousness and justice')."
+    },
+    {
+      "speaker": "Abraham / God",
+      "verse_range": "Gen 18:23-32",
+      "line": "The intercession entire: Abraham's challenges at 50 and the descent 45, 40, 30, 20, 10; God's agreements at each step; at ten: 'For the sake of ten, I will not destroy it.'",
+      "in_rewrite": "partly quoted",
+      "rewrite_form": "Section 3 quotes Abraham's opening challenge ('Will you indeed sweep away the righteous with the wicked? Suppose there are fifty righteous in the city - far be it from you to kill the righteous with the wicked! Shall not the Judge of all the earth do what is just?') and the closing exchange ('Suppose ten are found there.' / 'For the sake of ten I will not destroy it.'); the middle steps are section-3 reported as the descent."
+    },
+    {
+      "speaker": "Lot",
+      "verse_range": "Gen 19:2",
+      "line": "My lords, please turn aside to your servant's house and spend the night and wash your feet.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'Lot, sitting in the gate, pressed them to come to his house, and made them a feast.'"
+    },
+    {
+      "speaker": "the men of Sodom",
+      "verse_range": "Gen 19:5",
+      "line": "Where are the men who came to you tonight? Bring them out to us, that we may know them.",
+      "in_rewrite": "reported with a quoted fragment",
+      "rewrite_form": "Section 3: 'the men of Sodom - young and old, all of them - surrounded the house and demanded the guests be brought out, \"that we may know them.\"'"
+    },
+    {
+      "speaker": "Lot",
+      "verse_range": "Gen 19:7-8",
+      "line": "I beg you, my brothers, do not act so wickedly. Behold, I have two daughters who have not known any man. Let me bring them out to you, and do to them as you please. Only do nothing to these men, for they have come under the shelter of my roof.",
+      "in_rewrite": "reported with a quoted fragment",
+      "rewrite_form": "Section 3 quotes the shelter clause: 'he offered them his two virgin daughters instead - \"do to them as you please; only do nothing to these men, for they have come under the shelter of my roof.\"' The offer is section 3's own reported content, carried whole."
+    },
+    {
+      "speaker": "the mob",
+      "verse_range": "Gen 19:9",
+      "line": "Stand back! This one came to sojourn, and he must be the judge! Now we will deal worse with you than with them.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'The mob turned on Lot himself: this foreigner had made himself a judge.'"
+    },
+    {
+      "speaker": "the angels",
+      "verse_range": "Gen 19:12-13, 15, 17",
+      "line": "The extraction commands entire: gather yours; 'we are about to destroy this place'; the dawn urging; 'Escape for your life. Do not look back or stop anywhere in the valley.'",
+      "in_rewrite": "partly quoted",
+      "rewrite_form": "Section 3 reports the gathering command and the dawn urging, and quotes: 'Escape for your life. Do not look back, and do not stop anywhere in the valley.'"
+    },
+    {
+      "speaker": "Lot (to his sons-in-law)",
+      "verse_range": "Gen 19:14",
+      "line": "Up! Get out of this place, for the LORD will destroy the city.",
+      "in_rewrite": "reported (by its effect)",
+      "rewrite_form": "Section 3: 'His sons-in-law thought he was joking.' The warning's words are not carried; its reception is."
+    },
+    {
+      "speaker": "Lot",
+      "verse_range": "Gen 19:18-20",
+      "line": "Oh, no, my lords... Behold, this city is near enough to flee to, and it is a little one. Let me escape there - is it not a little one? - and my life shall be saved.",
+      "in_rewrite": "reported with a quoted fragment",
+      "rewrite_form": "Section 3: 'Lot begged for a nearer refuge: Zoar, a little town - was it not a little one? It was granted, and held back the destruction until he arrived.'"
+    },
+    {
+      "speaker": "the elder daughter",
+      "verse_range": "Gen 19:31-32",
+      "line": "Our father is old, and there is not a man on earth to come in to us after the manner of all the earth. Come, let us make our father drink wine, and we will lie with him, that we may preserve offspring from our father.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'The elder said to the younger: their father was old, and there was no man on earth to give them children.' The plan's execution is section-3 narrated in the text's own plain terms."
+    }
+  ],
+  "rewrite": "Ten years after Abram came to Canaan, Sarai was still barren. She gave Abram her Egyptian slave Hagar as a wife, hoping to build a family through her. Hagar conceived, and began to look on her mistress with contempt. Sarai blamed Abram - \"May the LORD judge between you and me\" - and Abram put Hagar back in Sarai's power. Sarai treated her so harshly that Hagar ran away.\n\nThe angel of the LORD found her by a spring in the wilderness, and spoke to her first: \"Hagar, servant of Sarai, where have you come from, and where are you going?\" He told her to return and submit to Sarai - and promised her offspring too many to count, and a son: \"You shall call his name Ishmael, because the LORD has listened to your affliction. He shall be a wild donkey of a man, his hand against everyone and everyone's hand against him.\" Hagar named the God who spoke to her: \"You are a God of seeing - truly here I have seen him who looks after me.\" She went back, and bore Abram a son, Ishmael. Abram was eighty-six years old.\n\nWhen Abram was ninety-nine, God appeared as God Almighty: \"Walk before me, and be blameless, that I may make my covenant between me and you.\" Now the covenant had two sides. Abram's name was changed to Abraham, father of a multitude of nations; kings would come from him; the land would be his offspring's everlasting possession, and God would be their God. The sign of the covenant would be circumcision: every male, at eight days old, born in the household or bought into it, in every generation - and the uncircumcised male would be cut off from his people. Sarai's name was changed to Sarah, and God said she herself would bear a son. Abraham fell on his face and laughed - a child, at a hundred and ninety? \"Oh that Ishmael might live before you!\" God answered: no - Sarah's son, Isaac, born at this time next year, would carry the covenant. Ishmael too would be blessed, fruitful, father of twelve princes, a great nation - but the covenant would be established with Isaac. That same day Abraham circumcised Ishmael, himself, and every male of his household.\n\nThen the LORD appeared to Abraham by the oaks of Mamre in the heat of the day. Three men stood there. Abraham ran to them, bowed to the ground, and begged them to stay: water for their feet, rest under the tree, bread - and then produced a feast, cakes Sarah baked, a tender calf, curds and milk. They asked for Sarah, and one said: \"I will surely return to you about this time next year, and Sarah your wife shall have a son.\" Sarah, listening at the tent door behind him, laughed to herself - worn out, her husband old, and now pleasure? The LORD asked why Sarah laughed, and whether anything was too hard for him. Sarah, afraid, denied it: \"I did not laugh.\" He said, \"No, but you did laugh.\"\n\nAs the men turned toward Sodom, God asked himself aloud whether he should hide from Abraham what he was about to do - Abraham, who was to become a great nation and to command his children to keep the way of the LORD by doing righteousness and justice. The outcry against Sodom and Gomorrah was great; God would go down and see. Abraham drew near and argued with him: \"Will you indeed sweep away the righteous with the wicked? Suppose there are fifty righteous in the city - far be it from you to kill the righteous with the wicked! Shall not the Judge of all the earth do what is just?\" God agreed: for fifty, he would spare the whole place. Abraham pressed on, step by step - forty-five, forty, thirty, twenty - \"Oh let not the Lord be angry, and I will speak again but this once. Suppose ten are found there.\" \"For the sake of ten I will not destroy it.\" Then God departed, and Abraham returned home.\n\nTwo of the visitors, now called angels, reached Sodom at evening. Lot, sitting in the gate, pressed them to come to his house, and made them a feast. Before they lay down, the men of Sodom - young and old, all of them - surrounded the house and demanded the guests be brought out, \"that we may know them.\" Lot went out, shut the door behind him, and begged them not to act so wickedly; he offered them his two virgin daughters instead - \"do to them as you please; only do nothing to these men, for they have come under the shelter of my roof.\" The mob turned on Lot himself: this foreigner had made himself a judge. They pressed to break the door. The angels pulled Lot back inside and struck the men at the door blind.\n\nThen they told Lot to gather everyone who was his and get out - God was about to destroy the place. His sons-in-law thought he was joking. At dawn the angels urged him; he lingered; so they seized his hand and his wife's and his daughters' hands - the LORD being merciful to him - and set them outside the city. \"Escape for your life. Do not look back, and do not stop anywhere in the valley.\" Lot begged for a nearer refuge: Zoar, a little town - was it not a little one? It was granted, and held back the destruction until he arrived. As the sun rose, the LORD rained sulfur and fire on Sodom and Gomorrah from the LORD out of heaven, and overthrew the cities and the valley and everyone in them and everything growing on the ground. Lot's wife, behind him, looked back, and became a pillar of salt. In the morning Abraham went to the place where he had stood before God and saw the smoke of the land rising like the smoke of a furnace. So when God destroyed the cities of the valley, God remembered Abraham, and sent Lot out of the middle of the overthrow.\n\nLot was afraid to stay in Zoar, and lived in a cave in the hills with his two daughters. The elder said to the younger: their father was old, and there was no man on earth to give them children. On two successive nights they made him drink wine and lay with him, and he did not know when they lay down or when they arose. The elder bore Moab, father of the Moabites; the younger bore Ben-ammi, father of the Ammonites.",
+  "tensions": [
+    {
+      "name": "Who is responsible for Hagar?",
+      "note": "The chain is recorded without a verdict: Sarai proposes, Abram 'listens to the voice of Sarai' (the same Hebrew phrasing as Adam in Unit 3), Hagar despises Sarai, Sarai blames Abram and calls on God to judge, Abram hands Hagar back, Sarai deals harshly, Hagar flees. The angel sends her BACK to the harsh mistress - with a promise, and with no rebuke of Sarai or Abram recorded. All of it stands as written; the episode assigns no verdict the text does not.",
+      "source": "books/genesis/09-hagar-circumcision-sodom.md section 4"
+    },
+    {
+      "name": "Hagar names God",
+      "note": "She is the only person in Genesis who gives God a name (El Roi, 'a God of seeing'), and she is an Egyptian slave. The text presents it without comment. Logged as presented - the episode presents it the same way, without framing her as an exception to be explained.",
+      "source": "books/genesis/09-hagar-circumcision-sodom.md section 4"
+    },
+    {
+      "name": "Two laughters, two treatments",
+      "note": "Abraham laughs at the promise (17:17) and falls on his face - no rebuke is recorded. Sarah laughs (18:12) and is questioned and corrected by name. Isaac's name ('he laughs') is assigned to the promise in ch. 17, BEFORE Sarah's laugh. The asymmetry is data; the episode does not level it in either direction.",
+      "source": "books/genesis/09-hagar-circumcision-sodom.md section 4"
+    },
+    {
+      "name": "Three visitors, one LORD, two angels",
+      "note": "Ch. 18 opens with 'the LORD appeared' and 'three men'; by 19:1 'two angels' arrive in Sodom. The reduction follows each passage's own wording per scene rather than settling the arithmetic of the visitation in advance. The episode does the same: no identity arithmetic settled in staging, narration, or design.",
+      "source": "books/genesis/09-hagar-circumcision-sodom.md section 4"
+    },
+    {
+      "name": "Intercession stops at ten - and the city still falls",
+      "note": "Abraham does not ask for fewer than ten, and NO COUNT of the righteous found is ever given. Lot's household alone is extracted. Whether ten were lacking, or the bargaining was never the mechanism of rescue (19:29 credits Abraham being REMEMBERED, not the negotiation), the text does not say. The episode gives no count and credits the rescue as 19:29 credits it.",
+      "source": "books/genesis/09-hagar-circumcision-sodom.md section 4"
+    },
+    {
+      "name": "Lot's offer of his daughters",
+      "note": "Recorded with no comment from the narrator and no rebuke from the angels, who simply act past it. The offer stands in the text; its silence about itself is also the text. The episode records it in section 3's words, adds no commentary, no condemnation scene, and no softening - and the daughters are given no invented lines in the scene.",
+      "source": "books/genesis/09-hagar-circumcision-sodom.md section 4"
+    },
+    {
+      "name": "The curse/promise asymmetry in ch. 17",
+      "note": "Circumcision binds males 'born in your house or bought with your money' - people who did not choose the covenant - and the penalty for the uncircumcised is being cut off. Recorded as written; the rewrite does not soften the scope, and neither does the episode.",
+      "source": "books/genesis/09-hagar-circumcision-sodom.md section 4"
+    },
+    {
+      "name": "Lot's daughters act on a false premise",
+      "note": "'There is not a man on earth' (19:31) - when Zoar and its people were spared nearby. The text gives their reasoning and its flaw side by side and passes no sentence on them; the nations that result, Moab and Ammon, recur through the canon with mixed relations to Israel. The episode narrates the plan in the text's own plain terms, with the false premise visible, and passes no sentence either.",
+      "source": "books/genesis/09-hagar-circumcision-sodom.md section 4"
+    }
+  ],
+  "fidelity_flags": [
+    "THE RENAMING SWITCH IS MID-UNIT AND EXACT: Scene 1 is Abram/Sarai; from Gen 17:5/15 (Scene 2) the text uses ABRAHAM/SARAH, and so does the episode - no early use, no lingering old names after the switch, in narration, dialogue attribution, titles, or packaging. The switch itself is a staged beat (the new names carry the promise), not a silent swap.",
+    "HAGAR'S SPEECH: the canon gives her real lines and the episode keeps them in their section-3 forms - her naming of God (16:13) is section-3 QUOTED and is the unit's theological summit from its lowest-status speaker; her answer to the angel (16:8) is NOT carried in section 3 and is not staged. The angel addresses her by name and status first - the order matters and is kept. No verdict on the Hagar chain is staged: the angel sends her back with a promise and NO recorded rebuke of Sarai or Abram.",
+    "LOT'S WIFE SPEAKS NO LINE IN THE CANON - no invented words, no staged reason for the look back beyond the act itself ('behind him, looks back'). LOT'S DAUGHTERS speak no line in the Sodom scene (Scene 4); their only speech is the elder's plan in Scene 5, section-3 reported. The daughters in the cave are narrated in the text's own plain terms - no euphemism added, no sentence passed, the false premise ('not a man on earth,' with Zoar spared nearby) kept visible as section 4 keeps it.",
+    "LOT'S OFFER STANDS AS THE TEXT LEAVES IT: recorded in section 3's words (its shelter clause is section 3's own quotation), with the narrator's and angels' silence about it preserved - no commentary, no condemnation scene, no softening, in episode or packaging.",
+    "THE VISITATION'S ARITHMETIC IS NEVER SETTLED: ch. 18's wording (the LORD appeared; three men) governs Scene 3, ch. 19's wording (two angels) governs Scene 4. No staging, narration, or design decision resolves who the three/two 'really are' beyond each passage's own words.",
+    "NO RIGHTEOUS COUNT IS GIVEN OR INVENTED: Abraham stops at ten; the text never says how many were found. The rescue is credited as 19:29 credits it - God REMEMBERED Abraham - not to the negotiation. Do not stage a tally, a near-miss number, or a 'nine found' beat.",
+    "CH. 17'S SCOPE IS NOT SOFTENED: circumcision binds the born and the BOUGHT alike, and the cut-off penalty stands in the narration as section 3 carries it. Likewise Ishmael's blessing stands whole beside the covenant's line through Isaac - fruitful, twelve princes, a great nation - not trimmed to make the distinction cleaner.",
+    "THE TWO LAUGHTERS KEEP THEIR ASYMMETRY: Abraham's laugh draws no recorded rebuke; Sarah's is questioned and corrected by name ('No, but you did laugh' - section-3 quoted exchange). Sarah's laugh itself is INTERIOR in the text ('laughed to herself') and section 3 keeps it interior - narration, not staged audible dialogue. Isaac's name was assigned in ch. 17, before her laugh; the episode dates it there.",
+    "Card primitives designated by this extract: Sign (RESOLVED and added here - proved by its second instance, Gen 17:11 after the bow at Gen 9:13; the Unit 6 'Bow' candidate is closed BY this addition: the bow is an instance of Sign, not a primitive of its own - the S1E6 extract's candidate framing is hereby superseded by the registry) and Remember (RESOLVED and added here - Gen 19:29 supplying the recurrence Unit 6's candidacy waited for: God's remembering as an act that moves a rescue). Renaming-as-covenant-act is a CANDIDATE ONLY (two instances in one scene is one event; it waits on Jacob's renaming, Gen 32/35) - never carded. WalksWith is applied as a command at 17:1 - noted, not a new card."
+  ],
+  "registry_snapshot": {
+    "registry_file": "docs/PRIMITIVES.md",
+    "card_primitives": [
+      "Sign",
+      "Remember"
+    ],
+    "primitives_used": [
+      "God",
+      "Angel",
+      "Human",
+      "Barren",
+      "Speak",
+      "Judge",
+      "Command",
+      "Bless",
+      "Covenant",
+      "Sign",
+      "WalksWith",
+      "Remember",
+      "ParentOf"
+    ],
+    "candidates_in_play": [
+      "Renaming as covenant act (candidate only - Gen 17:5, 15; waits on Gen 32/35)",
+      "Tower (still open from Unit 7)",
+      "Take (still open from Unit 5)",
+      "Promise (still open from Unit 8)",
+      "Believe (candidate in Genesis's accounting; added later at Numbers)"
+    ],
+    "unsettled_identities": [
+      "The visitation: ch. 18 'the LORD appeared' / 'three men'; ch. 19 'two angels' - each passage's wording followed per scene, arithmetic unsettled by the text itself"
+    ]
+  }
+}
