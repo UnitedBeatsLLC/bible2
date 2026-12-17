@@ -1,0 +1,658 @@
+{
+  "book": "genesis",
+  "book_title": "Genesis",
+  "extract_version": 1,
+  "unit": 10,
+  "unit_title": "Isaac born, Hagar sent out, Isaac bound, Sarah buried",
+  "season": 1,
+  "source_file": "books/genesis/10-isaac-born-and-bound.md",
+  "source_range": "Gen 20:1-23:20",
+  "format_note": "Scenes follow the unit file's section-2 structure exactly (6 scenes). NO NEW PRIMITIVES are added in this unit - its work is application (Covenant between humans for the first time, Heal to a household, the line narrowed to Isaac while Ishmael remains blessed, Sacrifice brought to its sharpest edge and stopped); accordingly this extract designates NO new card primitives. Section 3 quotes Sarah's laughter speech and her demand (21:6-7, 10), God's answer in part (21:12-13), the angel's call to Hagar (21:17-18), the binding chapter's speeches (22:2, 5, 7, 8, 11-12, 15-18), and fragments inside reports; the Gerar and Beersheba and burial negotiations are section-3 reported and marked in the dialogue inventory.",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Abraham in Gerar; the wife-sister danger, second telling",
+      "verse_range": "Gen 20:1-18",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Abraham sojourns in Gerar and says of Sarah, 'She is my sister.' King Abimelech takes Sarah. (Second telling of the wife-sister danger: in Egypt, Unit 8, the arrangement was improvised from fear; here it is a STANDING PACT 'at every place' - and the half-sister fact withheld from ch. 12's telling is given here, beat 3.)",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "King"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "God comes to Abimelech in a dream: 'You are a dead man because of the woman you have taken, for she is a man's wife.' Abimelech's defense: he had not approached her; Abraham and Sarah both said sibling; 'In the integrity of my heart and the innocence of my hands I have done this.' God AGREES - 'it was I who kept you from sinning against me; therefore I did not let you touch her' - and commands restoration: Abraham 'is a prophet'; he will pray; Abimelech will live; refusal means death for him and all his. (Against Pharaoh: Abimelech is addressed by God directly and vindicated by God himself.)",
+          "dialogue": [
+            {
+              "speaker": "God (in a dream)",
+              "line": "Behold, you are a dead man because of the woman whom you have taken, for she is a man's wife."
+            },
+            {
+              "speaker": "Abimelech",
+              "line": "Lord, will you kill an innocent people? Did he not himself say to me, 'She is my sister'? And she herself said, 'He is my brother.' In the integrity of my heart and the innocence of my hands I have done this."
+            },
+            {
+              "speaker": "God (in a dream)",
+              "line": "Yes, I know that you have done this in the integrity of your heart, and it was I who kept you from sinning against me. Therefore I did not let you touch her. Now then, return the man's wife, for he is a prophet, so that he will pray for you, and you shall live."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "King",
+            "Judge"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Abimelech rebukes Abraham before his servants. Abraham's reasons: he thought there was no fear of God in the place and he would be killed for his wife; 'and besides, SHE IS INDEED MY SISTER, the daughter of my father though not the daughter of my mother' (20:12 - the fact ch. 12 never gave, arriving in the second telling, as this unit's own material); and the standing pact from their wandering: at every place she says of him, 'He is my brother.'",
+          "dialogue": [
+            {
+              "speaker": "Abraham",
+              "line": "I did it because I thought, 'There is no fear of God at all in this place, and they will kill me because of my wife.' Besides, she is indeed my sister, the daughter of my father though not the daughter of my mother, and she became my wife. And when God caused me to wander from my father's house, I said to her, 'This is the kindness you must do me: at every place to which we come, say of me, \"He is my brother.\"'"
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "King"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Abimelech gives sheep, oxen, male and female servants, returns Sarah, offers his land to live in, and gives a thousand pieces of silver as a vindication for Sarah. Abraham prays; God HEALS Abimelech, his wife, and his female servants, whose wombs God had closed because of Sarah.",
+          "dialogue": [],
+          "primitives": [
+            "King",
+            "Human",
+            "God",
+            "Heal"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "Isaac born; Ishmael sent out",
+      "verse_range": "Gen 21:1-21",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "God visits Sarah 'as he had said... as he had promised' - she conceives and bears a son to Abraham in his old age, 'at the time of which God had spoken.' Abraham names him Isaac and circumcises him at eight days, as commanded (Unit 9). Abraham is 100.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Human",
+            "ParentOf",
+            "Sign"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Sarah's laughter speech (quoted in section 3): 'God has made laughter for me; everyone who hears will laugh over me... Who would have said to Abraham that Sarah would nurse children? Yet I have borne him a son in his old age.' The third laughter of the arc - Abraham's (17:17), Sarah's at the tent door (18:12), and now hers again, turned to celebration; Isaac's name carries all three.",
+          "dialogue": [
+            {
+              "speaker": "Sarah",
+              "line": "God has made laughter for me; everyone who hears will laugh with me. Who would have said to Abraham that Sarah would nurse children? Yet I have borne him a son in his old age."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "The child grows and is weaned; Abraham makes a great feast. Sarah sees the son of Hagar the Egyptian 'LAUGHING' - the Hebrew verb is the Isaac-word, metzahek; whether playing, mocking, or something more pointed is genuinely disputed (Gal 4:29 reads persecution; that reading belongs to Galatians' episode). The reduction records the word and the demand WITHOUT CHOOSING THE SENSE. Sarah demands: 'Cast out this slave woman with her son, for the son of this slave woman shall not be heir with my son Isaac' (quoted in section 3).",
+          "dialogue": [
+            {
+              "speaker": "Sarah",
+              "line": "Cast out this slave woman with her son, for the son of this slave woman shall not be heir with my son Isaac."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "ParentOf"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "The thing is very displeasing to Abraham, on account of his son. God: 'Be not displeased... Whatever Sarah says to you, do as she tells you, for through Isaac shall your offspring be named. And I will make a nation of the son of the slave woman also, because he is your offspring.' BOTH halves stand - the line through Isaac AND the nation promised to Ishmael in the same speech.",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Be not displeased because of the boy and because of your slave woman. Whatever Sarah says to you, do as she tells you, for through Isaac shall your offspring be named. And I will make a nation of the son of the slave woman also, because he is your offspring."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Speak",
+            "ChosenBy"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Abraham rises early, gives Hagar bread and a skin of water, puts the child under her charge, and sends her away. She wanders in the wilderness of Beersheba. (ISHMAEL'S AGE: by the book's chronology he is about sixteen - yet the scene speaks of him as a child set under her charge, cast under a bush, lifted up. The tension between the arithmetic and the presentation is kept, not edited away in either direction - section 4.)",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Exiled"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "The water spent, she casts the child under a bush, sits a bowshot away - 'Let me not look on the death of the child' (section-3 reported as her resolve) - and weeps. GOD HEARS THE VOICE OF THE BOY: the text credits the hearing to the boy's voice, though the only sound the scene narrates is Hagar's weeping, and ISHMAEL SPEAKS NO LINE. The angel of God calls from heaven: 'What is wrong, Hagar? Do not fear, for God has heard the voice of the boy where he is. Lift up the boy and hold him fast, for I will make him into a great nation' (quoted in section 3).",
+          "dialogue": [
+            {
+              "speaker": "the angel of God",
+              "line": "What troubles you, Hagar? Do not be afraid, for God has heard the voice of the boy where he is. Up! Lift up the boy, and hold him fast with your hand, for I will make him into a great nation."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Angel",
+            "Speak",
+            "Human"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "God opens her eyes: a well of water. She fills the skin, gives the boy a drink. 'And God was with the boy' - he grows up in the wilderness of Paran, becomes an expert with the bow; his mother takes a wife for him from Egypt. (The well of this scene is in the orbit of Beer Lahai Roi - where Isaac is next seen, 24:62, coming from Hagar's well: the Unit 9 forward thread, discharged in Unit 11.)",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Human",
+            "WalksWith"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "A well and a covenant at Beersheba",
+      "verse_range": "Gen 21:22-34",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Abimelech and Phicol, his army commander, come to Abraham: 'God is with you in all that you do' - and ask an oath that Abraham will not deal falsely with Abimelech's descendants.",
+          "dialogue": [
+            {
+              "speaker": "Abimelech",
+              "line": "God is with you in all that you do. Now therefore swear to me here by God that you will not deal falsely with me or with my descendants or with my posterity."
+            }
+          ],
+          "primitives": [
+            "King",
+            "Speak",
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Abraham swears - and reproves Abimelech about a well his servants seized. Abimelech: 'I do not know who did this; you did not tell me.'",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "King"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "A COVENANT BETWEEN HUMANS - the first of its kind in the book (Covenant applied, no addition): sheep and oxen given; seven ewe lambs set apart as witness that Abraham dug the well. The place is named BEERSHEBA - 'well of seven' / 'well of the oath,' BOTH meanings stand in the text (21:31); section 3's narration uses 'the well of the oath.'",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Covenant"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Abraham plants a tamarisk tree at Beersheba and calls on the name of the LORD, 'the Everlasting God.' He sojourns in the land of the Philistines many days.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "God"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "The binding of Isaac",
+      "verse_range": "Gen 22:1-19",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "THE FRAME, GIVEN TO THE READER AND NOT TO ABRAHAM: 'God tested Abraham' (22:1, the narrator's voice). ABRAHAM IS NEVER TOLD IT WAS A TEST, before or after. The information asymmetry is the passage's structure and is preserved in section 3's ordering - and in the episode's staging: Abraham in-scene does not know, and does not act as one who knows.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "The command (quoted in section 3): 'Take your son, YOUR ONLY SON Isaac, whom you love, and go to the land of Moriah, and offer him there as a burnt offering on one of the mountains of which I shall tell you.' ('Your only son' recorded EXACTLY - Ishmael is alive, blessed, and Abraham's son, promised a nation by God himself at 21:13 'because he is your offspring.' Readings that resolve the phrase - only son of Sarah, of the covenant, of the household - are readings, logged in section 4 as such.)",
+          "dialogue": [
+            {
+              "speaker": "God",
+              "line": "Take your son, your only son Isaac, whom you love, and go to the land of Moriah, and offer him there as a burnt offering on one of the mountains of which I shall tell you."
+            }
+          ],
+          "primitives": [
+            "God",
+            "Command",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Abraham rises early, saddles his donkey, takes two young men and Isaac, cuts the wood, and goes. He raises NO argument - against his bargaining for Sodom (Unit 9) and his objection at 15:2, the silence here is the text's, and it is kept. On the third day he lifts his eyes and sees the place from afar.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Sacrifice"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Abraham to the young men (quoted in section 3): 'Stay here with the donkey; I and the boy will go over there and worship and come again to you.' The plural 'come again' is recorded as spoken and NOT GLOSSED - faith, evasion, or words whose meaning Abraham does not yet know: the text does not say (section 4).",
+          "dialogue": [
+            {
+              "speaker": "Abraham",
+              "line": "Stay here with the donkey; I and the boy will go over there and worship and come again to you."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Abraham lays the wood on Isaac; he himself takes the fire and the knife. Isaac's one speech of the unit (quoted in section 3): 'My father... Behold, the fire and the wood, but where is the lamb for a burnt offering?' Abraham: 'God will provide for himself the lamb for a burnt offering, my son' (quoted, NOT GLOSSED - section 4). 'So they went both of them together' - the sentence stated TWICE, before and after the question (22:6, 8); section 3 carries it once at the exchange's end ('And the two of them went on together').",
+          "dialogue": [
+            {
+              "speaker": "Isaac",
+              "line": "My father! Behold, the fire and the wood, but where is the lamb for a burnt offering?"
+            },
+            {
+              "speaker": "Abraham",
+              "line": "God will provide for himself the lamb for a burnt offering, my son."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak",
+            "Sacrifice"
+          ]
+        },
+        {
+          "beat": 6,
+          "text": "At the place: Abraham builds an altar, arranges the wood, BINDS Isaac (the Akedah, 'the binding,' in tradition's name), lays him on the altar on top of the wood, reaches out his hand, and takes the knife to slaughter his son. Isaac speaks no further line, and none is invented for him - not at the binding, not after.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Altar",
+            "Sacrifice"
+          ]
+        },
+        {
+          "beat": 7,
+          "text": "The angel of the LORD calls from heaven - 'Abraham, Abraham!' - 'Do not lay your hand on the boy or do anything to him, for now I know that you fear God, seeing you have not withheld your son, your only son, from me' (quoted in section 3).",
+          "dialogue": [
+            {
+              "speaker": "the angel of the LORD",
+              "line": "Abraham, Abraham! Do not lay your hand on the boy or do anything to him, for now I know that you fear God, seeing you have not withheld your son, your only son, from me."
+            }
+          ],
+          "primitives": [
+            "Angel",
+            "Speak",
+            "Fear"
+          ]
+        },
+        {
+          "beat": 8,
+          "text": "Abraham lifts his eyes: a ram, caught in a thicket by its horns. He offers it as a burnt offering INSTEAD OF his son. He calls the place 'The LORD will provide' - 'as it is said to this day, \"On the mount of the LORD it shall be provided.\"'",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Sacrifice",
+            "God"
+          ]
+        },
+        {
+          "beat": 9,
+          "text": "The angel calls a SECOND time (quoted in section 3): 'By myself I have sworn, declares the LORD: because you have done this and have not withheld your son, your only son, I will surely bless you, and I will surely multiply your offspring as the stars of heaven and as the sand on the seashore. And your offspring shall possess the gate of his enemies, and in your offspring shall all the nations of the earth be blessed, because you have obeyed my voice.'",
+          "dialogue": [
+            {
+              "speaker": "the angel of the LORD",
+              "line": "By myself I have sworn, declares the LORD, because you have done this and have not withheld your son, your only son, I will surely bless you, and I will surely multiply your offspring as the stars of heaven and as the sand on the seashore. And your offspring shall possess the gate of his enemies, and in your offspring shall all the nations of the earth be blessed, because you have obeyed my voice."
+            }
+          ],
+          "primitives": [
+            "Angel",
+            "Speak",
+            "Bless",
+            "Covenant"
+          ]
+        },
+        {
+          "beat": 10,
+          "text": "Abraham returns to his young men; they go together to Beersheba. ISAAC'S RETURN IS NOT NARRATED - and Genesis does not narrate Isaac and Abraham speaking again (Isaac is next seen at 24:62, Unit 11). The gap is recorded, not filled: no descent scene, no reconciliation dialogue, no staged aftermath between father and son.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "title": "Nahor's family",
+      "verse_range": "Gen 22:20-24",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "The genealogy form, brief: Abraham's brother Nahor, by Milcah - eight sons, among them Bethuel; by his concubine Reumah, four more. Bethuel is the father of REBEKAH - the next unit's wife for Isaac, named here before she is sought.",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf",
+            "Human"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "title": "Sarah dies; a burial place is bought",
+      "verse_range": "Gen 23:1-20",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Sarah lives 127 years and dies at Hebron, in Canaan. Abraham comes to mourn and weep for her.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Die"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Abraham - 'a sojourner and foreigner' in the land promised to him - asks the Hittites for a burying place. They answer with honor: 'You are a prince of God among us; bury your dead in the choicest of our tombs' (the honor quoted as a fragment in section 3).",
+          "dialogue": [
+            {
+              "speaker": "the Hittites",
+              "line": "Hear us, my lord; you are a prince of God among us. In the choicest of our tombs bury your dead. None of us will withhold from you his tomb to hinder you from burying your dead."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Abraham asks for the cave of Machpelah, owned by Ephron, at FULL PRICE. Ephron, in the hearing of all at the gate, offers the field and cave as a gift - and names the price inside the offer: land worth FOUR HUNDRED SHEKELS of silver - 'what is that between you and me?' (the price-fragment quoted in section 3's report). The negotiation's form - gift offered, price named inside it, payment insisted on - is carried as the text carries it, without a narrator's verdict on anyone's motives.",
+          "dialogue": [
+            {
+              "speaker": "Ephron",
+              "line": "No, my lord, hear me: I give you the field, and I give you the cave that is in it... What is four hundred shekels of silver between you and me? Bury your dead."
+            }
+          ],
+          "primitives": [
+            "Human",
+            "Speak"
+          ]
+        },
+        {
+          "beat": 4,
+          "text": "Abraham weighs out 400 shekels, current money with the merchant, before the witnesses at the gate. The field, the cave, and all its trees are made over to Abraham as a possession.",
+          "dialogue": [],
+          "primitives": [
+            "Human"
+          ]
+        },
+        {
+          "beat": 5,
+          "text": "Abraham buries Sarah in the cave of Machpelah, facing Mamre/Hebron. THE FIRST PIECE OF THE PROMISED LAND THAT ABRAHAM OWNS IS A GRAVE - section 3's closing line, kept as the scene's weight.",
+          "dialogue": [],
+          "primitives": [
+            "Human",
+            "Die"
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogue_inventory": [
+    {
+      "speaker": "God (in a dream)",
+      "verse_range": "Gen 20:3",
+      "line": "Behold, you are a dead man because of the woman whom you have taken, for she is a man's wife.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'God came to Abimelech in a dream and told him he was a dead man: the woman was a wife.'"
+    },
+    {
+      "speaker": "Abimelech / God (the dream exchange)",
+      "verse_range": "Gen 20:4-7",
+      "line": "Abimelech's innocence defense entire; God's agreement ('it was I who kept you from sinning against me') and the restoration command with Abraham named 'a prophet.'",
+      "in_rewrite": "reported with content",
+      "rewrite_form": "Section 3 reports the exchange in full content: the protest, God's agreement and restraint, the command to restore her to 'the prophet Abraham, who would pray for him, so he would live.'"
+    },
+    {
+      "speaker": "Abimelech (to Abraham)",
+      "verse_range": "Gen 20:9-10",
+      "line": "What have you done to us? And how have I sinned against you, that you have brought on me and my kingdom a great sin? You have done to me things that ought not to be done... What did you see, that you did this thing?",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'Abimelech confronted Abraham in the morning.'"
+    },
+    {
+      "speaker": "Abraham",
+      "verse_range": "Gen 20:11-13",
+      "line": "I did it because I thought, 'There is no fear of God at all in this place, and they will kill me because of my wife.' Besides, she is indeed my sister, the daughter of my father though not the daughter of my mother, and she became my wife. And when God caused me to wander from my father's house, I said to her, 'This is the kindness you must do me: at every place to which we come, say of me, \"He is my brother.\"'",
+      "in_rewrite": "reported with content",
+      "rewrite_form": "Section 3 reports all three elements: the fear, the half-sister fact (20:12, given in this telling), and the standing pact. Direct staging, if proposed, follows the standing reported-to-direct discipline."
+    },
+    {
+      "speaker": "Sarah",
+      "verse_range": "Gen 21:6-7",
+      "line": "God has made laughter for me; everyone who hears will laugh with me. Who would have said to Abraham that Sarah would nurse children? Yet I have borne him a son in his old age.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3 (in the rewrite's wording: 'God has made laughter for me; everyone who hears will laugh over me. Who would have said Abraham would have a child nursed by Sarah? Yet I have borne him a son in his old age.'). Script dialogue uses section 3's wording."
+    },
+    {
+      "speaker": "Sarah",
+      "verse_range": "Gen 21:10",
+      "line": "Cast out this slave woman with her son, for the son of this slave woman shall not be heir with my son Isaac.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3."
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 21:12-13",
+      "line": "Be not displeased because of the boy and because of your slave woman. Whatever Sarah says to you, do as she tells you, for through Isaac shall your offspring be named. And I will make a nation of the son of the slave woman also, because he is your offspring.",
+      "in_rewrite": "partly quoted",
+      "rewrite_form": "Section 3 reports the displeasure word and quotes: 'Whatever Sarah says, listen to her, for through Isaac your offspring will be named. And I will also make a nation of the slave woman's son, because he is your offspring.'"
+    },
+    {
+      "speaker": "Hagar",
+      "verse_range": "Gen 21:16",
+      "line": "Let me not look on the death of the child.",
+      "in_rewrite": "reported (as resolve)",
+      "rewrite_form": "Section 3: 'she put the child under a bush and sat down a bowshot away, so she would not watch him die, and wept aloud.' Her resolve is narration; her weeping is the scene's narrated sound."
+    },
+    {
+      "speaker": "the angel of God",
+      "verse_range": "Gen 21:17-18",
+      "line": "What troubles you, Hagar? Do not be afraid, for God has heard the voice of the boy where he is. Up! Lift up the boy, and hold him fast with your hand, for I will make him into a great nation.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3: 'What is wrong, Hagar? Do not fear - God has heard the voice of the boy where he is. Lift him up and hold him fast: I will make him into a great nation.'"
+    },
+    {
+      "speaker": "Abimelech",
+      "verse_range": "Gen 21:22-23",
+      "line": "God is with you in all that you do. Now therefore swear to me here by God that you will not deal falsely with me or with my descendants or with my posterity.",
+      "in_rewrite": "partly quoted",
+      "rewrite_form": "Section 3 quotes the opening ('God is with you in everything you do') and reports the oath request."
+    },
+    {
+      "speaker": "Abraham / Abimelech (the well)",
+      "verse_range": "Gen 21:25-26",
+      "line": "Abraham's reproof over the seized well; Abimelech: 'I do not know who has done this thing. You did not tell me, and I have not heard of it until today.'",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3: 'Abraham swore, and raised the matter of a well Abimelech's servants had seized - Abimelech said he had not known, and had not been told.'"
+    },
+    {
+      "speaker": "God",
+      "verse_range": "Gen 22:2",
+      "line": "Take your son, your only son Isaac, whom you love, and go to the land of Moriah, and offer him there as a burnt offering on one of the mountains of which I shall tell you.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3."
+    },
+    {
+      "speaker": "Abraham",
+      "verse_range": "Gen 22:5",
+      "line": "Stay here with the donkey; I and the boy will go over there and worship and come again to you.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3 - and NOT glossed there or here (section 4)."
+    },
+    {
+      "speaker": "Isaac",
+      "verse_range": "Gen 22:7",
+      "line": "My father! Behold, the fire and the wood, but where is the lamb for a burnt offering?",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3: 'My father - here are the fire and the wood, but where is the lamb for a burnt offering?' Isaac's only speech in the unit."
+    },
+    {
+      "speaker": "Abraham",
+      "verse_range": "Gen 22:8",
+      "line": "God will provide for himself the lamb for a burnt offering, my son.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3 ('God will provide for himself the lamb, my son') - and NOT glossed (section 4)."
+    },
+    {
+      "speaker": "the angel of the LORD",
+      "verse_range": "Gen 22:11-12",
+      "line": "Abraham, Abraham! Do not lay your hand on the boy or do anything to him, for now I know that you fear God, seeing you have not withheld your son, your only son, from me.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3."
+    },
+    {
+      "speaker": "the angel of the LORD (second call)",
+      "verse_range": "Gen 22:15-18",
+      "line": "By myself I have sworn, declares the LORD, because you have done this and have not withheld your son, your only son, I will surely bless you, and I will surely multiply your offspring as the stars of heaven and as the sand on the seashore. And your offspring shall possess the gate of his enemies, and in your offspring shall all the nations of the earth be blessed, because you have obeyed my voice.",
+      "in_rewrite": true,
+      "rewrite_form": "Quoted in section 3 in the rewrite's form ('By myself I have sworn, says the LORD: because you have done this, and have not withheld your son, your only son, I will surely bless you and multiply your offspring like the stars of heaven and the sand of the seashore...'). Script dialogue uses section 3's wording."
+    },
+    {
+      "speaker": "the Hittites",
+      "verse_range": "Gen 23:6",
+      "line": "Hear us, my lord; you are a prince of God among us. In the choicest of our tombs bury your dead. None of us will withhold from you his tomb to hinder you from burying your dead.",
+      "in_rewrite": "reported with a quoted fragment",
+      "rewrite_form": "Section 3: 'They honored him - \"You are a prince of God among us\" - and offered the choicest of their tombs.'"
+    },
+    {
+      "speaker": "Abraham (the burial requests)",
+      "verse_range": "Gen 23:4, 8-9",
+      "line": "'I am a sojourner and foreigner among you; give me property among you for a burying place' and the request for Machpelah at full price.",
+      "in_rewrite": "reported",
+      "rewrite_form": "Section 3 reports both requests ('calling himself a stranger and foreigner among them, he asked the Hittites for a place to bury his dead... Abraham asked instead to buy the cave of Machpelah from Ephron, at full price')."
+    },
+    {
+      "speaker": "Ephron",
+      "verse_range": "Gen 23:11, 14-15",
+      "line": "No, my lord, hear me: I give you the field, and I give you the cave that is in it... My lord, listen to me: a piece of land worth four hundred shekels of silver, what is that between you and me? Bury your dead.",
+      "in_rewrite": "reported with a quoted fragment",
+      "rewrite_form": "Section 3: 'Ephron offered the field and the cave as a gift, naming in the same breath what the land was worth: four hundred shekels of silver - \"what is that between you and me?\" Abraham understood, and weighed out the four hundred shekels...'"
+    }
+  ],
+  "rewrite": "From Gerar, Abraham again said of Sarah, \"She is my sister,\" and King Abimelech took her. God came to Abimelech in a dream and told him he was a dead man: the woman was a wife. Abimelech protested that he had not touched her, that both of them had called her a sister, and that his heart and hands were innocent. God agreed - it was God who had kept him from sinning, and had not let him touch her - and told him to restore her to the prophet Abraham, who would pray for him, so he would live. Abimelech confronted Abraham in the morning. Abraham said he had thought there was no fear of God in that place and he would be killed for his wife; and besides, she really was his sister - his father's daughter, though not his mother's - and ever since their wandering they had kept an agreement that everywhere she would call him her brother. Abimelech returned Sarah with gifts, land to live in, and a thousand pieces of silver as her vindication. Abraham prayed, and God healed Abimelech's household, whose wombs had been closed because of Sarah.\n\nThen God did for Sarah what he had promised. She conceived, and bore Abraham a son in his old age, at the time God had spoken of. Abraham named him Isaac and circumcised him at eight days old, as God had commanded. Abraham was a hundred years old. Sarah said, \"God has made laughter for me; everyone who hears will laugh over me. Who would have said Abraham would have a child nursed by Sarah? Yet I have borne him a son in his old age.\"\n\nIsaac grew, and on the day he was weaned Abraham made a great feast. But Sarah saw the son of Hagar the Egyptian laughing, and she said to Abraham: \"Cast out this slave woman with her son. The son of this slave woman will not be heir with my son Isaac.\" It grieved Abraham deeply, because of his son. But God told him not to be displeased: \"Whatever Sarah says, listen to her, for through Isaac your offspring will be named. And I will also make a nation of the slave woman's son, because he is your offspring.\" Early in the morning Abraham gave Hagar bread and a skin of water, set the child in her care, and sent her away into the wilderness of Beersheba.\n\nWhen the water was gone, she put the child under a bush and sat down a bowshot away, so she would not watch him die, and wept aloud. God heard the voice of the boy. The angel of God called to Hagar from heaven: \"What is wrong, Hagar? Do not fear - God has heard the voice of the boy where he is. Lift him up and hold him fast: I will make him into a great nation.\" Then God opened her eyes, and she saw a well of water. She filled the skin and gave the boy a drink. God was with the boy as he grew up in the wilderness of Paran; he became an archer, and his mother got him a wife from Egypt.\n\nAbimelech came to Abraham with his army commander and said, \"God is with you in everything you do,\" and asked for an oath of honest dealing between their descendants. Abraham swore, and raised the matter of a well Abimelech's servants had seized - Abimelech said he had not known, and had not been told. They made a covenant there; Abraham set apart seven ewe lambs as witness that he had dug the well, and the place was called Beersheba, the well of the oath. Abraham planted a tamarisk tree there and called on the name of the LORD, the Everlasting God.\n\nAfter these things, God tested Abraham. \"Take your son, your only son Isaac, whom you love, and go to the land of Moriah, and offer him as a burnt offering on a mountain I will tell you.\" Abraham rose early, saddled his donkey, cut the wood, and set out with Isaac and two young men. On the third day he saw the place from far off and told the young men: \"Stay here with the donkey. I and the boy will go over there and worship, and come again to you.\" He laid the wood on Isaac's shoulders and carried the fire and the knife himself. Isaac said, \"My father - here are the fire and the wood, but where is the lamb for a burnt offering?\" Abraham answered, \"God will provide for himself the lamb, my son.\" And the two of them went on together.\n\nAt the place God had told him, Abraham built an altar, arranged the wood, bound Isaac, and laid him on the altar on top of the wood. He reached out his hand and took the knife to slaughter his son. Then the angel of the LORD called to him from heaven - \"Abraham! Abraham!\" - \"Do not lay your hand on the boy or do anything to him. Now I know that you fear God, since you have not withheld your son, your only son, from me.\" Abraham looked up and saw a ram caught in a thicket by its horns. He offered it as a burnt offering instead of his son, and called the place \"The LORD will provide.\"\n\nThe angel called a second time: \"By myself I have sworn, says the LORD: because you have done this, and have not withheld your son, your only son, I will surely bless you and multiply your offspring like the stars of heaven and the sand of the seashore. Your offspring will possess the gate of their enemies, and through your offspring all the nations of the earth will be blessed, because you have obeyed my voice.\" Abraham returned to his young men and they went together to Beersheba.\n\nWord came that his brother Nahor had children too - among them Bethuel, the father of Rebekah.\n\nSarah lived 127 years, and died at Hebron in the land of Canaan. Abraham mourned and wept for her. Then, calling himself a stranger and foreigner among them, he asked the Hittites for a place to bury his dead. They honored him - \"You are a prince of God among us\" - and offered the choicest of their tombs. Abraham asked instead to buy the cave of Machpelah from Ephron, at full price. In front of everyone at the city gate, Ephron offered the field and the cave as a gift, naming in the same breath what the land was worth: four hundred shekels of silver - \"what is that between you and me?\" Abraham understood, and weighed out the four hundred shekels, current money, before the witnesses. The field, its cave, and all its trees became Abraham's possession. And Abraham buried Sarah in the cave of Machpelah. The first piece of the promised land that was legally his was a burial cave.",
+  "tensions": [
+    {
+      "name": "Wife-sister, second telling (ch. 20 against ch. 12)",
+      "note": "In Egypt the arrangement was improvised from fear; in Gerar it is a standing pact 'at every place,' and Sarah is revealed to be Abraham's half-sister (20:12) - a fact ch. 12 never gave. Abimelech, unlike Pharaoh, is addressed by God directly, vindicated in his innocence by God himself, and healed through Abraham's prayer. The two tellings do not carry the same moral weight, and a third (Isaac and Rebekah, ch. 26) is still coming. All three stay as written - this telling's facts are THIS episode's own material (the S1E8 ruling's forward log, discharged here).",
+      "source": "books/genesis/10-isaac-born-and-bound.md section 4"
+    },
+    {
+      "name": "'Your only son' (22:2)",
+      "note": "Ishmael is alive, blessed, and Abraham's son - and God in ch. 21 himself promised to make a nation of him 'because he is your offspring.' In ch. 22 Isaac is 'your son, your only son.' The phrase is recorded exactly; readings that resolve it (only son of Sarah, only son of the covenant, only son still in the household) are readings, and are logged as such - the episode speaks the phrase as written and resolves nothing.",
+      "source": "books/genesis/10-isaac-born-and-bound.md section 4"
+    },
+    {
+      "name": "Ishmael's age in ch. 21",
+      "note": "By the book's own chronology Ishmael is about sixteen when Isaac is weaned - yet the scene speaks of him as a child set under Hagar's charge, cast under a bush, and lifted up. The tension between the genealogy arithmetic and the scene's presentation is kept, not edited away in either direction: the episode stages the scene as the scene presents it and states no age for Ishmael in it.",
+      "source": "books/genesis/10-isaac-born-and-bound.md section 4"
+    },
+    {
+      "name": "'Laughing' (21:9)",
+      "note": "The verb used of Ishmael is the root of Isaac's own name (metzahek). Whether it means playing, mocking, or something more pointed is genuinely disputed in the text's reception (Galatians 4:29 reads it as persecution). Sarah's demand follows it immediately; the reduction records the word and the demand without choosing the sense - the episode does the same: the scene is narrated, the sense unchosen, the Galatians reading left to its own episode.",
+      "source": "books/genesis/10-isaac-born-and-bound.md section 4"
+    },
+    {
+      "name": "The test the reader knows about (22:1)",
+      "note": "The narrator tells the reader 'God tested Abraham' before the command. Abraham is never told it was a test, before or after. The information asymmetry is part of the passage's structure and is preserved in the rewrite's ordering - the audience may be told what the narrator tells it; Abraham in-scene is never shown knowing, expecting, or being told.",
+      "source": "books/genesis/10-isaac-born-and-bound.md section 4"
+    },
+    {
+      "name": "Abraham's two statements on the way up (22:5, 22:8)",
+      "note": "'We will come again to you' (plural) and 'God will provide for himself the lamb' can be read as faith, as evasion for Isaac's benefit, or as words whose meaning Abraham does not yet know. The text does not say. Both are quoted in section 3, neither is glossed - the episode quotes both and glosses neither, in narration, beat framing, or packaging.",
+      "source": "books/genesis/10-isaac-born-and-bound.md section 4"
+    },
+    {
+      "name": "Isaac does not speak after the mountain, and his return is not narrated",
+      "note": "Abraham returns 'to his young men' and goes to Beersheba (22:19); Isaac is next seen at 24:62, coming from Beer Lahai Roi - Hagar's well (Unit 9). Genesis does not narrate Isaac and Abraham speaking again. The gap is recorded, not filled: no descent, no reunion dialogue, no staged aftermath between them.",
+      "source": "books/genesis/10-isaac-born-and-bound.md section 4"
+    },
+    {
+      "name": "The binding against the promises",
+      "note": "The command (22:2) stands against the promise that through Isaac the offspring would be named (21:12) and against everything the covenant was built on - and Abraham raises no argument, unlike his bargaining for Sodom (Unit 9) and his objection at 15:2. The silence is the text's; later traditions (Jewish, Christian, Muslim - which also divide over which son was bound) fill it differently. Logged as reception, not text: the episode stages the silence and imports no tradition's filling of it.",
+      "source": "books/genesis/10-isaac-born-and-bound.md section 4"
+    }
+  ],
+  "fidelity_flags": [
+    "THE KNOWLEDGE ASYMMETRY AT MORIAH IS STRUCTURAL: the narrator tells the READER 'God tested Abraham' (22:1) before the command; Abraham is never told, before or after, and Isaac is told nothing at all. Bibley may carry the narrator's frame to the audience (it is section 3's own opening: 'After these things, God tested Abraham'); Abraham in-scene must never be shown knowing, half-knowing, or being reassured - and no wink, aside, or staging choice may hand him the frame. His silence on the way up (no Sodom-style bargaining, no 15:2-style objection) is the text's and is kept.",
+    "ISAAC'S SPEECH IS ONE QUESTION: 'My father - here are the fire and the wood, but where is the lamb for a burnt offering?' (22:7, section-3 quoted). He speaks no other line in the unit - not at the binding, not after. His return from the mountain is NOT NARRATED (22:19 names Abraham and the young men only), and Genesis never narrates father and son speaking again: no descent scene, no reconciliation, no staged aftermath between them, in episode or packaging.",
+    "ABRAHAM'S TWO STATEMENTS ARE QUOTED AND UNGLOSSED: 'we will come again to you' (22:5) and 'God will provide for himself the lamb, my son' (22:8) stand in section 3 without interpretation - faith, evasion, and unknowing all left open. Neither the narration nor Bibley nor the beat assigns Abraham a motive or a belief-state for them.",
+    "'YOUR ONLY SON' IS SPOKEN EXACTLY (22:2, and again in the angel's mouth, 22:12, 16) with Ishmael alive and blessed on the record of the same unit (21:13). No softening ('your only son by Sarah'), no resolution staged; the resolving readings are section-4 data for the beat, labeled as readings.",
+    "ISHMAEL IN CH. 21: SPEAKS NO LINE. The text says GOD HEARD THE VOICE OF THE BOY while the only narrated sound is Hagar's weeping - staged exactly so: the hearing is credited as the text credits it, and no cry, call, or line is invented for the boy. His age is stated NOWHERE in the episode's Scene 2: the chronology's ~sixteen and the scene's child-presentation are both on the record (the tension is beat data); the staging follows the scene's presentation without asserting an age either way.",
+    "'LAUGHING' (21:9) KEEPS ITS SENSE UNCHOSEN: Ishmael is seen 'laughing' - the Isaac-word - and Sarah's demand follows. Playing, mocking, and Galatians' persecution reading are all logged; the episode narrates the word and the demand and chooses none, in scene or beat. Sarah's own laughter speech (21:6-7) and her demand (21:10) are section-3 quoted and staged as speech in section 3's wordings.",
+    "THE WIFE-SISTER TELLINGS ARE NOT MERGED: Gerar's facts are this episode's own - the standing pact, the half-sister fact (20:12) arriving HERE and not retrofitted into S1E8, Abimelech vindicated by God himself and healed through Abraham's prayer (against Pharaoh's unanswered rebuke and unexplained plagues). Sarah in ch. 20 speaks no direct line (her 'He is my brother' is reported inside the dream defense); her ch. 21 speeches are hers and quoted.",
+    "BEERSHEBA'S DOUBLE MEANING: 'well of seven' and 'well of the oath' both stand in the text (21:31); section 3's narration uses 'the well of the oath' - the episode's narration follows section 3, and the seven-lambs witness beat keeps the other meaning on the record without forcing both into the narration.",
+    "NO NEW PRIMITIVES, NO CARDS: this unit adds none (section 5) - Test (22:1) and Provide (22:8, 14) are CANDIDATES ONLY, held for later proof (Test waits on Exodus/Deuteronomy's pattern; Provide has been open since Gen 22 was reached - it is not carded here or retro-carded). Covenant's first human-human application (21:27) and Heal's household application (20:17) are applications of existing primitives, noted in narration terms only."
+  ],
+  "registry_snapshot": {
+    "registry_file": "docs/PRIMITIVES.md",
+    "card_primitives": [],
+    "primitives_used": [
+      "God",
+      "Angel",
+      "Human",
+      "King",
+      "Speak",
+      "Judge",
+      "Heal",
+      "ParentOf",
+      "Sign",
+      "ChosenBy",
+      "Exiled",
+      "Covenant",
+      "Altar",
+      "Sacrifice",
+      "Fear",
+      "WalksWith"
+    ],
+    "candidates_in_play": [
+      "Test (candidate only - Gen 22:1, narrator's voice, once; waits on Ex 15:25 / Deut 8's pattern)",
+      "Provide (candidate only - Gen 22:8, 14; held since Unit 1's Gen 22:8/14 note; expressed here through Sacrifice/Bless/intervention without remainder)",
+      "Renaming as covenant act (still open from Unit 9)"
+    ],
+    "unsettled_identities": []
+  }
+}
