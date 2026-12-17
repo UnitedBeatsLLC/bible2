@@ -27,4 +27,52 @@ proposed), one file per unit.
 | 4 | The first journey; the council at Jerusalem | Acts 13:1 – 15:35 | reduced + rewritten |
 | 5 | Philippi, Athens, Corinth, Ephesus | Acts 15:36 – 19:41 | reduced + rewritten |
 | 6 | The road to Jerusalem; the arrest; the hearings begin | Acts 20:1 – 23:35 | reduced + rewritten |
-| 7 | Caesarea; the voyage; Rome | Acts 24:1 – 28:31 | pending |
+| 7 | Caesarea; the voyage; Rome | Acts 24:1 – 28:31 | reduced + rewritten |
+
+## Book close
+
+Acts is complete: 7 units, the whole book reduced and
+rewritten. Luke's second volume kept its first volume's map as
+its plot — Jerusalem, Judea and Samaria, the end of the earth —
+and the reduction's through-line was the widening itself, each
+step taken by the person the previous step would have excluded:
+refugees preaching to Greeks at Antioch, a eunuch carrying the
+gospel to Africa unescorted, a persecutor carrying it to kings,
+a centurion's household receiving the Spirit mid-sermon, a
+businesswoman's house becoming Europe's base. The book's heavy
+primitives are Believe and Forgive in their mission forms —
+forgiveness of sins proclaimed as the sermons' landing in
+Jerusalem, Pisidian Antioch, and the Damascus commission alike,
+and Stephen's forgiveness prayer standing at the head of the
+whole expansion, answered from Luke's cross. Its refrains held
+the structure: the word increasing, the churches strengthened,
+the reports rendered one by one to Jerusalem. Its tensions were
+kept standing, as the canon keeps them: the seam with Luke 24,
+Timothy's circumcision beside the council's decree, the Spirit
+warning and constraining in the same chapters, Lysias's
+varnished letter, Agrippa's ambiguous courtesy, the three
+Damascus tellings side by side. And its famous non-ending is
+the close the book chose for itself: the trial unnarrated, the
+verdict unrecorded, the witness chained and the word
+unhindered — the last word an adverb. Registry: no additions;
+the registry stands at 27 beyond the seed set.
+
+For the show (book = season, unit = episode): the season of the
+widening. Standing lines: geography is the plot — each episode
+ends one map-ring further out than it began, and the refrains
+("the word of God increased") are the season's episode buttons,
+spoken by the narration, not invented for characters. Protected
+beats: the Ananias and Sapphira judgment is played at the text's
+own severity, unsoftened and unexplained beyond Peter's words;
+James's death gets its two verses' weight — brief, unmourned on
+screen, its brevity the point; the breach between Paul and
+Barnabas is never reconciled on screen, because the text never
+reconciles it — both men keep working, and the camera does not
+choose; Rhoda leaves Peter knocking for exactly as long as the
+text leaves him; the shipwreck is staged as procedure (soundings,
+anchors, the meal) rather than spectacle, with the promise's
+arithmetic exact — all 276 brought safely to land. The season
+ends as the book ends: mid-sentence in history, the lodging in
+Rome, the door open, the chain on the wrist and the word
+unhindered — no verdict, no death scene, no curtain line
+invented to close what Luke left open.
