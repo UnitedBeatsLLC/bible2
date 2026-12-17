@@ -232,7 +232,10 @@ the longer ending logged in Unit 4 §4. Mark
 added no primitives. Luke opens: Units
 1–2 (Luke 1:1 – 8:56) are under
 `books/luke/`; Units 3–4 (Luke 9:1 – 18:30)
-follow; Unit 5 (Luke 18:31–21) is next.
+follow; Units 5–6 (Luke 18:31 – 24:53)
+complete the book, with the book close in
+that folder's index. Luke added no
+primitives. John is next.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
 full thing and then do the quran why not" — sets the full canon as
