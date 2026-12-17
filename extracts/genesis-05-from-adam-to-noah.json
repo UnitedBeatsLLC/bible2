@@ -1,0 +1,244 @@
+{
+  "book": "genesis",
+  "book_title": "Genesis",
+  "extract_version": 1,
+  "unit": 5,
+  "unit_title": "From Adam to Noah",
+  "season": 1,
+  "source_file": "books/genesis/05-from-adam-to-noah.md",
+  "source_range": "Gen 5:1-32",
+  "format_note": "A genealogy chapter: one repeated pattern, two breaks in it. The unit file reduces it as the pattern (a ten-name table) plus the two breaks, and section 3's rewrite COMPRESSES the pattern ('Then the pattern repeats, father to son... in the same words every time: and he died') rather than expanding each name into incident. Scenes below follow that structure: the pattern, Break 1 (Enoch), the pattern resumed with Break 2 (Lamech's word over Noah). The full table is included as data. There is exactly ONE speech in the whole unit (Lamech, 5:29); the dialogue_inventory has one entry, and Enoch - the unit's center - speaks no line.",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "The pattern: the generations of Adam",
+      "verse_range": "Gen 5:1-20",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "The frame: this is the book of the generations of Adam. When God created man, he made him in the likeness of God; male and female he created them, and he blessed them (Unit 1's wording recalled).",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Human"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Adam fathers Seth at 130 - Seth 'in his own likeness' (5:3; God's likeness at 5:1-2 and Adam's likeness at 5:3 stand side by side, both kept). Adam lives 800 more years, fathers other sons and daughters, dies at 930.",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf",
+            "Die"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "The formula repeats, father to son, in the same words: Seth fathers Enosh, dies at 912. Enosh fathers Kenan, dies at 905. Kenan fathers Mahalalel, dies at 910. Mahalalel fathers Jared, dies at 895. Jared fathers Enoch, dies at 962. Each: named son at a stated age, other sons and daughters, a stated total - 'and he died.'",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf",
+            "Die"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "Break 1 - Enoch: the death that is not there",
+      "verse_range": "Gen 5:21-24",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Enoch fathers Methuselah at 65, then walks with God 300 years, fathering other sons and daughters. 'Walked with God' is stated twice (5:22, 5:24) - the unit's new Relation primitive.",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf",
+            "WalksWith",
+            "God"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "The pattern's death beat is REPLACED, not fulfilled: 'Enoch was not, for God took him.' No death, no burial, no explanation inside Genesis. His total, 365, is the shortest in the list. Enoch speaks no line.",
+          "dialogue": [],
+          "primitives": [
+            "God",
+            "Human"
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "The pattern resumes; Break 2 - Lamech's word over Noah",
+      "verse_range": "Gen 5:25-32",
+      "beats": [
+        {
+          "beat": 1,
+          "text": "Methuselah fathers Lamech at 187 and dies at 969 - the longest lifespan in the record.",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf",
+            "Die"
+          ]
+        },
+        {
+          "beat": 2,
+          "text": "Lamech (of Seth's line - a DIFFERENT Lamech from Cain's line in Unit 4, and this line's Enoch is likewise a different man from Cain's son Enoch) fathers Noah at 182 and names him with a hope spoken aloud: out of the ground the LORD has cursed, this one shall bring relief from work and from the painful toil of hands. The genealogy is carrying a promise, pointing back to Unit 3's cursed ground and forward to Unit 6. Lamech dies at 777.",
+          "dialogue": [
+            {
+              "speaker": "Lamech",
+              "line": "Out of the ground that the LORD has cursed, this one shall bring us relief from our work and from the painful toil of our hands."
+            }
+          ],
+          "primitives": [
+            "ParentOf",
+            "Speak",
+            "Bless",
+            "Die"
+          ]
+        },
+        {
+          "beat": 3,
+          "text": "Noah is 500 when he fathers Shem, Ham, and Japheth. The unit ends there - Noah's own death is not in this chapter (it is recorded at Gen 9:29, Unit 6).",
+          "dialogue": [],
+          "primitives": [
+            "ParentOf",
+            "Human"
+          ]
+        }
+      ]
+    }
+  ],
+  "genealogy": [
+    {
+      "name": "Adam",
+      "age_at_named_son": 130,
+      "named_son": "Seth",
+      "total_years": 930
+    },
+    {
+      "name": "Seth",
+      "age_at_named_son": 105,
+      "named_son": "Enosh",
+      "total_years": 912
+    },
+    {
+      "name": "Enosh",
+      "age_at_named_son": 90,
+      "named_son": "Kenan",
+      "total_years": 905
+    },
+    {
+      "name": "Kenan",
+      "age_at_named_son": 70,
+      "named_son": "Mahalalel",
+      "total_years": 910
+    },
+    {
+      "name": "Mahalalel",
+      "age_at_named_son": 65,
+      "named_son": "Jared",
+      "total_years": 895
+    },
+    {
+      "name": "Jared",
+      "age_at_named_son": 162,
+      "named_son": "Enoch",
+      "total_years": 962
+    },
+    {
+      "name": "Enoch",
+      "age_at_named_son": 65,
+      "named_son": "Methuselah",
+      "total_years": 365,
+      "note": "no death recorded - 'he was not, for God took him'"
+    },
+    {
+      "name": "Methuselah",
+      "age_at_named_son": 187,
+      "named_son": "Lamech",
+      "total_years": 969,
+      "note": "longest lifespan in the list"
+    },
+    {
+      "name": "Lamech",
+      "age_at_named_son": 182,
+      "named_son": "Noah",
+      "total_years": 777,
+      "note": "Seth's-line Lamech, not Cain's-line Lamech (Unit 4)"
+    },
+    {
+      "name": "Noah",
+      "age_at_named_son": 500,
+      "named_son": "Shem, Ham, and Japheth",
+      "total_years": null,
+      "note": "death recorded at Gen 9:29 (950), Unit 6"
+    }
+  ],
+  "dialogue_inventory": [
+    {
+      "speaker": "Lamech",
+      "verse_range": "Gen 5:29",
+      "line": "Out of the ground that the LORD has cursed, this one shall bring us relief from our work and from the painful toil of our hands.",
+      "in_rewrite": "reported with content quoted",
+      "rewrite_form": "Section 3 frames it as reported speech and gives its content in direct form: 'Methuselah's son Lamech... fathered Noah, and named him with a hope spoken out loud: this one will bring us relief from our work and from the painful toil of our hands, out of the ground the LORD has cursed.' If staged as Lamech's spoken line, use section 3's content wording (this one will bring us relief... out of the ground the LORD has cursed), not a fresh expansion toward the ESV line. It is the unit's ONLY speech; no other character - including Enoch and Noah - speaks in this unit, and no speech is to be invented for any of them."
+    }
+  ],
+  "rewrite": "This is the written account of Adam's family line. When God created human beings, he made them in his own likeness, male and female, and blessed them.\n\nAdam was 130 years old when he had a son in his own likeness, Seth. After that Adam lived 800 more years, had other sons and daughters, and died at 930.\n\nThen the pattern repeats, father to son, down the line: Seth fathers Enosh and dies at 912. Enosh fathers Kenan, dies at 905. Kenan fathers Mahalalel, dies at 910. Mahalalel fathers Jared, dies at 895. Jared fathers Enoch, dies at 962. Each one lives centuries, has sons and daughters, and dies - and the record says so in the same words every time: and he died.\n\nExcept Enoch. Enoch walked with God. After he fathered Methuselah he walked with God 300 years - and then he was not, because God took him. He is the only man in the list with no death, and at 365 years the shortest life in it.\n\nMethuselah, his son, lived longer than anyone in the record: 969 years. Methuselah's son Lamech - a different Lamech from Cain's line in Unit 4 - fathered Noah, and named him with a hope spoken out loud: this one will bring us relief from our work and from the painful toil of our hands, out of the ground the LORD has cursed.\n\nNoah was 500 years old when he fathered Shem, Ham, and Japheth.",
+  "tensions": [
+    {
+      "name": "The ages, and their variance across traditions",
+      "note": "Lifespans of 900+ years are stated as plain record in the same formula as everything else in the chapter; the text gives no explanation. The numbers differ between the ancient textual traditions (Hebrew, Samaritan, and Greek give different ages for several names, including whether Methuselah outlives the flood). The extract's table carries the Hebrew-text figures the unit file uses; the variance is data, not an error to be quietly corrected - the episode uses the file's figures and does not harmonize the traditions.",
+      "source": "books/genesis/05-from-adam-to-noah.md section 4"
+    },
+    {
+      "name": "Two Lamechs, two Enochs",
+      "note": "Cain's line (Unit 4) and Seth's line (this unit) share names - Enoch and Lamech appear in both, as different men. The similarity of the two lists is itself data about how the traditions relate; the lines are kept separate, as the text keeps them. S1E4's Lamech (the song of vengeance) is NOT this unit's Lamech (the word of hope over Noah), and Cain's son Enoch is NOT the Enoch who walked with God.",
+      "source": "books/genesis/05-from-adam-to-noah.md section 4"
+    },
+    {
+      "name": "'God took him' - the gap is Genesis's own version",
+      "note": "What happened to Enoch is stated in five words ('he was not, for God took him') and never explained inside Genesis. Later texts expand it (Hebrews 11:5, for its own episode). Genesis's version is the missing death beat itself: the episode states the taking and the absence, and stages no explanation of the mechanism.",
+      "source": "books/genesis/05-from-adam-to-noah.md section 4"
+    },
+    {
+      "name": "Image passed down",
+      "note": "5:1-2 says humans are made in God's likeness; 5:3 says Seth is in Adam's likeness. Both statements stand side by side in the same passage; section 3 keeps both wordings rather than choosing one, and so does the episode.",
+      "source": "books/genesis/05-from-adam-to-noah.md section 4"
+    }
+  ],
+  "fidelity_flags": [
+    "ENOCH SPEAKS NO LINE - and is the unit's center. No invented dialogue or interiority for him. What the text gives is a relation (walked with God, stated twice) and an absence (no death beat). Stage the walking and the absence; do not stage an explanation of the taking - no ascension mechanics presented as textual. Genesis's gap is the content.",
+    "FORMAT: section 3 itself compresses the genealogy ('Then the pattern repeats, father to son... in the same words every time: and he died'). Draft to that compression: the repetition IS the form. Do not invent incident, dialogue, or biography for the named men beyond the file's beats - for nine of the ten, the text gives a name, two numbers, other sons and daughters, and a death, and nothing else. Inventing lives for them would be the one way to make this episode unfaithful.",
+    "THE FIGURES ARE THE HEBREW-TEXT FIGURES of the unit file's table (included in this extract). The cross-tradition variance is section-4 data for the Disagreement Beat, not a license to substitute other traditions' numbers in the narration.",
+    "TWO LAMECHS / TWO ENOCHS - NEVER MERGED: this unit's Lamech speaks a hope over Noah; Unit 4's Lamech sang vengeance. This unit's Enoch walked with God; Unit 4's Enoch was Cain's son, a city's name. Section 3 itself flags the difference ('a different Lamech from Cain's line in Unit 4') - the episode keeps the flag.",
+    "LAMECH'S SPEECH (5:29) is the unit's only speech and is a HOPE, not a fulfillment report: it points back to Unit 3's cursed ground and forward to Unit 6. Stage it as spoken hope over a newborn, in section 3's content wording - do not stage it as prophecy already vindicated, and do not extend it with invented lines for Lamech or anyone else.",
+    "NOAH'S DEATH IS NOT IN THIS UNIT (Gen 9:29, Unit 6): the episode does not close Noah's story. Likewise the frame's blessing (5:1-2) is narrated, not a staged divine speech - God speaks no line in this unit.",
+    "Card primitives designated by this extract: WalksWith (this unit's registry addition, Gen 5:22, 24 - proved again at Gen 6:9) and Die (the pattern's repeated beat, whose single absence is the unit's break). Take (God takes a person) is a CANDIDATE ONLY (Gen 5:24, single occurrence so far) - never carded or named as a primitive. The genealogy formula itself is a form, not a primitive, per section 5."
+  ],
+  "registry_snapshot": {
+    "registry_file": "docs/PRIMITIVES.md",
+    "card_primitives": [
+      "WalksWith",
+      "Die"
+    ],
+    "primitives_used": [
+      "God",
+      "Human",
+      "ParentOf",
+      "Die",
+      "WalksWith",
+      "Speak",
+      "Bless"
+    ],
+    "candidates_in_play": [
+      "Take (candidate only, Gen 5:24 - single occurrence so far; registry waits on a recurrence, e.g. Elijah at 2 Kings 2)"
+    ],
+    "unsettled_identities": [
+      "Enoch of Seth's line vs Enoch son of Cain (Unit 4) - different men, same name; kept separate",
+      "Lamech of Seth's line vs Lamech of Cain's line (Unit 4) - different men, same name; kept separate"
+    ]
+  }
+}
