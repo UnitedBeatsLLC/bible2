@@ -1,0 +1,6 @@
+# AGENTS.md
+
+## Skills (progressive disclosure — full text loads only when a task matches)
+
+- **canon-book-production-and-release** — Produce a canon book by book in locally committed batches verified blob byte-exact against the GitHub head, layering in enhancements like the trivia layer as they debut, then release the master summary as a titled "The Holier <Book>" edition at milestones. Proven on bible2: 50 books complete with Philippians closing Dec 17, 2026, and The Holier Bible v1 released at 49 books. Full text: HyperNexus /api/skills/read?name=canon-book-production-and-release (storage: skill-mining library, projects/bible2/canon-book-production-and-release/)
+- **cross-lane-script-fidelity-check** — Keep an adaptation honest across two lanes: the supply lane commits a structured JSON extract verified against the canonical GitHub head, the drafting lane writes from the extract only with no content invention, and a separate line-by-line fidelity check issues PASS or PASS with named corrections before state is reconciled. Proven on the Bibley Season 1 pipeline: 16 extracts, 16 drafts, 16 checks, all cleared Dec 16–17, 2026. Full text: HyperNexus /api/skills/read?name=cross-lane-script-fidelity-check (storage: skill-mining library, projects/bible2/cross-lane-script-fidelity-check/)
