@@ -3130,3 +3130,114 @@ beats: Euodia and Syntyche are pleaded with by name and given
 no invented reconciliation — the camera leaves them as the
 letter leaves them; "I can do all things" is never detached
 from its paragraph in any frame, caption, or card.
+
+## Colossians
+
+Colossians is complete: 3 units, the whole letter reduced
+and rewritten. The letter of the fullness held its
+architecture under the reduction without surrendering any of
+its tensions: the Christ hymn's dual "firstborn" left as
+written, the mystery defined as a person indwelling and not a
+technique, the "filling up" of Christ's afflictions kept in
+the body's grammar, the philosophy named by its effects and
+never by a doctrine the text does not supply, the fullness
+that dwells *bodily* answering the fullness the opponents were
+selling, the cross as both debt-cancelation and the powers'
+open shame, the shadow/calendar refused as a judgment seat,
+the wardrobe of put-off/put-on ending in "Christ is all, and in
+all," the household ordered inside its own proportions, the
+enslaved addressed as those serving Christ and owed an
+inheritance, the masters put under a Master, and the hand that
+closes the letter asking to be remembered in the prison.
+Believe stands in the letter as the faith by which the dead
+are raised with Christ (2:12) and the faith the readers
+continue in (1:23); Love as the bond that binds the wardrobe
+together (3:14). The letter's kept data include the
+"firstborn of all creation" fork (Unit 1 §4), the unnamed
+Colossian opponent (Unit 1 §4), the *stoicheia* doublet
+(Unit 2 §4), the "bodily" fullness (Unit 2 §4), the
+household code's one-verse-per-pair proportion and the
+slavery paragraph kept as written (Unit 3 §4), the Onesimus
+identification as TRADITION (Unit 3 §4), and the lost letter
+from Laodicea (Unit 3 §4). Registry: no additions; the
+registry stands at 27 additions beyond the seed set.
+
+## Trivia — Colossians
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such.*
+
+**Who wrote Colossians?** Judged pseudonymous by a large
+share of critical scholarship — vocabulary, Christology, and
+long verbal parallels with Ephesians. The defense is also
+substantial: the personal notices in 1:1 and 4:7–18 are hard
+to invent; the theology is continuous with Philippians 2 and
+1 Cor 8:6. SPLIT. The reduction does not adjudicate.
+
+**"The firstborn of all creation" (1:15).** Rank over
+creation (heir-title; cf. Ex 4:22) or the first creature in
+time (the Arian foothold). The hymn's own verbs cut against
+the second without naming it; the word is left as written,
+and its only other use here ("firstborn from the dead," 1:18)
+is about sequence. SPLIT.
+
+**"The fullness of deity dwells bodily" (2:9).** *Plērōma*
+is almost certainly the opponents' technical term for the
+emanations; the answer is a bathos — the fullness is *bodily*
+in one person. What *sōmatikōs* modifies (incarnation; church;
+"substantially") is SPLIT.
+
+**What is a *stoicheia*? (2:8, 2:20).** Elementary practice
+or cosmic power — or both. Gal 4:3, 9 argues pedagogical;
+2:15 argues cosmic. SPLIT.
+
+**Who were the Colossian opponents?** Never named, never
+quoted. Every reconstruction is built from the letter's
+negations. VERIFIED that the letter does not name them.
+
+**Does Colossians abolish the Sabbath? (2:16).** Forbid
+disparagement (Sabbatarian) or forbid imposition
+(mainstream)? The Greek is ambiguous. SPLIT.
+
+**"Filling up what is lacking in Christ's afflictions"
+(1:24).** Merit-treasury reading (Catholic) vs. the
+Christ-body's appointed measure (Protestant/modern). The
+purpose clause helps the second; the phrase is left raw.
+SPLIT.
+
+**The household codes and the slaves (3:22–4:1).** The
+institution is present; the rhetorical center is on the
+enslaved's dignity and inheritance; the master's sentence is
+one verse of justice under a Master. The text does not
+abolish slavery. The text does not baptize it. Both facts are
+the datum.
+
+**The Onesimus of 4:9.** Identified by tradition with
+Philemon's runaway; neither letter makes the equation.
+TRADITION.
+
+**The letter from Laodicea (4:16).** Ordered and unread.
+Candidates: Ephesians; a lost letter; Philemon. VERIFIED
+that it is ordered; the letter itself is lost or
+unidentified.
+
+**"Scythian" as the bottom of the scale (3:11).** The
+proverbial savage in the first-century ethnographic scale.
+The letter dissolves the scale by naming its bottom.
+VERIFIED as reception.
+
+For the show (book = season, unit = episode): the season of
+the fullness — three episodes, one of them built around a
+hymn the congregation receives rather than a lecture Paul
+delivers. Standing lines: the unnamed opponent is never
+invented; the cross is shown as both nail and open shame;
+the household code is presented inside its own proportions.
+Protected beats: "the firstborn of all creation" is spoken as
+written; the Onesimus identification is never asserted as
+fact; the letter from Laodicea is ordered and remains unread
+on screen. The season ends on the hand that writes "Remember
+my prison," and the grace.
