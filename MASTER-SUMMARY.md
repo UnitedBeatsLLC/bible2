@@ -3399,3 +3399,120 @@ argument against a date, not a date; "strong delusion"
 spoken as written; the mark is a hand writing. The season
 ends on the peace of the Lord of peace and the hand's own
 letterform.
+
+## 1 Timothy
+
+1 Timothy is complete: 3 units, the whole letter reduced and
+rewritten. The letter of the charge held its tensions under
+the reduction without surrendering any of them: the charge's
+grammar named as authority, the forbidden doctrine named by
+its output and its aim named as love from a pure heart, the
+law's own use named with its vice-list kept as written, the
+sinner's case inserted as the doctrine's own exhibit ("of
+whom I am the foremost"), the shipwreck named and two persons
+handed over with the purpose clause kept, prayer for all and
+for kings grounded in the one mediator and the ransom for
+all, the women's order and the letter's hardest sentence kept
+as written, the overseer and deacon lists set as a
+trustworthy saying, the mystery of godliness's six lines kept
+as written, the later times' apostasy and asceticism named
+and the created order defended as good, the servant's
+training given its age-blind charge, the widow list kept in
+its own terms, double honor set beside the courtroom standard
+for accusations, the slaves' charge and the contentment
+economics stated, the love of money kept in its own grammar,
+the man of God given a fight and the rich given a use for
+their riches, and the deposit named as something to guard
+beside a "knowledge" falsely so called. Believe stands in the
+letter as the faith of the sound doctrine and the good
+confession (1:4-5; 1:19; 6:12-13); Love as the aim of the
+charge itself (1:5) and one of the pursued things (6:11).
+The letter's kept data include the *arsenokoitai* fork,
+"handed over to Satan," the opponents' doctrine left unnamed,
+the authorship split, 2:12's prohibition and its ground,
+2:15's childbearing fork, 3:16's six lines and the
+"vindicated by the Spirit" fork, the office-structure
+comparison, 4:1's unnamed mechanism, 4:10's *malista* fork,
+the widow-list's own terms, 6:10's grammar against its
+reception, and 6:15-16's apophatic doxology. Registry: no
+additions; the registry stands at 27 additions beyond the
+seed set.
+
+## Trivia — 1 Timothy
+
+*Enhancement layer (added under Robert's Dec 17 order):
+VERIFIED / SPLIT / TRADITION labels.*
+
+**Is it Paul's?** The Pastorals judged pseudonymous by a
+large critical majority (vocabulary, style, ecclesiology,
+"faithful sayings"). Defense: personal notices hard to
+invent; genre-sensitive vocabulary; ecclesiology readable as
+late Paul. Strong consensus against; substantial minority
+defense. SPLIT.
+
+**"Men who practice homosexuality" (1:10).**
+*Arsenokoitai*/*malakoi* — rare compound, possibly coined
+from Lev 20:13 LXX. Rendered "sodomites," "homosexuals,"
+"men who have sex with men," "abusers of themselves with
+mankind," "sexual perverts." Range and application both
+argued. The letter's list is the law's targets under the
+law's lawful use. SPLIT.
+
+**"Handed over to Satan" (1:20).** Cf. 1 Cor 5:5.
+Excommunication, permitted affliction, or pedagogical exile
+("that they may learn not to blaspheme"). SPLIT.
+
+**"I do not permit a woman to teach or to exercise authority
+over a man" (2:12).** Complementarian (creation order) vs.
+egalitarian (local remedy); *authentein* range ("to dominate"
+vs. "to have authority"). Phoebe and Junia sit beside the
+prohibition unharmonized. SPLIT.
+
+**"She will be saved through childbearing" (2:15).** Safety
+in childbirth; through the Childbearing (Christ —
+patristic); or eschatological salvation conditioned on the
+named virtues. Pronoun shifts singular to plural. SPLIT.
+
+**"The mystery of godliness" (3:16).** Hymn (like Phil 2),
+baptismal creed, or Pauline summary; "vindicated by the
+Spirit" compared to Rom 1:3-4. Six lines kept as written.
+SPLIT.
+
+**"Teachings of demons" (4:1).** Literal satanic origin;
+rhetorical attribution; first-century spiritual-powers
+idiom. Mechanism unexplained. SPLIT.
+
+**"Savior of all people, especially of those who believe"
+(4:10).** *Malista* = "above all" vs. "namely." Both halves
+kept in one sentence. SPLIT.
+
+**The widow list (5:3-16).** Order of widows, deaconess
+question, remarriage. First-century household economy, not
+canon law. VERIFIED as the letter's list; application is
+reception.
+
+**"The love of money is a root of all kinds of evils"
+(6:10).** Most quoted and most misquoted ("money is the root
+of all evil"). The letter's grammar: "the love of money,"
+"a root of all kinds of evils" — not money itself, not all
+evils. VERIFIED as written; the shortening is reception.
+
+**"The blessed and only Sovereign… unapproachable light"
+(6:15-16).** Apophatic doxology used in both directions
+(divine transcendence vs. the letter's philosophical idiom).
+Kept as written. SPLIT.
+
+For the show (book = season, unit = episode): the season of
+the charge — three episodes, one of them built around a
+household's offices and the letter's hardest sentence.
+Standing lines: the sinner's case spoken by the sinner
+himself and never softened; the law's vice-list kept as
+written; the women's prohibition and the childbearing
+sentence spoken as written and never resolved on screen; the
+six lines of the mystery of godliness spoken as written; "the
+love of money" said in its own grammar and never in the
+shortened form; the deposit guarded on screen. Protected
+beats: 2:12-15 staged as written with both readings logged
+and never adjudicated; 4:10's two halves in one sentence;
+6:10 never shortened. The season ends on the guard of the
+deposit and "Grace be with you."

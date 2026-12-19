@@ -74,8 +74,8 @@ Dec 18 22:41 FINAL). Transition order: catch up → sync merge → builder loop.
 
 ### Next cycle
 
-- Continue canon: **1 Timothy** (then 2 Timothy, Titus,
-  Philemon, Hebrews, Catholic Epistles, Revelation) — 14 books remain.
+- Continue canon: **2 Timothy** (then Titus,
+  Philemon, Hebrews, Catholic Epistles, Revelation) — 12 books remain.
 - Tier 3 warm slice: `work/unit-11` remains named and parked; Quran
   phase still held for Robert's three design rulings
   (`docs/ROADMAP.md`).
@@ -99,4 +99,15 @@ Dec 18 22:41 FINAL). Transition order: catch up → sync merge → builder loop.
 - **Closed 2 Thessalonians** (2 units + close + trivia + show
   notes); compiled into `MASTER-SUMMARY.md`.
 - Registry: no additions; stands at 27 beyond the seed set.
+- Open items unchanged (prompt hash, Philippians 29, unit-11).
+
+---
+
+## Loop tick — Batch 156 (1 Timothy)
+
+- Git: clean, up to date before work.
+- **Closed 1 Timothy** (3 units + close + trivia + show
+  notes); compiled into `MASTER-SUMMARY.md`.
+- Registry: no additions; stands at 27 beyond the seed set.
+- Canon: 54 books complete (39 OT + 15 NT); 12 NT remain.
 - Open items unchanged (prompt hash, Philippians 29, unit-11).
