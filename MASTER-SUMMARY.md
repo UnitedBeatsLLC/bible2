@@ -3241,3 +3241,86 @@ written; the Onesimus identification is never asserted as
 fact; the letter from Laodicea is ordered and remains unread
 on screen. The season ends on the hand that writes "Remember
 my prison," and the grace.
+
+## 1 Thessalonians
+
+1 Thessalonians is complete: 3 units, the whole letter
+reduced and rewritten. The letter of the young church held
+its paradoxes under the reduction without surrendering any
+of them: the election argued from the gospel's power and not
+from performance, the apostolic method named as nurse and
+father and night-and-day labor, the word received as the word
+of God and still at work, the separation grief named as Satan
+and answered with a congregation as the apostle's crown, the
+affliction announced before it came, the report that brings
+the apostle back to life, the prayer running from love's
+abundance to the parousia's verdict, the grief-without-hope
+prohibited and then answered with an order of resurrection,
+the day of the Lord named and its timing refused, the light's
+children given armor and not a calendar, and the closing
+triad of joy, prayer, and thanks set as the will of God in
+Christ Jesus. Believe stands in the letter as the faith by
+which the dead are raised and the living stand fast (3:2;
+3:8; 4:14); Love as the taught-by-God practice already
+running through Macedonia (4:9) and the prayer's first
+petition (3:12). The letter's kept data include the "wrath
+has come upon them at last" fork (Unit 1 §4), the unnamed
+Satanic hindrance (Unit 2 §4), the caught-up sequence
+without a timeline (Unit 3 §4), the awake/asleep doublet
+(Unit 3 §4), the Spirit-charge's underdetermination
+(Unit 3 §4), and the trichotomy's fork (Unit 3 §4).
+Registry: no additions; the registry stands at 27 additions
+beyond the seed set.
+
+## Trivia — 1 Thessalonians
+
+*Enhancement layer (added under Robert's Dec 17 order):
+VERIFIED / SPLIT / TRADITION labels. The trivia reports
+what people have argued the text says; it never rewrites
+what the text says.*
+
+**"Wrath has come upon them at last" (2:16b).** Antecedent
+and *eis telos* both disputed: Jerusalem 70 CE; ongoing
+hardening; eschatological wrath begun; "completely." The
+letter names "the Jews who killed both the Lord Jesus and
+the prophets" as the previous clause's subject. Neither
+expanded nor softened. SPLIT.
+
+**Who are "the Jews" in 2:14–16?** Hellenistic polemic;
+local synagogue authorities (Acts 17); Christian-Jewish
+opponents. Left untranslated in force; "your own
+countrymen" and "the Jews" are parallel, not identical.
+SPLIT.
+
+**The Rapture (4:13–18).** *Eis apantēsin* as the dignitary
+reception (escort *in*) or the cloud-ascending departure
+(*up*). The letter says "always with the Lord" and does not
+say where the meeting goes. SPLIT. Sequence kept; no
+timeline extracted.
+
+**"The dead in Christ will rise first" (4:16).** Two-stage
+resurrection or pastoral ordering. SPLIT.
+
+**"Asleep" (5:10).** Death or sloth. SPLIT.
+
+**"Do not quench the Spirit" (5:19–20).** Charge kept;
+scope underdetermined. VERIFIED as the charge.
+
+**"Spirit and soul and body" (5:23).** Trichotomy vs.
+dichotomy. Pastoral benediction, not anthropology. SPLIT.
+
+**Place in the canon.** Widely regarded as the earliest
+surviving Christian document (early 50s CE). Consensus,
+not a manuscript fact. VERIFIED as consensus.
+
+For the show (book = season, unit = episode): the season of
+the young church. Standing lines: the gospel arrives in
+affliction with joy; the apostle's method is night-and-day
+labor and a nurse's care; "wrath has come upon them at last"
+is spoken as written and never as a general claim about a
+people. Protected beats: the dead-in-Christ paragraph gets
+its own episode weight and is never extracted into a
+timeline chart; the Rapture sequence is staged as comfort
+for mourners; "a holy kiss" is spoken and its form is not
+resolved. The season ends on the triune grace and the
+letter read aloud to the whole assembly.
