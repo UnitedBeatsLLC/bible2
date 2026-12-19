@@ -3324,3 +3324,78 @@ timeline chart; the Rapture sequence is staged as comfort
 for mourners; "a holy kiss" is spoken and its form is not
 resolved. The season ends on the triune grace and the
 letter read aloud to the whole assembly.
+
+## 2 Thessalonians
+
+2 Thessalonians is complete: 2 units, the whole letter
+reduced and rewritten. The letter of the hold held its
+tensions under the reduction without surrendering any of
+them: the afflictions placed inside a judgment already in
+motion, the day carrying both destinies in one sentence, the
+forged letter named as a live threat, the sequence given and
+the date refused, the man of lawlessness and the mystery of
+lawlessness set beside each other, the restraint named and
+its identity left open, the delusion given a divine cause
+behind a human refusal, the idle named and given a model and
+a limit, the discipline stated as distance and then bounded
+by "warn him as a brother," and the hand's mark named as a
+habit of the letters. Believe stands in the letter as the
+belief in the truth by which the chosen are saved (2:13) and
+the standing command to hold the tradition (2:15); Love as
+the love of God to which the hearts are directed (3:5).
+The letter's kept data include the *apostasia* fork, the
+temple's unnamed referent, the restraint's grammatical
+switch, the delusion's underdetermined order, the
+work-charge's own scope, the mark's double use, and the
+authorship split. Registry: no additions; the registry
+stands at 27 additions beyond the seed set.
+
+## Trivia — 2 Thessalonians
+
+*Enhancement layer (added under Robert's Dec 17 order):
+VERIFIED / SPLIT / TRADITION labels.*
+
+**Is it Paul's?** Pseudonymous by a larger critical share
+than 1 Thessalonians (the "not yet" as correction;
+vocabulary; formal opening and closing formula). Defense:
+personal notices and the named community problem. SPLIT.
+
+**"Unless the rebellion comes first" (2:3).** *Apostasia*:
+end-times falling away, Jewish revolt / abomination, or
+political secession. Sequence given; no calendar. SPLIT.
+
+**The man of lawlessness (2:3–4).** Little horn, beast,
+antichrist, papacy, Roman emperors, or the generic principle
+the letter itself names as already at work. SPLIT.
+
+**"Seat in the temple of God" (2:4).** Jerusalem temple (70
+CE dating argument), church as temple, heavenly temple, or
+generic sphere. SPLIT.
+
+**"He who now restrains" (2:6–7).** Masculine in v. 7,
+neuter in v. 6 — unexplained. Empire, gospel, church,
+Spirit, Michael, state, law. Real, present, temporary; then
+silence. SPLIT.
+
+**"God sends them a strong delusion" (2:11).** Divine
+hardening behind a human refusal. Order unresolved. SPLIT.
+
+**"If anyone is not willing to work, let him not eat"
+(3:10).** Conscripted into economic debates. Setting is
+named busybodies in a young persecuted congregation;
+"help the weak" stands nearby. VERIFIED as command;
+application is reception.
+
+**The "mark in every letter of mine" (3:17).** Autograph
+lost. Evidence of authenticity or of pseudepigraphy. Kept
+as the letter's claim.
+
+For the show (book = season, unit = episode): the season of
+the hold. Standing lines: the day's two destinies in one
+sentence; the man of lawlessness never given a face; the
+restraint named and never identified; the idle shown as
+busybodies in a congregation. Protected beats: 2:1–12 is an
+argument against a date, not a date; "strong delusion"
+spoken as written; the mark is a hand writing. The season
+ends on the peace of the Lord of peace and the hand's own
+letterform.
