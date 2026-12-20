@@ -112,3 +112,136 @@ ruling class):**
   season ends there: no shrine, no successor at Moses' standard — Joshua
   is filled with wisdom, and the epilogue still says none has arisen
   like Moses.
+
+## Trivia — the argued-over passages (retrofit R2)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**"Sons of God" or "sons of Israel"? (32:8).** The Song of
+Moses fixes the nations' boundaries "according to the number
+of the sons of — " and the witnesses divide: the Masoretic
+Text reads "Israel," the Dead Sea Scrolls (4QDeut) and the
+Septuagint read "God" (the Greek: "angels of God"). The older
+reading pictures a divine council allotting the nations, with
+Israel kept as YHWH's own portion (32:9) — the reading the
+scrolls support and most textual critics now print. This
+corpus's logged textual exception (see the standing record):
+the variant is VERIFIED; which text Deuteronomy's author wrote
+is as close to settled as such questions get, and the MT's
+smoother reading is the one the synagogues kept.
+
+**The Shema's grammar (6:4).** "Hear, O Israel: the LORD our
+God, the LORD is one" is the ESV's resolution of a four-word
+Hebrew sentence with no verb: *YHWH eloheinu YHWH echad*. The
+defended renderings — "the LORD is our God, the LORD alone";
+"the LORD our God is one LORD"; "the LORD our God, the LORD
+is one" — divide over whether the sentence asserts God's unity,
+his exclusive claim on Israel, or both. Judaism's central
+confession is recited daily in a grammar its translators
+cannot fix. The words are VERIFIED; the sentence is SPLIT.
+
+**"Some indecency" (24:1).** The divorce certificate turns on
+*ervat davar* — "a thing of nakedness," some indecency — and
+the vagueness became two schools: Shammai (unchastity only)
+against Hillel (any cause, "even if she burned his dinner,"
+Mishnah Gittin 9:10), with Akiva extending to "even if he
+found another fairer." Tier 1 is asked about this very file
+(Matt 19) and overrules toward Genesis — the bible3 register's
+signature entry. The phrase is VERIFIED as vague; the argument
+over it is two thousand years old and is the datum.
+
+**The rebellious son (21:18–21).** The stubborn and rebellious
+son, glutton and drunkard, who will not obey is brought by
+*both* parents to the elders and stoned by the men of the
+city. The rabbinic tradition hedged the statute with conditions
+(age, amounts eaten and drunk, both parents alike in voice and
+appearance) until the Talmud concluded: "There never was a
+stubborn and rebellious son, and there never will be; why was
+it written? So that you may study it and receive reward"
+(Sanhedrin 71a). The statute is VERIFIED; its career is the
+tradition's own verdict — a law preserved by being made
+unusable, TRADITION's most candid self-report.
+
+**The two prophet-tests (13; 18).** Chapter 13: a prophet whose
+sign *comes true* is still false if he leads after other gods —
+the test is loyalty. Chapter 18: a prophet whose word does not
+come true is false — the test is accuracy. A prophet can pass
+one test and fail the other, and the canon supplies the cases
+(Jer 28's Hananiah, whose sign was his own death within the
+year; 1 Kings 22's four hundred against Micaiah). The two tests
+are VERIFIED as both standing; their joint application is the
+argument, and Deuteronomy does not merge them.
+
+**"A prophet like me" (18:18).** Singular or collective — one
+coming prophet, or the prophetic office itself, Israel's line
+of Moses-like mediators? The singular reading drove the
+expectation John 1:21 records ("Are you the Prophet?") and
+Acts 3:22's application; the collective reading fits the
+chapter's own context (the office regulated in the verses
+around it) and the epilogue's verdict that none like Moses
+ever arose (34:10) — which the singular reading takes as the
+promise still outstanding. SPLIT, and the epilogue is both
+sides' evidence.
+
+**The Moabite tenth generation (23:3) against Ruth.** "No
+Moabite may enter the assembly of the LORD; even to the tenth
+generation" — and Ruth the Moabitess is David's
+great-grandmother, her book placed in the canon beside the
+ban. The tradition's repairs: the ban reads masculine ("a
+Moabite, not a Moabitess" — the Talmud's ruling); the ban
+concerns marriage into the assembly, not descent; the book of
+Ruth is the canon's own dissent, filed as narrative. The
+tension is VERIFIED — statute and story, unmerged, in one
+canon.
+
+**"Not in heaven" (30:11–14).** The commandment "is not too
+hard for you, neither is it far off… the word is very near
+you, in your mouth and in your heart." Paul quotes the passage
+at Romans 10:6–8 and re-reads its "word" as the word of faith
+he preaches — the corpus's standing exhibit of Tier 3's boldest
+hermeneutic: Deuteronomy's nearness-of-Torah becomes the
+nearness-of-the-gospel, the ascent and descent Deuteronomy
+says are unnecessary becoming the ascent and descent Christ
+has made. Whether Paul interprets or re-purposes is the
+argument; both texts are VERIFIED, and this corpus keeps
+Deuteronomy's sense and Paul's use side by side.
+
+**"Cursed is everyone hanged on a tree" (21:23).** The rule is
+about burial: a hanged criminal's body must not remain
+overnight, "for a hanged man is cursed by God." Paul builds
+Galatians 3:13 on it — "Christ redeemed us from the curse of
+the law by becoming a curse for us" — applying an executed
+criminal's burial rule to the crucifixion, by the Greek text's
+own wording. The verse's first career is sanitation and land
+theology ("you shall not defile your land"); its second is the
+atonement's grammar. Both are VERIFIED; the distance between
+them is the argument the letters conduct openly.
+
+**The Song's last line in Greek (32:43).** The Song ends
+longer in the scrolls and the Septuagint than in the Masoretic
+Text: "Rejoice, O heavens, with him, and worship him, all you
+gods" stands in the Greek — and is quoted at Hebrews 1:6 as
+Scripture ("let all God's angels worship him"). A New
+Testament proof-text that the Hebrew Bible most readers own
+does not contain: the argument is not over what either text
+says (both are VERIFIED) but over which text the church reads.
+
+**Who wrote Moses's death? (ch. 34).** The Torah's last chapter
+narrates its own author's burial, adds that "no one knows the
+place of his burial to this day," and delivers the epilogue's
+verdict across a distance of centuries: "there has not arisen
+a prophet since in Israel like Moses." The tradition's answers
+(Joshua wrote it — the Talmud's majority; Moses wrote it in
+tears, prophetically — the minority) and criticism's (the
+chapter is the first evidence of the Torah's editors) all start
+from the same VERIFIED features: the grave is unknown, the
+office unfilled, and the book ends looking backward. This
+corpus's Deuteronomy close keeps the epilogue's own posture:
+the Torah ends with an unknown grave and an unfilled office.
