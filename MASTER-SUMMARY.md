@@ -6140,6 +6140,77 @@ Rome, the door open, the chain on the wrist and the word
 unhindered — no verdict, no death scene, no curtain line
 invented to close what Luke left open.
 
+## Trivia — the argued-over passages (retrofit R7)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The road told three times (chs. 9, 22, 26).** Paul's
+Damascus conversion is narrated by Luke once and told by Paul
+twice, and the tellings differ in their furniture: the
+companions stand speechless, hearing the voice but seeing no
+one (9:7); they all fall to the ground (26:14); they hear the
+voice and do not understand it (22:9, in the Greek's finer
+distinction). The corpus logs the variance once, at Unit 7 §4,
+and keeps all three tellings unmerged — Luke's own book is the
+Synoptic ledger's internal exhibit: one author, three
+audiences, three versions. VERIFIED as the texts.
+
+**The "we" passages.** At Troas the narration quietly changes
+person: "we sought to go on into Macedonia" (16:10). The "we"
+surfaces for the sea voyages and vanishes inland, returning
+for the voyage to Rome. Read as an eyewitness diary bound into
+the book (the traditional and still-defended reading), as a
+source Luke used, and as a literary convention of sea-voyage
+narrative (the skeptical reading, with parallels in ancient
+fiction). The pronoun is VERIFIED; the diarist is SPLIT.
+
+**The book that stops (28:30–31).** Acts ends with Paul in
+Rome, preaching "with all boldness and without hindrance" —
+the Greek's last word is *akōlytōs*, unhindered — and no
+trial, no verdict, no death, though both Peter's and Paul's
+deaths were the tradition's common knowledge within a
+generation. Read as an ending before the outcome (the early-
+date argument), as a theological full stop (the gospel has
+reached the center, unhindered — the book's thesis complete),
+and as a lost or planned third volume that never came. The
+abruptness is VERIFIED; its reason is the book's open file.
+
+**The council and the letter (ch. 15).** The Jerusalem decree —
+abstain from idol-pollution, sexual immorality, strangled
+meat, and blood (15:29) — is the church's first canon law,
+and Paul, its courier, never quotes it in his letters, arguing
+idol meat on entirely other grounds (1 Cor 8–10) and fighting
+the council's own table question again at Antioch (Gal 2).
+Whether Galatians 2 is this visit or the earlier famine visit
+(Acts 11) decides whether Paul's angriest letter predates or
+postdates the decree he carried. The texts are VERIFIED; the
+chronology is SPLIT, and a great deal hangs on it.
+
+**Ananias and Sapphira (ch. 5).** The community of goods meets
+its first fraud, and the couple fall dead at Peter's word —
+"How is it that you have contrived this deed in your heart?
+You have not lied to men but to God." The severity (a property
+offense, a capital outcome, no hearing) has troubled readers
+since the beginning; the text offers no mitigation and Peter
+no apology. VERIFIED as written; the corpus files it beside
+Uzzah (2 Sam 6) in the canon's sudden-judgment file.
+
+**Stephen's last prayer (7:60).** "Lord, do not hold this sin
+against them" — the first martyr dies praying Luke 23:34's
+prayer (filed at Luke's trivia in its own textual state) over
+his executioners, with Saul of Tarsus holding the coats
+(7:58) and consenting (8:1). The prayer's echo is Luke's
+design: the church's first death re-speaks its Lord's. VERIFIED
+as the echo; the coats' keeper is the book's most consequential
+bystander.
+
 ## Romans
 
 Romans is complete: 5 units, the whole letter reduced and
@@ -6192,6 +6263,90 @@ always about a community — and Phoebe carries the letter on
 screen, as she carried it in fact. The season ends with the
 doxology read over the departing letter, Tertius's signature
 left in the frame.
+
+## Trivia — the argued-over passages (retrofit R7)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**"In whom all sinned" (5:12).** The Greek says death spread
+to all *eph' hō* all sinned — "because," on the modern reading.
+The Latin rendered it *in quo* — "in whom," in Adam — and
+Augustine built the doctrine of original sin's transmission
+on the Latin. A mistranslation with a millennium of doctrine
+in it: the Greek fathers read the verse otherwise, and the
+East's ancestral-sin teaching and the West's original-sin
+teaching divide along the translation's fault line. VERIFIED
+as the versions' divergence; filed at the Romans close as the
+fork it is.
+
+**The wretched man (ch. 7).** "Wretched man that I am! Who
+will deliver me from this body of death?" — whose voice? The
+pre-Christian Paul under Torah (the classic reading, and
+Luther's); Adam in Eden; Israel at Sinai; the Christian still
+at war with the flesh (Augustine's later view, reversing his
+earlier one — the debate is old enough to have Augustine on
+both sides); a rhetorical figure in diatribe dress. The
+chapter's "I" has been assigned to every stage of the
+religious life. SPLIT, with the assignments' history VERIFIED.
+
+**Junia (16:7).** "Greet Andronicus and Junia, my kinspeople
+and my fellow prisoners. They are well known to the apostles,
+and they were in Christ before me." For most of the manuscript
+tradition the name is a woman's (Junia); a male "Junias" —
+a name otherwise unattested in the ancient world, where Junia
+is common — appears in later witnesses and reigned in
+translations into the 20th century. "Well known *to* the
+apostles" or "prominent *among* the apostles" (the Greek's
+range decides whether a woman is counted an apostle by Paul).
+The corpus's file (Romans close) leaves the fork unresolved:
+the name's gender in the witnesses is VERIFIED; the accent
+that decides it is a copyist's, not Paul's.
+
+**Phoebe, deacon and patron (16:1–2).** Paul commends "our
+sister Phoebe, a deacon [diakonos] of the church at Cenchreae"
+and his own *prostatis* — patron, presider, a word with legal
+weight in the Greek world — and she is, on the standing
+inference, the letter's carrier to Rome, which would make her
+its first interpreter. The titles are VERIFIED in the text;
+the centuries' translations that softened them ("servant,"
+"helper") are the reception's record.
+
+**The floating doxology (16:25–27).** The letter's closing
+doxology is the New Testament's most mobile paragraph: after
+ch. 16 in most witnesses, after ch. 14 in others, after ch. 15
+in one early papyrus (P46), in two places in some, absent in a
+few — the documentary trace of a letter that circulated in
+more than one length (a 14-chapter form, without the Roman
+specifics, is the standing explanation, with Marcion's edition
+in the file). VERIFIED as the witnesses' disagreement.
+
+**Romans 13 and the magistrate.** "Let every person be subject
+to the governing authorities" — written under Nero, within a
+few years of his turning on the letter's own readers. The
+passage's political career includes the divine-right pulpit,
+the German church's 1933 obedience sermons, the apartheid-era
+proof text — and the resistance readings that answer them from
+the passage's own frame (the authority as God's *servant for
+your good*, 13:4, a job description with conditions). The
+corpus records the text and its frame; the career is
+TRADITION's heaviest file. VERIFIED on both sides of the
+ledger.
+
+**All Israel (11:26).** "And in this way all Israel will be
+saved" — the olive tree chapter's climax has been read as a
+mass future conversion of ethnic Israel, as the total of
+elect Israel across the ages (Calvin), and as Israel saved
+precisely "in this way" — through the jealousy mechanism the
+chapter describes, not around it. The readings divide the
+eschatologies. SPLIT; the mystery is Paul's own word for it
+(11:25).
 
 ## 1 Corinthians
 
@@ -6246,6 +6401,85 @@ ends with the own-hand close: anathema and maranatha in the
 same breath, and "my love be with you all" as the last line,
 unsoftened and unexpanded.
 
+## Trivia — the argued-over passages (retrofit R7)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Baptized for the dead (15:29).** "Otherwise, what do people
+mean by being baptized on behalf of the dead? If the dead are
+not raised at all, why are people baptized on their behalf?"
+— the New Testament's strangest verse, an argument for the
+resurrection from a practice Paul neither commands nor
+condemns and never mentions again. The interpretations number
+in the dozens (vicarious baptism in Corinth, baptism over
+graves, baptism motivated by dead loved ones); one living
+church practices the vicarious reading (the Latter-day
+Saints). The verse is VERIFIED; everything else about it is
+open, and the corpus counts the interpretations without
+joining them.
+
+**The silence passage (14:34–35).** "The women should keep
+silent in the churches" — the corpus's three standing questions
+(the close's file) include the textual one: in the Western
+witnesses (D, F, G and allies) the two verses stand *after*
+v. 40, displaced — the classic fingerprint of a marginal gloss
+that entered the text at different points in different copies.
+Against them stands 11:5, where women pray and prophesy in the
+assembly with heads covered, unrebuked. The displacement is
+VERIFIED in the witnesses; the interpolation case built on it
+is SPLIT; the verses' tension with ch. 11 is the text's own.
+
+**The earliest institution (11:23–25).** "For I received from
+the Lord what I also delivered to you" — Paul's account of the
+Lord's Supper is the first ever written, years before Mark's
+Gospel, delivered as received tradition. The words differ in
+detail from every Gospel's (Luke's are closest — he is Paul's
+companion in the tradition) — "This cup is the new covenant in
+my blood" against Mark's "This is my blood of the covenant."
+VERIFIED as the earliest record; the variants are the
+liturgy's raw material.
+
+**The creed in fifteen verses (15:3–8).** "For I delivered to
+you as of first importance what I also received: that Christ
+died for our sins in accordance with the Scriptures, that he
+was buried, that he was raised on the third day… and that he
+appeared to Cephas, then to the twelve… then to more than five
+hundred brothers at one time, most of whom are still alive,
+though some have fallen asleep." Form critics date the formula
+to within a few years of the crucifixion — the earliest
+datable Christian sentence. The 500 are named nowhere else;
+the "still alive" is an invitation to check, issued c. 55 CE
+and unanswerable now. VERIFIED as the text and its dating
+consensus.
+
+**The love chapter's address (ch. 13).** The canon's most
+wedding-read chapter was written as a rebuke to a church suing
+itself, factionalized, and drunk at the Lord's table — patience
+and kindness itemized against a congregation failing at both,
+set between two chapters about the spiritual gifts they were
+competing over. The wedding career is TRADITION's happiest
+extraction; the address is VERIFIED, and the chapter reads
+differently in Corinth than at the altar rail.
+
+**Two words in the vice list (6:9).** *Malakoi* and
+*arsenokoitai* — the second possibly Paul's own coinage, built
+from the Septuagint's Leviticus 18/20 wording ("whoever lies
+with a male as with a woman," *arsenos koitēn*) — have been
+translated across the centuries as everything from "effeminate"
+and "abusers of themselves with mankind" (KJV) to the modern
+versions' paired terms. The translation history is VERIFIED
+as the record of a genuine lexical difficulty (the word is
+rare enough that its range is argued from its parts); the
+corpus reports the difficulty and the history, and files its
+own rendering questions with the lexicographers.
+
 ## 2 Corinthians
 
 2 Corinthians is complete: 4 units, the whole letter reduced
@@ -6293,6 +6527,79 @@ boasting's chosen exhibit, its indignity the point. The
 season ends on the benediction spoken entire, the three
 names in order, as the letter ends.
 
+## Trivia — the argued-over passages (retrofit R7)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The letter's seams.** 2 Corinthians reads like several
+letters bound as one: chs. 1–9 reconcile warmly; chs. 10–13
+thunder ("I will not spare," 13:2). The standing theory — the
+book is a composite, with 10–13 the "severe letter" (or its
+successor) that chs. 2 and 7 remember — explains the whiplash;
+the single-sitting defenses explain it as a mood earned
+mid-dictation by fresh news. Inside the seams sits 6:14–7:1
+("Do not be unequally yoked"), whose dualism sounds so much
+like Qumran's that an interpolation from an Essene-like source
+has its own literature. The seams are VERIFIED in the reading
+experience; the scissors are SPLIT.
+
+**The thorn (12:7).** "A thorn was given me in the flesh, a
+messenger of Satan to harass me, to keep me from becoming
+conceited." Two thousand years of diagnosis — eye disease
+(Gal 4:15's eyes offered in exchange), malaria, epilepsy,
+migraine, a speech defect, depression, and the human reading
+(the opponents, a "messenger" being a person-shaped word) —
+and the text gives no symptom but the harassment and no cure
+but the answer: "My grace is sufficient for you, for my power
+is made perfect in weakness" (12:9). The guesses are
+TRADITION's longest differential diagnosis; the refusal to
+specify is VERIFIED, and may be the point.
+
+**The third heaven (12:2–4).** Paul tells his own rapture in
+the third person and under protest — "I know a man in Christ
+who fourteen years ago was caught up to the third heaven…
+and he heard things that cannot be told, which man may not
+utter" — inside a boasting contest he calls foolish. Whether
+the man is Paul (the file's near-consensus) matters less than
+the reticence: the canon's one first-person mystical ascent is
+reported with its content redacted by the visionary himself.
+VERIFIED as the telling's shape.
+
+**"The letter kills" (3:6).** A slogan against literalism for
+five centuries of sermons — in context, "the letter" is a
+specific text: the ministry "carved in letters on stone"
+(3:7), the Sinai covenant itself, whose glory faded. The verse
+contrasts two covenants, not two reading methods. The slogan's
+career is VERIFIED reception; the context is VERIFIED text;
+the corpus files them together, as with Amos's billboards.
+
+**Made sin (5:21).** "For our sake he made him to be sin who
+knew no sin, so that in him we might become the righteousness
+of God." *Hamartia* can mean sin or sin-offering (the
+Septuagint uses it for the offering throughout Leviticus), and
+the exchange formula has been read both ways — the sinless one
+reckoned as sin itself, or offered as the sin offering. The
+grammar's range is VERIFIED; the theologies built on each
+reading are the argument, and Luther's "happy exchange" runs
+on the stronger one.
+
+**The cheerful giver's context (9:7).** "God loves a cheerful
+giver" is the collection plate's motto — in the letter it is
+famine relief economics: the Jerusalem collection, Paul's
+years-long project to bind the Gentile churches to the mother
+church with money (chs. 8–9; Rom 15:25–28; Gal 2:10's "remember
+the poor"). The giver's cheer is argued for across two chapters
+of the most sophisticated fundraising prose in the ancient
+world. VERIFIED as the context; the motto is TRADITION's
+extraction.
+
 ## Galatians
 
 Galatians is complete: 3 units, the whole letter reduced and
@@ -6333,6 +6640,80 @@ itself; 5:12 is neither cut nor dwelt on — spoken once, as
 written, and the episode moves on. The season ends on the
 large letters: the camera on the hand and the marks, the
 boast in the cross, and the grace.
+
+## Trivia — the argued-over passages (retrofit R7)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Antioch: the argument with no recorded winner (2:11–14).**
+"But when Cephas came to Antioch, I opposed him to his face,
+because he stood condemned." Peter ate with Gentiles, then
+withdrew under pressure from James's people; Paul rebukes him
+publicly — "If you, though a Jew, live like a Gentile and not
+like a Jew, how can you force the Gentiles to live like
+Jews?" — and the letter moves on without reporting Peter's
+answer. Whether Paul won, lost (the Barnabas defection in
+v. 13 hints the room went the other way), or split the church
+is not in the text. VERIFIED as the silence; the two apostles'
+later harmony (2 Pet 3:15's "our beloved brother Paul") is the
+canon's own postscript, filed at 2 Peter.
+
+**Which Jerusalem visit? (ch. 2 against Acts).** If Gal 2:1–10
+is Acts 15's council, Paul's gospel was ratified by the pillars
+before the circumcision crisis peaked; if it is Acts 11's
+famine visit, Galatians may predate the council entirely, and
+the letter becomes the earliest in the canon (the South
+Galatian dating, c. 48). Paul's sworn itinerary ("I do not
+lie," 1:20) omits any visit Luke records differently, and the
+two accounts' fit has been argued for a century. SPLIT; the
+chronology of earliest Christianity rides on it.
+
+**The allegory Paul signs (4:21–31).** "Now this may be
+interpreted allegorically" — *allegoroumena*, Paul's own label:
+Hagar is Mount Sinai and the present Jerusalem in slavery;
+Sarah is the Jerusalem above, who "is free, and she is our
+mother." The apostle who insists on the letter of Gen 15:6
+allegorizes Genesis's mothers into two covenants and quotes
+Isaiah to Sarah. The passage is the standing rebuttal to every
+simple account of Paul's hermeneutics — he says what he is
+doing, and does it. VERIFIED as the method, self-declared.
+
+**Neither Jew nor Greek (3:28).** "There is neither Jew nor
+Greek, there is neither slave nor free, there is no male and
+female, for you are all one in Christ Jesus." The three pairs
+are widely held to echo a baptismal formula older than the
+letter (the pairs recur, varied, at 1 Cor 12:13 and Col 3:11).
+The verse's careers — abolition, emancipation, and every
+equality argument since — run on the baptismal reading (a
+status conferred at the font) against the ontological one.
+VERIFIED as the text and its formula-shape; the careers are
+the argument's continuation.
+
+**The double anathema (1:8–9).** "But even if we or an angel
+from heaven should preach to you a gospel contrary to the one
+we preached to you, let him be accursed. As we have said
+before, so now I say again…" The letter opens its argument
+by cursing its alternatives twice, including hypothetically
+its own author and an angel — the canon's fiercest sentence
+about doctrinal boundaries, written by the apostle of the
+Hab 2:4 file. VERIFIED; the corpus notes the temperature
+without adjusting it.
+
+**Titus standing, Timothy circumcised.** Gal 2:3 — "But even
+Titus, who was with me, was not forced to be circumcised,
+though he was a Greek" — against Acts 16:3, where Paul
+circumcises Timothy for the mission's sake. The corpus's
+standing file (the distinction the texts draw: Titus the test
+case of principle, Timothy the concession of practice, his
+mother Jewish) is the texts' own; the tension is VERIFIED and
+has been the casuistry textbook case ever since.
 
 ## Ephesians
 
@@ -6377,6 +6758,76 @@ and the enemy is never given a human face — the letter
 forbids it (6:12). The season ends on the double
 benediction, peace and love with faith, and the word
 incorruptible held as the final frame.
+
+## Trivia — the argued-over passages (retrofit R7)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**"In Ephesus," missing (1:1).** The address's place-name is
+absent from the earliest witnesses (P46, the original hands
+of Sinaiticus and Vaticanus) — the letter opens "to the saints
+who are also faithful," with a blank where the city goes.
+Marcion's canon knew the letter as *To the Laodiceans*. The
+standing conclusion: a circular letter, its address filled in
+per destination, Ephesus's copy being the one that survived.
+VERIFIED as the witnesses; the circular theory is the
+explanation that fits the blank.
+
+**One sentence, 202 words (1:3–14).** The opening blessing is
+a single Greek sentence — a *berakah* cascade (chosen,
+predestined, redeemed, sealed) that translators must break
+into a dozen sentences to print. The style is the authorship
+debate's chief exhibit alongside the vocabulary (dozens of
+words found in no other Pauline letter): either Paul in a
+liturgical register he uses nowhere else, or a disciple
+writing the master's theology in the church's worship voice.
+The sentence is VERIFIED; the hand is SPLIT, and with it the
+letter's date and provenance.
+
+**He gave gifts — the Psalm says received (4:8).** Paul quotes
+Ps 68:18 — "When he ascended on high he led a host of
+captives" — and renders its last clause "he *gave* gifts to
+men," where the Hebrew and the Greek both read *received*
+gifts. The Targum's paraphrase of the Psalm reads "gave"
+(Moses ascending to receive the Torah *and give it*) — Paul's
+version has an Aramaic pedigree, and the apostle quotes the
+interpreted text, as his world read it. VERIFIED as the
+versions; filed with the corpus's quotation-freedom file
+(Amos 9; Micah 5; Zech 11) as its Pauline instance.
+
+**The mystery that made a sacrament (5:32).** "This mystery
+is profound, and I am saying that it refers to Christ and the
+church." The Latin rendered *mystērion* as *sacramentum*, and
+marriage's place among the seven sacraments of the Western
+church rests partly on Jerome's word choice in this verse —
+a translation decision with a millennium of doctrine in it,
+filed beside Rom 5:12's *in quo* in the corpus's
+translation-consequence register. VERIFIED as the versions'
+divergence.
+
+**Submitting, in order (5:21–22).** The household code's first
+word is mutual — "submitting to one another out of reverence
+for Christ" (5:21) — and v. 22 borrows its verb from v. 21
+(the Greek of "wives, submit" has no verb of its own: it
+reads "wives, to your own husbands, as to the Lord,"
+carrying the mutual verb over). Every argument about the code
+begins from which verse gets to govern. VERIFIED as the
+grammar; the governance is the argument.
+
+**The armor, reissued (6:10–18).** The panoply is Isaiah's
+before it is the church's: the breastplate of righteousness
+and helmet of salvation are God's own armor at Isa 59:17,
+the belt of truth from Isa 11:5, the feet's readiness from
+Isa 52:7. Ephesians dresses the congregation in the divine
+warrior's kit — the letter's last image is borrowed glory,
+and the borrowing is the theology. VERIFIED as the sources.
 
 ## Philippians
 
