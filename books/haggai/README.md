@@ -78,3 +78,51 @@ ruling class):**
 - The signet sentence is spoken once, to Zerubbabel, without
   underlining: the audience that remembers Jeremiah 22 will
   hear it; the show does not explain the echo.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The canon's most dated book.** Haggai's sermons are stamped
+to the day — the first day of the sixth month of Darius's
+second year (Aug 29, 520 BCE), the twenty-first of the seventh
+month, the twenty-fourth of the ninth — the only prophetic
+book whose preaching calendar can be reconstructed to the
+week. Four months of sermons restart a temple stalled for
+fifteen years. VERIFIED as the text's own dating.
+
+**The old men's question (2:3).** "Who is left among you who
+saw this house in its former glory? And how do you see it now?
+Is it not as nothing in your eyes?" — Ezra 3's weeping,
+addressed as a sermon: the second temple begins under the
+judgment of its witnesses, and God's answer is a promise
+measured against Egypt and the Exodus ("My Spirit remains in
+your midst. Fear not," 2:5). VERIFIED; the two books' scenes
+are the same grief at twenty years' distance.
+
+**The signet reversed (2:23).** "I will take you, O
+Zerubbabel my servant… and make you like a signet ring, for I
+have chosen you." Jeremiah 22:24 had made his grandfather
+Coniah the signet God tears off his hand; Haggai's last verse
+puts the signet back on the grandson's. The curse's reversal
+is exact and deliberate, and Matthew's genealogy then runs the
+Messiah's line through both men (Matt 1:12). VERIFIED as the
+texts' correspondence — the corpus's reversal file, opened at
+Jeremiah's trivia.
+
+**"The desire of all nations" (2:7, KJV).** The King James
+rendering — "and the desire of all nations shall come" — read
+the Hebrew's plural verb and concrete noun ("the treasures of
+all nations shall come in," ESV) as a messianic title, and
+Handel set it so. The verse's messianic career is a
+translation artifact, preserved in the music after the
+versions corrected it. VERIFIED as the versions' divergence;
+filed with Dan 9's computations as prophecy's arithmetic of
+hope.
