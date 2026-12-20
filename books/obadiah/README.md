@@ -72,3 +72,46 @@ ruling class):**
   and not turned into the show's slogan.
 - The Genesis feud is background the episode may cite but not
   re-stage: Jacob and Esau appear here as houses, not boys.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Seventeen verses, one crime.** The canon's shortest Old
+Testament book is a single indictment: Edom stood aloof on
+Jerusalem's day, gloated, looted, and cut down fugitives at
+the crossings (vv. 11–14, the charge itemized eight ways).
+The occasion divides the dating — the Philistine-Arab raid of
+2 Chr 21 (c. 845 BCE) or Babylon's destruction (587) — and
+the choice moves the book three centuries. VERIFIED as the
+two candidates; the gloating is the text's fixed point.
+
+**"As you have done" (v. 15).** The book's whole theology is
+talion: "As you have done, it shall be done to you. Your
+deeds shall return on your own head." No mercy is offered
+Edom anywhere in the book — against Jonah's Nineveh and
+Hosea's God, the corpus keeps Obadiah's file open as the
+counterweight: the Day of the LORD "is near upon all the
+nations," and the book does not flinch. VERIFIED; the
+counterweight is the datum.
+
+**Edom becomes Rome.** In later Jewish usage "Edom" is the
+standing cipher for Rome, then for Christendom — the brother
+nation as the eternal oppressor's code name, a reading the
+book's seventeen verses could not have intended and fully
+enabled (Esau is Jacob's twin; the cipher works because the
+enemy is family). TRADITION, with the family relation VERIFIED
+in Genesis's own record.
+
+**The saviors on Mount Zion (v. 21).** The book ends with
+deliverers ascending Zion "to rule Mount Esau," and "the
+kingdom shall be the LORD's" — the phrase the New Testament's
+kingdom language grows from. The smallest book in the Twelve
+carries the largest last word. VERIFIED as the ending.
