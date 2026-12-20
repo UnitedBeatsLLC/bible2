@@ -105,3 +105,78 @@ ruling class):**
   explained away.
 - The last verse is not cut. The season ends where the book
   ends: the worship, and then the view outside the gate.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**How many Isaiahs?** The book names Cyrus — Persia's king,
+two centuries after Isaiah ben Amoz — as God's anointed
+(44:28; 45:1), addresses exiles in Babylon as present company
+(ch. 40 opens "Comfort, comfort my people"), and shifts style,
+vocabulary, and horizon at ch. 40 so markedly that scholarship
+since the 18th century has read the book as an anthology:
+First Isaiah (1–39), the exilic prophet of chs. 40–55, and a
+post-exilic voice in 56–66. The unity defenses run on the
+book's own stitching (the "Holy One of Israel" across all
+three) and on prophecy's claimed reach. The seams are
+VERIFIED in the text; the count of prophets is SPLIT, and it
+is the Hebrew Bible's largest authorship argument.
+
+**Almah (7:14).** This corpus's logged exception: the Hebrew
+says a young woman (*almah*) shall conceive; the Greek
+translators chose *parthenos* (virgin); Matthew 1:23 quotes
+the Greek. The sign's original horizon — a child born in
+Ahaz's crisis, named Immanuel, with a timeline measured in
+curds and honey (7:15–16) — against its Matthean career: both
+are in the canon, and the corpus keeps both in their own
+books. VERIFIED as the texts' state.
+
+**The Servant's identity (52:13–53:12).** The Ethiopian asks
+the question the text has provoked ever since: "About whom, I
+ask you, does the prophet say this, about himself or about
+someone else?" (Acts 8:34). The songs themselves name the
+servant Israel (41:8; 44:1; 49:3) and then describe a servant
+who suffers *for* Israel and the nations, silent before his
+accusers, cut off, buried with the rich, and afterward seeing
+offspring and prolonging days. Individual, nation, remnant,
+a figure to come — the candidates have been argued for
+twenty-five centuries, and the passage's grammar sustains the
+argument. VERIFIED as the text's oscillation.
+
+**The hardening commission (6:9–10).** Isaiah is sent to preach
+a sermon whose stated effect is failure: "Keep on hearing, but
+do not understand… Make the heart of this people dull." The
+New Testament quotes it at every turning point of refusal
+(Matt 13; John 12; Acts 28 — Paul's last word in Acts is this
+text). Whether it is commission, prediction in commission's
+grammar, or irony aimed at a people already dull is the
+argument; it is the Harden file's prophetic form — God
+ordering the hardening the Exodus file records him performing
+and Romans will argue over. VERIFIED as quoted, in both
+directions.
+
+**Three years naked (20:2–3).** Isaiah walks naked and barefoot
+for three years as a sign against Egypt and Cush — naked
+enough to argue about (the Hebrew *arom* can mean stripped to
+the undergarment; the sign's force suggests more). The
+prophet's body is the medium; the sign-acts across the prophets
+(Isaiah's nakedness, Jeremiah's yoke, Ezekiel's brick) are the
+canon's performance art, and their literalness is SPLIT along
+exactly the lines the texts force.
+
+**The shoot and the stump (11:1).** Jesse's stump — the dynasty
+cut down — puts out a shoot. The verse became the Jesse Tree
+of medieval art and the Advent liturgy's center; in the book
+it stands at the head of the peaceable kingdom (11:6–9), where
+the wolf lives with the lamb and a little child leads them.
+The oracle's horizon (a coming king of the line) and its
+career (the messianic reading) are both VERIFIED — in the
+text, and in the tradition respectively.
