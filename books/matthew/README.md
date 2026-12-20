@@ -89,3 +89,90 @@ ruling class):**
   worship — "but some doubted" is played, not cut — and the
   last line is the promise, spoken plainly: I am with you
   always.
+
+## Trivia — the argued-over passages (retrofit R6)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The genealogy's arithmetic (1:1–17).** Matthew counts his
+own list into three fourteens — Abraham to David, David to the
+exile, the exile to the Christ — and the count is achieved by
+omission: three kings vanish between Joram and Uzziah (1:8;
+Ahaziah, Joash, Amaziah, 1 Chr 3 has them), Jehoiakim drops
+between Josiah and Jechoniah (1:11), and the third fourteen
+counts thirteen names unless Mary or the Christ is counted
+twice. The number is schematic (fourteen is David's own number
+in Hebrew letters, D-V-D = 4+6+4) and the list is built to it.
+VERIFIED as the count; the schema is the evangelist's design,
+and this corpus keeps both the list and its arithmetic visible.
+
+**The women in the line (1:3–6, 16).** Four women are named
+before Mary, and none is a matriarch of the ordinary kind:
+Tamar, who played the prostitute to secure her rights from
+Judah; Rahab, the Jericho prostitute; Ruth, the Moabite; and
+"the wife of Uriah" — Bathsheba, named by her murdered husband
+even in the Messiah's genealogy. The line to Jesus runs
+through irregular, scandalous, and foreign women, and Matthew
+puts them in the first paragraph. The pattern is VERIFIED as
+the text's selection; what it prepares the reader for (Mary's
+own irregular pregnancy, 1:18–25) is the commentators'
+standing observation.
+
+**"His blood be on us" (27:25).** The crowd's answer to Pilate
+is Matthew's alone, and its reception is the darkest of any
+verse in the canon: quoted for centuries as a self-curse
+ratifying the deicide charge against the Jewish people, with
+consequences written in blood across European history. The
+verse in its scene is a crowd in a courtyard in a narrative
+whose own theology of the death runs elsewhere (27:54's
+centurion is Matthew's too); the church's use of it is the
+charge's history, and the verse's modern readers file it with
+the warnings it has earned. VERIFIED as Matthew's text and as
+reception history; the corpus records both and endorses
+neither the charge nor its history.
+
+**The guard and the story (27:62–66; 28:11–15).** Only Matthew
+posts a guard at the tomb, and only Matthew reports the
+counter-story: the chief priests pay the soldiers to say the
+disciples stole the body — "and this story has been spread
+among the Jews to this day." The Gospel argues with a rival
+account of Easter morning that no other source preserves,
+which makes Matthew the sole witness to both the guard and
+the polemic. VERIFIED as Matthew's alone; the guard's
+historicity is SPLIT along the lines the polemic itself drew.
+
+**"But some doubted" (28:17).** The Great Commission is given
+on a mountain in Galilee to the eleven, worshiping — "but some
+doubted." Doubt stands inside the resurrection's own commission
+scene, unrebuked and unexplained, in the Gospel that ends with
+"I am with you always, to the end of the age" (28:20). The
+corpus files it as the resurrection narratives' honesty marker:
+no Gospel claims the appearances produced uniform faith.
+VERIFIED as written.
+
+**"He shall be called a Nazarene" (2:23).** Matthew's formula
+quotations cite texts that can be found — except this one:
+"what was spoken by the prophets" (plural) has no known source
+text. The candidates: a wordplay on *netzer*, the shoot of
+Isa 11:1; on the Nazirite of Judg 13:5 (the Greek forms are
+close); or a summary of the prophets' despised-and-lowly theme
+rather than a quotation at all. VERIFIED as a crux with no
+resolution in hand; the plural "prophets" is the evangelist's
+own hedge, and it stands.
+
+**The magi and the shepherds.** Matthew's infancy is dreams,
+a star, Gentile scholars, a massacre, and a flight to Egypt;
+Luke's is a census, a manger, angels, and shepherds. The two
+accounts share the virgin conception, Bethlehem, Nazareth, and
+almost nothing else — no scene, no visitor, no journey
+overlaps. The harmonized Christmas of the carols is a later
+composite; the texts as written are two independent witnesses
+with a common core. VERIFIED as the texts' state; the
+composite is TRADITION.
