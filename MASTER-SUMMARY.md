@@ -5577,6 +5577,93 @@ ruling class):**
   last line is the promise, spoken plainly: I am with you
   always.
 
+## Trivia — the argued-over passages (retrofit R6)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The genealogy's arithmetic (1:1–17).** Matthew counts his
+own list into three fourteens — Abraham to David, David to the
+exile, the exile to the Christ — and the count is achieved by
+omission: three kings vanish between Joram and Uzziah (1:8;
+Ahaziah, Joash, Amaziah, 1 Chr 3 has them), Jehoiakim drops
+between Josiah and Jechoniah (1:11), and the third fourteen
+counts thirteen names unless Mary or the Christ is counted
+twice. The number is schematic (fourteen is David's own number
+in Hebrew letters, D-V-D = 4+6+4) and the list is built to it.
+VERIFIED as the count; the schema is the evangelist's design,
+and this corpus keeps both the list and its arithmetic visible.
+
+**The women in the line (1:3–6, 16).** Four women are named
+before Mary, and none is a matriarch of the ordinary kind:
+Tamar, who played the prostitute to secure her rights from
+Judah; Rahab, the Jericho prostitute; Ruth, the Moabite; and
+"the wife of Uriah" — Bathsheba, named by her murdered husband
+even in the Messiah's genealogy. The line to Jesus runs
+through irregular, scandalous, and foreign women, and Matthew
+puts them in the first paragraph. The pattern is VERIFIED as
+the text's selection; what it prepares the reader for (Mary's
+own irregular pregnancy, 1:18–25) is the commentators'
+standing observation.
+
+**"His blood be on us" (27:25).** The crowd's answer to Pilate
+is Matthew's alone, and its reception is the darkest of any
+verse in the canon: quoted for centuries as a self-curse
+ratifying the deicide charge against the Jewish people, with
+consequences written in blood across European history. The
+verse in its scene is a crowd in a courtyard in a narrative
+whose own theology of the death runs elsewhere (27:54's
+centurion is Matthew's too); the church's use of it is the
+charge's history, and the verse's modern readers file it with
+the warnings it has earned. VERIFIED as Matthew's text and as
+reception history; the corpus records both and endorses
+neither the charge nor its history.
+
+**The guard and the story (27:62–66; 28:11–15).** Only Matthew
+posts a guard at the tomb, and only Matthew reports the
+counter-story: the chief priests pay the soldiers to say the
+disciples stole the body — "and this story has been spread
+among the Jews to this day." The Gospel argues with a rival
+account of Easter morning that no other source preserves,
+which makes Matthew the sole witness to both the guard and
+the polemic. VERIFIED as Matthew's alone; the guard's
+historicity is SPLIT along the lines the polemic itself drew.
+
+**"But some doubted" (28:17).** The Great Commission is given
+on a mountain in Galilee to the eleven, worshiping — "but some
+doubted." Doubt stands inside the resurrection's own commission
+scene, unrebuked and unexplained, in the Gospel that ends with
+"I am with you always, to the end of the age" (28:20). The
+corpus files it as the resurrection narratives' honesty marker:
+no Gospel claims the appearances produced uniform faith.
+VERIFIED as written.
+
+**"He shall be called a Nazarene" (2:23).** Matthew's formula
+quotations cite texts that can be found — except this one:
+"what was spoken by the prophets" (plural) has no known source
+text. The candidates: a wordplay on *netzer*, the shoot of
+Isa 11:1; on the Nazirite of Judg 13:5 (the Greek forms are
+close); or a summary of the prophets' despised-and-lowly theme
+rather than a quotation at all. VERIFIED as a crux with no
+resolution in hand; the plural "prophets" is the evangelist's
+own hedge, and it stands.
+
+**The magi and the shepherds.** Matthew's infancy is dreams,
+a star, Gentile scholars, a massacre, and a flight to Egypt;
+Luke's is a census, a manger, angels, and shepherds. The two
+accounts share the virgin conception, Bethlehem, Nazareth, and
+almost nothing else — no scene, no visitor, no journey
+overlaps. The harmonized Christmas of the carols is a later
+composite; the texts as written are two independent witnesses
+with a common core. VERIFIED as the texts' state; the
+composite is TRADITION.
+
 ---
 
 ## Mark
@@ -5632,6 +5719,85 @@ ruling class):**
 - The season ends at 16:8 — the flight, the silence, the fear,
   held — with the longer ending, if used at all, presented as
   the tradition's postscript, visibly marked as such.
+
+## Trivia — the argued-over passages (retrofit R6)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The ending that ends at 16:8.** The earliest complete
+witnesses (Sinaiticus, Vaticanus) close Mark with the women
+fleeing the tomb in silence and fear — "for they were afraid"
+is the Gospel's last sentence in Greek, ending on a particle
+no book should end on. The longer ending (16:9–20, with its
+snake-handling and poison-drinking promises) is an early
+addition, absent from those witnesses, marked as doubtful by
+Eusebius and Jerome, and printed with brackets in modern
+Bibles. A shorter ending also circulated. This corpus holds
+16:8 as the ending and logs the additions as additions.
+VERIFIED as the witnesses' state.
+
+**The messianic secret.** Mark's Jesus silences demons,
+lepers, and disciples about his identity (1:25, 34, 44; 8:30;
+9:9) — and is disobeyed (1:45; 7:36, the more he charged them,
+the more they proclaimed it). Wrede (1901) made the secret a
+doctrine: a theological device of the early church read back
+into a life in which Jesus had not claimed messiahship. The
+historical and literary readings have contested the device
+ever since. VERIFIED as the text's pattern; SPLIT as its
+origin.
+
+**"Nor the Son" (13:32).** "But concerning that day or that
+hour, no one knows, not even the angels in heaven, nor the
+Son, but only the Father." A small group of witnesses omits
+"nor the Son" — a scribal flinch preserved in the apparatus —
+and the verse has been a christological battleground in every
+century (Arius quoted it; the orthodox replies fill volumes).
+Matthew keeps the phrase (24:36); Luke drops the whole saying.
+VERIFIED as the text and its variant.
+
+**The naked young man (14:51–52).** At the arrest, a young man
+following in a linen cloth is seized, leaves the cloth, and
+runs away naked. He is in no other Gospel, advances no plot,
+and is never named. The tradition that he is Mark's signature
+— the evangelist inside his own story at its darkest moment —
+is the standing guess, with a second tradition (the Secret
+Gospel of Mark controversy, a modern scholarly scandal built
+partly on this figure) filed under curiosities. The figure is
+VERIFIED; the signature is TRADITION.
+
+**The parenthesis that changed the diet (7:19).** "Thus he
+declared all foods clean" is Mark's own editorial aside —
+inside a dispute about handwashing, not food — and the
+bible3 apparatus's override register rests its dietary entry
+partly here. Whether Jesus declared it (and the apostles
+missed it until Acts 10's sheet) or the evangelist glossed the
+tradition for his Gentile readers is the argument; the
+parenthesis is VERIFIED as Mark's voice, and Acts 10's vision
+being *necessary at all* is the counter-exhibit's best point.
+
+**"Why do you call me good?" (10:18).** Mark's Jesus deflects:
+"No one is good except God alone." Matthew's parallel rewrites
+the question ("Why do you ask me about what is good?" 19:17)
+— the Synoptic ledger's most famous softening, filed here as
+the divergence it is: Mark's form is the harder and, on the
+usual critical judgment, the earlier. VERIFIED as the texts;
+the motives are the scholars' argument.
+
+**Immediately, in Aramaic.** Mark's Greek is the roughest in
+the canon — *euthus* ("immediately") some forty times, the
+historic present throughout, Latin loanwords, and Aramaic
+preserved with translations at the emotional peaks: *Talitha
+cumi* (5:41), *Ephphatha* (7:34), *Abba* (14:36), *Eloi, Eloi,
+lema sabachthani* (15:34). The roughness is VERIFIED and has
+been read both as primitiveness and as the most vivid
+storytelling of the four. Both readings use the same evidence.
 
 ---
 
@@ -5691,6 +5857,88 @@ ruling class):**
   already pointed at Acts: the last scene of Luke is the first
   movement of the sequel, and the production treats it so.
 
+## Trivia — the argued-over passages (retrofit R6)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The census problem (2:1–2).** Luke dates the birth by "the
+first registration when Quirinius was governor of Syria."
+Quirinius's census is independently documented — in 6 CE, a
+decade after Herod's death (4 BCE), and Josephus describes it
+as a novelty that provoked revolt. The proposals: an earlier
+Quirinian administration in Syria (the *Lapis Tiburtinus*
+inscription's twice-governor is the standing exhibit); "first"
+read as "before" ("the registration before Quirinius was
+governor"); an otherwise unattested earlier census. The dates
+as the sources give them are VERIFIED; the reconciliation is
+SPLIT, and Luke's own Acts 5:37 knows the 6 CE census too.
+
+**"Father, forgive them" (23:34).** The crucifixion's most
+famous prayer is absent from several of the earliest and best
+witnesses (P75, Vaticanus, and others) and present in the
+majority tradition. The case for a later addition (a scribe
+supplying the mercy Luke's Gospel everywhere implies — Stephen
+dies praying its echo, Acts 7:60) against the case for an
+early deletion (the prayer for *them* — the executioners, the
+authorities — being too much for some copyists after 70 CE)
+is the New Testament's most consequential textual argument.
+This corpus logs the prayer's state at the Luke close and
+keeps it here: VERIFIED as a variant of the first rank.
+
+**The angel and the bloody sweat (22:43–44).** "And there
+appeared to him an angel from heaven, strengthening him. And
+being in agony he prayed more earnestly; and his sweat became
+like great drops of blood falling down to the ground." Also
+double-bracketed in modern editions: missing from P75 and
+other early witnesses, present early elsewhere, and moved by
+one manuscript family into Matthew. The verses' authenticity
+divides the textual critics as evenly as any passage in the
+Gospels. VERIFIED as the witnesses' split.
+
+**Two genealogies (3:23–38 against Matt 1).** Luke's line
+ascends — from Joseph back through Nathan (not Solomon) to
+David, and past Abraham to "Adam, the son of God." The names
+between David and Joseph almost wholly differ from Matthew's.
+The standing reconciliations (one line legal, one biological;
+Luke's as Mary's — though it says Joseph; the levirate
+solution Julius Africanus preserved in the 3rd century) are
+on record; the divergence itself is VERIFIED, and the corpus
+keeps both lines standing in their own Gospels.
+
+**Jerusalem only (ch. 24).** Luke's resurrection geography is
+the Synoptic ledger's largest fork: appearances in and near
+Jerusalem, "stay in the city" (24:49), the ascension from
+Bethany — against Matthew's and Mark's Galilean direction
+("he is going before you to Galilee"). Luke's own Acts then
+measures the Jerusalem interval at forty days (Acts 1:3),
+where the Gospel's telling can be read as a single day. The
+texts are VERIFIED; the harmonizations are the readers' work,
+not the corpus's.
+
+**Luke's own parables.** The Good Samaritan, the Prodigal Son,
+the Rich Man and Lazarus, the Pharisee and the Tax Collector,
+the Persistent Widow, the Rich Fool — the most beloved
+parables in the canon are Luke's alone (his "special material,"
+roughly a third of the Gospel). The Prodigal's elder brother
+stands in the field at the parable's end, unentered, his
+father's plea unanswered — Luke's characteristic open door.
+VERIFIED as the distribution; the open endings are the
+evangelist's signature.
+
+**The women who funded it (8:1–3).** Mary Magdalene, Joanna
+the wife of Herod's steward Chuza, Susanna, "and many others,
+who provided for them out of their means" — the only notice in
+the canon of the ministry's financing, and of women traveling
+with the company. Joanna reappears at the tomb (24:10). The
+verse is VERIFIED; its uniqueness in the record is the datum.
+
 ---
 
 ## John
@@ -5744,6 +5992,103 @@ never in an apology scene the text does not contain. The season
 ends on the attestation: the witness named, the testimony sworn,
 the world's uncontainable books — John's hyperbole played as the
 show's own humility about its source.
+
+## Trivia — the argued-over passages (retrofit R6)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The two calendars.** John's crucifixion chronology stands
+against the Synoptics': in John, Jesus dies on the Day of
+Preparation, as the Passover lambs are slaughtered (18:28;
+19:14, 31), the Last Supper is a meal *before* the feast; in
+the Synoptics the supper is the Passover and the death the
+day after. One day's difference, held by both sets of texts at
+full narrative weight — the corpus's largest Gospel fork,
+logged at the John close and never harmonized here. John's
+dating makes its own theology (the Lamb of God dies at the
+lambs' hour); the Synoptics make theirs (the meal is the
+Passover, and he is its host). VERIFIED as the divergence.
+
+**The temple cleansing, twice placed.** John puts the cleansing
+at the ministry's opening (ch. 2), the Synoptics in its final
+week. Two cleansings (the traditional harmonization) or one
+event theologically relocated (John's temple-saying — "Destroy
+this temple, and in three days I will raise it up" — belongs
+at the beginning in his architecture) is the standing argument.
+VERIFIED as the placements.
+
+**The woman caught in adultery (7:53–8:11).** The pericope
+adulterae is absent from the earliest witnesses (P66, P75,
+Sinaiticus, Vaticanus), appears in later manuscripts at
+different places (one family puts it after Luke 21:38), and is
+written in a style the critics judge non-Johannine. It is also
+among the most beloved passages in the canon, and Augustine
+already knew copies that lacked it — he blamed husbands who
+feared its mercy. VERIFIED as the textual state; its place in
+the church's life is TRADITION at full strength, and modern
+Bibles print it bracketed, as this corpus files it: loved,
+and not John's on the manuscript evidence.
+
+**No institution, a basin instead (ch. 13).** John has no
+words of institution over bread and cup at the last supper —
+the meal's center is the footwashing, with its own command:
+"For I have given you an example, that you also should do just
+as I have done to you" (13:15). The eucharistic weight is
+carried instead by ch. 6's bread-of-life discourse, set a year
+earlier by the lake. Whether John assumes the Synoptic account
+(his Gospel's relation to theirs is the standing question) or
+replaces its center deliberately is SPLIT; the displacement
+itself is VERIFIED.
+
+**Lazarus, missing from three Gospels.** The raising of a man
+four days dead — the sign that precipitates the arrest in
+John (11:45–53; 12:9–11, the chief priests plotting to kill
+Lazarus too) — is in no other Gospel. The Synoptics' silence
+about the Fourth Gospel's greatest sign is the omission
+problem in its sharpest form: explanations run from divergent
+traditions to protective silence (Lazarus still living when
+they wrote, on one old theory) to John's sign being a
+developed parable. VERIFIED as the distribution; the silence
+is the argument.
+
+**The beloved disciple and the second ending (ch. 21).**
+Chapter 20 ends like a conclusion (20:30–31, the book's
+stated purpose); ch. 21 adds the lakeside restoration of Peter
+and a correction of a rumor — that the beloved disciple would
+not die — signed by a plural voice: "This is the disciple who
+is bearing witness about these things, and who has written
+these things, and we know that his testimony is true" (21:24).
+The disciple is never named in the Gospel. The chapter's
+status (epilogue by the author, or by his community's editors)
+and the disciple's identity (John son of Zebedee, on the
+tradition; Lazarus and others have their advocates) are SPLIT;
+the "we" is VERIFIED, and it is the canon's clearest editorial
+signature.
+
+**"My Lord and my God" (20:28).** Thomas's confession is the
+Gospels' christological summit — the titles Mark's Gospel
+opens by withholding (1:1) spoken by the last doubter to the
+risen Jesus, who accepts them and pronounces the blessing on
+those who believe without seeing. Set against Mark 10:18's
+"No one is good except God alone," the four Gospels' arc from
+deflection to confession is VERIFIED as the texts' spread;
+what it proves about the historical Jesus is the argument the
+whole canon stages.
+
+**The pierced side (19:34–37).** Blood and water from the
+spear-thrust — attested by an eyewitness claim inside the text
+(19:35) — and Zechariah 12:10 quoted for it, in the form
+"they shall look on him whom they have pierced," filed at
+Zechariah's trivia from the prophet's side: the pronoun fork
+(me / him) completes its Gospel career here. VERIFIED as the
+quotation's career.
 
 ---
 
