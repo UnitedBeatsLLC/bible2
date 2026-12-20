@@ -90,3 +90,98 @@ ruling class):**
 - The second day is not cut. The season keeps the book's whole
   moral record — the plunder refused three times and the request
   Esther makes — and lets both stand.
+
+## Trivia — the argued-over passages (retrofit R4)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The book with no God in it.** Esther is the canon's famous
+absence: God is never named, never addressed, never quoted —
+no prayer, no sacrifice, no Torah, no Jerusalem temple, in a
+book about the Jews' survival. It is also the one Old
+Testament book of which no copy was found among the Dead Sea
+Scrolls at Qumran. The Greek tradition repaired the absence
+with 107 added verses (prayers for Esther and Mordecai, God's
+name throughout, a framing dream) — this corpus's logged
+second-witness file: the additions are the tradition's own
+verdict that the silence needed filling, and the Hebrew book's
+refusal to fill it is its most argued feature. Both facts
+VERIFIED.
+
+**"From another place" (4:14).** The book's theological hinge
+is a euphemism: "For if you keep silent at this time, relief
+and deliverance will rise for the Jews from another place,
+but you and your father's house will perish. And who knows
+whether you have not come to the kingdom for such a time as
+this?" — Mordecai's certainty of deliverance with its agent
+unnamed, in the verse that also contains the book's most
+quoted phrase. Read as providence in a veil (the whole plot's
+coincidences are the argument) and as a merely political
+calculation. The veil is VERIFIED as the text's method; what
+stands behind it is the argument the book is built to sustain.
+
+**Esther's second request (9:13–15).** The fighting is done;
+the king asks what more she wishes; and Esther asks for a
+second day of killing in Susa and for Haman's ten sons —
+already dead (9:7–10) — to be hanged on the gallows. The
+request has been defended (mopping-up against a pogrom still
+armed; the sons' hanging as display, not execution) and
+charged (vengeance past deliverance) for as long as the book
+has been read; Luther wished the book did not exist, and the
+Purim festival's joy has always had this paragraph inside it.
+The corpus keeps it, per the bible3 chapter, unadjudicated:
+VERIFIED as written, argued ever since.
+
+**Vashti's refusal (1:10–12).** The queen refuses to be
+displayed before the king's drinking court — her reasons are
+never given, her fate never reported — and the empire responds
+with a constitutional panic: Memucan's advice makes her
+refusal a precedent feared in every household in 127
+provinces, and the decree goes out "that every man be master
+in his own house." The disproportion is the text's own satire
+(the empire legislates dinner-party obedience in three
+languages) and the feminist reclamation's founding exhibit —
+Vashti as the book's first resister, dismissed so the plot can
+begin. VERIFIED as written; her silence after v. 12 is total,
+and she stands among the corpus's protected silences.
+
+**The Agagite and the Benjaminite (3:1; 2:5).** Haman is an
+Agagite — of Agag, king of Amalek. Mordecai is a Benjaminite,
+son of Jair, son of Shimei, son of *Kish* — Saul's father's
+name and Saul's tribe. The book restages 1 Samuel 15 as its
+hidden engine: the account Saul left open (Agag spared, then
+killed too late by Samuel) is settled by his descendant and
+Agag's, in a Persian court, with the gallows the new king's
+sword. Whether the genealogy is the author's design or the
+tradition's pattern-making is SPLIT; the names are VERIFIED,
+and they are too exact to be accident in either direction of
+the argument.
+
+**Is it history?** Ahasuerus is Xerxes I (the Hebrew is his
+name in Persian dress); his known queen was Amestris, and no
+Persian record knows Esther or Vashti; the court details
+(the irrevocable law of the Medes and Persians, the seven
+counselors, the six-month feast) mix verifiable Persian color
+with storyteller's scale. The standing scholarly verdict —
+historical novella, a Diaspora tale with real furniture — is
+contested by the book's defenders on the same furniture. SPLIT;
+and the book's canonicity was argued into late antiquity on
+both the Jewish and Christian sides, the God-shaped absence
+being the reason in both.
+
+**The lots and the name (3:7; 9:24).** The festival is named
+for the weapon of its villain: *pur*, the lot Haman cast to
+choose the day of destruction — an Akkadian loanword the text
+itself translates ("that is, Purim," 9:26). The deliverance
+feast of the Jews carries a Persian dice-word for a name, and
+the book insists on the etymology twice. The lot fell on the
+twelfth month; the lot is the closest the book comes to a
+theology of chance — cast by the enemy, landed by the story
+where it landed. VERIFIED as the text's own etymology.
