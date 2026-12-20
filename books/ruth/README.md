@@ -77,3 +77,89 @@ ruling class):**
   without blame; the contrast is clinging, not wickedness.
 - The genealogy is the last paragraph and lands flat, on purpose.
   Do not foreshadow David through the episodes; the book doesn't.
+
+## Trivia — the argued-over passages (retrofit R3)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**A Moabitess against the ban.** Deuteronomy 23:3 excludes the
+Moabite from the assembly "even to the tenth generation"; Ruth
+is a Moabitess, and the book makes her David's
+great-grandmother and Matthew's named ancestress (Matt 1:5).
+The tradition's repair ("a Moabite — not a Moabitess," the
+Talmud's gendered reading of the ban) and the literary reading
+(the book is the canon's filed dissent — story against statute)
+stand side by side; this corpus keeps both, here and at the
+Deuteronomy file. VERIFIED as tension; the resolution is
+TRADITION's, not the text's.
+
+**Mr. So-and-So (4:1).** The nearer redeemer who declines is
+called *peloni almoni* — literally "Mr. Such-a-One," a
+placeholder name, the Hebrew equivalent of John Doe. The
+narrator who names every widow and names the child twice
+leaves the man who refused redemption anonymously generic —
+read as deliberate disgrace (he would not raise up the dead
+man's name, so his own is withheld) and as ordinary idiom.
+The refusal speech is given in full; the name is not. VERIFIED
+as the text's pointed blank.
+
+**The sandal (4:7–8).** "Now this was the custom in former
+times in Israel concerning redeeming and exchanging: to
+confirm a transaction, the one drew off his sandal and gave
+it to the other." The narrator explains a custom already
+archaic to his readers — the book dates itself by its own
+footnote. Used in the dating argument both ways (a genuinely
+old tale retold later; a late composition archaizing well).
+VERIFIED as the text's self-dating gesture.
+
+**The threshing floor (ch. 3).** Naomi's script — wash, anoint,
+cloak, wait, "uncover his feet and lie down" — and Boaz's
+midnight start ("a woman was lying at his feet") run on a
+vocabulary whose euphemistic range ("feet" as a known Hebrew
+euphemism) has made the chapter a two-thousand-year argument
+about what happened in the dark. The text's own verdict is
+given next morning and by the town: Boaz calls her a worthy
+woman, and "all my fellow townsmen know" it (3:11). The scene
+is written to be argued about; the book closes the argument in
+Boaz's favor and reports the risk as real. SPLIT as to the
+night; VERIFIED as to the book's own adjudication.
+
+**"Call me Mara" (1:20).** Naomi's renaming — "the Almighty
+has dealt very bitterly with me; I went away full, and the
+LORD has brought me back empty" — is the canon's most complete
+speech of accusation against God by a righteous sufferer
+before Job, and it is answered by no voice: the narrator moves
+on to barley harvest, and the answer the book gives is a child
+laid in her lap and the women's verdict, "a son has been born
+to Naomi" (4:17) — the emptiness answered by a genealogy, not
+an argument. VERIFIED; this corpus files it beside Job as the
+complaint the canon answers with a life, not a theodicy.
+
+**When was it written?** The two standing cases: a Davidic-era
+defense of the king's house (his Moabite blood explained and
+honored) — or a post-exilic counter-blast to Ezra and
+Nehemiah's foreign-wife expulsions, a story arguing that the
+greatest king's line runs through the very foreigner the
+reformers expelled. The book's archaic color serves the first;
+its placement and polemical shape serve the second. SPLIT,
+and the dating changes the book's function without changing a
+word of it.
+
+**Hesed's home book.** The registry's Hesed candidacy began
+here: Ruth is the book where steadfast kindness is the plot's
+engine — prayed for the dead husbands' sake (1:8), recognized
+in Ruth by Boaz (2:20; 3:10, "your last act of kindness is
+greater than the first"), and enacted by every principal. The
+candidacy was closed at Psalms on the narrator's-voice test
+(Ruth's hesed is spoken and enacted by characters; the
+narrator's ground of God's acts is never the word — here, God
+barely acts in narration at all: two verses, 1:6 and 4:13).
+VERIFIED as the corpus's recorded finding; Ruth remains the
+test's home field.
