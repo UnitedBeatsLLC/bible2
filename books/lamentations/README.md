@@ -91,3 +91,63 @@ ruling class):**
   into the silence the book records; no answering voice is
   invented.
 - The season ends on the "unless," unresolved, as written.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Grief in alphabetical order.** Chapters 1, 2, and 4 are
+acrostics — twenty-two verses, aleph to tav. Chapter 3 triples
+the pattern: sixty-six verses, three per letter, the alphabet
+borne three times under the book's worst chapter. Chapter 5
+keeps the twenty-two verses and drops the acrostic — the form
+itself gives out at the end. Whether the alphabets are a
+container for chaos (grief disciplined into completeness,
+A-to-Z sorrow) or a mnemonic is the critics' question; the
+pattern and its breaking are VERIFIED in the text.
+
+**The verse that doesn't end the book (5:22).** Lamentations
+closes: "unless you have utterly rejected us and are angry
+with us beyond measure" — a conditional that reads like a
+conclusion. The synagogue's practice refuses the ending: the
+reader repeats v. 21 ("Restore us to yourself, O LORD, that
+we may be restored") after v. 22, so the book is never left on
+the "unless." The liturgy edits by repetition what it will not
+edit by deletion. VERIFIED as the practice; the book's printed
+ending stands as written.
+
+**"Great is Thy Faithfulness" (3:22–23).** Thomas Chisholm's
+1923 hymn lifted the book's center — "The steadfast love of
+the LORD never ceases; his mercies never come to an end; they
+are new every morning" — out of the chapter of the man who
+has seen affliction, whose teeth are broken on gravel, and set
+it to comfort. The verses are the book's hinge and genuinely
+its hope; the hymn's career (and its use at a thousand
+funerals) is the extraction's success. VERIFIED as reception;
+the corpus notes what the verses stand *inside*.
+
+**Whose book?** The Hebrew book is anonymous; the Greek
+prologue assigns it to Jeremiah ("Jeremiah sat weeping…"),
+and the tradition followed — Jeremiah the weeping prophet
+becomes Lamentations' author in art and liturgy (the Sistine
+Chapel's Jeremiah broods over this book). The internal
+evidence (the eyewitness voice of chs. 1–2 and 4 against the
+book's crafted forms) has been argued both ways for centuries.
+TRADITION for the attribution; VERIFIED for the anonymity of
+the Hebrew text itself.
+
+**The fourth chapter's gold (4:1).** "How the gold has grown
+dim, how the pure gold is changed! The holy stones lie
+scattered at the head of every street." The acrostic's fourth
+letter-chapter is the book's metallurgy of decline — sons of
+Zion "worth their weight in fine gold" now counted as clay
+pots. The verse is the corpus's emblem for the whole book:
+value unchanged in nature, unrecognizable in state. VERIFIED
+as the text's figure.
