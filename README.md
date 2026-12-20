@@ -319,9 +319,20 @@ complete 2 John. 3 John Unit 1
 (3 John 1–14) and the book close
 complete 3 John. Jude Unit 1 (Jude
 1–25) and the book close complete
-Jude. Revelation is next.
+Jude. Revelation Units 1–6 (Rev
+1:1 – 22:21) and the book close
+complete Revelation — and with it
+the whole Bible: 66 of 66 books,
+Genesis to Revelation, every book
+reduced and rewritten, every book
+with its trivia layer (natively
+from Philippians on, by the R1–R7
+retrofits before). The registry
+closes at 27 additions beyond the
+seed set, none added after
+Deuteronomy.
 `MASTER-SUMMARY.md` at the root
-compiles all 65 completed books'
+compiles all 66 completed books'
 closing summaries.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
