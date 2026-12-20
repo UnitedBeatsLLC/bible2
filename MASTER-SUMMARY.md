@@ -907,6 +907,94 @@ ruling class):**
   Joseph's bones, under oath since Gen 50:25, buried at Shechem in the
   field Jacob bought. The season ends with the burials, all three.
 
+## Trivia — the argued-over passages (retrofit R3)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The sun stands still (10:12–14).** Joshua's command at
+Gibeon — "Sun, stand still" — is quoted from the Book of
+Jashar, a lost anthology the text itself cites (as at 2 Sam
+1:18), which makes the passage a poem inside a prose battle
+report before it is anything else. The readings: a literal
+astronomical halt; the poem's hyperbole read as report; an
+omen-request (the sun and moon as witnesses); and a proposed
+eclipse (Oct 30, 1207 BCE, computed in a 2017 study) that
+would make the verse's "stood still" a midday darkening. The
+text's own comment is theological, not mechanical: "There has
+been no day like it before or since, when the LORD heeded the
+voice of a man." The Jashar citation is VERIFIED; the
+mechanism is SPLIT.
+
+**Jericho's walls and the archaeologists.** Kathleen Kenyon's
+excavations dated Jericho's famous fallen walls to ~1550 BCE,
+a century and more before any conventional date for Joshua —
+and the city of the Late Bronze Age, on her reading, was small
+and largely unfortified. Bryant Wood's re-dating of the
+pottery argued for ~1400 BCE; the dispute runs through scarabs,
+grain, and radiocarbon, and Jericho remains the conquest's
+test case in both directions. The fall narrated is VERIFIED
+as the text's claim; the ground has not agreed, and the
+argument is SPLIT at the level of the shovel.
+
+**Achan's household (ch. 7).** One man takes from the devoted
+things; Israel is defeated at Ai; the lot falls; and Achan is
+stoned "with all that he has" — sons, daughters, livestock —
+in the Valley of Achor. Corporate punishment at its starkest,
+inside a book whose covenant is corporate ("all Israel has
+transgressed," 7:11, before the culprit is named). Read as the
+ban's internal logic (contamination is communal) and as the
+text the later prophets argue against (Ezek 18's individual
+accounting). VERIFIED as written; the moral accounting is the
+canon's own standing argument, not settled here.
+
+**"He will not forgive" (24:19).** At the covenant renewal,
+Joshua warns the people off their own promise: "You are not
+able to serve the LORD, for he is a holy God. He is a jealous
+God; he will not forgive your transgressions or your sins."
+The registry's pardon-refused file has three terms — Deut
+29:20, this verse, and 2 Kings 24:4 — and this is the only one
+spoken as a standing condition at a covenant's founding rather
+than over a specific king. The people promise anyway ("No,
+but we will serve the LORD"), and the covenant is made with
+the refusal inside it. VERIFIED; the bible3 register keeps the
+trilogy unharmonized.
+
+**Rahab's thread.** A Canaanite prostitute confesses the
+conquest's theology before Israel can state it ("the LORD
+your God, he is God in the heavens above and on the earth
+beneath," 2:11), is sworn an oath against the ban that devotes
+her city, and lands in Matthew's genealogy of Jesus (Matt 1:5)
+and two New Testament honor rolls (Heb 11:31; Jas 2:25). The
+oath to an enemy informant, kept at the cost of the ban's
+completeness, is the book's first tension and its most
+consequential: the conquest's exception becomes the Messiah's
+ancestress. VERIFIED across all three testaments of the
+argument.
+
+**The Gibeonite covenant (ch. 9).** Obtained by fraud — moldy
+bread, worn sandals, a staged journey — and sworn before it
+was checked; Israel keeps it anyway ("the leaders had sworn
+to them by the LORD"), and centuries later Saul's breach of
+it brings a famine that David must settle with seven deaths
+(2 Sam 21). A fraudulent covenant, binding forever, enforced
+by God against the covenant-breaker's king: the oath outranks
+its own origins. VERIFIED as the two books' joint datum.
+
+**Joseph's bones (24:32).** The book's last paragraph buries
+what Genesis's last paragraph bequeathed: the bones carried up
+from Egypt (Ex 13:19, under the oath of Gen 50:25) are buried
+at Shechem, in the plot Jacob bought. The canon's oldest open
+commitment closes quietly, without ceremony or comment, at
+the end of the conquest book. VERIFIED — and the corpus's
+standing exhibit that this literature keeps its receipts.
+
 ---
 
 ## Judges
@@ -976,6 +1064,114 @@ ruling class):**
   Ruth follows in the canon's order and answers it with a household,
   not a throne; the season break should honor that.
 
+## Trivia — the argued-over passages (retrofit R3)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Jephthah's daughter (11:30–40).** The vow: "whatever comes
+out of the doors of my house to meet me… shall be the LORD's,
+and I will offer it up for a burnt offering." His daughter
+comes out with tambourines. She asks two months to bewail her
+virginity; then "he did with her according to his vow that he
+had made. She had never known any man." The plain reading —
+sacrifice — was the ancient and medieval majority (the rabbis
+condemned the vow and the silence of the priests who might
+have annulled it); the dedication reading (perpetual virginity
+in service, argued from the bewailing of virginity rather
+than life) arose later and remains the minority defense. The
+text gives her speech, her father's grief, and an annual
+four-day lament kept by Israel's daughters — and no divine
+voice, either commanding or forbidding. VERIFIED as written;
+sacrifice vs. dedication is SPLIT, and the silence at the
+center is the datum both readings must carry.
+
+**The Song of Deborah (ch. 5).** Judged on linguistic grounds
+among the oldest compositions in the Bible — possibly older
+than the prose around it by centuries — and it disagrees with
+its own chapter: the prose (ch. 4) gives Barak the muster and
+Jael the kill in narrative order; the song redistributes the
+honors (the stars fought; the river Kishon swept them away;
+the tribes are graded for showing up or staying home — a
+roll-call prose never gives). Two witnesses, one event,
+unmerged: the canon preserves the poem and the report side by
+side. VERIFIED as the book's texture.
+
+**Jael, "most blessed of women" (5:24).** Sisera asks water;
+she gives milk; she drives the tent peg through his temple
+while he sleeps — a guest, under her husband's tent-peace with
+Sisera's king (4:17). The song blesses her for it above women.
+The hospitality code she breaks is the ancient world's
+strongest, and the text celebrates the breaking: argued as
+wartime treachery sanctified by the cause, as a mother's
+revenge ("a mother of Israel," 5:7, is Deborah's title, and
+the song ends watching Sisera's mother at the window), and as
+the book's thesis in miniature — deliverance by the hand no
+one was watching. VERIFIED as celebrated; the ethics are the
+argument.
+
+**Gideon's ephod (8:27).** The deliverer who refused a crown
+("the LORD will rule over you") melts the spoil into a golden
+ephod, "and all Israel whored after it there, and it became a
+snare to Gideon and to his family." The refuser of kingship
+builds the cult object that snares his house, names his son
+Abimelech ("my father is king"), and fathers the book's worst
+chapter. Read as the cycle's irony at its purest — the judge
+becomes the problem without ever taking the title. VERIFIED
+as the narrator's own verdict ("snare" is the text's word).
+
+**The refrain's politics (17:6; 21:25).** "In those days there
+was no king in Israel. Everyone did what was right in his own
+eyes." Read for centuries as the Deuteronomist's pro-monarchy
+frame — the chaos argues for a king. Read against the grain:
+the kings, when they come, do worse, and the refrain's
+chapters show priests for hire and tribes at war under no
+king — while the book's judges are themselves the rot's
+carriers. Whether the refrain recommends monarchy or indicts
+the whole arrangement is SPLIT; the sentence is the book's
+last word either way (21:25).
+
+**The Levite's concubine (ch. 19).** The canon's most horrific
+chapter, built as a deliberate dark mirror of Genesis 19 (the
+host, the mob, the offered women) with no angels and no rescue:
+the woman is thrown out, dies at the threshold with her hands
+on it, and is dismembered into twelve pieces as a summons.
+She never speaks in the chapter. Feminist readings name the
+text's own silence as its subject; traditional readings take
+the chapter as the refrain's proof ("no king") — the outrage
+that founds the monarchy's demand. The corpus's show law keeps
+her among the protected silences: no invented dialogue, ever.
+VERIFIED as written; the chapter's function is argued, and
+its horror is not in dispute.
+
+**Wives at Shiloh (21:19–23).** The book ends with the elders
+solving Benjamin's wife-shortage by sanctioned abduction —
+the dancers seized at the feast, the fathers compensated with
+a legal fiction ("when their fathers or brothers come to
+complain… say, 'Be gracious to them'"). The solution is
+presented in the elders' own reasonable voices, two verses
+before the refrain closes the book. Read as the diagnosis's
+final exhibit: Israel's leadership, pious and procedural,
+arranging a kidnapping. VERIFIED; the refrain that follows is
+the narrator's comment, and he makes no other.
+
+**Samson's riddle and the Spirit (chs. 14–16).** A Nazirite
+from the womb who touches corpses, feasts, and marries out —
+every term of his vow broken except the hair — and "the
+Spirit of the LORD rushed upon him" precisely for feats of
+violence (the lion, the thirty at Ashkelon, the jawbone). The
+book's theology of charisma without character: the gift is
+real, the man is a ruin, and his one answered prayer is for
+strength to die avenged (16:28–30, "let me die with the
+Philistines" — granted). VERIFIED as the narrative's shape;
+what it teaches about the Spirit is the argument.
+
 ---
 
 ## Ruth
@@ -1035,6 +1231,92 @@ ruling class):**
   without blame; the contrast is clinging, not wickedness.
 - The genealogy is the last paragraph and lands flat, on purpose.
   Do not foreshadow David through the episodes; the book doesn't.
+
+## Trivia — the argued-over passages (retrofit R3)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**A Moabitess against the ban.** Deuteronomy 23:3 excludes the
+Moabite from the assembly "even to the tenth generation"; Ruth
+is a Moabitess, and the book makes her David's
+great-grandmother and Matthew's named ancestress (Matt 1:5).
+The tradition's repair ("a Moabite — not a Moabitess," the
+Talmud's gendered reading of the ban) and the literary reading
+(the book is the canon's filed dissent — story against statute)
+stand side by side; this corpus keeps both, here and at the
+Deuteronomy file. VERIFIED as tension; the resolution is
+TRADITION's, not the text's.
+
+**Mr. So-and-So (4:1).** The nearer redeemer who declines is
+called *peloni almoni* — literally "Mr. Such-a-One," a
+placeholder name, the Hebrew equivalent of John Doe. The
+narrator who names every widow and names the child twice
+leaves the man who refused redemption anonymously generic —
+read as deliberate disgrace (he would not raise up the dead
+man's name, so his own is withheld) and as ordinary idiom.
+The refusal speech is given in full; the name is not. VERIFIED
+as the text's pointed blank.
+
+**The sandal (4:7–8).** "Now this was the custom in former
+times in Israel concerning redeeming and exchanging: to
+confirm a transaction, the one drew off his sandal and gave
+it to the other." The narrator explains a custom already
+archaic to his readers — the book dates itself by its own
+footnote. Used in the dating argument both ways (a genuinely
+old tale retold later; a late composition archaizing well).
+VERIFIED as the text's self-dating gesture.
+
+**The threshing floor (ch. 3).** Naomi's script — wash, anoint,
+cloak, wait, "uncover his feet and lie down" — and Boaz's
+midnight start ("a woman was lying at his feet") run on a
+vocabulary whose euphemistic range ("feet" as a known Hebrew
+euphemism) has made the chapter a two-thousand-year argument
+about what happened in the dark. The text's own verdict is
+given next morning and by the town: Boaz calls her a worthy
+woman, and "all my fellow townsmen know" it (3:11). The scene
+is written to be argued about; the book closes the argument in
+Boaz's favor and reports the risk as real. SPLIT as to the
+night; VERIFIED as to the book's own adjudication.
+
+**"Call me Mara" (1:20).** Naomi's renaming — "the Almighty
+has dealt very bitterly with me; I went away full, and the
+LORD has brought me back empty" — is the canon's most complete
+speech of accusation against God by a righteous sufferer
+before Job, and it is answered by no voice: the narrator moves
+on to barley harvest, and the answer the book gives is a child
+laid in her lap and the women's verdict, "a son has been born
+to Naomi" (4:17) — the emptiness answered by a genealogy, not
+an argument. VERIFIED; this corpus files it beside Job as the
+complaint the canon answers with a life, not a theodicy.
+
+**When was it written?** The two standing cases: a Davidic-era
+defense of the king's house (his Moabite blood explained and
+honored) — or a post-exilic counter-blast to Ezra and
+Nehemiah's foreign-wife expulsions, a story arguing that the
+greatest king's line runs through the very foreigner the
+reformers expelled. The book's archaic color serves the first;
+its placement and polemical shape serve the second. SPLIT,
+and the dating changes the book's function without changing a
+word of it.
+
+**Hesed's home book.** The registry's Hesed candidacy began
+here: Ruth is the book where steadfast kindness is the plot's
+engine — prayed for the dead husbands' sake (1:8), recognized
+in Ruth by Boaz (2:20; 3:10, "your last act of kindness is
+greater than the first"), and enacted by every principal. The
+candidacy was closed at Psalms on the narrator's-voice test
+(Ruth's hesed is spoken and enacted by characters; the
+narrator's ground of God's acts is never the word — here, God
+barely acts in narration at all: two verses, 1:6 and 4:13).
+VERIFIED as the corpus's recorded finding; Ruth remains the
+test's home field.
 
 ---
 
@@ -1113,6 +1395,102 @@ ruling class):**
 - The season ends at Jabesh, with the fast — not on Gilboa. The
   repayment is the book's final word and the season's.
 
+## Trivia — the argued-over passages (retrofit R3)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The golden tumors (6:4–5).** The Philistine guilt offering
+for the ark's plagues: five golden tumors and five golden
+mice, one per lord. The Hebrew *'ophalim* (tumors/hemorrhoids)
+and the mice have generated two millennia of diagnosis —
+bubonic plague (the mice as rat-fleas' hosts, the tumors as
+buboes) is the favorite retrospective diagnosis, argued from
+the offering's own zoology. The priests and diviners of
+Philistia prescribe the offering and the test of the cows
+(6:7–9) with a professional caution the text plainly respects.
+VERIFIED as the offering; the diagnosis is SPLIT and always
+will be.
+
+**"They have rejected me" (8:7).** Israel demands a king "like
+all the nations"; Samuel is displeased; God's answer
+reassigns the rejection — "they have not rejected you, but
+they have rejected me from being king over them" — and then
+grants the demand with its price list attached (8:11–18, the
+ways of the king: your sons, your daughters, your fields, your
+tithe, "and you shall be his slaves… and in that day you will
+cry out"). The canon's anti-monarchy constitution, delivered
+by God as a concession. Kingship in Israel is founded as a
+permitted apostasy, and the books that follow never let the
+reader forget the terms. VERIFIED as the text's own framing.
+
+**Saul's missing numbers (13:1).** "Saul was … years old when
+he began to reign, and he reigned … and two years over
+Israel." The Hebrew text is defective — the numbers fell out
+in transmission — and every version repairs it differently
+(Acts 13:21's forty years is the New Testament's patch; some
+manuscripts supply thirty). This corpus's logged textual
+exception: the verse is the Bible's most honest lacuna, a
+regnal formula with the data lost. VERIFIED as a gap, in every
+witness, differently filled.
+
+**God regrets; God does not regret (15:11, 29, 35).** One
+chapter: "I regret that I have made Saul king" (v. 11);
+Samuel's oracle, "the Glory of Israel will not lie or have
+regret, for he is not a man, that he should have regret"
+(v. 29); and the narrator, "the LORD regretted that he had
+made Saul king" (v. 35). The same Hebrew verb (*nacham*) in
+all three. Read as anthropopathic concession vs. doctrinal
+assertion, as Samuel's rhetoric vs. the narrator's theology,
+and as the text simply declining to systematize. The corpus
+keeps all three verses in one file and merges none. VERIFIED
+as the chapter's internal tension — the canon's sharpest on
+the question of whether God changes his mind.
+
+**"To obey is better than sacrifice" (15:22).** Samuel's
+oracle over the spared Amalekite king becomes the prophets'
+charter text (Hos 6:6; Amos 5:21–24; Mic 6:6–8; Matt 9:13 all
+run on it) — and it is spoken over a herem Saul failed to
+complete: the sacrifice God prefers to obedience's substitute
+was a devoted slaughter. The verse's two careers — the
+priority of obedience, quoted everywhere; the ban it enforced,
+quoted nowhere — are both VERIFIED, and the distance between
+them is the argument.
+
+**Two introductions to David (chs. 16–17).** In ch. 16 David
+is Saul's beloved armor-bearer and court musician, known by
+name and father's name. In ch. 17 he is an unknown shepherd
+boy, and after the Goliath fight Saul asks whose son he is
+(17:55–58) as if they had never met. The harmonizations
+(Saul's derangement; the question as formal inquiry into the
+family's reward-status) and the source-critical reading (two
+traditions joined, the shorter Septuagint text of ch. 17
+lacking whole paragraphs of the Masoretic version) are both
+old. The Greek text's shorter form is VERIFIED as a textual
+fact; the join is SPLIT. Companion: 2 Samuel 21:19 credits
+Elhanan with killing Goliath; 1 Chronicles 20:5 makes it
+Goliath's *brother* — the canon argues with itself about the
+canon's most famous kill, in its own pages.
+
+**The woman of Endor (ch. 28).** Saul, who has expelled the
+mediums, disguises himself and begs one to raise Samuel — and
+the text presents the shade who rises as Samuel, annoyed,
+accurate, and final ("tomorrow you and your sons shall be
+with me"). The tradition's escapes (a demon impersonating
+Samuel — the majority patristic repair; a genuine appearance
+by God's override — Origen's and others' reading) both exist
+because the narrative refuses to wink: it calls him Samuel
+throughout. VERIFIED as presented; what rose at Endor is
+SPLIT, and the king's last consultation is with the dead
+because the living channels — dreams, Urim, prophets — are
+listed as silent in the same chapter (28:6).
+
 ---
 
 ## 2 Samuel
@@ -1187,6 +1565,109 @@ ruling class):**
 - The book ends on the purchased threshing floor: "I will not offer
   burnt offerings that cost me nothing" is the season's last doctrine,
   spoken by the audited king at his last act.
+
+## Trivia — the argued-over passages (retrofit R3)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Bathsheba's one sentence (11:4–5).** The chapter gives her a
+name, a purification note, and exactly one line of speech —
+"The woman conceived, and she sent and told David, 'I am
+pregnant'" — the message that sets the cover-up and two deaths
+in motion. Whether she was willing, coerced, or complicit is
+the two-millennia argument; the text assigns her no interiority
+at all, and the prophet's parable casts David as the rich man
+who *took* the poor man's lamb (12:1–6) — the canon's own
+verdict on the taking. She stands in this corpus's protected
+silences: no invented dialogue, ever. VERIFIED as the text's
+allocation of speech; everything else is the argument's, not
+the narrative's.
+
+**Uriah carries his own death warrant (11:14–15).** David
+writes to Joab — "Set Uriah in the forefront of the hardest
+fighting, and then draw back from him, that he may be struck
+down and die" — and sends the letter by Uriah's own hand. The
+victim's loyalty is the letter's courier service, and the
+chapter has already shown that loyalty refusing the king's
+hospital (11:11, the ark and Israel in booths). The mechanics
+are VERIFIED; the detail survives every reading because the
+narrator put it there to be noticed.
+
+**Pardon with consequence (12:13–14).** "David said to Nathan,
+'I have sinned against the LORD.' And Nathan said to David,
+'The LORD also has put away your sin; you shall not die.
+Nevertheless, because by this deed you have utterly scorned
+the LORD, the child who is born to you shall die.'" Forgive's
+hardest canonical form: the pardon is immediate, total, and
+pronounced in one sentence — and the consequence is announced
+in the next and is not negotiable (David's week of fasting
+changes nothing, 12:16–23). The corpus's pardon-with-consequence
+file (Num 14; this chapter) is the registry's standing answer
+to any reading of forgiveness as erasure. VERIFIED as the
+text's two-sentence structure.
+
+**Tamar's two speeches and the bolted door (ch. 13).** Tamar
+argues law, shame, and a proposal to the king (13:12–13) —
+the most forensic speech by a woman in the histories — is
+refused, raped, and then expelled with more hatred than the
+desire that preceded it (13:15); she speaks once more, of the
+wrong of sending her away, and after the door is bolted
+behind her she has no more lines in the canon. Absalom's
+counsel is "hold your peace… do not take this to heart"
+(13:20), and his revenge takes two years. She is in this
+corpus's protected silences after the bolted door: her given
+speech in full, and nothing invented beyond it. VERIFIED.
+
+**Who incited the census? (24:1 vs. 1 Chr 21:1).** "Again the
+anger of the LORD was kindled against Israel, and he incited
+David against them, saying, 'Go, number Israel and Judah.'"
+Chronicles, retelling the same event: "Then Satan stood
+against Israel and incited David to number Israel." The
+canon's most famous attribution fork — God or Satan as the
+inciter, the census's wrongness assumed by both and explained
+by neither (the sin is never specified: pride, taxation's
+machinery, and a mustering God had not ordered are all
+proposed). Both sentences are VERIFIED; the divergence is the
+datum, and Chronicles' Satan is that word's first appearance
+as a proper name in the canon.
+
+**The water poured out (23:15–17).** David longs aloud for
+Bethlehem's well; three men break through the Philistine camp
+and bring the water; David will not drink it — "he poured it
+out to the LORD," calling it the blood of the men who risked
+their lives. Read as the king's finest refusal (the gift too
+costly to consume, so it goes to God) and as its opposite (the
+risk was taken for a whim, and the pouring-out wastes what men
+bled for). The text gives the act and David's own horror at
+drinking; the evaluation is SPLIT, and both readings are built
+from the same three verses.
+
+**Rizpah's vigil (21:10).** Saul's seven descendants are
+hanged to settle the Gibeonite blood-debt, and Rizpah —
+mother of two of them — spreads sackcloth on the rock and
+keeps the birds and beasts off the bodies "from the beginning
+of harvest until rain fell," months of guard over unburied
+sons. Her vigil, not any prayer, is what moves David to bury
+the bones. She has no speech in the chapter. VERIFIED — and
+filed in this corpus beside the mothers the histories give
+vigils instead of lines.
+
+**"O my son Absalom" (18:33).** The king who ordered his
+commanders to "deal gently for my sake with the young man
+Absalom" receives the news of victory as bereavement: "would
+I had died instead of you, O Absalom, my son, my son!" Joab's
+rebuke (19:5–7) is the canon's bluntest speech to a king —
+you have shamed your servants, you love those who hate you —
+and it works: David sits in the gate. The grief and the rebuke
+are both VERIFIED as the text's judgment, held together: the
+father's lament is real, and the general is right.
 
 ---
 
@@ -1265,6 +1746,103 @@ ruling class):**
 - The formulas are the book's drumbeat: let the reign-notices land in
   their flat register, bronze shields and all.
 
+## Trivia — the argued-over passages (retrofit R3)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The 480 years (6:1).** "In the four hundred and eightieth
+year after the people of Israel came out of the land of Egypt,
+in the fourth year of Solomon's reign… he began to build the
+house of the LORD." The temple's foundation is the Exodus's
+canonical date-stamp — and it yields an Exodus in the 15th
+century BCE, against the Ramesside setting (the store-city
+Raamses, Ex 1:11) that points to the 13th. The 480 is also
+suspiciously round (twelve generations of forty). This corpus's
+logged chronological crux: the figure is VERIFIED as written;
+whether it is arithmetic or architecture (a schematic span) is
+the argument, and the Exodus's date rides on it.
+
+**The two mothers and the sword (3:16–28).** Solomon's first
+judgment is also the Bible's most famous bluff: the living
+child, the dead child, two claimants, and a king who orders
+the baby divided — reading the true mother's surrender as the
+evidence. Argued as a wisdom-showcase (the verdict's genius is
+the test, not the sword) and, in the skeptical reading, as a
+folktale attached to the king whose name means peace and whose
+reign never fights a war. The story is VERIFIED as the reign's
+founding exhibit; Israel's verdict is the text's own: "they
+stood in awe of the king, because they perceived that the
+wisdom of God was in him" (3:28).
+
+**The old prophet who lied (ch. 13).** A man of God from Judah
+prophesies against Bethel's altar, refuses the king's table by
+command, and is then overtaken by an old prophet of Bethel who
+*invents* an angel's counter-order — "he lied to him" (13:18),
+the narrator says flatly — and the disobedient man of God is
+killed by a lion that neither eats him nor mauls the donkey,
+standing guard over the corpse as evidence. The liar buries
+him, mourns him ("Alas, my brother!"), and asks to share his
+tomb — and his own sons later verify the prophecy's survival
+(2 Kings 23:16–18). Why the deceived man dies and the deceiver
+prophesies truly is the chapter's standing scandal. VERIFIED
+in every particular; the moral distribution is the argument.
+
+**The lying spirit (22:19–23).** Micaiah's vision: the LORD on
+his throne asks who will entice Ahab; a spirit volunteers —
+"I will go out, and will be a lying spirit in the mouth of all
+his prophets" — and is commissioned: "You are to entice him,
+and you shall succeed; go out and do so." The canon's most
+theologically dangerous council scene, standing against Deut
+13's and 18's prophet-tests (the four hundred pass the
+consensus test and are heaven's deception; the lone dissenter
+is struck and imprisoned and right). Read as prophetic satire
+of court prophecy, as genuine theodicy of judgment, and as a
+parable Micaiah may not even believe ("now behold, the LORD
+has put a lying spirit…" is his sarcastic summary for the
+king). The scene is VERIFIED; its status — vision, taunt, or
+doctrine — is SPLIT, and Ahab dies in the borrowed armor
+anyway.
+
+**"A sound of sheer silence" (19:12).** Elijah at Horeb: wind,
+earthquake, fire — "the LORD was not in" each — and after the
+fire, *qol demamah daqqah*: a sound of thin silence, the voice
+of a gentle stillness, a still small voice — the translations
+themselves are the argument, since the Hebrew phrase nearly
+contradicts itself (a *sound* of *silence*). The fugitive who
+came expecting Sinai's theophany gets an anti-theophany and a
+recommissioning. VERIFIED as the phrase's paradox; every
+rendering chooses which half to keep.
+
+**Ahab repents, and it works (21:27–29).** After Naboth's
+murder and Elijah's sentence, Ahab tears his clothes, fasts,
+and goes about subdued — and God defers the disaster to his
+son's days: "because he has humbled himself before me, I will
+not bring the disaster in his days." The canon's worst king
+receives the deferral pattern's clearest grant, on sackcloth
+alone, for a judicial murder he commissioned by silence. Filed
+in the bible3 register beside Manasseh and against the
+pardon-refusals: the deferral is VERIFIED, and the scandal —
+that it was Ahab, and that it worked — is the text's own.
+
+**Solomon's thousand women (11:1–8).** Seven hundred wives,
+princesses; three hundred concubines; and the Deuteronomist's
+verdict is the Bible's obituary for its wisest king: "his
+wives turned away his heart after other gods… so Solomon did
+what was evil in the sight of the LORD." The numbers (a
+harem as foreign-policy archive — every princess a treaty) and
+the causal chain (wisdom's king undone not by folly but by
+love, Deut 17:17's warning quoted by the narrative) are both
+VERIFIED as the text's presentation; whether the chapter is
+history, sermon, or both is the standing SPLIT over the whole
+Solomon file.
+
 ---
 
 ## 2 Kings
@@ -1330,6 +1908,106 @@ ruling class):**
   thesis; do not soften it with an explanation.
 - The fall ends at the table in Babylon, not at the burning. The
   last shot is a portion given daily, as long as he lived.
+
+## Trivia — the argued-over passages (retrofit R3)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The bears and the baldhead (2:23–24).** Elisha, newly
+mantled, is mocked by *ne'arim qetannim* on the road to Bethel
+— "Go up, you baldhead!" — and curses them in the LORD's name;
+two she-bears maul forty-two of them. The argument runs on
+every word: the mockers' age (the phrase spans children to
+young men — "small boys" in the older versions, "youths" in
+the ESV's footnote range), "go up" (a jeer at Elijah's ascent,
+two scenes earlier), and the bears' proportionality. The
+defense reads a prophetic-insult scene in a book where the
+mantle's honor is the plot; the prosecution reads the canon's
+most disproportionate curse. VERIFIED as written; the age of
+the mocked is the lexical crux, and neither side's discomfort
+is new.
+
+**Elisha's bones (13:20–21).** The prophet dies, is buried —
+and a Moabite raiding party throws a corpse into his tomb in
+haste; "as soon as the man touched the bones of Elisha, he
+revived and stood on his feet." The last miracle of the cycle
+is performed by the prophet's remains, unasked, on a stranger.
+Read as the cycle's final excess (the word outliving the
+prophet — cf. his double portion of Elijah) and as the relic-
+veneration debates' oldest exhibit, quoted by every side of
+that later argument. VERIFIED as narrated; its theology of
+mediated power is the standing argument.
+
+**Jehu: praised here, condemned there (10:30; Hos 1:4).**
+Kings records God's own commendation: "Because you have done
+well in carrying out what is right in my eyes… your sons of
+the fourth generation shall sit on the throne of Israel."
+Hosea, a century on: "I will punish the house of Jehu for the
+blood of Jezreel." The same purge — Ahab's house exterminated
+at Jezreel — is obedience in the history and bloodguilt in the
+prophet. The canon argues about its own agent in its own
+pages, and this corpus files both verdicts unmerged: VERIFIED
+as the Bible's internal disagreement about Jehu, and the
+standing proof that the histories and the prophets are two
+witnesses, not one voice.
+
+**Manasseh, the unforgiven cause (21:10–15; 24:3–4).** Two
+generations of reforms cannot move the verdict: the fall of
+Jerusalem is charged, at the end, to one king's sins — "and
+also for the innocent blood that he had shed… and the LORD
+would not pardon" (24:4). The pardon-refused trilogy's third
+term (Deut 29:20; Josh 24:19; here) and its most historical:
+the refusal is pronounced over a nation, decades after the
+king is dead, against his grandson's righteousness. Chronicles
+tells the same king's story with a repentance and a pardon
+(2 Chr 33) that Kings does not contain — the corpus's
+two-witness mercy file, kept whole in both versions.
+VERIFIED as the two books' divergence.
+
+**Josiah dies at Megiddo anyway (22:20; 23:29).** Huldah's
+oracle promises the reforming king he will be gathered to his
+grave "in peace" — and Pharaoh Neco kills him in battle at
+Megiddo, in the reign's eighteenth-plus year, with the reform
+complete. The tradition's reading (the peace is personal: he
+dies *before* the disaster, his eyes spared it — the oracle's
+own clause, 22:20) and the critics' (a failed prophecy filed
+without embarrassment) divide over the same two verses; the
+people's lament for Josiah became proverbial (2 Chr 35:25,
+Jeremiah's lost laments). VERIFIED as the tension; the
+oracle's meaning is SPLIT, and Josiah remains the reformer
+the disaster outran.
+
+**The little maid and the great man (ch. 5).** Naaman's cure
+is set in motion by a captive Israelite servant girl — "Would
+that my lord were with the prophet who is in Samaria!" — the
+conquest's direction reversed: Israel's slave exports the
+knowledge of God to Aram's general, who carries home two
+mule-loads of Israelite earth to worship on (5:17). Elisha
+refuses payment; Gehazi runs after the silver and inherits
+the leprosy. Luke 4:27 makes the chapter Tier 1's own exhibit
+("there were many lepers in Israel… and none of them was
+cleansed, but only Naaman the Syrian") — quoted in a sermon
+that nearly got the preacher thrown off a cliff. VERIFIED
+across both testaments.
+
+**The book's last paragraph (25:27–30).** The history that
+began with Joshua's conquests ends in Babylon: Jehoiachin,
+thirty-seven years a prisoner, is released by a new king,
+given a seat above the other captive kings, a change of
+clothes, and a daily allowance "as long as he lived." No
+return, no restoration, no oracle — a ration and a seat. Read
+as the Deuteronomist's deliberate ember (the line of David
+survives; the story is not over) and as simple court-record
+closure. VERIFIED as the ending the editors chose; whether it
+is hope or bookkeeping is the argument the canon leaves open
+— deliberately, on this corpus's reading.
 
 ---
 
