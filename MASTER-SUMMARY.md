@@ -262,6 +262,133 @@ enter the tent the glory fills (40:35). Leviticus opens inside that
 problem, with a voice calling from the tent. The next book's work begins
 there.
 
+## Trivia — the argued-over passages (retrofit R2)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Who hardened Pharaoh's heart?** The plagues narrative assigns
+the hardening three ways, and the registry's own table counts
+them: God (4:21; 9:12; 10:1, 20, 27; 11:10; 14:8), Pharaoh
+himself (8:15, 32; 9:34), and the stative/unstated form (7:13,
+22; 8:19; 9:7, 35). The sequence matters to the argument: the
+self-hardening and unstated instances cluster early, the
+divine-hardening instances late — read as God ratifying a
+chosen posture, as the removal of the freedom to repent, and
+as the narrative's deliberate refusal to settle the proportion.
+The distribution is VERIFIED; the theology built on it is
+SPLIT, and Romans 9:17–18 will quote this very file.
+
+**"I am who I am" (3:14).** *Ehyeh asher ehyeh* — "I am who I
+am," "I will be what I will be," and "I am the one who is" are
+all defended renderings; the tense is genuinely undecided in
+the Hebrew. The name YHWH's own pronunciation was lost when the
+Masoretes pointed it with the vowels of *Adonai* (read "the
+LORD" instead); "Jehovah" is the medieval hybrid of those
+consonants and vowels, and "Yahweh" is the scholarly
+reconstruction. The ambiguity is VERIFIED; every confident
+pronunciation since is reconstruction.
+
+**The LORD tries to kill Moses (4:24–26).** On the way back to
+Egypt, immediately after the commission, "the LORD met him and
+sought to put him to death" — no reason stated — until Zipporah
+circumcises the boy, touches Moses's feet with the foreskin,
+and says "You are a bridegroom of blood to me," and "he let him
+alone." Whose feet, which son, why the attack, and what the
+rite repaired are all argued; the passage's abruptness is the
+one agreed fact. The text is VERIFIED; its meaning is SPLIT.
+
+**Sea of Reeds or Red Sea?** The Hebrew is *yam suph* — "Sea of
+Reeds" on the plain lexical reading (*suph* = reeds), which the
+Septuagint rendered "Red Sea" (*erythra thalassa*), and every
+English tradition followed the Greek. The crossing site follows
+the translation: a marshy lake district on the reeds reading,
+the Red Sea's northern gulfs on the other. The lexical facts
+are VERIFIED; the geography built on them is SPLIT.
+
+**Six hundred thousand men (12:37).** "About six hundred
+thousand men on foot, besides women and children" implies a
+total population of two million-plus in the Sinai — the
+logistics argument is ancient. The proposed repairs: *eleph*
+("thousand") read as "clan" or "contingent," yielding a much
+smaller host; the number read as schematic; the number read as
+later demography projected back. The wilderness narratives'
+own census chapters (Num 1; 26) repeat the scale. The figure
+as written is VERIFIED; every reduction of it is SPLIT.
+
+**Jethro's three names.** Moses's father-in-law is Reuel
+(2:18), Jethro (3:1 and throughout ch. 18), and Hobab (named as
+such at Judg 4:11; Num 10:29 makes Hobab Reuel's son). Priest
+of Midian, giver of the judiciary's org chart (ch. 18), and the
+man who blesses YHWH as "greater than all gods" (18:11) — the
+identity behind the names is argued (one man, three names, on
+the harmonizing reading; distinct figures on the source-critical
+one). The variance is VERIFIED; the man is SPLIT.
+
+**Two Decalogues (Ex 20; Deut 5).** The Ten Words are given
+twice, near-verbatim, with one load-bearing difference: the
+Sabbath command's reason. Exodus grounds it in creation ("for
+in six days the LORD made heaven and earth"); Deuteronomy
+grounds it in liberation ("remember that you were a slave in
+the land of Egypt") and adds the household's rest "that your
+male servant and your female servant may rest as well as you."
+The difference is VERIFIED — and, as the bible3 Deuteronomy
+chapter noted, the apparatus itself flags it "worth notating,
+not hiding."
+
+**"These are your gods" (32:4).** Aaron builds one calf and the
+people proclaim, in the plural, "These are your gods, O Israel,
+who brought you up out of the land of Egypt" — the Exodus's own
+grammar turned against itself (the plural matches Jeroboam's
+formula at 1 Kings 12:28, where there are two calves, and the
+direction of borrowing is argued both ways). Aaron's defense —
+"I threw it into the fire, and out came this calf" (32:24) —
+is the canon's most quoted piece of buck-passing, and the
+Levites' sword-work that follows (32:27–28, three thousand
+dead) against Moses's intercession in the same chapter is the
+book's standing tension between zeal and mediation. VERIFIED
+as written; the calf's intended identity (YHWH's pedestal? a
+rival god?) is SPLIT.
+
+**The miscarriage passage (21:22–25).** Men fight, a pregnant
+woman is struck, "her children come out" — if no *ason* (harm)
+follows, a fine; if harm, "life for life." Everything turns on
+whose harm and what came out: the Hebrew's plain reading
+(premature birth; the harm is the mother's) against the
+Septuagint's formed/unformed distinction (a fine for the
+unformed, life-for-life for the formed) — the Greek form drove
+centuries of law and theology the Hebrew does not state. The
+divergence is VERIFIED; the passage's use in modern debates
+usually quotes one tradition without naming it.
+
+**"You shall not permit a sorceress to live" (22:18).** One
+verse, no narrative, no instance of enforcement in the canon.
+The King James rendering ("Thou shalt not suffer a witch to
+live") made it the witch trials' proof-text across early
+modern Europe and Salem — the deadliest reception history of
+any single Exodus verse. The Hebrew *mekhashephah* (a female
+practitioner of *kashaph*, sorcery) is narrower than the
+English "witch" that carried the charge. TRADITION as to the
+trials; the translation's widening is VERIFIED.
+
+**Mercy and the third and fourth generation (34:6–7).** The
+name-proclamation — the creed the whole canon quotes — holds
+in one breath "forgiving iniquity and transgression and sin"
+and "who will by no means clear the guilty, visiting the
+iniquity of the fathers on the children… to the third and the
+fourth generation." Quoted whole at Joel 2 and Jonah 4 (as
+complaint), half-quoted by Nahum as warrant, and argued against
+itself at Ezekiel 18, where the sour-grapes proverb is overruled
+for the individual's own accounting. The creed's two halves are
+VERIFIED as one proclamation; the canon itself conducts the
+argument about their proportion, and this corpus keeps both.
+
 ---
 
 ## Leviticus
@@ -312,6 +439,139 @@ Exodus. Numbers opens with the count: “Take a census of all the
 congregation” (Num 1:2), a year and a month after the exodus, in the
 same wilderness. The next book’s work begins with the muster — and with
 the Believe candidacy’s named proving ground ahead at Num 14:11.
+
+## Trivia — the argued-over passages (retrofit R2)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The goat for Azazel (ch. 16).** One goat is "for the LORD,"
+the other "for Azazel" — a name that occurs nowhere else in
+the canon as a person, and whose meaning has been argued for
+two thousand years: a desert demon or fallen angel (so the
+Book of Enoch's Asael, bound in the desert for the sins he
+taught), a rugged place in the wilderness, or an abstract
+"complete removal" (so the King James "scapegoat," Tyndale's
+coinage — the goat that escapes). The rite's symmetry (lots
+cast between two named recipients) is the datum; Azazel's
+identity is SPLIT, and Enoch's expansion is TRADITION.
+
+**Why these animals? (ch. 11).** The dietary code gives no
+reasons, and the reasons have been supplied ever since:
+hygiene (pork and trichinosis — the medieval medical reading,
+now largely abandoned as the code's logic), symbolism (Mary
+Douglas: the clean animal fits its class's proper form and
+motion; holiness as wholeness and order), and separation (the
+table as Israel's daily border — the reading the text's own
+frame supports: "be holy, for I am holy," 11:44–45). The
+code's silence about its rationale is VERIFIED; the rationales
+are SPLIT.
+
+**"It is the blood that makes atonement" (17:11).** The blood
+prohibition's ground is stated as a theology: "For the life of
+the flesh is in the blood, and I have given it for you on the
+altar to make atonement for your souls." Whether the blood
+atones by its nature (the life in it) or by appointment ("*I*
+have given it") — blood as inherently efficacious or as God's
+assigned instrument — divides the commentators; the registry
+ran this verse as Atonement's hardest test and closed the
+candidacy on it (Unit 8 §5): the blood acts as given
+instrument, inside the composition. The verse is VERIFIED; the
+mechanism is SPLIT.
+
+**"Love your neighbor as yourself" (19:18).** The verse's
+second half, from the holiness code's ethical center — and the
+argument is over *rea*, "neighbor": fellow Israelite (the
+chapter's own horizon, which also commands love of the
+sojourner "as yourself" at 19:34, the registry's Love-proving
+pair) or every human (the reading Tier 1 performs when he
+fuses it with Deut 6:5 and then tells the Good Samaritan
+against its boundary). The verse's stations are this corpus's
+standing thread: Deut's totalization, Matt 22's fusion,
+Rom 13's and Gal 5:14's "the whole law fulfilled in one word."
+The text is VERIFIED; the neighbor's border is the argument,
+and the canon argues it from inside.
+
+**Mixed fabrics (19:19).** *Shatnez* — wool and linen in one
+garment — is prohibited with mixed seed and mixed breeding,
+and no reason is given anywhere in the canon. The proposed
+grounds (priestly dress mixes the same fibers, Ex 28 — the
+mixture as sacred and therefore reserved; separation as the
+code's master-principle; lost economic or cultic contexts) are
+all reconstructions. The prohibition is VERIFIED; its reason
+is unrecoverable, and the honest entries say so.
+
+**The blemished priest (21:16–23).** A priest with a blemish —
+blind, lame, disfigured, broken, hunchbacked, a dwarf, and
+more, itemized — "may not come near to offer the LORD's food
+offerings," though he "may eat the bread of his God." Read as
+the sanctuary's wholeness-symbolism (Douglas's logic applied
+to persons) and as the code's hardest verse for modern readers;
+the text gives the rule and the provision (he still eats the
+holy food) in one breath, and no rationale. VERIFIED as
+written; its theological weight is SPLIT, and its difficulty
+is part of the record.
+
+**The blasphemer (24:10–16).** The holiness code's only
+narrative: a man of Israelite mother and Egyptian father
+fights in the camp, blasphemes the Name, is held in custody
+"until the will of the LORD should be clear to them," and is
+stoned by the whole congregation, Israelite and sojourner
+under one rule ("You shall have the same rule for the
+sojourner and for the native," 24:22). Argued as case-law
+generated by an incident (the code growing by precedent, like
+Num 15's wood-gatherer and Num 27's daughters) and as a
+constructed paradigm. The custody-until-the-verdict detail is
+VERIFIED and is the passage's most human beat: the law waited.
+
+**The Jubilee (ch. 25).** The fiftieth year — liberty
+proclaimed, land returned, debts released — is the code's
+largest economic claim, and the canon records no instance of
+its observance. Jeremiah 34's slave-release (under siege, then
+revoked) is the nearest narrative approach, and 2 Chronicles
+36:21 reads the exile itself as the land collecting its
+missed Sabbaths. Never practiced (a utopian statute, its force
+as ideal), or practiced and unrecorded (the argument from
+silence run backward)? The statute is VERIFIED; its history
+is SPLIT, and the exile-as-arrears reading is the text's own.
+
+**Moloch (18:21; 20:2–5).** "You shall not give any of your
+children to offer them to Molech" — the prohibition's penalty
+is stoning, and God's own enforcement ("I myself will set my
+face against that man") stands behind the court's. Whether
+*molech* is a god's name (Milcom of the Ammonites, 1 Kings 11)
+or a type of offering (the Punic *mlk* inscriptions' reading)
+divides the scholarship; what the rite was is described only by
+its enemies. The prohibition is VERIFIED; the referent is
+SPLIT.
+
+**Tattoos (19:28).** "You shall not make any cuts on your body
+for the dead or tattoo yourselves: I am the LORD." The verse's
+own frame is mourning rites for the dead (its first half, and
+the chapter's neighbors — beard corners, gashing, necromancy),
+and the argument is whether the prohibition travels out of that
+frame to marking as such. The Hebrew *qa'aqa'* occurs only
+here. VERIFIED as to context and hapax; SPLIT as to scope —
+and the verse's modern career (quoted in both directions in
+the tattoo debate) usually omits the dead.
+
+**The scapegoat's afterlife.** The rite of ch. 16 becomes the
+Day of Atonement's liturgy (Yom Kippur), the Mishnah's most
+detailed tractate (Yoma — the scarlet thread, the goat pushed
+from the cliff in later practice), and the New Testament's
+shadow-text for Hebrews 9–10, where the high priest's annual
+entry is read against a once-for-all one. The goat "bearing
+all iniquities on itself to a remote area" (16:22) is also the
+English language's gift: Tyndale's "scapegoat" now means
+anyone blamed for others' sins — nearly the rite's inverse,
+since the goat is blameless and the sins are really
+transferred. TRADITION throughout, and labeled.
 
 ---
 
@@ -449,6 +709,139 @@ ruling class):**
   season ends there: no shrine, no successor at Moses' standard — Joshua
   is filled with wisdom, and the epilogue still says none has arisen
   like Moses.
+
+## Trivia — the argued-over passages (retrofit R2)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**"Sons of God" or "sons of Israel"? (32:8).** The Song of
+Moses fixes the nations' boundaries "according to the number
+of the sons of — " and the witnesses divide: the Masoretic
+Text reads "Israel," the Dead Sea Scrolls (4QDeut) and the
+Septuagint read "God" (the Greek: "angels of God"). The older
+reading pictures a divine council allotting the nations, with
+Israel kept as YHWH's own portion (32:9) — the reading the
+scrolls support and most textual critics now print. This
+corpus's logged textual exception (see the standing record):
+the variant is VERIFIED; which text Deuteronomy's author wrote
+is as close to settled as such questions get, and the MT's
+smoother reading is the one the synagogues kept.
+
+**The Shema's grammar (6:4).** "Hear, O Israel: the LORD our
+God, the LORD is one" is the ESV's resolution of a four-word
+Hebrew sentence with no verb: *YHWH eloheinu YHWH echad*. The
+defended renderings — "the LORD is our God, the LORD alone";
+"the LORD our God is one LORD"; "the LORD our God, the LORD
+is one" — divide over whether the sentence asserts God's unity,
+his exclusive claim on Israel, or both. Judaism's central
+confession is recited daily in a grammar its translators
+cannot fix. The words are VERIFIED; the sentence is SPLIT.
+
+**"Some indecency" (24:1).** The divorce certificate turns on
+*ervat davar* — "a thing of nakedness," some indecency — and
+the vagueness became two schools: Shammai (unchastity only)
+against Hillel (any cause, "even if she burned his dinner,"
+Mishnah Gittin 9:10), with Akiva extending to "even if he
+found another fairer." Tier 1 is asked about this very file
+(Matt 19) and overrules toward Genesis — the bible3 register's
+signature entry. The phrase is VERIFIED as vague; the argument
+over it is two thousand years old and is the datum.
+
+**The rebellious son (21:18–21).** The stubborn and rebellious
+son, glutton and drunkard, who will not obey is brought by
+*both* parents to the elders and stoned by the men of the
+city. The rabbinic tradition hedged the statute with conditions
+(age, amounts eaten and drunk, both parents alike in voice and
+appearance) until the Talmud concluded: "There never was a
+stubborn and rebellious son, and there never will be; why was
+it written? So that you may study it and receive reward"
+(Sanhedrin 71a). The statute is VERIFIED; its career is the
+tradition's own verdict — a law preserved by being made
+unusable, TRADITION's most candid self-report.
+
+**The two prophet-tests (13; 18).** Chapter 13: a prophet whose
+sign *comes true* is still false if he leads after other gods —
+the test is loyalty. Chapter 18: a prophet whose word does not
+come true is false — the test is accuracy. A prophet can pass
+one test and fail the other, and the canon supplies the cases
+(Jer 28's Hananiah, whose sign was his own death within the
+year; 1 Kings 22's four hundred against Micaiah). The two tests
+are VERIFIED as both standing; their joint application is the
+argument, and Deuteronomy does not merge them.
+
+**"A prophet like me" (18:18).** Singular or collective — one
+coming prophet, or the prophetic office itself, Israel's line
+of Moses-like mediators? The singular reading drove the
+expectation John 1:21 records ("Are you the Prophet?") and
+Acts 3:22's application; the collective reading fits the
+chapter's own context (the office regulated in the verses
+around it) and the epilogue's verdict that none like Moses
+ever arose (34:10) — which the singular reading takes as the
+promise still outstanding. SPLIT, and the epilogue is both
+sides' evidence.
+
+**The Moabite tenth generation (23:3) against Ruth.** "No
+Moabite may enter the assembly of the LORD; even to the tenth
+generation" — and Ruth the Moabitess is David's
+great-grandmother, her book placed in the canon beside the
+ban. The tradition's repairs: the ban reads masculine ("a
+Moabite, not a Moabitess" — the Talmud's ruling); the ban
+concerns marriage into the assembly, not descent; the book of
+Ruth is the canon's own dissent, filed as narrative. The
+tension is VERIFIED — statute and story, unmerged, in one
+canon.
+
+**"Not in heaven" (30:11–14).** The commandment "is not too
+hard for you, neither is it far off… the word is very near
+you, in your mouth and in your heart." Paul quotes the passage
+at Romans 10:6–8 and re-reads its "word" as the word of faith
+he preaches — the corpus's standing exhibit of Tier 3's boldest
+hermeneutic: Deuteronomy's nearness-of-Torah becomes the
+nearness-of-the-gospel, the ascent and descent Deuteronomy
+says are unnecessary becoming the ascent and descent Christ
+has made. Whether Paul interprets or re-purposes is the
+argument; both texts are VERIFIED, and this corpus keeps
+Deuteronomy's sense and Paul's use side by side.
+
+**"Cursed is everyone hanged on a tree" (21:23).** The rule is
+about burial: a hanged criminal's body must not remain
+overnight, "for a hanged man is cursed by God." Paul builds
+Galatians 3:13 on it — "Christ redeemed us from the curse of
+the law by becoming a curse for us" — applying an executed
+criminal's burial rule to the crucifixion, by the Greek text's
+own wording. The verse's first career is sanitation and land
+theology ("you shall not defile your land"); its second is the
+atonement's grammar. Both are VERIFIED; the distance between
+them is the argument the letters conduct openly.
+
+**The Song's last line in Greek (32:43).** The Song ends
+longer in the scrolls and the Septuagint than in the Masoretic
+Text: "Rejoice, O heavens, with him, and worship him, all you
+gods" stands in the Greek — and is quoted at Hebrews 1:6 as
+Scripture ("let all God's angels worship him"). A New
+Testament proof-text that the Hebrew Bible most readers own
+does not contain: the argument is not over what either text
+says (both are VERIFIED) but over which text the church reads.
+
+**Who wrote Moses's death? (ch. 34).** The Torah's last chapter
+narrates its own author's burial, adds that "no one knows the
+place of his burial to this day," and delivers the epilogue's
+verdict across a distance of centuries: "there has not arisen
+a prophet since in Israel like Moses." The tradition's answers
+(Joshua wrote it — the Talmud's majority; Moses wrote it in
+tears, prophetically — the minority) and criticism's (the
+chapter is the first evidence of the Torah's editors) all start
+from the same VERIFIED features: the grave is unknown, the
+office unfilled, and the book ends looking backward. This
+corpus's Deuteronomy close keeps the epilogue's own posture:
+the Torah ends with an unknown grave and an unfilled office.
 
 ---
 
