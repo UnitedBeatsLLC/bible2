@@ -101,3 +101,71 @@ ruling class):**
 - The season ends on the woman of strength, at length, as the
   book ends: the syllabus embodied, her works praising her in
   the gates.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Answer a fool; don't (26:4–5).** Adjacent verses give
+opposite orders: "Answer not a fool according to his folly,
+lest you be like him yourself. Answer a fool according to his
+folly, lest he be wise in his own eyes." The canon's most
+compact lesson in its own genre: proverbs are not laws but
+timed instruments, and wisdom is knowing which of the pair the
+moment calls for. Skeptics have quoted the pair as a
+contradiction; the sages placed them side by side on purpose,
+and the placement is the teaching. VERIFIED as the text's
+design.
+
+**Proverbs 8:22 and the Arian controversy.** Wisdom speaks:
+"The LORD possessed me at the beginning of his work" — the
+Hebrew *qanani* also bears "created me," and the Greek
+translation chose *ektisen* ("created"). Arius built on the
+Greek: Wisdom (read as the Son) was a creature. Athanasius's
+replies ran for volumes. One verb's range carried a century of
+councils — the standing exhibit for how translation choices
+become doctrines. VERIFIED as the verb's range and the
+controversy's fuel.
+
+**"Train up a child" (22:6).** Quoted as a promise ("he will
+not depart from it") and corrected by its own genre: a proverb
+states the usual grain of the world, not a guarantee — and the
+Hebrew can bear the darker reading, "train him *in his own
+way*," letting him have it. Parents have stood on this verse
+in both comfort and guilt. The genre argument is the datum;
+SPLIT on the translation's edge.
+
+**The two women.** The book opens with two female figures
+calling in the streets: Lady Wisdom, whose house is built and
+banquet set (ch. 9), and the Foreign Woman — Folly — whose
+house sinks to the dead (chs. 5–7, 9). Whether the foreign
+woman is a literal adulteress, a foreign cult's devotee, or
+folly personified (the two houses of ch. 9 mirror each other
+too exactly for accident) divides the readings; the mirror
+structure is VERIFIED, and the book's young man is addressed
+as if both dangers were one.
+
+**The king's mother (31:1–9).** "The words of King Lemuel. An
+oracle that his mother taught him" — the canon's one passage
+of a mother's royal instruction: no wine for kings, open your
+mouth for the mute, defend the poor. Lemuel ("devoted to God")
+is otherwise unknown — a Massaite king (the Hebrew can read
+"king of Massa," an Ishmaelite tribe), or a cipher for
+Solomon. The mother's authorship of an oracle is VERIFIED as
+the text's claim; her identity is open.
+
+**The excellent wife, alphabetized (31:10–31).** The closing
+poem is an acrostic — the alphabet again, spent on a woman who
+buys fields, plants vineyards, trades at profit, and whose
+husband is known in the gates because she runs everything
+else. Read as a real portrait, an ideal assembled for the
+young man of the book's frame to seek, and (in the tradition)
+as Wisdom herself in household dress. The economics are
+VERIFIED in the text: she is the book's most competent person.
