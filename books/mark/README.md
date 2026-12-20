@@ -86,3 +86,82 @@ ruling class):**
 - The season ends at 16:8 — the flight, the silence, the fear,
   held — with the longer ending, if used at all, presented as
   the tradition's postscript, visibly marked as such.
+
+## Trivia — the argued-over passages (retrofit R6)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The ending that ends at 16:8.** The earliest complete
+witnesses (Sinaiticus, Vaticanus) close Mark with the women
+fleeing the tomb in silence and fear — "for they were afraid"
+is the Gospel's last sentence in Greek, ending on a particle
+no book should end on. The longer ending (16:9–20, with its
+snake-handling and poison-drinking promises) is an early
+addition, absent from those witnesses, marked as doubtful by
+Eusebius and Jerome, and printed with brackets in modern
+Bibles. A shorter ending also circulated. This corpus holds
+16:8 as the ending and logs the additions as additions.
+VERIFIED as the witnesses' state.
+
+**The messianic secret.** Mark's Jesus silences demons,
+lepers, and disciples about his identity (1:25, 34, 44; 8:30;
+9:9) — and is disobeyed (1:45; 7:36, the more he charged them,
+the more they proclaimed it). Wrede (1901) made the secret a
+doctrine: a theological device of the early church read back
+into a life in which Jesus had not claimed messiahship. The
+historical and literary readings have contested the device
+ever since. VERIFIED as the text's pattern; SPLIT as its
+origin.
+
+**"Nor the Son" (13:32).** "But concerning that day or that
+hour, no one knows, not even the angels in heaven, nor the
+Son, but only the Father." A small group of witnesses omits
+"nor the Son" — a scribal flinch preserved in the apparatus —
+and the verse has been a christological battleground in every
+century (Arius quoted it; the orthodox replies fill volumes).
+Matthew keeps the phrase (24:36); Luke drops the whole saying.
+VERIFIED as the text and its variant.
+
+**The naked young man (14:51–52).** At the arrest, a young man
+following in a linen cloth is seized, leaves the cloth, and
+runs away naked. He is in no other Gospel, advances no plot,
+and is never named. The tradition that he is Mark's signature
+— the evangelist inside his own story at its darkest moment —
+is the standing guess, with a second tradition (the Secret
+Gospel of Mark controversy, a modern scholarly scandal built
+partly on this figure) filed under curiosities. The figure is
+VERIFIED; the signature is TRADITION.
+
+**The parenthesis that changed the diet (7:19).** "Thus he
+declared all foods clean" is Mark's own editorial aside —
+inside a dispute about handwashing, not food — and the
+bible3 apparatus's override register rests its dietary entry
+partly here. Whether Jesus declared it (and the apostles
+missed it until Acts 10's sheet) or the evangelist glossed the
+tradition for his Gentile readers is the argument; the
+parenthesis is VERIFIED as Mark's voice, and Acts 10's vision
+being *necessary at all* is the counter-exhibit's best point.
+
+**"Why do you call me good?" (10:18).** Mark's Jesus deflects:
+"No one is good except God alone." Matthew's parallel rewrites
+the question ("Why do you ask me about what is good?" 19:17)
+— the Synoptic ledger's most famous softening, filed here as
+the divergence it is: Mark's form is the harder and, on the
+usual critical judgment, the earlier. VERIFIED as the texts;
+the motives are the scholars' argument.
+
+**Immediately, in Aramaic.** Mark's Greek is the roughest in
+the canon — *euthus* ("immediately") some forty times, the
+historic present throughout, Latin loanwords, and Aramaic
+preserved with translations at the emotional peaks: *Talitha
+cumi* (5:41), *Ephphatha* (7:34), *Abba* (14:36), *Eloi, Eloi,
+lema sabachthani* (15:34). The roughness is VERIFIED and has
+been read both as primitiveness and as the most vivid
+storytelling of the four. Both readings use the same evidence.
