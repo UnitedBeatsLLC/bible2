@@ -301,9 +301,11 @@ book closes, trivia included.
 4:22) and the book close complete
 2 Timothy. Titus Units 1–2 (Titus 1:1 –
 3:15) and the book close complete
-Titus. Philemon is next.
+Titus. Philemon Unit 1 (Phlm 1 –
+25) and the book close complete
+Philemon. Hebrews is next.
 `MASTER-SUMMARY.md` at the root
-compiles all 56 completed books'
+compiles all 57 completed books'
 closing summaries.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
