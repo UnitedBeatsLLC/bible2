@@ -76,3 +76,74 @@ ends as the book ends: mid-sentence in history, the lodging in
 Rome, the door open, the chain on the wrist and the word
 unhindered — no verdict, no death scene, no curtain line
 invented to close what Luke left open.
+
+## Trivia — the argued-over passages (retrofit R7)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The road told three times (chs. 9, 22, 26).** Paul's
+Damascus conversion is narrated by Luke once and told by Paul
+twice, and the tellings differ in their furniture: the
+companions stand speechless, hearing the voice but seeing no
+one (9:7); they all fall to the ground (26:14); they hear the
+voice and do not understand it (22:9, in the Greek's finer
+distinction). The corpus logs the variance once, at Unit 7 §4,
+and keeps all three tellings unmerged — Luke's own book is the
+Synoptic ledger's internal exhibit: one author, three
+audiences, three versions. VERIFIED as the texts.
+
+**The "we" passages.** At Troas the narration quietly changes
+person: "we sought to go on into Macedonia" (16:10). The "we"
+surfaces for the sea voyages and vanishes inland, returning
+for the voyage to Rome. Read as an eyewitness diary bound into
+the book (the traditional and still-defended reading), as a
+source Luke used, and as a literary convention of sea-voyage
+narrative (the skeptical reading, with parallels in ancient
+fiction). The pronoun is VERIFIED; the diarist is SPLIT.
+
+**The book that stops (28:30–31).** Acts ends with Paul in
+Rome, preaching "with all boldness and without hindrance" —
+the Greek's last word is *akōlytōs*, unhindered — and no
+trial, no verdict, no death, though both Peter's and Paul's
+deaths were the tradition's common knowledge within a
+generation. Read as an ending before the outcome (the early-
+date argument), as a theological full stop (the gospel has
+reached the center, unhindered — the book's thesis complete),
+and as a lost or planned third volume that never came. The
+abruptness is VERIFIED; its reason is the book's open file.
+
+**The council and the letter (ch. 15).** The Jerusalem decree —
+abstain from idol-pollution, sexual immorality, strangled
+meat, and blood (15:29) — is the church's first canon law,
+and Paul, its courier, never quotes it in his letters, arguing
+idol meat on entirely other grounds (1 Cor 8–10) and fighting
+the council's own table question again at Antioch (Gal 2).
+Whether Galatians 2 is this visit or the earlier famine visit
+(Acts 11) decides whether Paul's angriest letter predates or
+postdates the decree he carried. The texts are VERIFIED; the
+chronology is SPLIT, and a great deal hangs on it.
+
+**Ananias and Sapphira (ch. 5).** The community of goods meets
+its first fraud, and the couple fall dead at Peter's word —
+"How is it that you have contrived this deed in your heart?
+You have not lied to men but to God." The severity (a property
+offense, a capital outcome, no hearing) has troubled readers
+since the beginning; the text offers no mitigation and Peter
+no apology. VERIFIED as written; the corpus files it beside
+Uzzah (2 Sam 6) in the canon's sudden-judgment file.
+
+**Stephen's last prayer (7:60).** "Lord, do not hold this sin
+against them" — the first martyr dies praying Luke 23:34's
+prayer (filed at Luke's trivia in its own textual state) over
+his executioners, with Saul of Tarsus holding the coats
+(7:58) and consenting (8:1). The prayer's echo is Luke's
+design: the church's first death re-speaks its Lord's. VERIFIED
+as the echo; the coats' keeper is the book's most consequential
+bystander.
