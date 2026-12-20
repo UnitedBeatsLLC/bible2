@@ -112,3 +112,74 @@ ruling class):**
   mouths: it is sung, pleaded, and charged — never spoken by a
   narrator as an explanation. The refrains are sung by the
   congregation, antiphonally, as written.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Psalm 22 at the cross.** "My God, my God, why have you
+forsaken me?" is quoted by the dying Jesus in Mark and Matthew —
+and the psalm he quotes turns, at v. 22, into praise and ends
+in worldwide vindication. Whether the quotation invokes the
+whole psalm (the ancient practice of citing by incipit) or
+only its desolation is the standing argument; the evangelists
+also distribute the psalm's details through their passion
+narratives (garments divided, lots cast, "he trusts in God; let
+God deliver him" — vv. 7–8, 18). The psalm's two halves are
+VERIFIED in the text; which half the cross quotes is SPLIT.
+
+**The imprecatory psalms.** Psalm 137 ends by blessing whoever
+dashes Babylon's infants against the rock; Psalm 109 prays a
+man's children into beggary; Psalm 69 asks that its enemies'
+table become a snare. The church has prayed them, skipped them
+(lectionaries omit the worst verses), allegorized them, and
+defended them as the honest handing of vengeance to God
+(the only alternative to taking it). The verses are VERIFIED;
+their prayer-life is the argument, and it is still running.
+
+**"The LORD says to my Lord" (110:1).** The New Testament's
+most-quoted Old Testament verse — Jesus wields it as a riddle
+about David's son being David's lord (Matt 22:44). The psalm's
+addressee in its own setting (a coronation oracle; the king
+addressed as "my lord" by the court singer) against the
+messianic reading the riddle requires: the argument is over
+who is speaking to whom, and the psalm's superscription
+("of David") is itself part of the evidence both sides use.
+The quotations are VERIFIED; the original scene is SPLIT.
+
+**Of David, by David, for David.** The superscriptions' little
+preposition (*ledavid*) can mean all three, and roughly half
+the Psalter carries it. The biographical titles (Ps 51 "when
+Nathan came"; Ps 3 "when he fled from Absalom") pin psalms to
+Davidic episodes the psalms' own words sometimes fit loosely —
+Ps 51's "rebuild the walls of Jerusalem" (v. 18) sits oddly on
+a king at his capital's height, and the commentators have
+filed the tension for two thousand years. The titles are the
+tradition's earliest commentary, and their authority is itself
+the question. VERIFIED as the text's state.
+
+**Hesed's home book.** The Psalter says hesed more than any
+book — Psalm 136 says it twenty-six times in twenty-six
+verses, once per verse, as a refrain a congregation answers.
+The corpus's closure stands here too (Psalms Unit 5 §5): in
+the Psalter hesed is always *said* — sung, thanked for,
+appealed to — and never the narrator's stated ground of a
+divine act, because the Psalter has no narrator; it is all
+voice. The refrain is VERIFIED; the closure's reasoning is
+this corpus's record.
+
+**The acrostic architecture.** Psalms 111 and 112 are twin
+acrostics; 119 runs the alphabet eight verses at a time for
+176 verses on the single subject of the Torah it celebrates;
+34 and 145 are acrostics with a verse missing or doubled in
+the Hebrew (145 lacks its *nun* verse; a Qumran copy supplies
+one — VERIFIED in the scroll). The form is the devotion: grief
+and praise alike poured into alphabetical order, as in
+Lamentations. VERIFIED.
