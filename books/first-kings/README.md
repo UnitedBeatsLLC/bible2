@@ -104,3 +104,100 @@ ruling class):**
   Micaiah's truth on oath, and the disguise — one man, unreconciled.
 - The formulas are the book's drumbeat: let the reign-notices land in
   their flat register, bronze shields and all.
+
+## Trivia — the argued-over passages (retrofit R3)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The 480 years (6:1).** "In the four hundred and eightieth
+year after the people of Israel came out of the land of Egypt,
+in the fourth year of Solomon's reign… he began to build the
+house of the LORD." The temple's foundation is the Exodus's
+canonical date-stamp — and it yields an Exodus in the 15th
+century BCE, against the Ramesside setting (the store-city
+Raamses, Ex 1:11) that points to the 13th. The 480 is also
+suspiciously round (twelve generations of forty). This corpus's
+logged chronological crux: the figure is VERIFIED as written;
+whether it is arithmetic or architecture (a schematic span) is
+the argument, and the Exodus's date rides on it.
+
+**The two mothers and the sword (3:16–28).** Solomon's first
+judgment is also the Bible's most famous bluff: the living
+child, the dead child, two claimants, and a king who orders
+the baby divided — reading the true mother's surrender as the
+evidence. Argued as a wisdom-showcase (the verdict's genius is
+the test, not the sword) and, in the skeptical reading, as a
+folktale attached to the king whose name means peace and whose
+reign never fights a war. The story is VERIFIED as the reign's
+founding exhibit; Israel's verdict is the text's own: "they
+stood in awe of the king, because they perceived that the
+wisdom of God was in him" (3:28).
+
+**The old prophet who lied (ch. 13).** A man of God from Judah
+prophesies against Bethel's altar, refuses the king's table by
+command, and is then overtaken by an old prophet of Bethel who
+*invents* an angel's counter-order — "he lied to him" (13:18),
+the narrator says flatly — and the disobedient man of God is
+killed by a lion that neither eats him nor mauls the donkey,
+standing guard over the corpse as evidence. The liar buries
+him, mourns him ("Alas, my brother!"), and asks to share his
+tomb — and his own sons later verify the prophecy's survival
+(2 Kings 23:16–18). Why the deceived man dies and the deceiver
+prophesies truly is the chapter's standing scandal. VERIFIED
+in every particular; the moral distribution is the argument.
+
+**The lying spirit (22:19–23).** Micaiah's vision: the LORD on
+his throne asks who will entice Ahab; a spirit volunteers —
+"I will go out, and will be a lying spirit in the mouth of all
+his prophets" — and is commissioned: "You are to entice him,
+and you shall succeed; go out and do so." The canon's most
+theologically dangerous council scene, standing against Deut
+13's and 18's prophet-tests (the four hundred pass the
+consensus test and are heaven's deception; the lone dissenter
+is struck and imprisoned and right). Read as prophetic satire
+of court prophecy, as genuine theodicy of judgment, and as a
+parable Micaiah may not even believe ("now behold, the LORD
+has put a lying spirit…" is his sarcastic summary for the
+king). The scene is VERIFIED; its status — vision, taunt, or
+doctrine — is SPLIT, and Ahab dies in the borrowed armor
+anyway.
+
+**"A sound of sheer silence" (19:12).** Elijah at Horeb: wind,
+earthquake, fire — "the LORD was not in" each — and after the
+fire, *qol demamah daqqah*: a sound of thin silence, the voice
+of a gentle stillness, a still small voice — the translations
+themselves are the argument, since the Hebrew phrase nearly
+contradicts itself (a *sound* of *silence*). The fugitive who
+came expecting Sinai's theophany gets an anti-theophany and a
+recommissioning. VERIFIED as the phrase's paradox; every
+rendering chooses which half to keep.
+
+**Ahab repents, and it works (21:27–29).** After Naboth's
+murder and Elijah's sentence, Ahab tears his clothes, fasts,
+and goes about subdued — and God defers the disaster to his
+son's days: "because he has humbled himself before me, I will
+not bring the disaster in his days." The canon's worst king
+receives the deferral pattern's clearest grant, on sackcloth
+alone, for a judicial murder he commissioned by silence. Filed
+in the bible3 register beside Manasseh and against the
+pardon-refusals: the deferral is VERIFIED, and the scandal —
+that it was Ahab, and that it worked — is the text's own.
+
+**Solomon's thousand women (11:1–8).** Seven hundred wives,
+princesses; three hundred concubines; and the Deuteronomist's
+verdict is the Bible's obituary for its wisest king: "his
+wives turned away his heart after other gods… so Solomon did
+what was evil in the sight of the LORD." The numbers (a
+harem as foreign-policy archive — every princess a treaty) and
+the causal chain (wisdom's king undone not by folly but by
+love, Deut 17:17's warning quoted by the narrative) are both
+VERIFIED as the text's presentation; whether the chapter is
+history, sermon, or both is the standing SPLIT over the whole
+Solomon file.
