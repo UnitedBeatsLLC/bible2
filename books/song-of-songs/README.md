@@ -87,3 +87,61 @@ ruling class):**
 - 8:6–7 is the season's summit and is played entire, at the
   end, without commentary: love weighed against death,
   water, and money, and outweighing all three.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Love song or allegory?** For most of its history the Song
+was read as allegory — God and Israel, Christ and the Church,
+Christ and the soul — because the alternative seemed
+uncanonical: an erotic love poem, with no doctrine, no law, no
+history, and (see below) effectively no God. The literal
+reading's modern ascendancy inverted the problem: now the
+allegorical millennia are what need explaining. Both readings
+are VERIFIED as reception; the poem supports its lovers on its
+face and its allegorists by its canonization. SPLIT, at the
+level of the whole book.
+
+**The Holy of Holies.** Rabbi Akiva, who is also said to have
+banned singing the Song in banquet halls as a drinking song,
+gave the canon debate its verdict (m. Yadayim 3:5): "For all
+the writings are holy, but the Song of Songs is the Holy of
+Holies." The same tradition records both the ban and the
+verdict — the book was popular enough at parties to need
+policing, and holy enough to anchor the canon. VERIFIED as the
+Mishnah's record; the two rulings together are the book's
+reception in miniature.
+
+**The one disputed word (8:6).** "Love is strong as death…
+its flashes are flashes of fire, *shalhevetyah*" — possibly
+"the flame of Yah," the book's only occurrence of the divine
+name, inside a superlative suffix ("a most vehement flame,"
+as the older versions take it). The whole theology of the Song
+can be hung on one syllable's parsing. VERIFIED as a genuine
+crux; SPLIT as everything built on it.
+
+**She speaks first.** The woman opens the book ("Let him kiss
+me," 1:2), speaks the largest share of it, searches the city
+at night twice, and is never rebuked by the poem for desire —
+in a canon where women's speech is rationed, the Song is the
+exception that proves the rationing. The daughters of
+Jerusalem are her chorus; the watchmen beat her once (5:7)
+and the poem does not call it justice. VERIFIED as the text's
+allocation of voice — the datum every reading must carry.
+
+**The wasfs.** The lovers praise each other in catalogues —
+her neck a tower, his legs pillars of marble, her navel a
+rounded bowl — the *wasf*, a descriptive form with parallels
+in Egyptian love songs a millennium older. The body-by-parts
+praise is the ancient world's erotic grammar, and the Song's
+use of it is the strongest internal evidence for what the book
+is. VERIFIED as the form's parallels; what the form proves
+about the book's intent is the standing argument above.
