@@ -86,3 +86,71 @@ ruling class):**
 - Ch. 11's recoil is the season's summit and is played in
   God's own words entire; the season ends on the orchard and
   the colophon, not on Samaria's fall.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Gomer (1:2).** "Go, take to yourself a wife of whoredom and
+have children of whoredom" — the command opens the book, and
+the readings have never settled: a literal marriage to a woman
+already promiscuous; a marriage whose end God foreknew and
+named from its outcome; an allegory wearing marriage's clothes
+(the reading much of the tradition preferred, to spare the
+prophet); or a second marriage in ch. 3 ("a woman loved by
+another man and an adulteress," bought for fifteen shekels and
+grain) continuing the first. The book's sign is a household,
+and the household's facts are the argument. SPLIT; Gomer's own
+voice is never given, and she stands in the corpus's protected
+silences.
+
+**"I desire steadfast love and not sacrifice" (6:6).** The
+verse Jesus quotes twice — against the Pharisees on plucking
+grain and on eating with sinners (Matt 9:13; 12:7) — with the
+addition "Go and learn what this means." The Hebrew's syntax
+bears both "not sacrifice" and "rather than sacrifice" (the
+comparative reading of the same construction as 1 Sam 15:22's
+"to obey is better than sacrifice"), and Hosea's own book
+keeps the cult's forms even while demoting them. Which
+abolition or subordination the prophet preached is SPLIT; that
+Jesus wielded the verse as a hermeneutical key is VERIFIED in
+the Gospels.
+
+**Out of Egypt (11:1).** "When Israel was a child, I loved
+him, and out of Egypt I called my son" — past tense, national
+history, in a chapter that continues "the more they were
+called, the more they went away." Matthew 2:15 quotes it of
+the flight into Egypt and the return: "This was to fulfill
+what the Lord had spoken by the prophet." The standing
+exhibit for typological quotation — a text about the past read
+as a pattern the present fills. VERIFIED as both texts' plain
+senses; the relation between them is the argument.
+
+**The named children (ch. 1; 2:23).** Jezreel (God scatters/
+sows — the name is a pun that turns), Lo-Ruhamah (No Mercy),
+Lo-Ammi (Not My People) — and the reversal pronounced over
+the same names: "I will sow her for myself in the land. And I
+will have mercy on No Mercy, and I will say to Not My People,
+'You are my people.'" Paul (Rom 9:25–26) and Peter (1 Pet
+2:10) both quote the reversal for the inclusion of the
+Gentiles — the New Testament's two most daring reassignments
+of an address, run on this book's wordplay. VERIFIED as the
+quotations; the reassignment's warrant is the argument the
+apostles started.
+
+**How can I give you up? (11:8–9).** "My heart recoils within
+me; my compassion grows warm and tender. I will not execute
+my burning anger… for I am God and not a man." The verse
+grounds mercy in the divine difference itself — God is not
+man, therefore he will not do what a wronged man would do.
+The tradition has called it the Old Testament's tenderest
+passage; Hosea's own book surrounds it with the judgment it
+suspends. VERIFIED, and filed in this corpus beside Joel 2:13
+and Jonah 4:2 in the Exodus 34 creed-file's mercy line.
