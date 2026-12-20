@@ -97,3 +97,103 @@ ruling class):**
   questions and the creatures are the content; Job's "now my eye
   sees you" is the resolution the season plays, without a narrator
   explaining what he saw.
+
+## Trivia — the argued-over passages (retrofit R4)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The two Jobs.** The prose frame's Job — patient, proverbial,
+"the steadfastness of Job" (Jas 5:11), listed with Noah and
+Daniel as righteousness's exhibits (Ezek 14:14) — and the
+poetry's Job, who curses his birth-day, indicts God's
+government, and demands a hearing, are held in one book
+without reconciliation. The frame is widely judged an old
+folktale into which the dialogues were set (the prose's Job
+never hears of the wager; the poetry's Job never mentions his
+patience). VERIFIED as the book's seams; the composite is the
+datum, and the canon reads them as one man.
+
+**The satan's job title (1:6–12; 2:1–7).** *Ha-satan* — the
+Accuser, with the article: a member of the divine council
+whose office is prosecution, reporting from patrol ("from
+going to and fro on the earth"). He is not the devil of later
+theology — he acts on permission, attends the council, and
+disappears from the book after ch. 2, never mentioned in the
+verdict or the restoration. The wager he proposes is the
+book's engine and its scandal: the reader knows the test's
+terms; Job is never told, in the prologue's own story or in
+God's speeches. VERIFIED as the text's arrangement — the
+knowledge asymmetry is the book's foundation.
+
+**"I know that my Redeemer lives" (19:25–27).** The *goel* —
+the kinsman-redeemer, the family's legal avenger — hoped for
+beyond death: "and after my skin has been thus destroyed, yet
+in my flesh I shall see God." Every load-bearing word is a
+crux: the redeemer as God, as a heavenly witness, as a future
+vindicator; "in my flesh" against the Hebrew's equally possible
+"without my flesh"; the whole passage's text is damaged enough
+that the versions diverge. Handel set the King James reading
+into *Messiah* and fixed it in the culture. The hope is
+VERIFIED as Job's; its grammar is SPLIT, and the cruxes are
+the record.
+
+**God's verdict for the prosecution (42:7).** After the
+whirlwind, God turns to Eliphaz: "My anger burns against you
+and against your two friends, for you have not spoken of me
+what is right, as my servant Job has." The comforters —
+orthodoxy's defenders, quoters of the creed — are condemned;
+the accuser who charged God with tyranny is vindicated; and
+the friends are restored only through the intercession of the
+man they tormented (42:8–9, Forgive enacted as the book's
+last transaction). The verdict is VERIFIED, and it is the
+verse every reading of Job must survive.
+
+**Elihu, the uninvited (chs. 32–37).** A fourth comforter,
+young, angry at both sides, speaking six chapters of the
+book's most conventional theology — who is not in the
+prologue's cast, is not addressed in the whirlwind speeches,
+and is neither praised nor rebuked in the verdict (42:7 names
+only the three). Widely judged a later insertion (his absence
+from frame and verdict is the evidence); defended as the
+frame's deliberate loose end. SPLIT — and God's silence about
+him is the loudest datum either way.
+
+**Behemoth and Leviathan (chs. 40–41).** Hippopotamus and
+crocodile, on the zoological reading; chaos monsters on the
+mythological one — Leviathan is Lotan in Ugaritic myth, the
+seven-headed serpent God battles in Ps 74:14 and Isa 27:1, and
+the dragon of Revelation's sea. God's tour of the wild —
+ostrich, war horse, Behemoth, Leviathan — pointedly exhibits
+a creation not arranged for human comfort or human justice:
+the speeches answer Job's lawsuit with zoology. VERIFIED as
+the creatures' double register, animal and myth at once.
+
+**The arithmetic of restoration (42:10–15).** The livestock is
+doubled exactly (14,000 sheep for 7,000, and so through the
+list); the children are not — seven sons and three daughters,
+the same numbers as before. The tradition's note: the dead
+children were not lost to him, and so were not doubled — Job
+ends with twenty children, ten in each world. The daughters
+are named (Jemimah, Keziah, Keren-happuch — the sons are not)
+and given inheritance among their brothers, a legal anomaly
+the text states without comment. The note is TRADITION; the
+numbers and the inheritance are VERIFIED, and the asymmetry
+is the book's last quiet argument.
+
+**Job's wife (2:9).** "Do you still hold fast your integrity?
+Curse God and die" — her one sentence in the Hebrew (the
+Greek tradition expands her into a long speech of her own
+losses: she too buried ten children). Job's answer rebukes the
+speech, not the woman ("you speak as one of the foolish women
+would speak"), and she vanishes from the book; the restoration
+does not mention her, and the new daughters' mother is
+unnamed. Her sentence is the wager's human form — the
+prosecution's case in a widow's mouth. VERIFIED as written;
+her afterlife in the versions is TRADITION.
