@@ -317,9 +317,11 @@ close complete 1 John. 2 John Unit 1
 (2 John 1–13) and the book close
 complete 2 John. 3 John Unit 1
 (3 John 1–14) and the book close
-complete 3 John. Jude is next.
+complete 3 John. Jude Unit 1 (Jude
+1–25) and the book close complete
+Jude. Revelation is next.
 `MASTER-SUMMARY.md` at the root
-compiles all 64 completed books'
+compiles all 65 completed books'
 closing summaries.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
