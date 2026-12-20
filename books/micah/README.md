@@ -83,3 +83,63 @@ ruling class):**
 - The season ends on the name-pun and the sea: the pardon
   hymn entire, the prosecutor-advocate turn played as the
   book's final movement.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Who is a God like you? (7:18).** The book closes with its
+prophet's name turned into its last question — Micah is
+"Who is like Yah?" — and the question answered with pardon:
+"Who is a God like you, pardoning iniquity and passing over
+transgression… He will again have compassion on us; he will
+tread our iniquities underfoot. You will cast all our sins
+into the depths of the sea." The Tashlich liturgy (casting
+bread on water at the New Year) is built on the verse.
+VERIFIED as the text; the name-play is the book's signature.
+
+**Bethlehem, edited in quotation (5:2; Matt 2:5–6).** Matthew's
+chief priests quote Micah to Herod with the sense reversed in
+a word: Micah's "too little to be among the clans of Judah"
+becomes "by no means least among the rulers of Judah," and
+Micah's "who shall be the ruler in Israel" gains "a ruler who
+will shepherd my people Israel" (from 2 Sam 5:2). The
+quotation is a composite with its polarity flipped — cited by
+the freedom-of-quotation file beside Amos 9 at Acts 15 and
+Zechariah at Matt 27. VERIFIED as the texts; the file's
+lesson is that the New Testament quotes as its authors
+understood, not as transcripts.
+
+**What does the LORD require? (6:8).** "He has told you, O
+man, what is good; and what does the LORD require of you but
+to do justice, and to love kindness, and to walk humbly with
+your God?" — the canon's most quoted summary of itself,
+standing in a courtroom chapter (ch. 6 opens as a lawsuit,
+mountains as jury). The middle term is *hesed*: commanded of
+humans here, as at Lev 19 — the corpus's closure concerns
+hesed as God's narrated ground, and Micah 6:8 is the human
+side of the file, VERIFIED and kept distinct.
+
+**Swords into plowshares, twice (4:1–3; Isa 2:2–4; Joel 3:10).**
+Micah and Isaiah carry the same oracle nearly word for word —
+which book borrowed from which, or both from a common liturgy,
+is unresolvable on the evidence — and Joel inverts it for
+war (filed at Joel). The oracle's third career is bronze: the
+UN's sculpture ("Let Us Beat Swords into Plowshares,"
+Vuchetich, 1959) stands in the garden in New York. VERIFIED
+in all three careers.
+
+**The ruler's mother and the seven shepherds (5:3–5).** The
+Bethlehem oracle continues past its famous verse into a
+deliverance by "seven shepherds, and eight princes of men"
+against Assyria — a horizon (the 8th-century empire) that the
+Matthean quotation leaves behind at v. 2. The verse's original
+war and its later career are both in the record; the corpus
+keeps the quotation's boundary visible. VERIFIED.
