@@ -3017,6 +3017,77 @@ ruling class):**
   narrator as an explanation. The refrains are sung by the
   congregation, antiphonally, as written.
 
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Psalm 22 at the cross.** "My God, my God, why have you
+forsaken me?" is quoted by the dying Jesus in Mark and Matthew —
+and the psalm he quotes turns, at v. 22, into praise and ends
+in worldwide vindication. Whether the quotation invokes the
+whole psalm (the ancient practice of citing by incipit) or
+only its desolation is the standing argument; the evangelists
+also distribute the psalm's details through their passion
+narratives (garments divided, lots cast, "he trusts in God; let
+God deliver him" — vv. 7–8, 18). The psalm's two halves are
+VERIFIED in the text; which half the cross quotes is SPLIT.
+
+**The imprecatory psalms.** Psalm 137 ends by blessing whoever
+dashes Babylon's infants against the rock; Psalm 109 prays a
+man's children into beggary; Psalm 69 asks that its enemies'
+table become a snare. The church has prayed them, skipped them
+(lectionaries omit the worst verses), allegorized them, and
+defended them as the honest handing of vengeance to God
+(the only alternative to taking it). The verses are VERIFIED;
+their prayer-life is the argument, and it is still running.
+
+**"The LORD says to my Lord" (110:1).** The New Testament's
+most-quoted Old Testament verse — Jesus wields it as a riddle
+about David's son being David's lord (Matt 22:44). The psalm's
+addressee in its own setting (a coronation oracle; the king
+addressed as "my lord" by the court singer) against the
+messianic reading the riddle requires: the argument is over
+who is speaking to whom, and the psalm's superscription
+("of David") is itself part of the evidence both sides use.
+The quotations are VERIFIED; the original scene is SPLIT.
+
+**Of David, by David, for David.** The superscriptions' little
+preposition (*ledavid*) can mean all three, and roughly half
+the Psalter carries it. The biographical titles (Ps 51 "when
+Nathan came"; Ps 3 "when he fled from Absalom") pin psalms to
+Davidic episodes the psalms' own words sometimes fit loosely —
+Ps 51's "rebuild the walls of Jerusalem" (v. 18) sits oddly on
+a king at his capital's height, and the commentators have
+filed the tension for two thousand years. The titles are the
+tradition's earliest commentary, and their authority is itself
+the question. VERIFIED as the text's state.
+
+**Hesed's home book.** The Psalter says hesed more than any
+book — Psalm 136 says it twenty-six times in twenty-six
+verses, once per verse, as a refrain a congregation answers.
+The corpus's closure stands here too (Psalms Unit 5 §5): in
+the Psalter hesed is always *said* — sung, thanked for,
+appealed to — and never the narrator's stated ground of a
+divine act, because the Psalter has no narrator; it is all
+voice. The refrain is VERIFIED; the closure's reasoning is
+this corpus's record.
+
+**The acrostic architecture.** Psalms 111 and 112 are twin
+acrostics; 119 runs the alphabet eight verses at a time for
+176 verses on the single subject of the Torah it celebrates;
+34 and 145 are acrostics with a verse missing or doubled in
+the Hebrew (145 lacks its *nun* verse; a Qumran copy supplies
+one — VERIFIED in the scroll). The form is the devotion: grief
+and praise alike poured into alphabetical order, as in
+Lamentations. VERIFIED.
+
 ---
 
 ## Proverbs
@@ -3083,6 +3154,74 @@ ruling class):**
   book ends: the syllabus embodied, her works praising her in
   the gates.
 
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Answer a fool; don't (26:4–5).** Adjacent verses give
+opposite orders: "Answer not a fool according to his folly,
+lest you be like him yourself. Answer a fool according to his
+folly, lest he be wise in his own eyes." The canon's most
+compact lesson in its own genre: proverbs are not laws but
+timed instruments, and wisdom is knowing which of the pair the
+moment calls for. Skeptics have quoted the pair as a
+contradiction; the sages placed them side by side on purpose,
+and the placement is the teaching. VERIFIED as the text's
+design.
+
+**Proverbs 8:22 and the Arian controversy.** Wisdom speaks:
+"The LORD possessed me at the beginning of his work" — the
+Hebrew *qanani* also bears "created me," and the Greek
+translation chose *ektisen* ("created"). Arius built on the
+Greek: Wisdom (read as the Son) was a creature. Athanasius's
+replies ran for volumes. One verb's range carried a century of
+councils — the standing exhibit for how translation choices
+become doctrines. VERIFIED as the verb's range and the
+controversy's fuel.
+
+**"Train up a child" (22:6).** Quoted as a promise ("he will
+not depart from it") and corrected by its own genre: a proverb
+states the usual grain of the world, not a guarantee — and the
+Hebrew can bear the darker reading, "train him *in his own
+way*," letting him have it. Parents have stood on this verse
+in both comfort and guilt. The genre argument is the datum;
+SPLIT on the translation's edge.
+
+**The two women.** The book opens with two female figures
+calling in the streets: Lady Wisdom, whose house is built and
+banquet set (ch. 9), and the Foreign Woman — Folly — whose
+house sinks to the dead (chs. 5–7, 9). Whether the foreign
+woman is a literal adulteress, a foreign cult's devotee, or
+folly personified (the two houses of ch. 9 mirror each other
+too exactly for accident) divides the readings; the mirror
+structure is VERIFIED, and the book's young man is addressed
+as if both dangers were one.
+
+**The king's mother (31:1–9).** "The words of King Lemuel. An
+oracle that his mother taught him" — the canon's one passage
+of a mother's royal instruction: no wine for kings, open your
+mouth for the mute, defend the poor. Lemuel ("devoted to God")
+is otherwise unknown — a Massaite king (the Hebrew can read
+"king of Massa," an Ishmaelite tribe), or a cipher for
+Solomon. The mother's authorship of an oracle is VERIFIED as
+the text's claim; her identity is open.
+
+**The excellent wife, alphabetized (31:10–31).** The closing
+poem is an acrostic — the alphabet again, spent on a woman who
+buys fields, plants vineyards, trades at profit, and whose
+husband is known in the gates because she runs everything
+else. Read as a real portrait, an ideal assembled for the
+young man of the book's frame to seek, and (in the tradition)
+as Wisdom herself in household dress. The economics are
+VERIFIED in the text: she is the book's most competent person.
+
 ---
 
 ## Ecclesiastes
@@ -3147,6 +3286,73 @@ ruling class):**
 - The aging poem (ch. 12) is played whole. It is the book's
   summit and the season's close before the frame speaks.
 
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Two voices in the book.** The body's voice — Qoheleth, the
+Assembler — says all is *hevel* and God has made the straight
+crooked beyond fixing. The epilogue (12:9–14) speaks *about*
+Qoheleth in the third person, commends his words as goads,
+warns "my son" about more books, and closes: "Fear God and
+keep his commandments, for this is the whole duty of man."
+Whether the epilogist endorses, corrects, or quarantines the
+book he frames is the argument the frame itself starts.
+VERIFIED as the text's two registers.
+
+**Hevel.** The book's keynote word, 38 times: vapor, breath —
+rendered "vanity" by the Latin tradition (*vanitas vanitatum*),
+"meaningless" by modern versions, "futility," "absurdity,"
+"fleeting." Each translation preaches a different book: life
+as empty, life as brief, life as ungraspable. The Hebrew means
+what a breath is on a cold morning — visible, real, and gone
+when reached for. VERIFIED as the word's range; the book's
+tone rides on the choice.
+
+**The almost-excluded book.** The rabbis argued whether
+Ecclesiastes renders the hands unclean — the technical idiom
+for *is it Scripture at all* (m. Yadayim 3:5): the House of
+Shammai said no, Hillel yes, and the recorded reasons are
+Qoheleth's own verses, quoted against himself ("what gain has
+the worker…"). The book is in the canon by a contested vote
+whose minutes survive. VERIFIED as the Mishnah's record.
+
+**A time for everything (3:1–8).** The catalogue poem — born/
+die, plant/pluck, kill/heal, weep/laugh, war/peace — became,
+via Pete Seeger and the Byrds' "Turn! Turn! Turn!" (1965), the
+only biblical text to top the pop charts nearly verbatim. In
+the book, the poem is not comfort but evidence: the times are
+appointed, beautiful (3:11), and beyond the worker's control —
+the same verses, read as the problem or the answer. The
+chart-topper is VERIFIED; the poem's valence in its argument
+is SPLIT.
+
+**"Be not overly righteous" (7:16).** In a canon that commands
+righteousness without ceiling, Qoheleth caps it: "Be not
+overly righteous, and do not make yourself too wise. Why
+should you destroy yourself?" — paired with its twin, "be not
+overly wicked." The verse has been read as moderation's
+charter, as irony, and as the book's most dangerous sentence.
+It stands in the text unqualified by any gloss. VERIFIED;
+every tradition has had to decide what to do with it, and the
+decisions are the trivia.
+
+**Solomon, unnamed.** The speaker is "son of David, king in
+Jerusalem" (1:1), never named — and the persona is dropped
+after the experiment of ch. 2 ("I the Preacher have been king
+over Israel"), while later verses fit no king at all ("there
+is a youth better than an old and foolish king," 4:13, is hard
+to say from a throne). The fiction of Solomonic authorship is
+maintained by a thread the text itself keeps loosening.
+VERIFIED as the text's self-presentation.
+
 ---
 
 ## Song of Songs
@@ -3207,6 +3413,64 @@ ruling class):**
 - 8:6–7 is the season's summit and is played entire, at the
   end, without commentary: love weighed against death,
   water, and money, and outweighing all three.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Love song or allegory?** For most of its history the Song
+was read as allegory — God and Israel, Christ and the Church,
+Christ and the soul — because the alternative seemed
+uncanonical: an erotic love poem, with no doctrine, no law, no
+history, and (see below) effectively no God. The literal
+reading's modern ascendancy inverted the problem: now the
+allegorical millennia are what need explaining. Both readings
+are VERIFIED as reception; the poem supports its lovers on its
+face and its allegorists by its canonization. SPLIT, at the
+level of the whole book.
+
+**The Holy of Holies.** Rabbi Akiva, who is also said to have
+banned singing the Song in banquet halls as a drinking song,
+gave the canon debate its verdict (m. Yadayim 3:5): "For all
+the writings are holy, but the Song of Songs is the Holy of
+Holies." The same tradition records both the ban and the
+verdict — the book was popular enough at parties to need
+policing, and holy enough to anchor the canon. VERIFIED as the
+Mishnah's record; the two rulings together are the book's
+reception in miniature.
+
+**The one disputed word (8:6).** "Love is strong as death…
+its flashes are flashes of fire, *shalhevetyah*" — possibly
+"the flame of Yah," the book's only occurrence of the divine
+name, inside a superlative suffix ("a most vehement flame,"
+as the older versions take it). The whole theology of the Song
+can be hung on one syllable's parsing. VERIFIED as a genuine
+crux; SPLIT as everything built on it.
+
+**She speaks first.** The woman opens the book ("Let him kiss
+me," 1:2), speaks the largest share of it, searches the city
+at night twice, and is never rebuked by the poem for desire —
+in a canon where women's speech is rationed, the Song is the
+exception that proves the rationing. The daughters of
+Jerusalem are her chorus; the watchmen beat her once (5:7)
+and the poem does not call it justice. VERIFIED as the text's
+allocation of voice — the datum every reading must carry.
+
+**The wasfs.** The lovers praise each other in catalogues —
+her neck a tower, his legs pillars of marble, her navel a
+rounded bowl — the *wasf*, a descriptive form with parallels
+in Egyptian love songs a millennium older. The body-by-parts
+praise is the ancient world's erotic grammar, and the Song's
+use of it is the strongest internal evidence for what the book
+is. VERIFIED as the form's parallels; what the form proves
+about the book's intent is the standing argument above.
 
 ---
 
@@ -3278,6 +3542,81 @@ ruling class):**
   explained away.
 - The last verse is not cut. The season ends where the book
   ends: the worship, and then the view outside the gate.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**How many Isaiahs?** The book names Cyrus — Persia's king,
+two centuries after Isaiah ben Amoz — as God's anointed
+(44:28; 45:1), addresses exiles in Babylon as present company
+(ch. 40 opens "Comfort, comfort my people"), and shifts style,
+vocabulary, and horizon at ch. 40 so markedly that scholarship
+since the 18th century has read the book as an anthology:
+First Isaiah (1–39), the exilic prophet of chs. 40–55, and a
+post-exilic voice in 56–66. The unity defenses run on the
+book's own stitching (the "Holy One of Israel" across all
+three) and on prophecy's claimed reach. The seams are
+VERIFIED in the text; the count of prophets is SPLIT, and it
+is the Hebrew Bible's largest authorship argument.
+
+**Almah (7:14).** This corpus's logged exception: the Hebrew
+says a young woman (*almah*) shall conceive; the Greek
+translators chose *parthenos* (virgin); Matthew 1:23 quotes
+the Greek. The sign's original horizon — a child born in
+Ahaz's crisis, named Immanuel, with a timeline measured in
+curds and honey (7:15–16) — against its Matthean career: both
+are in the canon, and the corpus keeps both in their own
+books. VERIFIED as the texts' state.
+
+**The Servant's identity (52:13–53:12).** The Ethiopian asks
+the question the text has provoked ever since: "About whom, I
+ask you, does the prophet say this, about himself or about
+someone else?" (Acts 8:34). The songs themselves name the
+servant Israel (41:8; 44:1; 49:3) and then describe a servant
+who suffers *for* Israel and the nations, silent before his
+accusers, cut off, buried with the rich, and afterward seeing
+offspring and prolonging days. Individual, nation, remnant,
+a figure to come — the candidates have been argued for
+twenty-five centuries, and the passage's grammar sustains the
+argument. VERIFIED as the text's oscillation.
+
+**The hardening commission (6:9–10).** Isaiah is sent to preach
+a sermon whose stated effect is failure: "Keep on hearing, but
+do not understand… Make the heart of this people dull." The
+New Testament quotes it at every turning point of refusal
+(Matt 13; John 12; Acts 28 — Paul's last word in Acts is this
+text). Whether it is commission, prediction in commission's
+grammar, or irony aimed at a people already dull is the
+argument; it is the Harden file's prophetic form — God
+ordering the hardening the Exodus file records him performing
+and Romans will argue over. VERIFIED as quoted, in both
+directions.
+
+**Three years naked (20:2–3).** Isaiah walks naked and barefoot
+for three years as a sign against Egypt and Cush — naked
+enough to argue about (the Hebrew *arom* can mean stripped to
+the undergarment; the sign's force suggests more). The
+prophet's body is the medium; the sign-acts across the prophets
+(Isaiah's nakedness, Jeremiah's yoke, Ezekiel's brick) are the
+canon's performance art, and their literalness is SPLIT along
+exactly the lines the texts force.
+
+**The shoot and the stump (11:1).** Jesse's stump — the dynasty
+cut down — puts out a shoot. The verse became the Jesse Tree
+of medieval art and the Advent liturgy's center; in the book
+it stands at the head of the peaceable kingdom (11:6–9), where
+the wolf lives with the lamb and a little child leads them.
+The oracle's horizon (a coming king of the line) and its
+career (the messianic reading) are both VERIFIED — in the
+text, and in the tradition respectively.
 
 ---
 
@@ -3357,6 +3696,81 @@ ruling class):**
   lifted, prison garments changed, bread at a foreign table —
   played after the prophet's words are formally closed.
 
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The two Jeremiahs.** This corpus's logged exception: the
+Greek Jeremiah is about an eighth shorter than the Hebrew,
+lacks passages the Hebrew has (e.g., 33:14–26; 39:4–13 in
+part), and places the oracles against the nations in a
+different position (after 25:13, not at chs. 46–51). Qumran
+produced Hebrew fragments matching the *short* form (4QJer^b,d)
+— the Greek translator was not abridging; he had a shorter
+Hebrew book. Two editions of a prophet, both ancient, both
+canonical somewhere. VERIFIED as the witnesses' state.
+
+**The confessions (11–20).** Jeremiah argues with his own
+commission in a running series of laments: "You deceived me,
+and I was deceived" (20:7) — the verb *patah* is the word for
+seducing a virgin (Ex 22:16) and for God enticing Ahab's
+prophets (1 Kings 22); "Cursed be the day on which I was born"
+(20:14) rewrites Job 3 in the prophet's mouth. No other
+prophet's interior life is documented like this, and the
+book preserves his accusations against God unedited, beside
+God's answers ("If you return, I will restore you," 15:19).
+VERIFIED; the file is the canon's most complete record of a
+prophet suing his sender.
+
+**The scroll and the knife (ch. 36).** Jehoiakim hears the
+scroll read in his winter house, cuts it column by column with
+a knife, and feeds it to the brazier. Jeremiah dictates it
+again to Baruch — "and many similar words were added to them"
+(36:32). The book in the reader's hands claims to be the
+second edition of a burned book, enlarged. The scene is the
+canon's own parable of its transmission: the text survives its
+burning by being re-dictated, and says so. VERIFIED as the
+book's self-account.
+
+**Hananiah's yoke (chs. 27–28).** Two prophets, one stage:
+Jeremiah wears a wooden yoke; Hananiah, son of Azzur, breaks
+it before the priests and promises the exiles home in two
+years. Jeremiah goes home, returns with God's verdict — iron
+yoke for wooden — and a sentence: Hananiah will die this year,
+"because you have uttered rebellion against the LORD." "In
+that same year, in the seventh month, the prophet Hananiah
+died." Deuteronomy's prophet-test (18:22) executed in
+narrative: the test is retrospective, and one of the tested is
+dead. VERIFIED as the book's telling.
+
+**The sour grapes, refused (31:29–30).** "The fathers have
+eaten sour grapes, and the children's teeth are set on edge" —
+Jeremiah announces the proverb's repeal in the same breath as
+the new covenant: "everyone shall die for his own sin."
+Ezekiel 18 argues the same repeal at length. Against Exodus
+20:5's visiting of iniquity to the third and fourth
+generation, the exile generation's two prophets file the
+canon's internal correction — and Hebrews quotes the covenant
+half of ch. 31 (31:31–34) as the new covenant's charter.
+VERIFIED as the canon's argument with itself, kept open in
+this corpus by design.
+
+**The potter's house (ch. 18).** Jeremiah watches a potter
+rework a spoiled vessel "as it seemed good to the potter to
+do," and the doctrine is stated as a principle of revocation:
+a nation threatened may repent and be spared; a nation promised
+may do evil and lose the promise. The bible3 override
+register's native theory — God's own sentences are conditional
+in God's own house. VERIFIED, and filed by the register at
+its source.
+
 ---
 
 ## Lamentations
@@ -3416,6 +3830,66 @@ ruling class):**
   into the silence the book records; no answering voice is
   invented.
 - The season ends on the "unless," unresolved, as written.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Grief in alphabetical order.** Chapters 1, 2, and 4 are
+acrostics — twenty-two verses, aleph to tav. Chapter 3 triples
+the pattern: sixty-six verses, three per letter, the alphabet
+borne three times under the book's worst chapter. Chapter 5
+keeps the twenty-two verses and drops the acrostic — the form
+itself gives out at the end. Whether the alphabets are a
+container for chaos (grief disciplined into completeness,
+A-to-Z sorrow) or a mnemonic is the critics' question; the
+pattern and its breaking are VERIFIED in the text.
+
+**The verse that doesn't end the book (5:22).** Lamentations
+closes: "unless you have utterly rejected us and are angry
+with us beyond measure" — a conditional that reads like a
+conclusion. The synagogue's practice refuses the ending: the
+reader repeats v. 21 ("Restore us to yourself, O LORD, that
+we may be restored") after v. 22, so the book is never left on
+the "unless." The liturgy edits by repetition what it will not
+edit by deletion. VERIFIED as the practice; the book's printed
+ending stands as written.
+
+**"Great is Thy Faithfulness" (3:22–23).** Thomas Chisholm's
+1923 hymn lifted the book's center — "The steadfast love of
+the LORD never ceases; his mercies never come to an end; they
+are new every morning" — out of the chapter of the man who
+has seen affliction, whose teeth are broken on gravel, and set
+it to comfort. The verses are the book's hinge and genuinely
+its hope; the hymn's career (and its use at a thousand
+funerals) is the extraction's success. VERIFIED as reception;
+the corpus notes what the verses stand *inside*.
+
+**Whose book?** The Hebrew book is anonymous; the Greek
+prologue assigns it to Jeremiah ("Jeremiah sat weeping…"),
+and the tradition followed — Jeremiah the weeping prophet
+becomes Lamentations' author in art and liturgy (the Sistine
+Chapel's Jeremiah broods over this book). The internal
+evidence (the eyewitness voice of chs. 1–2 and 4 against the
+book's crafted forms) has been argued both ways for centuries.
+TRADITION for the attribution; VERIFIED for the anonymity of
+the Hebrew text itself.
+
+**The fourth chapter's gold (4:1).** "How the gold has grown
+dim, how the pure gold is changed! The holy stones lie
+scattered at the head of every street." The acrostic's fourth
+letter-chapter is the book's metallurgy of decline — sons of
+Zion "worth their weight in fine gold" now counted as clay
+pots. The verse is the corpus's emblem for the whole book:
+value unchanged in nature, unrecognizable in state. VERIFIED
+as the text's figure.
 
 ---
 
@@ -3488,6 +3962,79 @@ ruling class):**
   the river outgrowing the architecture and the name spoken
   over the city, not on a dedication ceremony.
 
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Ezekiel 18 against Exodus 20:5.** The exile generation's
+proverb — "The fathers have eaten sour grapes, and the
+children's teeth are set on edge" — is quoted only to be
+abolished: "The soul who sins shall die. The son shall not
+suffer for the iniquity of the father." Chapter 18 builds the
+case law (the righteous man, his wicked son, *his* righteous
+son) and lands the doctrine Jeremiah announced in parallel
+(31:29–30). Filed against the Decalogue's third-and-fourth-
+generation visiting, the canon argues with itself across three
+books, and this corpus keeps all three standing. VERIFIED as
+the argument's terms.
+
+**The delight of his eyes (24:15–24).** Ezekiel's wife dies —
+"the delight of your eyes" taken "by a sudden stroke" — and
+the prophet is forbidden every act of mourning: no weeping
+aloud, no bare head, no mourner's bread, because he is the
+sign: Jerusalem's delight will fall and the exiles will not
+mourn. The sign-acts' cruelest instance, and the text gives
+the wife no name, no speech, and no mourner. She stands in
+this corpus's protected silences. VERIFIED as written.
+
+**390 days on one side (4:4–6).** Ezekiel lies on his left side
+390 days for Israel's years of iniquity, then 40 on his right
+for Judah's — eating siege-bread baked, at his protest, over
+human dung until God relents to cow's dung (4:12–15). The
+numbers' arithmetic (to the exile? to the monarchy's span?)
+and the act's literal performance versus visionary staging
+have been argued in proportion to their strangeness. The
+protest and the relenting are VERIFIED — the only sign-act
+where the prophet negotiates the props.
+
+**The dry bones' referent (ch. 37).** "These bones are the
+whole house of Israel" (37:11) — the vision interprets itself
+as national resurrection, the exiles restored. Readings that
+make it the individual resurrection's charter text are later
+careers (the vision becomes the Easter Vigil's lesson; "Dem
+Bones" makes it a song). The text's own gloss is national;
+the career is TRADITION at full strength, and the corpus
+keeps the gloss with the vision.
+
+**Gog of Magog (chs. 38–39).** The northern horde's prince has
+been identified, in order, with Gyges of Lydia (the name's
+likely origin), the Scythians, Alexander, Antiochus, the
+Goths, the Turks, Russia (on a false etymology of *Rosh* as a
+place-name rather than "head/chief"), and every generation's
+northern enemy since. Revelation 20 takes the names up as
+symbols of the final assault. The identification parade is
+TRADITION's longest-running show; the text's own horizon is
+VERIFIED only as a foe from "the uttermost parts of the
+north" (38:15).
+
+**The temple that was never built (chs. 40–48).** Nine chapters
+of measured courts, gates, chambers, and a river that deepens
+from ankles to an unswimmable flow out of the threshold,
+healing the Dead Sea — closing with the city's new name: "The
+LORD Is There" (48:35). No Second Temple was built to these
+plans; no later temple matched them. Literal-future,
+ideal-program, and symbolic readings divide exactly as they do
+over Revelation 21–22, which quotes the river and the name.
+The measurements are VERIFIED; the referent is SPLIT, and the
+New Testament's reuse is the argument's continuation.
+
 ---
 
 ## Daniel
@@ -3549,6 +4096,84 @@ ruling class):**
   dismissal, not on a chart: rest, and standing, at the end
   of the days.
 
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The book's date — the argument.** The tales are set in
+Babylon and Persia (6th c. BCE); the visions of chs. 7–12
+track the Seleucid crisis with precision down to Antiochus
+IV's desecration (167–164 BCE) and then predict an end that
+did not occur as described (11:40–45 against Antiochus's
+actual death in Persia). Critical scholarship dates the book's
+final form to the Maccabean crisis; the traditional dating
+defends the court tales' Persian-era detail and reads the
+visions as prophecy proper. The correspondence up to 164 and
+the divergence after it are VERIFIED in the text; what they
+prove is the argument, and the corpus files both datings'
+evidence without a verdict.
+
+**The seventy weeks (9:24–27).** "Seventy weeks are decreed" —
+490 years, the canon's most computed passage. The starting
+decree (Cyrus? Darius? Artaxerxes to Ezra? to Nehemiah?), the
+anointed one cut off (the murdered high priest Onias III,
+171 BCE, on the Maccabean reading; the Messiah on the
+traditional), the weeks as consecutive or gapped — every
+scheme has its arithmetic and its advocates, and the passage
+has generated more chronological systems than any other in
+Scripture. VERIFIED as the text; the computations are
+TRADITION in many volumes.
+
+**Belshazzar's father.** Daniel calls Nebuchadnezzar
+Belshazzar's father (5:2 and throughout); cuneiform records
+make Belshazzar the son of Nabonidus, the empire's last king,
+serving as regent in Babylon — a fact lost to Greek historians
+(Herodotus and Xenophon know neither name rightly) and
+recovered only when the tablets were read in the 19th
+century. The book knew a regent the classical world forgot:
+the defense's strongest exhibit ("father" as dynastic
+predecessor is the standing gloss). VERIFIED on both sides —
+the tablets and the text.
+
+**The fourth kingdom.** Daniel 2's statue (gold, silver,
+bronze, iron, iron-and-clay) and Daniel 7's four beasts divide
+the interpreters into two sequences: Babylon–Media–Persia–
+Greece (the critical scheme, matching the book's Maccabean
+horizon) and Babylon–Persia–Greece–Rome (the traditional,
+matching the stone's career into the church's age). The same
+split governs the "one like a son of man" (7:13) — the saints
+of the Most High corporately (7:18, 27 glosses it so) or an
+individual figure, the reading Jesus' self-designation made
+canonical. VERIFIED as the text's own gloss and its career;
+SPLIT as the scheme.
+
+**The additions.** The Greek Daniel carries three blocks the
+Hebrew lacks: the Prayer of Azariah and the Song of the Three
+Young Men inside ch. 3's furnace, Susanna before the book, and
+Bel and the Dragon after it. Jerome marked them with obeli —
+transcribed from Theodotion, not the Hebrew — and the
+Reformation's canons divided on them. This corpus logs them
+as additions noted, never imported. VERIFIED as the witnesses'
+state.
+
+**The writing on the wall (ch. 5).** MENE, MENE, TEKEL,
+PARSIN — weights (mina, mina, shekel, half-minas) read as
+verbs: numbered, numbered, weighed, divided. The consonants
+on the wall are a merchant's scale turned into a death
+sentence by vocalization — the interpretation is a reading
+decision the text stages as revelation. That night Belshazzar
+was killed (5:30): the book's chronology of the fall of
+Babylon (539 BCE, to Cyrus's general, without a siege, per
+the Babylonian records) is closer to the tablets than to the
+Greek historians. VERIFIED as the records stand.
+
 ---
 
 ## Hosea
@@ -3603,6 +4228,74 @@ ruling class):**
   God's own words entire; the season ends on the orchard and
   the colophon, not on Samaria's fall.
 
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Gomer (1:2).** "Go, take to yourself a wife of whoredom and
+have children of whoredom" — the command opens the book, and
+the readings have never settled: a literal marriage to a woman
+already promiscuous; a marriage whose end God foreknew and
+named from its outcome; an allegory wearing marriage's clothes
+(the reading much of the tradition preferred, to spare the
+prophet); or a second marriage in ch. 3 ("a woman loved by
+another man and an adulteress," bought for fifteen shekels and
+grain) continuing the first. The book's sign is a household,
+and the household's facts are the argument. SPLIT; Gomer's own
+voice is never given, and she stands in the corpus's protected
+silences.
+
+**"I desire steadfast love and not sacrifice" (6:6).** The
+verse Jesus quotes twice — against the Pharisees on plucking
+grain and on eating with sinners (Matt 9:13; 12:7) — with the
+addition "Go and learn what this means." The Hebrew's syntax
+bears both "not sacrifice" and "rather than sacrifice" (the
+comparative reading of the same construction as 1 Sam 15:22's
+"to obey is better than sacrifice"), and Hosea's own book
+keeps the cult's forms even while demoting them. Which
+abolition or subordination the prophet preached is SPLIT; that
+Jesus wielded the verse as a hermeneutical key is VERIFIED in
+the Gospels.
+
+**Out of Egypt (11:1).** "When Israel was a child, I loved
+him, and out of Egypt I called my son" — past tense, national
+history, in a chapter that continues "the more they were
+called, the more they went away." Matthew 2:15 quotes it of
+the flight into Egypt and the return: "This was to fulfill
+what the Lord had spoken by the prophet." The standing
+exhibit for typological quotation — a text about the past read
+as a pattern the present fills. VERIFIED as both texts' plain
+senses; the relation between them is the argument.
+
+**The named children (ch. 1; 2:23).** Jezreel (God scatters/
+sows — the name is a pun that turns), Lo-Ruhamah (No Mercy),
+Lo-Ammi (Not My People) — and the reversal pronounced over
+the same names: "I will sow her for myself in the land. And I
+will have mercy on No Mercy, and I will say to Not My People,
+'You are my people.'" Paul (Rom 9:25–26) and Peter (1 Pet
+2:10) both quote the reversal for the inclusion of the
+Gentiles — the New Testament's two most daring reassignments
+of an address, run on this book's wordplay. VERIFIED as the
+quotations; the reassignment's warrant is the argument the
+apostles started.
+
+**How can I give you up? (11:8–9).** "My heart recoils within
+me; my compassion grows warm and tender. I will not execute
+my burning anger… for I am God and not a man." The verse
+grounds mercy in the divine difference itself — God is not
+man, therefore he will not do what a wronged man would do.
+The tradition has called it the Old Testament's tenderest
+passage; Hosea's own book surrounds it with the judgment it
+suspends. VERIFIED, and filed in this corpus beside Joel 2:13
+and Jonah 4:2 in the Exodus 34 creed-file's mercy line.
+
 ---
 
 ## Joel
@@ -3656,6 +4349,61 @@ ruling class):**
 - The Spirit promise is spoken in Joel's own frame; its
   Pentecost career belongs to the Acts season, where it will
   be logged as the quotation it is.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Locusts or armies?** The book's plague is described in
+military formation ("like the appearance of horses… like a
+powerful army drawn up for battle," 2:4–5) and its army in
+locust terms (the cutting, swarming, hopping, destroying
+sequence of 1:4, four words whose referents — four species,
+four stages, or one swarm under four names — are themselves
+argued). Whether ch. 1's locusts are literal and ch. 2's army
+their interpretation, or the whole a single metaphor, decides
+the book's genre. No king is named and no event dated: Joel is
+the canon's least placeable prophet, dated by arguments from
+his references across six centuries. SPLIT on nearly every
+coordinate; VERIFIED as the text's reticence.
+
+**"This is that" (2:28–32 at Acts 2:16).** Peter quotes the
+pouring of the Spirit — sons and daughters prophesying, old
+men dreaming, slaves included (2:29's "even on my male
+servants and female servants" — Joel's own social explosion) —
+as Pentecost's explanation. The quotation's hard verses ride
+along: the sun turned to darkness and the moon to blood did
+not visibly occur that morning, and Joel's "afterward" becomes
+Peter's "in the last days" (Acts 2:17, a substitution inside
+the quotation). VERIFIED as the texts' differences; the
+fulfillment's grammar is the argument Luke leaves running.
+
+**The valley of decision (ch. 3).** "Multitudes, multitudes,
+in the valley of decision! For the day of the LORD is near in
+the valley of decision" — Jehoshaphat's valley, "Yahweh has
+judged," a place named only here and in 2 Chr 20 (whose battle
+was won by singers, filed at 2 Chronicles' trivia). The
+valley's location (the Kidron, by tradition) and the decision's
+direction (God's decision against the nations, not man's for
+God — the revival tradition reversed it into an altar call)
+divide the readings. VERIFIED as the text's theophany; the
+reversal is TRADITION's most successful misreading, logged
+as such.
+
+**Plowshares, reversed (3:10).** "Beat your plowshares into
+swords, and your pruning hooks into spears" — Joel quotes
+Isaiah 2:4 / Micah 4:3 backwards, on purpose: the age of peace
+is not yet; the nations are summoned to war against their
+Judge. The canon quoting itself in reverse is VERIFIED as the
+texts' relation, and it is the strongest evidence that the
+peace-oracle circulated as a known text to be inverted.
 
 ---
 
@@ -3712,6 +4460,67 @@ ruling class):**
   villainy; the famine of the word is the season's darkest
   scene and is staged as silence, not spectacle.
 
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The Greek verse at the council (9:11–12).** James settles
+the Gentile question at Acts 15 by quoting Amos: "that the
+remnant of mankind may seek the Lord, and all the Gentiles
+who are called by my name." The Hebrew of Amos reads "that
+they may possess the remnant of Edom" — a different sentence:
+*adam* (mankind) for *Edom*, "seek" for "possess," a
+vowel-and-consonant slip apart in the unpointed text. The
+apostolic council's constitutional decision rests on the
+Septuagint's wording. VERIFIED as the texts' divergence —
+another load-bearing wall of Greek, filed beside Hebrews' own.
+
+**"I am no prophet" (7:14).** Amos's answer to Amaziah's
+dismissal is a tense crux: the Hebrew has no verb — "no
+prophet I, and no prophet's son I" — present ("I am not") or
+past ("I was not, until the LORD took me," as v. 15 continues)
+changes the man: a professional denying his guild, or a
+herdsman denying he was born to this. His credentials are a
+job and a taking: "I was a herdsman and a dresser of sycamore
+figs. But the LORD took me from following the flock." VERIFIED
+as the crux; the man is the canon's amateur prophet either way.
+
+**Let justice roll down (5:24).** The book's most carried
+sentence — quoted in "Letter from Birmingham Jail" and at the
+Lincoln Memorial ("we will not be satisfied until justice
+rolls down like waters and righteousness like a mighty
+stream") — stands in Amos as a rejection of the cult that
+quotes it: the verse before it refuses feasts and assemblies
+and melody. The sentence's career as a civil-religion anthem
+is VERIFIED reception; its context (God declining worship from
+the unjust) is VERIFIED text, and the corpus keeps them
+together.
+
+**The plumb line (7:7–9).** Amos's third vision is a wall and
+a line — *anak*, tin or lead or plumb line, a word occurring
+only here in the Hebrew Bible, its exact referent unrecoverable
+by lexicon alone. The vision's sentence is clear whatever the
+tool is: "I will never again pass by them" — pardon refused
+for the third time in the vision sequence (7:3, 6 record two
+relentings; the third vision gets none). VERIFIED as the
+pattern; the plumb line's material is the lexicon's open file.
+
+**"Prepare to meet your God" (4:12).** The verse on a thousand
+billboards and revival banners stands at the end of Amos's
+fivefold "yet you did not return to me" (4:6–11) — famine,
+drought, blight, plague, overthrow, each refused as a summons —
+and is a threat, not an invitation: meeting God unreturned is
+the disaster the chapter has been itemizing. VERIFIED as
+context; the banner career is TRADITION's most durable
+decontextualization, logged beside Joel's valley.
+
 ---
 
 ## Obadiah
@@ -3759,6 +4568,49 @@ ruling class):**
   and not turned into the show's slogan.
 - The Genesis feud is background the episode may cite but not
   re-stage: Jacob and Esau appear here as houses, not boys.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Seventeen verses, one crime.** The canon's shortest Old
+Testament book is a single indictment: Edom stood aloof on
+Jerusalem's day, gloated, looted, and cut down fugitives at
+the crossings (vv. 11–14, the charge itemized eight ways).
+The occasion divides the dating — the Philistine-Arab raid of
+2 Chr 21 (c. 845 BCE) or Babylon's destruction (587) — and
+the choice moves the book three centuries. VERIFIED as the
+two candidates; the gloating is the text's fixed point.
+
+**"As you have done" (v. 15).** The book's whole theology is
+talion: "As you have done, it shall be done to you. Your
+deeds shall return on your own head." No mercy is offered
+Edom anywhere in the book — against Jonah's Nineveh and
+Hosea's God, the corpus keeps Obadiah's file open as the
+counterweight: the Day of the LORD "is near upon all the
+nations," and the book does not flinch. VERIFIED; the
+counterweight is the datum.
+
+**Edom becomes Rome.** In later Jewish usage "Edom" is the
+standing cipher for Rome, then for Christendom — the brother
+nation as the eternal oppressor's code name, a reading the
+book's seventeen verses could not have intended and fully
+enabled (Esau is Jacob's twin; the cipher works because the
+enemy is family). TRADITION, with the family relation VERIFIED
+in Genesis's own record.
+
+**The saviors on Mount Zion (v. 21).** The book ends with
+deliverers ascending Zion "to rule Mount Esau," and "the
+kingdom shall be the LORD's" — the phrase the New Testament's
+kingdom language grows from. The smallest book in the Twelve
+carries the largest last word. VERIFIED as the ending.
 
 ---
 
@@ -3819,6 +4671,66 @@ ruling class):**
   cattle in frame: no final scene of Jonah relenting is
   invented, and his anger is never resolved for him.
 
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The creed as complaint (4:2).** Jonah explains his flight by
+quoting Exodus 34:6–7 — "for I knew that you are a gracious
+God and merciful, slow to anger and abounding in steadfast
+love, and relenting from disaster" — as his *reason for not
+going*. The creed's career across the Twelve (warrant at
+Nahum, ground at Joel) is completed here as grievance: the
+only man in the canon who runs from God because God is
+merciful. VERIFIED, and the creed-file's keystone.
+
+**The animals in sackcloth (3:7–8).** Nineveh's king decrees a
+fast for man and beast, sackcloth on the cattle, every beast
+crying aloud to God. Read as satire (the book's comic register:
+a city repenting its livestock) and as the text's straight
+face (a total fast in the ancient idiom). The genre war over
+Jonah — history, parable, satire, prophetic legend — is the
+book's whole reception, and the sackclothed herd is its most
+quoted exhibit on both sides. VERIFIED as written; SPLIT as
+meant.
+
+**"And also much cattle" (4:11).** The book ends on God's
+unanswered question, whose last argument is livestock: "And
+should not I pity Nineveh, that great city, in which there
+are more than 120,000 persons who do not know their right
+hand from their left, and also much cattle?" The canon's most
+famous anticlimax is its thesis in disguise — pity argued
+down to the cattle, and Jonah's answer never given. VERIFIED
+as the ending; the silence is the prophet's last word.
+
+**The sign of Jonah (Matt 12:39–41; Luke 11:29–32).** Jesus
+cites Jonah twice over: Matthew's sign is the three days in
+the fish ("so will the Son of Man be three days and three
+nights in the heart of the earth"); Luke's sign is the
+preaching ("Jonah became a sign to the people of Nineveh")
+and the Ninevites' repentance rising in judgment. The two
+Gospels develop different halves of the same four chapters.
+VERIFIED as the citations; the fish — *dag gadol*, a great
+fish, "whale" entering via the Greek *kētos* and the King
+James — is the lexicon's file, not the argument's.
+
+**The prophet of expansion, sent out (2 Kings 14:25).** Jonah
+son of Amittai is the canon's only other named appearance: a
+prophet of Jeroboam II's border-restoring expansion — a
+nationalist oracle, fulfilled. The book takes the one prophet
+on record for promising Israel more land and sends him to
+preach mercy to the empire that will erase Israel from its
+land. The casting is VERIFIED as the record; whether the
+book's author chose him for the irony is the readers'
+centuries-old conclusion, logged as TRADITION's best insight.
+
 ---
 
 ## Micah
@@ -3874,6 +4786,66 @@ ruling class):**
   hymn entire, the prosecutor-advocate turn played as the
   book's final movement.
 
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Who is a God like you? (7:18).** The book closes with its
+prophet's name turned into its last question — Micah is
+"Who is like Yah?" — and the question answered with pardon:
+"Who is a God like you, pardoning iniquity and passing over
+transgression… He will again have compassion on us; he will
+tread our iniquities underfoot. You will cast all our sins
+into the depths of the sea." The Tashlich liturgy (casting
+bread on water at the New Year) is built on the verse.
+VERIFIED as the text; the name-play is the book's signature.
+
+**Bethlehem, edited in quotation (5:2; Matt 2:5–6).** Matthew's
+chief priests quote Micah to Herod with the sense reversed in
+a word: Micah's "too little to be among the clans of Judah"
+becomes "by no means least among the rulers of Judah," and
+Micah's "who shall be the ruler in Israel" gains "a ruler who
+will shepherd my people Israel" (from 2 Sam 5:2). The
+quotation is a composite with its polarity flipped — cited by
+the freedom-of-quotation file beside Amos 9 at Acts 15 and
+Zechariah at Matt 27. VERIFIED as the texts; the file's
+lesson is that the New Testament quotes as its authors
+understood, not as transcripts.
+
+**What does the LORD require? (6:8).** "He has told you, O
+man, what is good; and what does the LORD require of you but
+to do justice, and to love kindness, and to walk humbly with
+your God?" — the canon's most quoted summary of itself,
+standing in a courtroom chapter (ch. 6 opens as a lawsuit,
+mountains as jury). The middle term is *hesed*: commanded of
+humans here, as at Lev 19 — the corpus's closure concerns
+hesed as God's narrated ground, and Micah 6:8 is the human
+side of the file, VERIFIED and kept distinct.
+
+**Swords into plowshares, twice (4:1–3; Isa 2:2–4; Joel 3:10).**
+Micah and Isaiah carry the same oracle nearly word for word —
+which book borrowed from which, or both from a common liturgy,
+is unresolvable on the evidence — and Joel inverts it for
+war (filed at Joel). The oracle's third career is bronze: the
+UN's sculpture ("Let Us Beat Swords into Plowshares,"
+Vuchetich, 1959) stands in the garden in New York. VERIFIED
+in all three careers.
+
+**The ruler's mother and the seven shepherds (5:3–5).** The
+Bethlehem oracle continues past its famous verse into a
+deliverance by "seven shepherds, and eight princes of men"
+against Assyria — a horizon (the 8th-century empire) that the
+Matthean quotation leaves behind at v. 2. The verse's original
+war and its later career are both in the record; the corpus
+keeps the quotation's boundary visible. VERIFIED.
+
 ---
 
 ## Nahum
@@ -3925,6 +4897,55 @@ ruling class):**
 - Thebes' precedent (3:8–10) is kept in the season: even the
   city that seemed eternal went into exile — Nahum's argument
   to Nineveh is history, not wish.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The creed as warrant (1:2–3).** Nahum opens by quoting
+Exodus 34 against Nineveh: "The LORD is slow to anger and
+great in power, and the LORD will by no means clear the
+guilty." The creed-file's three careers in the Twelve are now
+complete — quoted as ground (Joel 2:13), as grievance
+(Jonah 4:2), and here as prosecution, with the mercy clauses
+quoted and the sentence carried out anyway. Nahum selects the
+creed's second half (34:7's "by no means clear the guilty")
+where Jonah selected the first. VERIFIED as the quotations;
+the diptych is the corpus's record.
+
+**Jonah's other panel.** Nahum prophesies the fall Jonah's
+repentance postponed — roughly a century and a half later
+(612 BCE, when Babylon and the Medes did in fact erase
+Nineveh so completely that Xenophon marched past its ruins
+two centuries later without learning its name). The two books
+stand in the Twelve as mercy's offer and its expiry, and the
+canon binds them a few scrolls apart. The fall is VERIFIED
+history; the pairing is the canon's own editorial act.
+
+**The broken acrostic (ch. 1).** Nahum's opening psalm runs
+the alphabet from *aleph* partway through *kaph* and breaks —
+whether by design (the acrostic itself overwhelmed by the
+oracle) or by damage in transmission, the form fails where
+Lamentations' held. VERIFIED as the text's state; the cause
+is the critics' open file.
+
+**"Behold, I am against you" (2:13; 3:5).** The formula God
+uses against his own false prophets (Ezek 13) is aimed twice
+at a city: "Behold, I am against you, declares the LORD of
+hosts." Nineveh is addressed as a harlot (3:4) and stripped in
+the oracle's rhetoric — the violence of the imagery is the
+book's standing difficulty, read as the rhetoric of the
+oppressed against an empire of documented cruelty (Assyria's
+own reliefs boast the atrocities Nahum answers) and charged
+as vengeance dressed as liturgy. Both readings are VERIFIED
+as receptions; the corpus files the book as written.
 
 ---
 
@@ -3982,6 +5003,61 @@ ruling class):**
   as relief after rescue; the land stays bare in the last
   scene and the joy is real anyway.
 
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The fork at 2:4.** "Behold, his soul is puffed up; it is not
+upright within him, but the righteous shall live by his
+faithfulness" — the Hebrew's *emunah* is steadfastness,
+fidelity, the righteous man's own grip. The Greek reads "my
+faithfulness" (God's), or, in some witnesses, "my righteous
+one shall live by faith." Paul quotes the line three times
+(Rom 1:17; Gal 3:11; Heb 10:38) in the form "the righteous
+shall live by faith," and the Reformation built its doctrine
+on the verse (Luther's tower experience runs on Rom 1:17).
+One word's range — his faithfulness, my faithfulness, faith —
+carries the verse's three careers. VERIFIED as the witnesses;
+filed at Romans as the fork the corpus never closes.
+
+**The prophet who wins the argument and loses (1:12–17).**
+Habakkuk's second complaint is the canon's boldest: "You who
+are of purer eyes than to see evil… why do you idly look at
+traitors and remain silent when the wicked swallows up the
+man more righteous than he?" God's answer — the vision, wait
+for it, the righteous shall live by his faithfulness — is
+followed by five woes against the Chaldeans that God does not
+disown. The book's form is a lawsuit the prophet files against
+his own sender, answered but not withdrawn. VERIFIED as the
+dialogue's structure.
+
+**Chapter 3's liturgy.** The book ends as a psalm — "A prayer
+of Habakkuk the prophet, according to Shigionoth," with Selah
+marking its pauses and a musical direction at the end ("To
+the choirmaster: with stringed instruments") — God's march
+from Teman and Mount Paran, the theophany of Deut 33 and Judg
+5 re-sung, closing in the book's most quoted resolve: "yet I
+will rejoice in the LORD… God, the Lord, is my strength"
+(3:18–19). Whether the psalm is Habakkuk's own or an older
+liturgy bound in as the answer to chs. 1–2 is SPLIT; its
+position — praise as the dialogue's last word — is VERIFIED.
+
+**Run, reader (2:2).** "Write the vision; make it plain on
+tablets, so he may run who reads it." The syntax bears the
+other construal — so that the runner may read it, a herald
+reading on the move — and the verse has been quoted for both
+plainness-to-the-runner and reading-while-running ever since.
+A verse about legibility that is itself ambiguous: VERIFIED
+as the crux, and the corpus declines to fix what the text left
+double.
+
 ---
 
 ## Zephaniah
@@ -4029,6 +5105,53 @@ ruling class):**
 - The season ends with the singing: God's voice over the
   gathered people, the shame turned to praise — the only
   ending the book has, played without irony.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Creation, swept backwards (1:2–3).** "I will utterly sweep
+away everything from the face of the earth… I will sweep away
+man and beast; I will sweep away the birds of the heavens and
+the fish of the sea." The list is Genesis 1 read in reverse —
+fish, birds, beasts, man, in the creation order undone — the
+canon's most deliberate de-creation oracle. VERIFIED as the
+sequence; the prophet's audience heard the world unmade in
+its making's own words.
+
+**The God who sings (3:17).** "The LORD your God is in your
+midst, a mighty one who will save; he will rejoice over you
+with gladness; he will quiet you by his love; he will exult
+over you with loud singing." The book of the great and
+terrible day ends with the day's Judge singing over the
+remnant — the canon's only verse where God sings for joy over
+people. Filed in this corpus beside Hos 11:8–9 as the Twelve's
+tender file. VERIFIED.
+
+**A pedigree four deep (1:1).** "The word of the LORD that
+came to Zephaniah the son of Cushi, son of Gedaliah, son of
+Amariah, son of Hezekiah" — no other prophet is traced four
+generations, and the Hezekiah at the end of the line is, on
+the standing identification, the king of Judah: the prophet
+of the day of wrath is the great-great-grandson of the king
+who bought Jerusalem thirty more years. The identification is
+TRADITION's strong inference (the name and dates fit); the
+genealogy's depth is VERIFIED, and it is there to make the
+inference available.
+
+**The remnant that cannot lie (3:13).** The book's close
+promises a remnant "who shall do no injustice and speak no
+lies" — the survivors purified of the sin the book opened by
+indicting (1:17, sin against the LORD as blindness). The
+fiercest of the Twelve ends in the mildest portrait in it.
+VERIFIED as the arc.
 
 ---
 
@@ -4083,6 +5206,54 @@ ruling class):**
 - The signet sentence is spoken once, to Zerubbabel, without
   underlining: the audience that remembers Jeremiah 22 will
   hear it; the show does not explain the echo.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The canon's most dated book.** Haggai's sermons are stamped
+to the day — the first day of the sixth month of Darius's
+second year (Aug 29, 520 BCE), the twenty-first of the seventh
+month, the twenty-fourth of the ninth — the only prophetic
+book whose preaching calendar can be reconstructed to the
+week. Four months of sermons restart a temple stalled for
+fifteen years. VERIFIED as the text's own dating.
+
+**The old men's question (2:3).** "Who is left among you who
+saw this house in its former glory? And how do you see it now?
+Is it not as nothing in your eyes?" — Ezra 3's weeping,
+addressed as a sermon: the second temple begins under the
+judgment of its witnesses, and God's answer is a promise
+measured against Egypt and the Exodus ("My Spirit remains in
+your midst. Fear not," 2:5). VERIFIED; the two books' scenes
+are the same grief at twenty years' distance.
+
+**The signet reversed (2:23).** "I will take you, O
+Zerubbabel my servant… and make you like a signet ring, for I
+have chosen you." Jeremiah 22:24 had made his grandfather
+Coniah the signet God tears off his hand; Haggai's last verse
+puts the signet back on the grandson's. The curse's reversal
+is exact and deliberate, and Matthew's genealogy then runs the
+Messiah's line through both men (Matt 1:12). VERIFIED as the
+texts' correspondence — the corpus's reversal file, opened at
+Jeremiah's trivia.
+
+**"The desire of all nations" (2:7, KJV).** The King James
+rendering — "and the desire of all nations shall come" — read
+the Hebrew's plural verb and concrete noun ("the treasures of
+all nations shall come in," ESV) as a messianic title, and
+Handel set it so. The verse's messianic career is a
+translation artifact, preserved in the music after the
+versions corrected it. VERIFIED as the versions' divergence;
+filed with Dan 9's computations as prophecy's arithmetic of
+hope.
 
 ---
 
@@ -4143,6 +5314,69 @@ ruling class):**
   the struck shepherd, the split mountain — and the season
   ends on the horse-bells' inscription and the trader's
   absence, the quietest verse last.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The wrong prophet's name (Matt 27:9–10).** Matthew attributes
+the thirty-pieces-of-silver fulfillment to "Jeremiah the
+prophet"; the words are Zechariah's (11:12–13, the potter, the
+temple treasury, the thirty shekels). The solutions on record:
+Jeremiah named as head of the prophetic scroll (his book stood
+first in one ordering of the prophets); a lost Jeremiah oracle;
+a composite citation (Jeremiah 19's potter and 32's field)
+headed by the senior name; and the scribal-slip theory (an
+abbreviation misread). It is the New Testament's most famous
+attribution problem, and no solution commands the field.
+VERIFIED as the texts; SPLIT as everything else.
+
+**Whom they have pierced (12:10).** "When they look on me, on
+him whom they have pierced" — the pronouns cross mid-sentence
+(me / him), and the witnesses divide (the Greek reads "because
+they danced triumphantly," a one-letter difference). John
+19:37 quotes the Zechariah form for the spear; Rev 1:7
+universalizes it ("every eye will see him, even those who
+pierced him"). The fork was filed at John's trivia from the
+Gospel side; from Zechariah's side the datum is the sentence's
+own instability in transmission. VERIFIED as the variants.
+
+**Two books in one cover.** Zechariah 1–8 is dated, visionary,
+and temple-focused (the night visions, Joshua's filthy
+garments exchanged in ch. 3 — Satan accusing at God's right
+hand, the accuser rebuked — Zerubbabel's lampstand, "not by
+might, nor by power, but by my Spirit," 4:6). Chapters 9–14
+are undated, denser, and apocalyptic — and are quoted in the
+passion narratives more than any other prophetic block (9:9's
+donkey; 11:12–13's silver; 12:10's piercing; 13:7's struck
+shepherd — "I will strike the shepherd, and the sheep will be
+scattered," on Jesus' own lips at Matt 26:31). The seam
+between the halves is VERIFIED in the text; the second half's
+authorship is SPLIT along it.
+
+**Strike the shepherd (13:7).** God's own sword is commanded
+awake against "my shepherd, the man who stands next to me" —
+in context, the worthless shepherd of ch. 11's judgment; in
+Matthew, Jesus applies it to himself on the night of the
+arrest. A verse of judgment on a bad shepherd becomes the
+passion's script for the good one. VERIFIED as the two uses;
+the application is the Gospels' own, filed here at its source.
+
+**The thirty pieces' weight (11:12–13).** "So they weighed out
+as my wages thirty pieces of silver. And the LORD said to me,
+'Throw it to the potter' — the lordly price at which I was
+priced by them." Thirty shekels is Exodus 21:32's price for a
+slave gored by an ox — the prophet's wages set at a dead
+slave's tariff, and the irony is in the adjective: *lordly*.
+VERIFIED as the tariff's correspondence; Matthew's field
+purchase completes the file (Matt 27:3–10).
 
 ---
 
@@ -4206,6 +5440,81 @@ ruling class):**
   of remembrance opened, the sun promised, Elijah on the
   road, and the curse left as the last word — the season
   does not close what the canon leaves open.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**A title for a name.** *Malachi* means "my messenger" — and
+3:1 promises "my messenger" (*mal'akhi*) in the same words.
+The Greek tradition read the book as anonymous: "by the hand
+of his messenger." Whether the prophet is named Malachi or
+the book is headed by its own theme-word is unresolvable from
+the text, and the canon closes (in the Christian ordering) on
+a book whose author may be a job description. VERIFIED as the
+word's double duty.
+
+**"Esau I have hated" (1:2–3).** "I have loved you, says the
+LORD. But you say, 'How have you loved us?' 'Is not Esau
+Jacob's brother?' declares the LORD. 'Yet I have loved Jacob
+but Esau I have hated.'" Paul quotes the sentence at Rom 9:13
+as election's proof — before the twins had done good or bad
+(Gen 25's oracle behind it) — while Malachi's own horizon is
+national (Jacob/Israel against Esau/Edom, whose mountains are
+laid waste, 1:3–4). The verse's two careers — the prophet's
+diptych of nations, the apostle's doctrine of election — are
+both VERIFIED, and the corpus keeps them in their own books.
+
+**The divorce verse (2:16).** The Hebrew is genuinely broken
+ground: the older versions read "I hate divorce, says the
+LORD" (a divine slogan for the marriage covenant's defense);
+the ESV's current text reads "the man who does not love his
+wife divorces her… covers his garment with violence"; other
+construals make it conditional ("if one hates and divorces").
+Three different doctrines stand on one damaged sentence, in
+the chapter that also calls the wife "your companion and your
+wife by covenant" (2:14). VERIFIED as a crux of the first
+order; the corpus reports the range and builds nothing on the
+verse alone.
+
+**Test me in this (3:8–10).** "Will man rob God? Yet you are
+robbing me… in your tithes and contributions. Bring the full
+tithe into the storehouse… and thereby put me to the test,
+says the LORD of hosts, if I will not open the windows of
+heaven." The Test file's boldest inversion (filed at the
+registry, Exodus Unit 7): the God who forbids being tested
+(Deut 6:16) here demands it, on the one subject of the tithe.
+The verse is the prosperity pulpit's charter and the storehouse
+argument's source text in every tithing controversy since.
+VERIFIED; the inversion is the datum.
+
+**The book of remembrance (3:16).** "Then those who feared
+the LORD spoke with one another. The LORD paid attention and
+heard them, and a book of remembrance was written before him
+of those who feared the LORD and esteemed his name." Remember's
+prophetic instance — heaven keeping the minutes of the
+faithful's conversations — set three verses from the tithe
+test: the book's God tests and records in the same chapter.
+VERIFIED, and filed at the registry's entry.
+
+**The Christian canon's last word (4:6).** "Lest I come and
+strike the land with a decree of utter destruction" — the
+final word of the Old Testament in the Christian ordering is
+a curse suspended on a reconciliation (Elijah turning hearts,
+fathers to children). The synagogue's readers, meeting the
+same ending, repeat the penultimate verse (as with Isaiah 66
+and Lamentations) so as not to close on the threat; the
+Hebrew ordering closes instead on Cyrus's "let him go up"
+(2 Chr 36:23, filed at 2 Chronicles' trivia). Three endings
+for one canon — VERIFIED as the arrangements; the corpus
+keeps each arrangement's last word in its own place.
 
 ---
 
