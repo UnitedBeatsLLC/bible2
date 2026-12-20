@@ -86,3 +86,64 @@ ruling class):**
   and Amaziah's order is played as a licensing decision, not
   villainy; the famine of the word is the season's darkest
   scene and is staged as silence, not spectacle.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The Greek verse at the council (9:11–12).** James settles
+the Gentile question at Acts 15 by quoting Amos: "that the
+remnant of mankind may seek the Lord, and all the Gentiles
+who are called by my name." The Hebrew of Amos reads "that
+they may possess the remnant of Edom" — a different sentence:
+*adam* (mankind) for *Edom*, "seek" for "possess," a
+vowel-and-consonant slip apart in the unpointed text. The
+apostolic council's constitutional decision rests on the
+Septuagint's wording. VERIFIED as the texts' divergence —
+another load-bearing wall of Greek, filed beside Hebrews' own.
+
+**"I am no prophet" (7:14).** Amos's answer to Amaziah's
+dismissal is a tense crux: the Hebrew has no verb — "no
+prophet I, and no prophet's son I" — present ("I am not") or
+past ("I was not, until the LORD took me," as v. 15 continues)
+changes the man: a professional denying his guild, or a
+herdsman denying he was born to this. His credentials are a
+job and a taking: "I was a herdsman and a dresser of sycamore
+figs. But the LORD took me from following the flock." VERIFIED
+as the crux; the man is the canon's amateur prophet either way.
+
+**Let justice roll down (5:24).** The book's most carried
+sentence — quoted in "Letter from Birmingham Jail" and at the
+Lincoln Memorial ("we will not be satisfied until justice
+rolls down like waters and righteousness like a mighty
+stream") — stands in Amos as a rejection of the cult that
+quotes it: the verse before it refuses feasts and assemblies
+and melody. The sentence's career as a civil-religion anthem
+is VERIFIED reception; its context (God declining worship from
+the unjust) is VERIFIED text, and the corpus keeps them
+together.
+
+**The plumb line (7:7–9).** Amos's third vision is a wall and
+a line — *anak*, tin or lead or plumb line, a word occurring
+only here in the Hebrew Bible, its exact referent unrecoverable
+by lexicon alone. The vision's sentence is clear whatever the
+tool is: "I will never again pass by them" — pardon refused
+for the third time in the vision sequence (7:3, 6 record two
+relentings; the third vision gets none). VERIFIED as the
+pattern; the plumb line's material is the lexicon's open file.
+
+**"Prepare to meet your God" (4:12).** The verse on a thousand
+billboards and revival banners stands at the end of Amos's
+fivefold "yet you did not return to me" (4:6–11) — famine,
+drought, blight, plague, overthrow, each refused as a summons —
+and is a threat, not an invitation: meeting God unreturned is
+the disaster the chapter has been itemizing. VERIFIED as
+context; the banner career is TRADITION's most durable
+decontextualization, logged beside Joel's valley.
