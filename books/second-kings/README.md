@@ -95,3 +95,103 @@ ruling class):**
   thesis; do not soften it with an explanation.
 - The fall ends at the table in Babylon, not at the burning. The
   last shot is a portion given daily, as long as he lived.
+
+## Trivia — the argued-over passages (retrofit R3)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The bears and the baldhead (2:23–24).** Elisha, newly
+mantled, is mocked by *ne'arim qetannim* on the road to Bethel
+— "Go up, you baldhead!" — and curses them in the LORD's name;
+two she-bears maul forty-two of them. The argument runs on
+every word: the mockers' age (the phrase spans children to
+young men — "small boys" in the older versions, "youths" in
+the ESV's footnote range), "go up" (a jeer at Elijah's ascent,
+two scenes earlier), and the bears' proportionality. The
+defense reads a prophetic-insult scene in a book where the
+mantle's honor is the plot; the prosecution reads the canon's
+most disproportionate curse. VERIFIED as written; the age of
+the mocked is the lexical crux, and neither side's discomfort
+is new.
+
+**Elisha's bones (13:20–21).** The prophet dies, is buried —
+and a Moabite raiding party throws a corpse into his tomb in
+haste; "as soon as the man touched the bones of Elisha, he
+revived and stood on his feet." The last miracle of the cycle
+is performed by the prophet's remains, unasked, on a stranger.
+Read as the cycle's final excess (the word outliving the
+prophet — cf. his double portion of Elijah) and as the relic-
+veneration debates' oldest exhibit, quoted by every side of
+that later argument. VERIFIED as narrated; its theology of
+mediated power is the standing argument.
+
+**Jehu: praised here, condemned there (10:30; Hos 1:4).**
+Kings records God's own commendation: "Because you have done
+well in carrying out what is right in my eyes… your sons of
+the fourth generation shall sit on the throne of Israel."
+Hosea, a century on: "I will punish the house of Jehu for the
+blood of Jezreel." The same purge — Ahab's house exterminated
+at Jezreel — is obedience in the history and bloodguilt in the
+prophet. The canon argues about its own agent in its own
+pages, and this corpus files both verdicts unmerged: VERIFIED
+as the Bible's internal disagreement about Jehu, and the
+standing proof that the histories and the prophets are two
+witnesses, not one voice.
+
+**Manasseh, the unforgiven cause (21:10–15; 24:3–4).** Two
+generations of reforms cannot move the verdict: the fall of
+Jerusalem is charged, at the end, to one king's sins — "and
+also for the innocent blood that he had shed… and the LORD
+would not pardon" (24:4). The pardon-refused trilogy's third
+term (Deut 29:20; Josh 24:19; here) and its most historical:
+the refusal is pronounced over a nation, decades after the
+king is dead, against his grandson's righteousness. Chronicles
+tells the same king's story with a repentance and a pardon
+(2 Chr 33) that Kings does not contain — the corpus's
+two-witness mercy file, kept whole in both versions.
+VERIFIED as the two books' divergence.
+
+**Josiah dies at Megiddo anyway (22:20; 23:29).** Huldah's
+oracle promises the reforming king he will be gathered to his
+grave "in peace" — and Pharaoh Neco kills him in battle at
+Megiddo, in the reign's eighteenth-plus year, with the reform
+complete. The tradition's reading (the peace is personal: he
+dies *before* the disaster, his eyes spared it — the oracle's
+own clause, 22:20) and the critics' (a failed prophecy filed
+without embarrassment) divide over the same two verses; the
+people's lament for Josiah became proverbial (2 Chr 35:25,
+Jeremiah's lost laments). VERIFIED as the tension; the
+oracle's meaning is SPLIT, and Josiah remains the reformer
+the disaster outran.
+
+**The little maid and the great man (ch. 5).** Naaman's cure
+is set in motion by a captive Israelite servant girl — "Would
+that my lord were with the prophet who is in Samaria!" — the
+conquest's direction reversed: Israel's slave exports the
+knowledge of God to Aram's general, who carries home two
+mule-loads of Israelite earth to worship on (5:17). Elisha
+refuses payment; Gehazi runs after the silver and inherits
+the leprosy. Luke 4:27 makes the chapter Tier 1's own exhibit
+("there were many lepers in Israel… and none of them was
+cleansed, but only Naaman the Syrian") — quoted in a sermon
+that nearly got the preacher thrown off a cliff. VERIFIED
+across both testaments.
+
+**The book's last paragraph (25:27–30).** The history that
+began with Joshua's conquests ends in Babylon: Jehoiachin,
+thirty-seven years a prisoner, is released by a new king,
+given a seat above the other captive kings, a change of
+clothes, and a daily allowance "as long as he lived." No
+return, no restoration, no oracle — a ration and a seat. Read
+as the Deuteronomist's deliberate ember (the line of David
+survives; the story is not over) and as simple court-record
+closure. VERIFIED as the ending the editors chose; whether it
+is hope or bookkeeping is the argument the canon leaves open
+— deliberately, on this corpus's reading.
