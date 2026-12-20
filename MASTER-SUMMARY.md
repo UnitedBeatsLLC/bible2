@@ -2071,6 +2071,92 @@ ruling class):**
 - The throne is the LORD's. Every accession beat in this season
   carries that possessive.
 
+## Trivia — the argued-over passages (retrofit R4)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Satan enters (21:1).** "Then Satan stood against Israel and
+incited David to number Israel." Samuel's telling has God
+incite the same census (2 Sam 24:1). The Chronicler's
+substitution is the Hebrew Bible's first use of *satan* as a
+proper name without the article — the accuser of Job and
+Zechariah is still an office ("the satan"); here, arguably, a
+person. Whether the change is theological progress (God
+distanced from inciting sin), a different source, or the same
+office with the grammar worn down is the argument. The fork
+itself is VERIFIED in both books, unmerged in this corpus.
+
+**The census numbers and the price (21:5, 25 vs. 2 Sam 24).**
+Joab's count: Chronicles 1,100,000 and 470,000; Samuel 800,000
+and 500,000. The threshing floor's price: Samuel's fifty
+shekels of silver (24:24); Chronicles' six hundred shekels of
+gold (21:25). Harmonizations exist for both pairs (partial
+counts, differing inclusions; a field vs. the whole temple
+mount) and are labeled as such; the texts as written differ,
+and the corpus keeps both figures standing in their own books.
+VERIFIED as divergence.
+
+**Why David could not build (22:8; 28:3).** Kings implies the
+reason is timing — wars on every side, rest only under Solomon.
+Chronicles gives God's own stated ground, twice: "You have
+shed much blood and have waged great wars. You shall not build
+a house to my name… you are a man of war and have shed blood."
+The warrior is disqualified by his wars from building the
+house his son will build — a reason Samuel and Kings never
+give, retrofitted (the critics' word) or revealed (the
+tradition's) by the Chronicler. VERIFIED as Chronicles' own
+addition to the record.
+
+**Jabez in the list (4:9–10).** Nine chapters of genealogy,
+and inside them a two-verse prayer with a story attached:
+Jabez, named for his mother's pain, prays for blessing,
+enlarged borders, God's hand, and keeping from harm — "and
+God granted what he asked." In 2000 the two verses became a
+bestselling devotional industry (*The Prayer of Jabez*), the
+most commercially successful paragraph in Chronicles' long
+reception — quoted as a prosperity formula by its sellers and
+as a cautionary tale about proof-texting by its critics. The
+prayer is VERIFIED as the list's one narrative jewel; its
+career is TRADITION at industrial scale.
+
+**The David who isn't here.** Chronicles' David has no
+Bathsheba, no rape of Tamar, no Absalom narrative beyond a
+genealogy note and a death notice, no flight from his son. The
+Chronicler's omissions are the book's loudest editorial act —
+read as whitewash (the ideal king for a post-exilic community
+that needs the temple's founder clean) and as genre (a temple
+history, not a court history: the sins are omitted as the
+temple's irrelevancies). Either way the two Davids — Samuel's
+and Chronicles' — are the canon's standing lesson in how
+retelling is interpretation. VERIFIED as the divergence's
+shape.
+
+**The psalm in pieces (ch. 16).** David's thanksgiving song at
+the ark's installation is a composite any psalter-reader can
+disassemble: Ps 105:1–15, then Ps 96 nearly whole, then
+Ps 106:47–48 — three psalms spliced into one liturgy, with the
+seams showing. Chronicles is caught here in the act of building
+worship out of existing texts: the earliest visible instance of
+the editorial work that made the Psalter itself. VERIFIED as
+the texts' correspondence.
+
+**Retribution in the same reign.** The Chronicler's theology
+is bookkeeping with short terms: each king's fortune turns
+inside his own reign, on his own obedience — where Samuel–Kings
+lets consequences ripen across generations (Ahab's sentence on
+his son's house; Manasseh's on his grandson's nation). The
+scholars' name for it — immediate retribution — is also its
+pastoral problem, and Job and Ecclesiastes stand in the same
+canon as its cross-examination. VERIFIED as the book's system;
+the canon argues with it from inside.
+
 ---
 
 ## 2 Chronicles
@@ -2144,6 +2230,96 @@ ruling class):**
 - The season ends on the decree, not the burning: the last
   sound is a foreign king's voice saying "Let him go up."
 
+## Trivia — the argued-over passages (retrofit R4)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Manasseh's pardon — this book only (33:11–13).** Carried to
+Babylon with hooks and bronze chains, Manasseh "humbled
+himself greatly" and prayed — "and God was moved by his
+entreaty and heard his plea and brought him again to
+Jerusalem." Kings knows nothing of it: there, Manasseh is the
+unforgiven cause of the fall (2 Kings 24:3–4). The two-witness
+mercy file's fullest form — one canon, one king, a pardon and
+a refusal, both canonical. The Greek tradition expanded the
+prayer into the Prayer of Manasseh, still in Orthodox
+liturgy. VERIFIED as the books' divergence; the corpus keeps
+both witnesses whole.
+
+**The singers go first (20:21–22).** Jehoshaphat appoints
+singers to march ahead of the army, singing the dedication
+refrain — "Give thanks to the LORD, for his steadfast love
+endures forever" — and the ambush of Judah's enemies begins
+"at the moment they began to sing." The corpus's Hesed file
+records this as its nearest narrative approach: the victory is
+assigned to the singing's timing — the refrain sung, the
+ground named in the congregation's voice, which is liturgy's
+way of narrating, not the narrator's. The closure stands; the
+approach is the closest the test ever came. VERIFIED as
+recorded at Psalms Unit 5 §5.
+
+**Hezekiah's irregular Passover (30:18–20).** The Passover is
+kept a month late (the second month, by the old provision),
+with many eating "who had not cleansed themselves," contrary
+to the rule. Hezekiah prays — "May the good LORD pardon
+everyone who sets his heart to seek God… though not according
+to the sanctuary's rules of cleanness" — "and the LORD heard
+Hezekiah and healed the people." A pardon granted across a
+purity violation, on the heart's direction as the criterion:
+Forgive bending the code it usually enforces, in the code's
+own book. VERIFIED as written, and filed in this corpus as the
+exception that proves the code knew its own purpose.
+
+**Uzziah's forehead (26:16–21).** Kings gives the leprous king
+two verses and no cause beyond the fact. Chronicles stages it:
+Uzziah, strong and proud, enters the temple to burn incense
+himself; eighty-one priests confront him; the leprosy breaks
+out on his forehead *while he is arguing*, in the house, before
+the incense altar — the diagnosis performed in public by the
+offended party. The expansion is Chronicles' signature work:
+the sin specified (usurped priesthood), the judgment located
+(on the forehead that wore the crown near the priest's own
+golden plate, Ex 28:36–38 — the correspondence is the
+commentators' observation, logged as such). VERIFIED as the
+books' difference in scale.
+
+**Eight or eighteen? (36:9).** Jehoiachin is eighteen at his
+accession in 2 Kings 24:8 and eight in this book's Masoretic
+text — this corpus's logged textual exception for Chronicles.
+Some Greek witnesses read eighteen here too; the Hebrew's
+eight is most simply a dropped digit in transmission (a yod,
+in the Hebrew numeral's written form). VERIFIED as a variant;
+the king's three-month reign is unaffected, and his release in
+Babylon closes both histories alike.
+
+**The exile as arrears (36:21).** Jeremiah's seventy years are
+recomputed as land-accounting: the land lay desolate "to
+fulfill the word of the LORD by the mouth of Jeremiah, until
+the land had enjoyed its Sabbaths… seventy years" — the exile
+as the sabbatical years Israel never let the land take,
+collected at once. Leviticus 26:34–35 had threatened exactly
+this arithmetic. The Chronicler closes his history by balancing
+Leviticus's books. VERIFIED as the text's own computation.
+
+**The Hebrew Bible's last word (36:22–23).** In the Jewish
+canon's ordering, Chronicles ends the whole Bible — and it
+ends mid-sentence, on Cyrus's decree: "Whoever is among you
+of all his people, may the LORD his God be with him. Let him
+go up." An unfinished sentence, an open door, a Persian king's
+permission as Scripture's final word (Ezra opens by repeating
+the decree, as if the canon itself re-reads it). VERIFIED as
+the ordering's fact in the Tanakh; the Christian canon's
+Malachi ending is a different editors' decision, and the two
+last words — a curse warned against, and "let him go up" —
+are both canonical, in different arrangements.
+
 ---
 
 ## Ezra
@@ -2207,6 +2383,88 @@ ruling class):**
   and the season does not soften the ending with a summary the
   book does not give.
 
+## Trivia — the argued-over passages (retrofit R4)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The Cyrus Cylinder.** The decree that opens the book (1:2–4)
+has a surviving Persian parallel: Cyrus's clay cylinder from
+Babylon, in which the king boasts of returning exiled peoples
+and their gods to their sanctuaries — the same policy, in the
+empire's own propaganda, for many nations at once. The
+parallel verifies the policy and relativizes the privilege in
+one artifact: Judah's return is history, and it is also one
+entry in an imperial program. VERIFIED as the cylinder's
+content; what it does to the decree's theology is the argument.
+
+**The sound that could not be told apart (3:12–13).** At the
+second temple's foundation, the old men who had seen the first
+house wept aloud while the young shouted for joy — "so that
+the people could not distinguish the sound of the joyful shout
+from the sound of the people's weeping." The return's founding
+emotion is an indistinguishable mixture, reported without any
+attempt to separate the sounds. VERIFIED — and this corpus's
+standing exhibit for the restoration's honesty about itself.
+
+**The book switches languages (4:8–6:18).** Ezra's middle is
+Aramaic — the imperial correspondence (letters, decrees,
+Tattenai's inquiry, Darius's reply) quoted in the empire's
+administrative tongue, resuming Hebrew at 6:19. Daniel does
+the same (2:4–7:28). Read as quoted documents carrying their
+own language with them (the archival reading) and as a later
+editor's Aramaic source bound in whole. The switch is VERIFIED
+in the text; the archive question is SPLIT.
+
+**The wives sent away (chs. 9–10).** The book's crisis ends in
+a register: the men who married foreign women are listed, and
+the wives — with their children — are sent away under oath
+(10:3, Shecaniah's proposal: "let it be done according to the
+law"). The women are never named, never quoted, never counted;
+the list names only the men. Whether the reform happened as
+written, how far it reached, and what became of the dismissed
+families, the record does not say — the named hundred-odd men
+stand in the text, and the women's absence from it is itself
+the record. They stand in this corpus's protected silences:
+unnamed in the text, and given no invented voices here.
+VERIFIED as the text's allocation of names.
+
+**Which Artaxerxes?** Ezra arrives "in the seventh year of
+Artaxerxes" (7:7) — Artaxerxes I (458 BCE) or Artaxerxes II
+(398)? The choice moves Ezra a lifetime: before Nehemiah, or
+after him, or overlapping in an order the books' arrangement
+(Ezra first) may not reflect. The Ezra–Nehemiah chronology is
+the restoration's standing puzzle, with the Elephantine letters
+(a Jewish garrison in Egypt writing to Jerusalem's authorities
+in 407 BCE, knowing nothing of Ezra's Torah enforcement) as
+its hardest external datum. SPLIT, and the Elephantine silence
+is VERIFIED.
+
+**Ezra's pedigree and the torn clothes (9:3–5).** At the news
+of the intermarriages Ezra tears his garments, pulls hair from
+his head and beard, and sits appalled until the evening
+sacrifice — the gesture Nehemiah will later perform on other
+men's hair (Neh 13:25). The two books' shared theater of hair
+is noted by the commentators; the reformers' grief and violence
+run on the same nerve in both. VERIFIED as the texts' parallel
+gestures.
+
+**The list that disagrees with itself (ch. 2 vs. Neh 7).**
+Ezra's register of the returnees is repeated by Nehemiah, who
+says he *found* it (Neh 7:5) — and the two copies differ in
+dozens of individual numbers while agreeing on the total both
+give: 42,360 (Ezra 2:64; Neh 7:66), a total neither list's
+items actually sum to. Ancient bookkeeping's most honest
+exhibit: the headline preserved, the line items drifting in
+transmission. VERIFIED as the texts' state; the arithmetic is
+the reader's to check, and it does not close.
+
 ---
 
 ## Nehemiah
@@ -2267,6 +2525,94 @@ ruling class):**
 - The last chapter is not a victory lap. The reforms failed
   once; the season ends on the second cleanup and "Remember me,
   O my God, for good" — the petition, not a summary.
+
+## Trivia — the argued-over passages (retrofit R4)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The reading with the sense given (8:1–8).** Ezra reads the
+Book of the Law from morning to midday, standing on a wooden
+platform built for the purpose, while the Levites "read from
+the book… clearly, and they gave the sense, so that the people
+understood the reading." The founding scene of public
+scripture interpretation — and, if the people needed the sense
+given because Hebrew was no longer their vernacular, the
+founding scene of translation too (the Targum tradition claims
+this verse as its charter). Then the hearers weep, and are
+sent away to feast instead: "the joy of the LORD is your
+strength" (8:10). VERIFIED as the scene; whether "gave the
+sense" means translation, exposition, or both is SPLIT.
+
+**"I cannot come down" (6:3).** Sanballat and Geshem invite
+Nehemiah to a meeting in the plain of Ono — four times, the
+same letter — and four times the answer is identical: "I am
+doing a great work, so that I cannot come down. Why should the
+work stop while I leave it and come down to you?" The wall is
+finished in fifty-two days (6:15), a figure even the enemies
+must process ("it was accomplished with the help of our God,"
+6:16). The fifty-two days' scope (the whole circuit, or the
+breaches repaired on an existing line?) is the archaeologists'
+argument. VERIFIED as the text's claim; the wall's remains in
+Jerusalem are SPLIT ground.
+
+**The memoir's hands (13:25).** The book's last chapter is the
+reformer returned to find the reforms rotted — Tobiah installed
+in a temple storeroom, the Levites' portions unpaid, Sabbath
+traded, foreign wives again — and Nehemiah's methods escalate
+past Ezra's tears: he throws Tobiah's furniture into the
+street, shuts the gates by force, and over the intermarriages,
+"I confronted them and cursed them and beat some of them and
+pulled out their hair." The text reports this without rebuke,
+in the reformer's own voice — the memoir form means the only
+witness is the man himself. VERIFIED as self-report; its
+evaluation is the reader's problem, and the book knows it ends
+there.
+
+**"Remember me, O my God, for good" (13:31).** The memoir's
+refrain — remember me, remember them, remember me for good —
+closes the book and, in the Hebrew ordering, nearly the
+history of Israel. The man who cursed and beat his congregation
+ends by filing his record with God as his auditor. Read as
+confidence and as anxiety — the refrain is a ledger-keeper's
+prayer, and it is the last word of a book that trusts God to
+keep better books than men. VERIFIED as the book's ending.
+
+**The cupbearer's risk (2:1–2).** Nehemiah's office — cupbearer
+to Artaxerxes, a taster against poison, a court intimate — is
+the memoir's premise: his sad face in the king's presence is
+itself a danger ("Why is your face sad, seeing you are not
+sick? This is nothing but sadness of the heart. Then I was
+very much afraid"). The request that follows — leave to rebuild
+a ruined city's walls, with letters and timber — is made by a
+man whose job was to be poisoned first. VERIFIED as the
+office's known function in Persian courts.
+
+**The night ride (2:12–16).** Before any announcement,
+Nehemiah inspects the walls by night, with a few men, telling
+no one — "and I told no one what my God had put into my heart
+to do for Jerusalem." The memoir's most novelistic scene, and
+its method in miniature: survey in secret, announce to a
+prepared audience, build by families (ch. 3's register of
+builders, section by section, priests and goldsmiths and
+perfumers on the wall). The builder-lists are the book's
+archive; the night ride is its signature. VERIFIED.
+
+**The enemies' names.** Sanballat the Horonite, Tobiah the
+Ammonite, Geshem the Arab — all three are historically
+anchored outside the book: a Sanballat governs Samaria in the
+Elephantine correspondence (407 BCE), a Tobiah's family is
+known to the Zenon papyri and later Josephus, and Geshem
+(Gashmu) appears on a silver bowl inscription from Egypt as
+king of Qedar. The memoir's villains check out. VERIFIED as
+the inscriptions' content — the rare case where the trivia can
+say the archaeology *confirms* the dramatis personae.
 
 ---
 
@@ -2329,6 +2675,101 @@ ruling class):**
 - The second day is not cut. The season keeps the book's whole
   moral record — the plunder refused three times and the request
   Esther makes — and lets both stand.
+
+## Trivia — the argued-over passages (retrofit R4)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The book with no God in it.** Esther is the canon's famous
+absence: God is never named, never addressed, never quoted —
+no prayer, no sacrifice, no Torah, no Jerusalem temple, in a
+book about the Jews' survival. It is also the one Old
+Testament book of which no copy was found among the Dead Sea
+Scrolls at Qumran. The Greek tradition repaired the absence
+with 107 added verses (prayers for Esther and Mordecai, God's
+name throughout, a framing dream) — this corpus's logged
+second-witness file: the additions are the tradition's own
+verdict that the silence needed filling, and the Hebrew book's
+refusal to fill it is its most argued feature. Both facts
+VERIFIED.
+
+**"From another place" (4:14).** The book's theological hinge
+is a euphemism: "For if you keep silent at this time, relief
+and deliverance will rise for the Jews from another place,
+but you and your father's house will perish. And who knows
+whether you have not come to the kingdom for such a time as
+this?" — Mordecai's certainty of deliverance with its agent
+unnamed, in the verse that also contains the book's most
+quoted phrase. Read as providence in a veil (the whole plot's
+coincidences are the argument) and as a merely political
+calculation. The veil is VERIFIED as the text's method; what
+stands behind it is the argument the book is built to sustain.
+
+**Esther's second request (9:13–15).** The fighting is done;
+the king asks what more she wishes; and Esther asks for a
+second day of killing in Susa and for Haman's ten sons —
+already dead (9:7–10) — to be hanged on the gallows. The
+request has been defended (mopping-up against a pogrom still
+armed; the sons' hanging as display, not execution) and
+charged (vengeance past deliverance) for as long as the book
+has been read; Luther wished the book did not exist, and the
+Purim festival's joy has always had this paragraph inside it.
+The corpus keeps it, per the bible3 chapter, unadjudicated:
+VERIFIED as written, argued ever since.
+
+**Vashti's refusal (1:10–12).** The queen refuses to be
+displayed before the king's drinking court — her reasons are
+never given, her fate never reported — and the empire responds
+with a constitutional panic: Memucan's advice makes her
+refusal a precedent feared in every household in 127
+provinces, and the decree goes out "that every man be master
+in his own house." The disproportion is the text's own satire
+(the empire legislates dinner-party obedience in three
+languages) and the feminist reclamation's founding exhibit —
+Vashti as the book's first resister, dismissed so the plot can
+begin. VERIFIED as written; her silence after v. 12 is total,
+and she stands among the corpus's protected silences.
+
+**The Agagite and the Benjaminite (3:1; 2:5).** Haman is an
+Agagite — of Agag, king of Amalek. Mordecai is a Benjaminite,
+son of Jair, son of Shimei, son of *Kish* — Saul's father's
+name and Saul's tribe. The book restages 1 Samuel 15 as its
+hidden engine: the account Saul left open (Agag spared, then
+killed too late by Samuel) is settled by his descendant and
+Agag's, in a Persian court, with the gallows the new king's
+sword. Whether the genealogy is the author's design or the
+tradition's pattern-making is SPLIT; the names are VERIFIED,
+and they are too exact to be accident in either direction of
+the argument.
+
+**Is it history?** Ahasuerus is Xerxes I (the Hebrew is his
+name in Persian dress); his known queen was Amestris, and no
+Persian record knows Esther or Vashti; the court details
+(the irrevocable law of the Medes and Persians, the seven
+counselors, the six-month feast) mix verifiable Persian color
+with storyteller's scale. The standing scholarly verdict —
+historical novella, a Diaspora tale with real furniture — is
+contested by the book's defenders on the same furniture. SPLIT;
+and the book's canonicity was argued into late antiquity on
+both the Jewish and Christian sides, the God-shaped absence
+being the reason in both.
+
+**The lots and the name (3:7; 9:24).** The festival is named
+for the weapon of its villain: *pur*, the lot Haman cast to
+choose the day of destruction — an Akkadian loanword the text
+itself translates ("that is, Purim," 9:26). The deliverance
+feast of the Jews carries a Persian dice-word for a name, and
+the book insists on the etymology twice. The lot fell on the
+twelfth month; the lot is the closest the book comes to a
+theology of chance — cast by the enemy, landed by the story
+where it landed. VERIFIED as the text's own etymology.
 
 ---
 
@@ -2395,6 +2836,106 @@ ruling class):**
   questions and the creatures are the content; Job's "now my eye
   sees you" is the resolution the season plays, without a narrator
   explaining what he saw.
+
+## Trivia — the argued-over passages (retrofit R4)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The two Jobs.** The prose frame's Job — patient, proverbial,
+"the steadfastness of Job" (Jas 5:11), listed with Noah and
+Daniel as righteousness's exhibits (Ezek 14:14) — and the
+poetry's Job, who curses his birth-day, indicts God's
+government, and demands a hearing, are held in one book
+without reconciliation. The frame is widely judged an old
+folktale into which the dialogues were set (the prose's Job
+never hears of the wager; the poetry's Job never mentions his
+patience). VERIFIED as the book's seams; the composite is the
+datum, and the canon reads them as one man.
+
+**The satan's job title (1:6–12; 2:1–7).** *Ha-satan* — the
+Accuser, with the article: a member of the divine council
+whose office is prosecution, reporting from patrol ("from
+going to and fro on the earth"). He is not the devil of later
+theology — he acts on permission, attends the council, and
+disappears from the book after ch. 2, never mentioned in the
+verdict or the restoration. The wager he proposes is the
+book's engine and its scandal: the reader knows the test's
+terms; Job is never told, in the prologue's own story or in
+God's speeches. VERIFIED as the text's arrangement — the
+knowledge asymmetry is the book's foundation.
+
+**"I know that my Redeemer lives" (19:25–27).** The *goel* —
+the kinsman-redeemer, the family's legal avenger — hoped for
+beyond death: "and after my skin has been thus destroyed, yet
+in my flesh I shall see God." Every load-bearing word is a
+crux: the redeemer as God, as a heavenly witness, as a future
+vindicator; "in my flesh" against the Hebrew's equally possible
+"without my flesh"; the whole passage's text is damaged enough
+that the versions diverge. Handel set the King James reading
+into *Messiah* and fixed it in the culture. The hope is
+VERIFIED as Job's; its grammar is SPLIT, and the cruxes are
+the record.
+
+**God's verdict for the prosecution (42:7).** After the
+whirlwind, God turns to Eliphaz: "My anger burns against you
+and against your two friends, for you have not spoken of me
+what is right, as my servant Job has." The comforters —
+orthodoxy's defenders, quoters of the creed — are condemned;
+the accuser who charged God with tyranny is vindicated; and
+the friends are restored only through the intercession of the
+man they tormented (42:8–9, Forgive enacted as the book's
+last transaction). The verdict is VERIFIED, and it is the
+verse every reading of Job must survive.
+
+**Elihu, the uninvited (chs. 32–37).** A fourth comforter,
+young, angry at both sides, speaking six chapters of the
+book's most conventional theology — who is not in the
+prologue's cast, is not addressed in the whirlwind speeches,
+and is neither praised nor rebuked in the verdict (42:7 names
+only the three). Widely judged a later insertion (his absence
+from frame and verdict is the evidence); defended as the
+frame's deliberate loose end. SPLIT — and God's silence about
+him is the loudest datum either way.
+
+**Behemoth and Leviathan (chs. 40–41).** Hippopotamus and
+crocodile, on the zoological reading; chaos monsters on the
+mythological one — Leviathan is Lotan in Ugaritic myth, the
+seven-headed serpent God battles in Ps 74:14 and Isa 27:1, and
+the dragon of Revelation's sea. God's tour of the wild —
+ostrich, war horse, Behemoth, Leviathan — pointedly exhibits
+a creation not arranged for human comfort or human justice:
+the speeches answer Job's lawsuit with zoology. VERIFIED as
+the creatures' double register, animal and myth at once.
+
+**The arithmetic of restoration (42:10–15).** The livestock is
+doubled exactly (14,000 sheep for 7,000, and so through the
+list); the children are not — seven sons and three daughters,
+the same numbers as before. The tradition's note: the dead
+children were not lost to him, and so were not doubled — Job
+ends with twenty children, ten in each world. The daughters
+are named (Jemimah, Keziah, Keren-happuch — the sons are not)
+and given inheritance among their brothers, a legal anomaly
+the text states without comment. The note is TRADITION; the
+numbers and the inheritance are VERIFIED, and the asymmetry
+is the book's last quiet argument.
+
+**Job's wife (2:9).** "Do you still hold fast your integrity?
+Curse God and die" — her one sentence in the Hebrew (the
+Greek tradition expands her into a long speech of her own
+losses: she too buried ten children). Job's answer rebukes the
+speech, not the woman ("you speak as one of the foolish women
+would speak"), and she vanishes from the book; the restoration
+does not mention her, and the new daughters' mother is
+unnamed. Her sentence is the wager's human form — the
+prosecution's case in a widow's mouth. VERIFIED as written;
+her afterlife in the versions is TRADITION.
 
 ---
 
