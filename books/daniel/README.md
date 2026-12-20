@@ -94,3 +94,81 @@ ruling class):**
   diagrammed into a system; the season ends on Daniel's
   dismissal, not on a chart: rest, and standing, at the end
   of the days.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The book's date — the argument.** The tales are set in
+Babylon and Persia (6th c. BCE); the visions of chs. 7–12
+track the Seleucid crisis with precision down to Antiochus
+IV's desecration (167–164 BCE) and then predict an end that
+did not occur as described (11:40–45 against Antiochus's
+actual death in Persia). Critical scholarship dates the book's
+final form to the Maccabean crisis; the traditional dating
+defends the court tales' Persian-era detail and reads the
+visions as prophecy proper. The correspondence up to 164 and
+the divergence after it are VERIFIED in the text; what they
+prove is the argument, and the corpus files both datings'
+evidence without a verdict.
+
+**The seventy weeks (9:24–27).** "Seventy weeks are decreed" —
+490 years, the canon's most computed passage. The starting
+decree (Cyrus? Darius? Artaxerxes to Ezra? to Nehemiah?), the
+anointed one cut off (the murdered high priest Onias III,
+171 BCE, on the Maccabean reading; the Messiah on the
+traditional), the weeks as consecutive or gapped — every
+scheme has its arithmetic and its advocates, and the passage
+has generated more chronological systems than any other in
+Scripture. VERIFIED as the text; the computations are
+TRADITION in many volumes.
+
+**Belshazzar's father.** Daniel calls Nebuchadnezzar
+Belshazzar's father (5:2 and throughout); cuneiform records
+make Belshazzar the son of Nabonidus, the empire's last king,
+serving as regent in Babylon — a fact lost to Greek historians
+(Herodotus and Xenophon know neither name rightly) and
+recovered only when the tablets were read in the 19th
+century. The book knew a regent the classical world forgot:
+the defense's strongest exhibit ("father" as dynastic
+predecessor is the standing gloss). VERIFIED on both sides —
+the tablets and the text.
+
+**The fourth kingdom.** Daniel 2's statue (gold, silver,
+bronze, iron, iron-and-clay) and Daniel 7's four beasts divide
+the interpreters into two sequences: Babylon–Media–Persia–
+Greece (the critical scheme, matching the book's Maccabean
+horizon) and Babylon–Persia–Greece–Rome (the traditional,
+matching the stone's career into the church's age). The same
+split governs the "one like a son of man" (7:13) — the saints
+of the Most High corporately (7:18, 27 glosses it so) or an
+individual figure, the reading Jesus' self-designation made
+canonical. VERIFIED as the text's own gloss and its career;
+SPLIT as the scheme.
+
+**The additions.** The Greek Daniel carries three blocks the
+Hebrew lacks: the Prayer of Azariah and the Song of the Three
+Young Men inside ch. 3's furnace, Susanna before the book, and
+Bel and the Dragon after it. Jerome marked them with obeli —
+transcribed from Theodotion, not the Hebrew — and the
+Reformation's canons divided on them. This corpus logs them
+as additions noted, never imported. VERIFIED as the witnesses'
+state.
+
+**The writing on the wall (ch. 5).** MENE, MENE, TEKEL,
+PARSIN — weights (mina, mina, shekel, half-minas) read as
+verbs: numbered, numbered, weighed, divided. The consonants
+on the wall are a merchant's scale turned into a death
+sentence by vocalization — the interpretation is a reading
+decision the text stages as revelation. That night Belshazzar
+was killed (5:30): the book's chronology of the fall of
+Babylon (539 BCE, to Cyrus's general, without a siege, per
+the Babylonian records) is closer to the tablets than to the
+Greek historians. VERIFIED as the records stand.
