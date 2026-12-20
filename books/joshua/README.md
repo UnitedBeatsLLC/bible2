@@ -96,3 +96,91 @@ ruling class):**
 - The canon's oldest open commitment closes in the last paragraph:
   Joseph's bones, under oath since Gen 50:25, buried at Shechem in the
   field Jacob bought. The season ends with the burials, all three.
+
+## Trivia — the argued-over passages (retrofit R3)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The sun stands still (10:12–14).** Joshua's command at
+Gibeon — "Sun, stand still" — is quoted from the Book of
+Jashar, a lost anthology the text itself cites (as at 2 Sam
+1:18), which makes the passage a poem inside a prose battle
+report before it is anything else. The readings: a literal
+astronomical halt; the poem's hyperbole read as report; an
+omen-request (the sun and moon as witnesses); and a proposed
+eclipse (Oct 30, 1207 BCE, computed in a 2017 study) that
+would make the verse's "stood still" a midday darkening. The
+text's own comment is theological, not mechanical: "There has
+been no day like it before or since, when the LORD heeded the
+voice of a man." The Jashar citation is VERIFIED; the
+mechanism is SPLIT.
+
+**Jericho's walls and the archaeologists.** Kathleen Kenyon's
+excavations dated Jericho's famous fallen walls to ~1550 BCE,
+a century and more before any conventional date for Joshua —
+and the city of the Late Bronze Age, on her reading, was small
+and largely unfortified. Bryant Wood's re-dating of the
+pottery argued for ~1400 BCE; the dispute runs through scarabs,
+grain, and radiocarbon, and Jericho remains the conquest's
+test case in both directions. The fall narrated is VERIFIED
+as the text's claim; the ground has not agreed, and the
+argument is SPLIT at the level of the shovel.
+
+**Achan's household (ch. 7).** One man takes from the devoted
+things; Israel is defeated at Ai; the lot falls; and Achan is
+stoned "with all that he has" — sons, daughters, livestock —
+in the Valley of Achor. Corporate punishment at its starkest,
+inside a book whose covenant is corporate ("all Israel has
+transgressed," 7:11, before the culprit is named). Read as the
+ban's internal logic (contamination is communal) and as the
+text the later prophets argue against (Ezek 18's individual
+accounting). VERIFIED as written; the moral accounting is the
+canon's own standing argument, not settled here.
+
+**"He will not forgive" (24:19).** At the covenant renewal,
+Joshua warns the people off their own promise: "You are not
+able to serve the LORD, for he is a holy God. He is a jealous
+God; he will not forgive your transgressions or your sins."
+The registry's pardon-refused file has three terms — Deut
+29:20, this verse, and 2 Kings 24:4 — and this is the only one
+spoken as a standing condition at a covenant's founding rather
+than over a specific king. The people promise anyway ("No,
+but we will serve the LORD"), and the covenant is made with
+the refusal inside it. VERIFIED; the bible3 register keeps the
+trilogy unharmonized.
+
+**Rahab's thread.** A Canaanite prostitute confesses the
+conquest's theology before Israel can state it ("the LORD
+your God, he is God in the heavens above and on the earth
+beneath," 2:11), is sworn an oath against the ban that devotes
+her city, and lands in Matthew's genealogy of Jesus (Matt 1:5)
+and two New Testament honor rolls (Heb 11:31; Jas 2:25). The
+oath to an enemy informant, kept at the cost of the ban's
+completeness, is the book's first tension and its most
+consequential: the conquest's exception becomes the Messiah's
+ancestress. VERIFIED across all three testaments of the
+argument.
+
+**The Gibeonite covenant (ch. 9).** Obtained by fraud — moldy
+bread, worn sandals, a staged journey — and sworn before it
+was checked; Israel keeps it anyway ("the leaders had sworn
+to them by the LORD"), and centuries later Saul's breach of
+it brings a famine that David must settle with seven deaths
+(2 Sam 21). A fraudulent covenant, binding forever, enforced
+by God against the covenant-breaker's king: the oath outranks
+its own origins. VERIFIED as the two books' joint datum.
+
+**Joseph's bones (24:32).** The book's last paragraph buries
+what Genesis's last paragraph bequeathed: the bones carried up
+from Egypt (Ex 13:19, under the oath of Gen 50:25) are buried
+at Shechem, in the plot Jacob bought. The canon's oldest open
+commitment closes quietly, without ceremony or comment, at
+the end of the conquest book. VERIFIED — and the corpus's
+standing exhibit that this literature keeps its receipts.
