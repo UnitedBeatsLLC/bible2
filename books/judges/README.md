@@ -96,3 +96,111 @@ ruling class):**
   end is not a cliffhanger for a king — it is a diagnosis left standing.
   Ruth follows in the canon's order and answers it with a household,
   not a throne; the season break should honor that.
+
+## Trivia — the argued-over passages (retrofit R3)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Jephthah's daughter (11:30–40).** The vow: "whatever comes
+out of the doors of my house to meet me… shall be the LORD's,
+and I will offer it up for a burnt offering." His daughter
+comes out with tambourines. She asks two months to bewail her
+virginity; then "he did with her according to his vow that he
+had made. She had never known any man." The plain reading —
+sacrifice — was the ancient and medieval majority (the rabbis
+condemned the vow and the silence of the priests who might
+have annulled it); the dedication reading (perpetual virginity
+in service, argued from the bewailing of virginity rather
+than life) arose later and remains the minority defense. The
+text gives her speech, her father's grief, and an annual
+four-day lament kept by Israel's daughters — and no divine
+voice, either commanding or forbidding. VERIFIED as written;
+sacrifice vs. dedication is SPLIT, and the silence at the
+center is the datum both readings must carry.
+
+**The Song of Deborah (ch. 5).** Judged on linguistic grounds
+among the oldest compositions in the Bible — possibly older
+than the prose around it by centuries — and it disagrees with
+its own chapter: the prose (ch. 4) gives Barak the muster and
+Jael the kill in narrative order; the song redistributes the
+honors (the stars fought; the river Kishon swept them away;
+the tribes are graded for showing up or staying home — a
+roll-call prose never gives). Two witnesses, one event,
+unmerged: the canon preserves the poem and the report side by
+side. VERIFIED as the book's texture.
+
+**Jael, "most blessed of women" (5:24).** Sisera asks water;
+she gives milk; she drives the tent peg through his temple
+while he sleeps — a guest, under her husband's tent-peace with
+Sisera's king (4:17). The song blesses her for it above women.
+The hospitality code she breaks is the ancient world's
+strongest, and the text celebrates the breaking: argued as
+wartime treachery sanctified by the cause, as a mother's
+revenge ("a mother of Israel," 5:7, is Deborah's title, and
+the song ends watching Sisera's mother at the window), and as
+the book's thesis in miniature — deliverance by the hand no
+one was watching. VERIFIED as celebrated; the ethics are the
+argument.
+
+**Gideon's ephod (8:27).** The deliverer who refused a crown
+("the LORD will rule over you") melts the spoil into a golden
+ephod, "and all Israel whored after it there, and it became a
+snare to Gideon and to his family." The refuser of kingship
+builds the cult object that snares his house, names his son
+Abimelech ("my father is king"), and fathers the book's worst
+chapter. Read as the cycle's irony at its purest — the judge
+becomes the problem without ever taking the title. VERIFIED
+as the narrator's own verdict ("snare" is the text's word).
+
+**The refrain's politics (17:6; 21:25).** "In those days there
+was no king in Israel. Everyone did what was right in his own
+eyes." Read for centuries as the Deuteronomist's pro-monarchy
+frame — the chaos argues for a king. Read against the grain:
+the kings, when they come, do worse, and the refrain's
+chapters show priests for hire and tribes at war under no
+king — while the book's judges are themselves the rot's
+carriers. Whether the refrain recommends monarchy or indicts
+the whole arrangement is SPLIT; the sentence is the book's
+last word either way (21:25).
+
+**The Levite's concubine (ch. 19).** The canon's most horrific
+chapter, built as a deliberate dark mirror of Genesis 19 (the
+host, the mob, the offered women) with no angels and no rescue:
+the woman is thrown out, dies at the threshold with her hands
+on it, and is dismembered into twelve pieces as a summons.
+She never speaks in the chapter. Feminist readings name the
+text's own silence as its subject; traditional readings take
+the chapter as the refrain's proof ("no king") — the outrage
+that founds the monarchy's demand. The corpus's show law keeps
+her among the protected silences: no invented dialogue, ever.
+VERIFIED as written; the chapter's function is argued, and
+its horror is not in dispute.
+
+**Wives at Shiloh (21:19–23).** The book ends with the elders
+solving Benjamin's wife-shortage by sanctioned abduction —
+the dancers seized at the feast, the fathers compensated with
+a legal fiction ("when their fathers or brothers come to
+complain… say, 'Be gracious to them'"). The solution is
+presented in the elders' own reasonable voices, two verses
+before the refrain closes the book. Read as the diagnosis's
+final exhibit: Israel's leadership, pious and procedural,
+arranging a kidnapping. VERIFIED; the refrain that follows is
+the narrator's comment, and he makes no other.
+
+**Samson's riddle and the Spirit (chs. 14–16).** A Nazirite
+from the womb who touches corpses, feasts, and marries out —
+every term of his vow broken except the hair — and "the
+Spirit of the LORD rushed upon him" precisely for feats of
+violence (the lion, the thirty at Ashkelon, the jawbone). The
+book's theology of charisma without character: the gift is
+real, the man is a ruin, and his one answered prayer is for
+strength to die avenged (16:28–30, "let me die with the
+Philistines" — granted). VERIFIED as the narrative's shape;
+what it teaches about the Spirit is the argument.
