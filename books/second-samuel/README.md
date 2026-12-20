@@ -104,3 +104,106 @@ ruling class):**
 - The book ends on the purchased threshing floor: "I will not offer
   burnt offerings that cost me nothing" is the season's last doctrine,
   spoken by the audited king at his last act.
+
+## Trivia — the argued-over passages (retrofit R3)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Bathsheba's one sentence (11:4–5).** The chapter gives her a
+name, a purification note, and exactly one line of speech —
+"The woman conceived, and she sent and told David, 'I am
+pregnant'" — the message that sets the cover-up and two deaths
+in motion. Whether she was willing, coerced, or complicit is
+the two-millennia argument; the text assigns her no interiority
+at all, and the prophet's parable casts David as the rich man
+who *took* the poor man's lamb (12:1–6) — the canon's own
+verdict on the taking. She stands in this corpus's protected
+silences: no invented dialogue, ever. VERIFIED as the text's
+allocation of speech; everything else is the argument's, not
+the narrative's.
+
+**Uriah carries his own death warrant (11:14–15).** David
+writes to Joab — "Set Uriah in the forefront of the hardest
+fighting, and then draw back from him, that he may be struck
+down and die" — and sends the letter by Uriah's own hand. The
+victim's loyalty is the letter's courier service, and the
+chapter has already shown that loyalty refusing the king's
+hospital (11:11, the ark and Israel in booths). The mechanics
+are VERIFIED; the detail survives every reading because the
+narrator put it there to be noticed.
+
+**Pardon with consequence (12:13–14).** "David said to Nathan,
+'I have sinned against the LORD.' And Nathan said to David,
+'The LORD also has put away your sin; you shall not die.
+Nevertheless, because by this deed you have utterly scorned
+the LORD, the child who is born to you shall die.'" Forgive's
+hardest canonical form: the pardon is immediate, total, and
+pronounced in one sentence — and the consequence is announced
+in the next and is not negotiable (David's week of fasting
+changes nothing, 12:16–23). The corpus's pardon-with-consequence
+file (Num 14; this chapter) is the registry's standing answer
+to any reading of forgiveness as erasure. VERIFIED as the
+text's two-sentence structure.
+
+**Tamar's two speeches and the bolted door (ch. 13).** Tamar
+argues law, shame, and a proposal to the king (13:12–13) —
+the most forensic speech by a woman in the histories — is
+refused, raped, and then expelled with more hatred than the
+desire that preceded it (13:15); she speaks once more, of the
+wrong of sending her away, and after the door is bolted
+behind her she has no more lines in the canon. Absalom's
+counsel is "hold your peace… do not take this to heart"
+(13:20), and his revenge takes two years. She is in this
+corpus's protected silences after the bolted door: her given
+speech in full, and nothing invented beyond it. VERIFIED.
+
+**Who incited the census? (24:1 vs. 1 Chr 21:1).** "Again the
+anger of the LORD was kindled against Israel, and he incited
+David against them, saying, 'Go, number Israel and Judah.'"
+Chronicles, retelling the same event: "Then Satan stood
+against Israel and incited David to number Israel." The
+canon's most famous attribution fork — God or Satan as the
+inciter, the census's wrongness assumed by both and explained
+by neither (the sin is never specified: pride, taxation's
+machinery, and a mustering God had not ordered are all
+proposed). Both sentences are VERIFIED; the divergence is the
+datum, and Chronicles' Satan is that word's first appearance
+as a proper name in the canon.
+
+**The water poured out (23:15–17).** David longs aloud for
+Bethlehem's well; three men break through the Philistine camp
+and bring the water; David will not drink it — "he poured it
+out to the LORD," calling it the blood of the men who risked
+their lives. Read as the king's finest refusal (the gift too
+costly to consume, so it goes to God) and as its opposite (the
+risk was taken for a whim, and the pouring-out wastes what men
+bled for). The text gives the act and David's own horror at
+drinking; the evaluation is SPLIT, and both readings are built
+from the same three verses.
+
+**Rizpah's vigil (21:10).** Saul's seven descendants are
+hanged to settle the Gibeonite blood-debt, and Rizpah —
+mother of two of them — spreads sackcloth on the rock and
+keeps the birds and beasts off the bodies "from the beginning
+of harvest until rain fell," months of guard over unburied
+sons. Her vigil, not any prayer, is what moves David to bury
+the bones. She has no speech in the chapter. VERIFIED — and
+filed in this corpus beside the mothers the histories give
+vigils instead of lines.
+
+**"O my son Absalom" (18:33).** The king who ordered his
+commanders to "deal gently for my sake with the young man
+Absalom" receives the news of victory as bereavement: "would
+I had died instead of you, O Absalom, my son, my son!" Joab's
+rebuke (19:5–7) is the canon's bluntest speech to a king —
+you have shamed your servants, you love those who hate you —
+and it works: David sits in the gate. The grief and the rebuke
+are both VERIFIED as the text's judgment, held together: the
+father's lament is real, and the general is right.
