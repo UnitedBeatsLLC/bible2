@@ -303,9 +303,12 @@ book closes, trivia included.
 3:15) and the book close complete
 Titus. Philemon Unit 1 (Phlm 1 –
 25) and the book close complete
-Philemon. Hebrews is next.
+Philemon. Hebrews Units 1–5
+(Heb 1:1 – 13:25) and the book
+close complete Hebrews. James
+is next.
 `MASTER-SUMMARY.md` at the root
-compiles all 57 completed books'
+compiles all 58 completed books'
 closing summaries.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
