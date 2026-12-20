@@ -90,3 +90,89 @@ ruling class):**
   "of your own have we given you."
 - The throne is the LORD's. Every accession beat in this season
   carries that possessive.
+
+## Trivia — the argued-over passages (retrofit R4)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Satan enters (21:1).** "Then Satan stood against Israel and
+incited David to number Israel." Samuel's telling has God
+incite the same census (2 Sam 24:1). The Chronicler's
+substitution is the Hebrew Bible's first use of *satan* as a
+proper name without the article — the accuser of Job and
+Zechariah is still an office ("the satan"); here, arguably, a
+person. Whether the change is theological progress (God
+distanced from inciting sin), a different source, or the same
+office with the grammar worn down is the argument. The fork
+itself is VERIFIED in both books, unmerged in this corpus.
+
+**The census numbers and the price (21:5, 25 vs. 2 Sam 24).**
+Joab's count: Chronicles 1,100,000 and 470,000; Samuel 800,000
+and 500,000. The threshing floor's price: Samuel's fifty
+shekels of silver (24:24); Chronicles' six hundred shekels of
+gold (21:25). Harmonizations exist for both pairs (partial
+counts, differing inclusions; a field vs. the whole temple
+mount) and are labeled as such; the texts as written differ,
+and the corpus keeps both figures standing in their own books.
+VERIFIED as divergence.
+
+**Why David could not build (22:8; 28:3).** Kings implies the
+reason is timing — wars on every side, rest only under Solomon.
+Chronicles gives God's own stated ground, twice: "You have
+shed much blood and have waged great wars. You shall not build
+a house to my name… you are a man of war and have shed blood."
+The warrior is disqualified by his wars from building the
+house his son will build — a reason Samuel and Kings never
+give, retrofitted (the critics' word) or revealed (the
+tradition's) by the Chronicler. VERIFIED as Chronicles' own
+addition to the record.
+
+**Jabez in the list (4:9–10).** Nine chapters of genealogy,
+and inside them a two-verse prayer with a story attached:
+Jabez, named for his mother's pain, prays for blessing,
+enlarged borders, God's hand, and keeping from harm — "and
+God granted what he asked." In 2000 the two verses became a
+bestselling devotional industry (*The Prayer of Jabez*), the
+most commercially successful paragraph in Chronicles' long
+reception — quoted as a prosperity formula by its sellers and
+as a cautionary tale about proof-texting by its critics. The
+prayer is VERIFIED as the list's one narrative jewel; its
+career is TRADITION at industrial scale.
+
+**The David who isn't here.** Chronicles' David has no
+Bathsheba, no rape of Tamar, no Absalom narrative beyond a
+genealogy note and a death notice, no flight from his son. The
+Chronicler's omissions are the book's loudest editorial act —
+read as whitewash (the ideal king for a post-exilic community
+that needs the temple's founder clean) and as genre (a temple
+history, not a court history: the sins are omitted as the
+temple's irrelevancies). Either way the two Davids — Samuel's
+and Chronicles' — are the canon's standing lesson in how
+retelling is interpretation. VERIFIED as the divergence's
+shape.
+
+**The psalm in pieces (ch. 16).** David's thanksgiving song at
+the ark's installation is a composite any psalter-reader can
+disassemble: Ps 105:1–15, then Ps 96 nearly whole, then
+Ps 106:47–48 — three psalms spliced into one liturgy, with the
+seams showing. Chronicles is caught here in the act of building
+worship out of existing texts: the earliest visible instance of
+the editorial work that made the Psalter itself. VERIFIED as
+the texts' correspondence.
+
+**Retribution in the same reign.** The Chronicler's theology
+is bookkeeping with short terms: each king's fortune turns
+inside his own reign, on his own obedience — where Samuel–Kings
+lets consequences ripen across generations (Ahab's sentence on
+his son's house; Manasseh's on his grandson's nation). The
+scholars' name for it — immediate retribution — is also its
+pastoral problem, and Job and Ecclesiastes stand in the same
+canon as its cross-examination. VERIFIED as the book's system;
+the canon argues with it from inside.
