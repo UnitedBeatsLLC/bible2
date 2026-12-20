@@ -89,3 +89,66 @@ ruling class):**
   the struck shepherd, the split mountain — and the season
   ends on the horse-bells' inscription and the trader's
   absence, the quietest verse last.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The wrong prophet's name (Matt 27:9–10).** Matthew attributes
+the thirty-pieces-of-silver fulfillment to "Jeremiah the
+prophet"; the words are Zechariah's (11:12–13, the potter, the
+temple treasury, the thirty shekels). The solutions on record:
+Jeremiah named as head of the prophetic scroll (his book stood
+first in one ordering of the prophets); a lost Jeremiah oracle;
+a composite citation (Jeremiah 19's potter and 32's field)
+headed by the senior name; and the scribal-slip theory (an
+abbreviation misread). It is the New Testament's most famous
+attribution problem, and no solution commands the field.
+VERIFIED as the texts; SPLIT as everything else.
+
+**Whom they have pierced (12:10).** "When they look on me, on
+him whom they have pierced" — the pronouns cross mid-sentence
+(me / him), and the witnesses divide (the Greek reads "because
+they danced triumphantly," a one-letter difference). John
+19:37 quotes the Zechariah form for the spear; Rev 1:7
+universalizes it ("every eye will see him, even those who
+pierced him"). The fork was filed at John's trivia from the
+Gospel side; from Zechariah's side the datum is the sentence's
+own instability in transmission. VERIFIED as the variants.
+
+**Two books in one cover.** Zechariah 1–8 is dated, visionary,
+and temple-focused (the night visions, Joshua's filthy
+garments exchanged in ch. 3 — Satan accusing at God's right
+hand, the accuser rebuked — Zerubbabel's lampstand, "not by
+might, nor by power, but by my Spirit," 4:6). Chapters 9–14
+are undated, denser, and apocalyptic — and are quoted in the
+passion narratives more than any other prophetic block (9:9's
+donkey; 11:12–13's silver; 12:10's piercing; 13:7's struck
+shepherd — "I will strike the shepherd, and the sheep will be
+scattered," on Jesus' own lips at Matt 26:31). The seam
+between the halves is VERIFIED in the text; the second half's
+authorship is SPLIT along it.
+
+**Strike the shepherd (13:7).** God's own sword is commanded
+awake against "my shepherd, the man who stands next to me" —
+in context, the worthless shepherd of ch. 11's judgment; in
+Matthew, Jesus applies it to himself on the night of the
+arrest. A verse of judgment on a bad shepherd becomes the
+passion's script for the good one. VERIFIED as the two uses;
+the application is the Gospels' own, filed here at its source.
+
+**The thirty pieces' weight (11:12–13).** "So they weighed out
+as my wages thirty pieces of silver. And the LORD said to me,
+'Throw it to the potter' — the lordly price at which I was
+priced by them." Thirty shekels is Exodus 21:32's price for a
+slave gored by an ox — the prophet's wages set at a dead
+slave's tariff, and the irony is in the adjective: *lordly*.
+VERIFIED as the tariff's correspondence; Matthew's field
+purchase completes the file (Matt 27:3–10).
