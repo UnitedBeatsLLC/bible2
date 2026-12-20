@@ -107,3 +107,99 @@ ruling class):**
   theirs, never upgraded to a real oracle.
 - The season ends at Jabesh, with the fast — not on Gilboa. The
   repayment is the book's final word and the season's.
+
+## Trivia — the argued-over passages (retrofit R3)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The golden tumors (6:4–5).** The Philistine guilt offering
+for the ark's plagues: five golden tumors and five golden
+mice, one per lord. The Hebrew *'ophalim* (tumors/hemorrhoids)
+and the mice have generated two millennia of diagnosis —
+bubonic plague (the mice as rat-fleas' hosts, the tumors as
+buboes) is the favorite retrospective diagnosis, argued from
+the offering's own zoology. The priests and diviners of
+Philistia prescribe the offering and the test of the cows
+(6:7–9) with a professional caution the text plainly respects.
+VERIFIED as the offering; the diagnosis is SPLIT and always
+will be.
+
+**"They have rejected me" (8:7).** Israel demands a king "like
+all the nations"; Samuel is displeased; God's answer
+reassigns the rejection — "they have not rejected you, but
+they have rejected me from being king over them" — and then
+grants the demand with its price list attached (8:11–18, the
+ways of the king: your sons, your daughters, your fields, your
+tithe, "and you shall be his slaves… and in that day you will
+cry out"). The canon's anti-monarchy constitution, delivered
+by God as a concession. Kingship in Israel is founded as a
+permitted apostasy, and the books that follow never let the
+reader forget the terms. VERIFIED as the text's own framing.
+
+**Saul's missing numbers (13:1).** "Saul was … years old when
+he began to reign, and he reigned … and two years over
+Israel." The Hebrew text is defective — the numbers fell out
+in transmission — and every version repairs it differently
+(Acts 13:21's forty years is the New Testament's patch; some
+manuscripts supply thirty). This corpus's logged textual
+exception: the verse is the Bible's most honest lacuna, a
+regnal formula with the data lost. VERIFIED as a gap, in every
+witness, differently filled.
+
+**God regrets; God does not regret (15:11, 29, 35).** One
+chapter: "I regret that I have made Saul king" (v. 11);
+Samuel's oracle, "the Glory of Israel will not lie or have
+regret, for he is not a man, that he should have regret"
+(v. 29); and the narrator, "the LORD regretted that he had
+made Saul king" (v. 35). The same Hebrew verb (*nacham*) in
+all three. Read as anthropopathic concession vs. doctrinal
+assertion, as Samuel's rhetoric vs. the narrator's theology,
+and as the text simply declining to systematize. The corpus
+keeps all three verses in one file and merges none. VERIFIED
+as the chapter's internal tension — the canon's sharpest on
+the question of whether God changes his mind.
+
+**"To obey is better than sacrifice" (15:22).** Samuel's
+oracle over the spared Amalekite king becomes the prophets'
+charter text (Hos 6:6; Amos 5:21–24; Mic 6:6–8; Matt 9:13 all
+run on it) — and it is spoken over a herem Saul failed to
+complete: the sacrifice God prefers to obedience's substitute
+was a devoted slaughter. The verse's two careers — the
+priority of obedience, quoted everywhere; the ban it enforced,
+quoted nowhere — are both VERIFIED, and the distance between
+them is the argument.
+
+**Two introductions to David (chs. 16–17).** In ch. 16 David
+is Saul's beloved armor-bearer and court musician, known by
+name and father's name. In ch. 17 he is an unknown shepherd
+boy, and after the Goliath fight Saul asks whose son he is
+(17:55–58) as if they had never met. The harmonizations
+(Saul's derangement; the question as formal inquiry into the
+family's reward-status) and the source-critical reading (two
+traditions joined, the shorter Septuagint text of ch. 17
+lacking whole paragraphs of the Masoretic version) are both
+old. The Greek text's shorter form is VERIFIED as a textual
+fact; the join is SPLIT. Companion: 2 Samuel 21:19 credits
+Elhanan with killing Goliath; 1 Chronicles 20:5 makes it
+Goliath's *brother* — the canon argues with itself about the
+canon's most famous kill, in its own pages.
+
+**The woman of Endor (ch. 28).** Saul, who has expelled the
+mediums, disguises himself and begs one to raise Samuel — and
+the text presents the shade who rises as Samuel, annoyed,
+accurate, and final ("tomorrow you and your sons shall be
+with me"). The tradition's escapes (a demon impersonating
+Samuel — the majority patristic repair; a genuine appearance
+by God's override — Origen's and others' reading) both exist
+because the narrative refuses to wink: it calls him Samuel
+throughout. VERIFIED as presented; what rose at Endor is
+SPLIT, and the king's last consultation is with the dead
+because the living channels — dreams, Urim, prophets — are
+listed as silent in the same chapter (28:6).
