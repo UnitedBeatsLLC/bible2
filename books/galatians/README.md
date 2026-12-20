@@ -59,3 +59,77 @@ itself; 5:12 is neither cut nor dwelt on — spoken once, as
 written, and the episode moves on. The season ends on the
 large letters: the camera on the hand and the marks, the
 boast in the cross, and the grace.
+
+## Trivia — the argued-over passages (retrofit R7)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Antioch: the argument with no recorded winner (2:11–14).**
+"But when Cephas came to Antioch, I opposed him to his face,
+because he stood condemned." Peter ate with Gentiles, then
+withdrew under pressure from James's people; Paul rebukes him
+publicly — "If you, though a Jew, live like a Gentile and not
+like a Jew, how can you force the Gentiles to live like
+Jews?" — and the letter moves on without reporting Peter's
+answer. Whether Paul won, lost (the Barnabas defection in
+v. 13 hints the room went the other way), or split the church
+is not in the text. VERIFIED as the silence; the two apostles'
+later harmony (2 Pet 3:15's "our beloved brother Paul") is the
+canon's own postscript, filed at 2 Peter.
+
+**Which Jerusalem visit? (ch. 2 against Acts).** If Gal 2:1–10
+is Acts 15's council, Paul's gospel was ratified by the pillars
+before the circumcision crisis peaked; if it is Acts 11's
+famine visit, Galatians may predate the council entirely, and
+the letter becomes the earliest in the canon (the South
+Galatian dating, c. 48). Paul's sworn itinerary ("I do not
+lie," 1:20) omits any visit Luke records differently, and the
+two accounts' fit has been argued for a century. SPLIT; the
+chronology of earliest Christianity rides on it.
+
+**The allegory Paul signs (4:21–31).** "Now this may be
+interpreted allegorically" — *allegoroumena*, Paul's own label:
+Hagar is Mount Sinai and the present Jerusalem in slavery;
+Sarah is the Jerusalem above, who "is free, and she is our
+mother." The apostle who insists on the letter of Gen 15:6
+allegorizes Genesis's mothers into two covenants and quotes
+Isaiah to Sarah. The passage is the standing rebuttal to every
+simple account of Paul's hermeneutics — he says what he is
+doing, and does it. VERIFIED as the method, self-declared.
+
+**Neither Jew nor Greek (3:28).** "There is neither Jew nor
+Greek, there is neither slave nor free, there is no male and
+female, for you are all one in Christ Jesus." The three pairs
+are widely held to echo a baptismal formula older than the
+letter (the pairs recur, varied, at 1 Cor 12:13 and Col 3:11).
+The verse's careers — abolition, emancipation, and every
+equality argument since — run on the baptismal reading (a
+status conferred at the font) against the ontological one.
+VERIFIED as the text and its formula-shape; the careers are
+the argument's continuation.
+
+**The double anathema (1:8–9).** "But even if we or an angel
+from heaven should preach to you a gospel contrary to the one
+we preached to you, let him be accursed. As we have said
+before, so now I say again…" The letter opens its argument
+by cursing its alternatives twice, including hypothetically
+its own author and an angel — the canon's fiercest sentence
+about doctrinal boundaries, written by the apostle of the
+Hab 2:4 file. VERIFIED; the corpus notes the temperature
+without adjusting it.
+
+**Titus standing, Timothy circumcised.** Gal 2:3 — "But even
+Titus, who was with me, was not forced to be circumcised,
+though he was a Greek" — against Acts 16:3, where Paul
+circumcises Timothy for the mission's sake. The corpus's
+standing file (the distinction the texts draw: Titus the test
+case of principle, Timothy the concession of practice, his
+mother Jewish) is the texts' own; the tension is VERIFIED and
+has been the casuistry textbook case ever since.
