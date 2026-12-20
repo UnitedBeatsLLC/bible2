@@ -107,3 +107,76 @@ ruling class):**
 - The temple tour is measured, not built: the season ends on
   the river outgrowing the architecture and the name spoken
   over the city, not on a dedication ceremony.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Ezekiel 18 against Exodus 20:5.** The exile generation's
+proverb — "The fathers have eaten sour grapes, and the
+children's teeth are set on edge" — is quoted only to be
+abolished: "The soul who sins shall die. The son shall not
+suffer for the iniquity of the father." Chapter 18 builds the
+case law (the righteous man, his wicked son, *his* righteous
+son) and lands the doctrine Jeremiah announced in parallel
+(31:29–30). Filed against the Decalogue's third-and-fourth-
+generation visiting, the canon argues with itself across three
+books, and this corpus keeps all three standing. VERIFIED as
+the argument's terms.
+
+**The delight of his eyes (24:15–24).** Ezekiel's wife dies —
+"the delight of your eyes" taken "by a sudden stroke" — and
+the prophet is forbidden every act of mourning: no weeping
+aloud, no bare head, no mourner's bread, because he is the
+sign: Jerusalem's delight will fall and the exiles will not
+mourn. The sign-acts' cruelest instance, and the text gives
+the wife no name, no speech, and no mourner. She stands in
+this corpus's protected silences. VERIFIED as written.
+
+**390 days on one side (4:4–6).** Ezekiel lies on his left side
+390 days for Israel's years of iniquity, then 40 on his right
+for Judah's — eating siege-bread baked, at his protest, over
+human dung until God relents to cow's dung (4:12–15). The
+numbers' arithmetic (to the exile? to the monarchy's span?)
+and the act's literal performance versus visionary staging
+have been argued in proportion to their strangeness. The
+protest and the relenting are VERIFIED — the only sign-act
+where the prophet negotiates the props.
+
+**The dry bones' referent (ch. 37).** "These bones are the
+whole house of Israel" (37:11) — the vision interprets itself
+as national resurrection, the exiles restored. Readings that
+make it the individual resurrection's charter text are later
+careers (the vision becomes the Easter Vigil's lesson; "Dem
+Bones" makes it a song). The text's own gloss is national;
+the career is TRADITION at full strength, and the corpus
+keeps the gloss with the vision.
+
+**Gog of Magog (chs. 38–39).** The northern horde's prince has
+been identified, in order, with Gyges of Lydia (the name's
+likely origin), the Scythians, Alexander, Antiochus, the
+Goths, the Turks, Russia (on a false etymology of *Rosh* as a
+place-name rather than "head/chief"), and every generation's
+northern enemy since. Revelation 20 takes the names up as
+symbols of the final assault. The identification parade is
+TRADITION's longest-running show; the text's own horizon is
+VERIFIED only as a foe from "the uttermost parts of the
+north" (38:15).
+
+**The temple that was never built (chs. 40–48).** Nine chapters
+of measured courts, gates, chambers, and a river that deepens
+from ankles to an unswimmable flow out of the threshold,
+healing the Dead Sea — closing with the city's new name: "The
+LORD Is There" (48:35). No Second Temple was built to these
+plans; no later temple matched them. Literal-future,
+ideal-program, and symbolic readings divide exactly as they do
+over Revelation 21–22, which quotes the river and the name.
+The measurements are VERIFIED; the referent is SPLIT, and the
+New Testament's reuse is the argument's continuation.
