@@ -74,3 +74,50 @@ ruling class):**
 - The season ends with the singing: God's voice over the
   gathered people, the shame turned to praise — the only
   ending the book has, played without irony.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Creation, swept backwards (1:2–3).** "I will utterly sweep
+away everything from the face of the earth… I will sweep away
+man and beast; I will sweep away the birds of the heavens and
+the fish of the sea." The list is Genesis 1 read in reverse —
+fish, birds, beasts, man, in the creation order undone — the
+canon's most deliberate de-creation oracle. VERIFIED as the
+sequence; the prophet's audience heard the world unmade in
+its making's own words.
+
+**The God who sings (3:17).** "The LORD your God is in your
+midst, a mighty one who will save; he will rejoice over you
+with gladness; he will quiet you by his love; he will exult
+over you with loud singing." The book of the great and
+terrible day ends with the day's Judge singing over the
+remnant — the canon's only verse where God sings for joy over
+people. Filed in this corpus beside Hos 11:8–9 as the Twelve's
+tender file. VERIFIED.
+
+**A pedigree four deep (1:1).** "The word of the LORD that
+came to Zephaniah the son of Cushi, son of Gedaliah, son of
+Amariah, son of Hezekiah" — no other prophet is traced four
+generations, and the Hezekiah at the end of the line is, on
+the standing identification, the king of Judah: the prophet
+of the day of wrath is the great-great-grandson of the king
+who bought Jerusalem thirty more years. The identification is
+TRADITION's strong inference (the name and dates fit); the
+genealogy's depth is VERIFIED, and it is there to make the
+inference available.
+
+**The remnant that cannot lie (3:13).** The book's close
+promises a remnant "who shall do no injustice and speak no
+lies" — the survivors purified of the sin the book opened by
+indicting (1:17, sin against the LORD as blindness). The
+fiercest of the Twelve ends in the mildest portrait in it.
+VERIFIED as the arc.
