@@ -132,3 +132,130 @@ journeys" (40:38) — and with one open physical problem: Moses cannot
 enter the tent the glory fills (40:35). Leviticus opens inside that
 problem, with a voice calling from the tent. The next book's work begins
 there.
+
+## Trivia — the argued-over passages (retrofit R2)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Who hardened Pharaoh's heart?** The plagues narrative assigns
+the hardening three ways, and the registry's own table counts
+them: God (4:21; 9:12; 10:1, 20, 27; 11:10; 14:8), Pharaoh
+himself (8:15, 32; 9:34), and the stative/unstated form (7:13,
+22; 8:19; 9:7, 35). The sequence matters to the argument: the
+self-hardening and unstated instances cluster early, the
+divine-hardening instances late — read as God ratifying a
+chosen posture, as the removal of the freedom to repent, and
+as the narrative's deliberate refusal to settle the proportion.
+The distribution is VERIFIED; the theology built on it is
+SPLIT, and Romans 9:17–18 will quote this very file.
+
+**"I am who I am" (3:14).** *Ehyeh asher ehyeh* — "I am who I
+am," "I will be what I will be," and "I am the one who is" are
+all defended renderings; the tense is genuinely undecided in
+the Hebrew. The name YHWH's own pronunciation was lost when the
+Masoretes pointed it with the vowels of *Adonai* (read "the
+LORD" instead); "Jehovah" is the medieval hybrid of those
+consonants and vowels, and "Yahweh" is the scholarly
+reconstruction. The ambiguity is VERIFIED; every confident
+pronunciation since is reconstruction.
+
+**The LORD tries to kill Moses (4:24–26).** On the way back to
+Egypt, immediately after the commission, "the LORD met him and
+sought to put him to death" — no reason stated — until Zipporah
+circumcises the boy, touches Moses's feet with the foreskin,
+and says "You are a bridegroom of blood to me," and "he let him
+alone." Whose feet, which son, why the attack, and what the
+rite repaired are all argued; the passage's abruptness is the
+one agreed fact. The text is VERIFIED; its meaning is SPLIT.
+
+**Sea of Reeds or Red Sea?** The Hebrew is *yam suph* — "Sea of
+Reeds" on the plain lexical reading (*suph* = reeds), which the
+Septuagint rendered "Red Sea" (*erythra thalassa*), and every
+English tradition followed the Greek. The crossing site follows
+the translation: a marshy lake district on the reeds reading,
+the Red Sea's northern gulfs on the other. The lexical facts
+are VERIFIED; the geography built on them is SPLIT.
+
+**Six hundred thousand men (12:37).** "About six hundred
+thousand men on foot, besides women and children" implies a
+total population of two million-plus in the Sinai — the
+logistics argument is ancient. The proposed repairs: *eleph*
+("thousand") read as "clan" or "contingent," yielding a much
+smaller host; the number read as schematic; the number read as
+later demography projected back. The wilderness narratives'
+own census chapters (Num 1; 26) repeat the scale. The figure
+as written is VERIFIED; every reduction of it is SPLIT.
+
+**Jethro's three names.** Moses's father-in-law is Reuel
+(2:18), Jethro (3:1 and throughout ch. 18), and Hobab (named as
+such at Judg 4:11; Num 10:29 makes Hobab Reuel's son). Priest
+of Midian, giver of the judiciary's org chart (ch. 18), and the
+man who blesses YHWH as "greater than all gods" (18:11) — the
+identity behind the names is argued (one man, three names, on
+the harmonizing reading; distinct figures on the source-critical
+one). The variance is VERIFIED; the man is SPLIT.
+
+**Two Decalogues (Ex 20; Deut 5).** The Ten Words are given
+twice, near-verbatim, with one load-bearing difference: the
+Sabbath command's reason. Exodus grounds it in creation ("for
+in six days the LORD made heaven and earth"); Deuteronomy
+grounds it in liberation ("remember that you were a slave in
+the land of Egypt") and adds the household's rest "that your
+male servant and your female servant may rest as well as you."
+The difference is VERIFIED — and, as the bible3 Deuteronomy
+chapter noted, the apparatus itself flags it "worth notating,
+not hiding."
+
+**"These are your gods" (32:4).** Aaron builds one calf and the
+people proclaim, in the plural, "These are your gods, O Israel,
+who brought you up out of the land of Egypt" — the Exodus's own
+grammar turned against itself (the plural matches Jeroboam's
+formula at 1 Kings 12:28, where there are two calves, and the
+direction of borrowing is argued both ways). Aaron's defense —
+"I threw it into the fire, and out came this calf" (32:24) —
+is the canon's most quoted piece of buck-passing, and the
+Levites' sword-work that follows (32:27–28, three thousand
+dead) against Moses's intercession in the same chapter is the
+book's standing tension between zeal and mediation. VERIFIED
+as written; the calf's intended identity (YHWH's pedestal? a
+rival god?) is SPLIT.
+
+**The miscarriage passage (21:22–25).** Men fight, a pregnant
+woman is struck, "her children come out" — if no *ason* (harm)
+follows, a fine; if harm, "life for life." Everything turns on
+whose harm and what came out: the Hebrew's plain reading
+(premature birth; the harm is the mother's) against the
+Septuagint's formed/unformed distinction (a fine for the
+unformed, life-for-life for the formed) — the Greek form drove
+centuries of law and theology the Hebrew does not state. The
+divergence is VERIFIED; the passage's use in modern debates
+usually quotes one tradition without naming it.
+
+**"You shall not permit a sorceress to live" (22:18).** One
+verse, no narrative, no instance of enforcement in the canon.
+The King James rendering ("Thou shalt not suffer a witch to
+live") made it the witch trials' proof-text across early
+modern Europe and Salem — the deadliest reception history of
+any single Exodus verse. The Hebrew *mekhashephah* (a female
+practitioner of *kashaph*, sorcery) is narrower than the
+English "witch" that carried the charge. TRADITION as to the
+trials; the translation's widening is VERIFIED.
+
+**Mercy and the third and fourth generation (34:6–7).** The
+name-proclamation — the creed the whole canon quotes — holds
+in one breath "forgiving iniquity and transgression and sin"
+and "who will by no means clear the guilty, visiting the
+iniquity of the fathers on the children… to the third and the
+fourth generation." Quoted whole at Joel 2 and Jonah 4 (as
+complaint), half-quoted by Nahum as warrant, and argued against
+itself at Ezekiel 18, where the sour-grapes proverb is overruled
+for the individual's own accounting. The creed's two halves are
+VERIFIED as one proclamation; the canon itself conducts the
+argument about their proportion, and this corpus keeps both.
