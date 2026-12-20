@@ -82,3 +82,58 @@ ruling class):**
   as a decision made before the fields are stripped — not
   as relief after rescue; the land stays bare in the last
   scene and the joy is real anyway.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The fork at 2:4.** "Behold, his soul is puffed up; it is not
+upright within him, but the righteous shall live by his
+faithfulness" — the Hebrew's *emunah* is steadfastness,
+fidelity, the righteous man's own grip. The Greek reads "my
+faithfulness" (God's), or, in some witnesses, "my righteous
+one shall live by faith." Paul quotes the line three times
+(Rom 1:17; Gal 3:11; Heb 10:38) in the form "the righteous
+shall live by faith," and the Reformation built its doctrine
+on the verse (Luther's tower experience runs on Rom 1:17).
+One word's range — his faithfulness, my faithfulness, faith —
+carries the verse's three careers. VERIFIED as the witnesses;
+filed at Romans as the fork the corpus never closes.
+
+**The prophet who wins the argument and loses (1:12–17).**
+Habakkuk's second complaint is the canon's boldest: "You who
+are of purer eyes than to see evil… why do you idly look at
+traitors and remain silent when the wicked swallows up the
+man more righteous than he?" God's answer — the vision, wait
+for it, the righteous shall live by his faithfulness — is
+followed by five woes against the Chaldeans that God does not
+disown. The book's form is a lawsuit the prophet files against
+his own sender, answered but not withdrawn. VERIFIED as the
+dialogue's structure.
+
+**Chapter 3's liturgy.** The book ends as a psalm — "A prayer
+of Habakkuk the prophet, according to Shigionoth," with Selah
+marking its pauses and a musical direction at the end ("To
+the choirmaster: with stringed instruments") — God's march
+from Teman and Mount Paran, the theophany of Deut 33 and Judg
+5 re-sung, closing in the book's most quoted resolve: "yet I
+will rejoice in the LORD… God, the Lord, is my strength"
+(3:18–19). Whether the psalm is Habakkuk's own or an older
+liturgy bound in as the answer to chs. 1–2 is SPLIT; its
+position — praise as the dialogue's last word — is VERIFIED.
+
+**Run, reader (2:2).** "Write the vision; make it plain on
+tablets, so he may run who reads it." The syntax bears the
+other construal — so that the runner may read it, a herald
+reading on the move — and the verse has been quoted for both
+plainness-to-the-runner and reading-while-running ever since.
+A verse about legibility that is itself ambiguous: VERIFIED
+as the crux, and the corpus declines to fix what the text left
+double.
