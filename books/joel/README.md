@@ -80,3 +80,58 @@ ruling class):**
 - The Spirit promise is spoken in Joel's own frame; its
   Pentecost career belongs to the Acts season, where it will
   be logged as the quotation it is.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Locusts or armies?** The book's plague is described in
+military formation ("like the appearance of horses… like a
+powerful army drawn up for battle," 2:4–5) and its army in
+locust terms (the cutting, swarming, hopping, destroying
+sequence of 1:4, four words whose referents — four species,
+four stages, or one swarm under four names — are themselves
+argued). Whether ch. 1's locusts are literal and ch. 2's army
+their interpretation, or the whole a single metaphor, decides
+the book's genre. No king is named and no event dated: Joel is
+the canon's least placeable prophet, dated by arguments from
+his references across six centuries. SPLIT on nearly every
+coordinate; VERIFIED as the text's reticence.
+
+**"This is that" (2:28–32 at Acts 2:16).** Peter quotes the
+pouring of the Spirit — sons and daughters prophesying, old
+men dreaming, slaves included (2:29's "even on my male
+servants and female servants" — Joel's own social explosion) —
+as Pentecost's explanation. The quotation's hard verses ride
+along: the sun turned to darkness and the moon to blood did
+not visibly occur that morning, and Joel's "afterward" becomes
+Peter's "in the last days" (Acts 2:17, a substitution inside
+the quotation). VERIFIED as the texts' differences; the
+fulfillment's grammar is the argument Luke leaves running.
+
+**The valley of decision (ch. 3).** "Multitudes, multitudes,
+in the valley of decision! For the day of the LORD is near in
+the valley of decision" — Jehoshaphat's valley, "Yahweh has
+judged," a place named only here and in 2 Chr 20 (whose battle
+was won by singers, filed at 2 Chronicles' trivia). The
+valley's location (the Kidron, by tradition) and the decision's
+direction (God's decision against the nations, not man's for
+God — the revival tradition reversed it into an altar call)
+divide the readings. VERIFIED as the text's theophany; the
+reversal is TRADITION's most successful misreading, logged
+as such.
+
+**Plowshares, reversed (3:10).** "Beat your plowshares into
+swords, and your pruning hooks into spears" — Joel quotes
+Isaiah 2:4 / Micah 4:3 backwards, on purpose: the age of peace
+is not yet; the nations are summoned to war against their
+Judge. The canon quoting itself in reverse is VERIFIED as the
+texts' relation, and it is the strongest evidence that the
+peace-oracle circulated as a known text to be inverted.
