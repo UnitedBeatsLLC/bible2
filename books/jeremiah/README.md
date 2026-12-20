@@ -111,3 +111,78 @@ ruling class):**
 - The final scene is the appendix's: a captive king's head
   lifted, prison garments changed, bread at a foreign table —
   played after the prophet's words are formally closed.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The two Jeremiahs.** This corpus's logged exception: the
+Greek Jeremiah is about an eighth shorter than the Hebrew,
+lacks passages the Hebrew has (e.g., 33:14–26; 39:4–13 in
+part), and places the oracles against the nations in a
+different position (after 25:13, not at chs. 46–51). Qumran
+produced Hebrew fragments matching the *short* form (4QJer^b,d)
+— the Greek translator was not abridging; he had a shorter
+Hebrew book. Two editions of a prophet, both ancient, both
+canonical somewhere. VERIFIED as the witnesses' state.
+
+**The confessions (11–20).** Jeremiah argues with his own
+commission in a running series of laments: "You deceived me,
+and I was deceived" (20:7) — the verb *patah* is the word for
+seducing a virgin (Ex 22:16) and for God enticing Ahab's
+prophets (1 Kings 22); "Cursed be the day on which I was born"
+(20:14) rewrites Job 3 in the prophet's mouth. No other
+prophet's interior life is documented like this, and the
+book preserves his accusations against God unedited, beside
+God's answers ("If you return, I will restore you," 15:19).
+VERIFIED; the file is the canon's most complete record of a
+prophet suing his sender.
+
+**The scroll and the knife (ch. 36).** Jehoiakim hears the
+scroll read in his winter house, cuts it column by column with
+a knife, and feeds it to the brazier. Jeremiah dictates it
+again to Baruch — "and many similar words were added to them"
+(36:32). The book in the reader's hands claims to be the
+second edition of a burned book, enlarged. The scene is the
+canon's own parable of its transmission: the text survives its
+burning by being re-dictated, and says so. VERIFIED as the
+book's self-account.
+
+**Hananiah's yoke (chs. 27–28).** Two prophets, one stage:
+Jeremiah wears a wooden yoke; Hananiah, son of Azzur, breaks
+it before the priests and promises the exiles home in two
+years. Jeremiah goes home, returns with God's verdict — iron
+yoke for wooden — and a sentence: Hananiah will die this year,
+"because you have uttered rebellion against the LORD." "In
+that same year, in the seventh month, the prophet Hananiah
+died." Deuteronomy's prophet-test (18:22) executed in
+narrative: the test is retrospective, and one of the tested is
+dead. VERIFIED as the book's telling.
+
+**The sour grapes, refused (31:29–30).** "The fathers have
+eaten sour grapes, and the children's teeth are set on edge" —
+Jeremiah announces the proverb's repeal in the same breath as
+the new covenant: "everyone shall die for his own sin."
+Ezekiel 18 argues the same repeal at length. Against Exodus
+20:5's visiting of iniquity to the third and fourth
+generation, the exile generation's two prophets file the
+canon's internal correction — and Hebrews quotes the covenant
+half of ch. 31 (31:31–34) as the new covenant's charter.
+VERIFIED as the canon's argument with itself, kept open in
+this corpus by design.
+
+**The potter's house (ch. 18).** Jeremiah watches a potter
+rework a spoiled vessel "as it seemed good to the potter to
+do," and the doctrine is stated as a principle of revocation:
+a nation threatened may repent and be spared; a nation promised
+may do evil and lose the promise. The bible3 override
+register's native theory — God's own sentences are conditional
+in God's own house. VERIFIED, and filed by the register at
+its source.
