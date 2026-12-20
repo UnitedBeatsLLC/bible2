@@ -68,3 +68,76 @@ embrace; the basket at Damascus is played plainly, as the
 boasting's chosen exhibit, its indignity the point. The
 season ends on the benediction spoken entire, the three
 names in order, as the letter ends.
+
+## Trivia — the argued-over passages (retrofit R7)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The letter's seams.** 2 Corinthians reads like several
+letters bound as one: chs. 1–9 reconcile warmly; chs. 10–13
+thunder ("I will not spare," 13:2). The standing theory — the
+book is a composite, with 10–13 the "severe letter" (or its
+successor) that chs. 2 and 7 remember — explains the whiplash;
+the single-sitting defenses explain it as a mood earned
+mid-dictation by fresh news. Inside the seams sits 6:14–7:1
+("Do not be unequally yoked"), whose dualism sounds so much
+like Qumran's that an interpolation from an Essene-like source
+has its own literature. The seams are VERIFIED in the reading
+experience; the scissors are SPLIT.
+
+**The thorn (12:7).** "A thorn was given me in the flesh, a
+messenger of Satan to harass me, to keep me from becoming
+conceited." Two thousand years of diagnosis — eye disease
+(Gal 4:15's eyes offered in exchange), malaria, epilepsy,
+migraine, a speech defect, depression, and the human reading
+(the opponents, a "messenger" being a person-shaped word) —
+and the text gives no symptom but the harassment and no cure
+but the answer: "My grace is sufficient for you, for my power
+is made perfect in weakness" (12:9). The guesses are
+TRADITION's longest differential diagnosis; the refusal to
+specify is VERIFIED, and may be the point.
+
+**The third heaven (12:2–4).** Paul tells his own rapture in
+the third person and under protest — "I know a man in Christ
+who fourteen years ago was caught up to the third heaven…
+and he heard things that cannot be told, which man may not
+utter" — inside a boasting contest he calls foolish. Whether
+the man is Paul (the file's near-consensus) matters less than
+the reticence: the canon's one first-person mystical ascent is
+reported with its content redacted by the visionary himself.
+VERIFIED as the telling's shape.
+
+**"The letter kills" (3:6).** A slogan against literalism for
+five centuries of sermons — in context, "the letter" is a
+specific text: the ministry "carved in letters on stone"
+(3:7), the Sinai covenant itself, whose glory faded. The verse
+contrasts two covenants, not two reading methods. The slogan's
+career is VERIFIED reception; the context is VERIFIED text;
+the corpus files them together, as with Amos's billboards.
+
+**Made sin (5:21).** "For our sake he made him to be sin who
+knew no sin, so that in him we might become the righteousness
+of God." *Hamartia* can mean sin or sin-offering (the
+Septuagint uses it for the offering throughout Leviticus), and
+the exchange formula has been read both ways — the sinless one
+reckoned as sin itself, or offered as the sin offering. The
+grammar's range is VERIFIED; the theologies built on each
+reading are the argument, and Luther's "happy exchange" runs
+on the stronger one.
+
+**The cheerful giver's context (9:7).** "God loves a cheerful
+giver" is the collection plate's motto — in the letter it is
+famine relief economics: the Jerusalem collection, Paul's
+years-long project to bind the Gentile churches to the mother
+church with money (chs. 8–9; Rom 15:25–28; Gal 2:10's "remember
+the poor"). The giver's cheer is argued for across two chapters
+of the most sophisticated fundraising prose in the ancient
+world. VERIFIED as the context; the motto is TRADITION's
+extraction.
