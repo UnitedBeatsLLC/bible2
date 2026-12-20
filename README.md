@@ -286,9 +286,22 @@ Units 1–2 (Eph 1:1 – 5:21)
 follow; Unit 3 (Eph 5:22 –
 6:24) and the book close
 complete Ephesians.
-Philippians is next.
+Philippians Units 1–2 (Phil 1:1 –
+3:21) follow; Unit 3 (Phil 4:1 –
+4:23) and the book close complete
+Philippians — the first book closed
+with the trivia layer in place.
+Colossians Units 1–3 (Col 1:1 –
+4:18) and the book close complete
+Colossians. 1 Thessalonians and
+2 Thessalonians and 1 Timothy each
+follow in three units with their
+book closes, trivia included.
+2 Timothy Units 1–3 (2 Tim 1:1 –
+4:22) and the book close complete
+2 Timothy. Titus is next.
 `MASTER-SUMMARY.md` at the root
-compiles all 50 completed books'
+compiles all 55 completed books'
 closing summaries.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
