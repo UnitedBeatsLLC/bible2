@@ -61,3 +61,73 @@ and the enemy is never given a human face — the letter
 forbids it (6:12). The season ends on the double
 benediction, peace and love with faith, and the word
 incorruptible held as the final frame.
+
+## Trivia — the argued-over passages (retrofit R7)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**"In Ephesus," missing (1:1).** The address's place-name is
+absent from the earliest witnesses (P46, the original hands
+of Sinaiticus and Vaticanus) — the letter opens "to the saints
+who are also faithful," with a blank where the city goes.
+Marcion's canon knew the letter as *To the Laodiceans*. The
+standing conclusion: a circular letter, its address filled in
+per destination, Ephesus's copy being the one that survived.
+VERIFIED as the witnesses; the circular theory is the
+explanation that fits the blank.
+
+**One sentence, 202 words (1:3–14).** The opening blessing is
+a single Greek sentence — a *berakah* cascade (chosen,
+predestined, redeemed, sealed) that translators must break
+into a dozen sentences to print. The style is the authorship
+debate's chief exhibit alongside the vocabulary (dozens of
+words found in no other Pauline letter): either Paul in a
+liturgical register he uses nowhere else, or a disciple
+writing the master's theology in the church's worship voice.
+The sentence is VERIFIED; the hand is SPLIT, and with it the
+letter's date and provenance.
+
+**He gave gifts — the Psalm says received (4:8).** Paul quotes
+Ps 68:18 — "When he ascended on high he led a host of
+captives" — and renders its last clause "he *gave* gifts to
+men," where the Hebrew and the Greek both read *received*
+gifts. The Targum's paraphrase of the Psalm reads "gave"
+(Moses ascending to receive the Torah *and give it*) — Paul's
+version has an Aramaic pedigree, and the apostle quotes the
+interpreted text, as his world read it. VERIFIED as the
+versions; filed with the corpus's quotation-freedom file
+(Amos 9; Micah 5; Zech 11) as its Pauline instance.
+
+**The mystery that made a sacrament (5:32).** "This mystery
+is profound, and I am saying that it refers to Christ and the
+church." The Latin rendered *mystērion* as *sacramentum*, and
+marriage's place among the seven sacraments of the Western
+church rests partly on Jerome's word choice in this verse —
+a translation decision with a millennium of doctrine in it,
+filed beside Rom 5:12's *in quo* in the corpus's
+translation-consequence register. VERIFIED as the versions'
+divergence.
+
+**Submitting, in order (5:21–22).** The household code's first
+word is mutual — "submitting to one another out of reverence
+for Christ" (5:21) — and v. 22 borrows its verb from v. 21
+(the Greek of "wives, submit" has no verb of its own: it
+reads "wives, to your own husbands, as to the Lord,"
+carrying the mutual verb over). Every argument about the code
+begins from which verse gets to govern. VERIFIED as the
+grammar; the governance is the argument.
+
+**The armor, reissued (6:10–18).** The panoply is Isaiah's
+before it is the church's: the breastplate of righteousness
+and helmet of salvation are God's own armor at Isa 59:17,
+the belt of truth from Isa 11:5, the feet's readiness from
+Isa 52:7. Ephesians dresses the congregation in the divine
+warrior's kit — the letter's last image is borrowed glory,
+and the borrowing is the theology. VERIFIED as the sources.
