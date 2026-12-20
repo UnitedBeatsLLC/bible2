@@ -91,3 +91,70 @@ ruling class):**
   the experiment away.
 - The aging poem (ch. 12) is played whole. It is the book's
   summit and the season's close before the frame speaks.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Two voices in the book.** The body's voice — Qoheleth, the
+Assembler — says all is *hevel* and God has made the straight
+crooked beyond fixing. The epilogue (12:9–14) speaks *about*
+Qoheleth in the third person, commends his words as goads,
+warns "my son" about more books, and closes: "Fear God and
+keep his commandments, for this is the whole duty of man."
+Whether the epilogist endorses, corrects, or quarantines the
+book he frames is the argument the frame itself starts.
+VERIFIED as the text's two registers.
+
+**Hevel.** The book's keynote word, 38 times: vapor, breath —
+rendered "vanity" by the Latin tradition (*vanitas vanitatum*),
+"meaningless" by modern versions, "futility," "absurdity,"
+"fleeting." Each translation preaches a different book: life
+as empty, life as brief, life as ungraspable. The Hebrew means
+what a breath is on a cold morning — visible, real, and gone
+when reached for. VERIFIED as the word's range; the book's
+tone rides on the choice.
+
+**The almost-excluded book.** The rabbis argued whether
+Ecclesiastes renders the hands unclean — the technical idiom
+for *is it Scripture at all* (m. Yadayim 3:5): the House of
+Shammai said no, Hillel yes, and the recorded reasons are
+Qoheleth's own verses, quoted against himself ("what gain has
+the worker…"). The book is in the canon by a contested vote
+whose minutes survive. VERIFIED as the Mishnah's record.
+
+**A time for everything (3:1–8).** The catalogue poem — born/
+die, plant/pluck, kill/heal, weep/laugh, war/peace — became,
+via Pete Seeger and the Byrds' "Turn! Turn! Turn!" (1965), the
+only biblical text to top the pop charts nearly verbatim. In
+the book, the poem is not comfort but evidence: the times are
+appointed, beautiful (3:11), and beyond the worker's control —
+the same verses, read as the problem or the answer. The
+chart-topper is VERIFIED; the poem's valence in its argument
+is SPLIT.
+
+**"Be not overly righteous" (7:16).** In a canon that commands
+righteousness without ceiling, Qoheleth caps it: "Be not
+overly righteous, and do not make yourself too wise. Why
+should you destroy yourself?" — paired with its twin, "be not
+overly wicked." The verse has been read as moderation's
+charter, as irony, and as the book's most dangerous sentence.
+It stands in the text unqualified by any gloss. VERIFIED;
+every tradition has had to decide what to do with it, and the
+decisions are the trivia.
+
+**Solomon, unnamed.** The speaker is "son of David, king in
+Jerusalem" (1:1), never named — and the persona is dropped
+after the experiment of ch. 2 ("I the Preacher have been king
+over Israel"), while later verses fit no king at all ("there
+is a youth better than an old and foolish king," 4:13, is hard
+to say from a throne). The fiction of Solomonic authorship is
+maintained by a thread the text itself keeps loosening.
+VERIFIED as the text's self-presentation.
