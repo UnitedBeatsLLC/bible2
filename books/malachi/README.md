@@ -91,3 +91,78 @@ ruling class):**
   of remembrance opened, the sun promised, Elijah on the
   road, and the curse left as the last word — the season
   does not close what the canon leaves open.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**A title for a name.** *Malachi* means "my messenger" — and
+3:1 promises "my messenger" (*mal'akhi*) in the same words.
+The Greek tradition read the book as anonymous: "by the hand
+of his messenger." Whether the prophet is named Malachi or
+the book is headed by its own theme-word is unresolvable from
+the text, and the canon closes (in the Christian ordering) on
+a book whose author may be a job description. VERIFIED as the
+word's double duty.
+
+**"Esau I have hated" (1:2–3).** "I have loved you, says the
+LORD. But you say, 'How have you loved us?' 'Is not Esau
+Jacob's brother?' declares the LORD. 'Yet I have loved Jacob
+but Esau I have hated.'" Paul quotes the sentence at Rom 9:13
+as election's proof — before the twins had done good or bad
+(Gen 25's oracle behind it) — while Malachi's own horizon is
+national (Jacob/Israel against Esau/Edom, whose mountains are
+laid waste, 1:3–4). The verse's two careers — the prophet's
+diptych of nations, the apostle's doctrine of election — are
+both VERIFIED, and the corpus keeps them in their own books.
+
+**The divorce verse (2:16).** The Hebrew is genuinely broken
+ground: the older versions read "I hate divorce, says the
+LORD" (a divine slogan for the marriage covenant's defense);
+the ESV's current text reads "the man who does not love his
+wife divorces her… covers his garment with violence"; other
+construals make it conditional ("if one hates and divorces").
+Three different doctrines stand on one damaged sentence, in
+the chapter that also calls the wife "your companion and your
+wife by covenant" (2:14). VERIFIED as a crux of the first
+order; the corpus reports the range and builds nothing on the
+verse alone.
+
+**Test me in this (3:8–10).** "Will man rob God? Yet you are
+robbing me… in your tithes and contributions. Bring the full
+tithe into the storehouse… and thereby put me to the test,
+says the LORD of hosts, if I will not open the windows of
+heaven." The Test file's boldest inversion (filed at the
+registry, Exodus Unit 7): the God who forbids being tested
+(Deut 6:16) here demands it, on the one subject of the tithe.
+The verse is the prosperity pulpit's charter and the storehouse
+argument's source text in every tithing controversy since.
+VERIFIED; the inversion is the datum.
+
+**The book of remembrance (3:16).** "Then those who feared
+the LORD spoke with one another. The LORD paid attention and
+heard them, and a book of remembrance was written before him
+of those who feared the LORD and esteemed his name." Remember's
+prophetic instance — heaven keeping the minutes of the
+faithful's conversations — set three verses from the tithe
+test: the book's God tests and records in the same chapter.
+VERIFIED, and filed at the registry's entry.
+
+**The Christian canon's last word (4:6).** "Lest I come and
+strike the land with a decree of utter destruction" — the
+final word of the Old Testament in the Christian ordering is
+a curse suspended on a reconciliation (Elijah turning hearts,
+fathers to children). The synagogue's readers, meeting the
+same ending, repeat the penultimate verse (as with Isaiah 66
+and Lamentations) so as not to close on the threat; the
+Hebrew ordering closes instead on Cyrus's "let him go up"
+(2 Chr 36:23, filed at 2 Chronicles' trivia). Three endings
+for one canon — VERIFIED as the arrangements; the corpus
+keeps each arrangement's last word in its own place.
