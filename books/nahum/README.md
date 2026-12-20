@@ -80,3 +80,52 @@ ruling class):**
 - Thebes' precedent (3:8–10) is kept in the season: even the
   city that seemed eternal went into exile — Nahum's argument
   to Nineveh is history, not wish.
+
+## Trivia — the argued-over passages (retrofit R5)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**The creed as warrant (1:2–3).** Nahum opens by quoting
+Exodus 34 against Nineveh: "The LORD is slow to anger and
+great in power, and the LORD will by no means clear the
+guilty." The creed-file's three careers in the Twelve are now
+complete — quoted as ground (Joel 2:13), as grievance
+(Jonah 4:2), and here as prosecution, with the mercy clauses
+quoted and the sentence carried out anyway. Nahum selects the
+creed's second half (34:7's "by no means clear the guilty")
+where Jonah selected the first. VERIFIED as the quotations;
+the diptych is the corpus's record.
+
+**Jonah's other panel.** Nahum prophesies the fall Jonah's
+repentance postponed — roughly a century and a half later
+(612 BCE, when Babylon and the Medes did in fact erase
+Nineveh so completely that Xenophon marched past its ruins
+two centuries later without learning its name). The two books
+stand in the Twelve as mercy's offer and its expiry, and the
+canon binds them a few scrolls apart. The fall is VERIFIED
+history; the pairing is the canon's own editorial act.
+
+**The broken acrostic (ch. 1).** Nahum's opening psalm runs
+the alphabet from *aleph* partway through *kaph* and breaks —
+whether by design (the acrostic itself overwhelmed by the
+oracle) or by damage in transmission, the form fails where
+Lamentations' held. VERIFIED as the text's state; the cause
+is the critics' open file.
+
+**"Behold, I am against you" (2:13; 3:5).** The formula God
+uses against his own false prophets (Ezek 13) is aimed twice
+at a city: "Behold, I am against you, declares the LORD of
+hosts." Nineveh is addressed as a harlot (3:4) and stripped in
+the oracle's rhetoric — the violence of the imagery is the
+book's standing difficulty, read as the rhetoric of the
+oppressed against an empire of documented cruelty (Assyria's
+own reliefs boast the atrocities Nahum answers) and charged
+as vengeance dressed as liturgy. Both readings are VERIFIED
+as receptions; the corpus files the book as written.
