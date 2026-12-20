@@ -106,3 +106,93 @@ ruling class):**
   the book's recurring weapon and is never scored as decoration.
 - The season ends on the decree, not the burning: the last
   sound is a foreign king's voice saying "Let him go up."
+
+## Trivia — the argued-over passages (retrofit R4)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Manasseh's pardon — this book only (33:11–13).** Carried to
+Babylon with hooks and bronze chains, Manasseh "humbled
+himself greatly" and prayed — "and God was moved by his
+entreaty and heard his plea and brought him again to
+Jerusalem." Kings knows nothing of it: there, Manasseh is the
+unforgiven cause of the fall (2 Kings 24:3–4). The two-witness
+mercy file's fullest form — one canon, one king, a pardon and
+a refusal, both canonical. The Greek tradition expanded the
+prayer into the Prayer of Manasseh, still in Orthodox
+liturgy. VERIFIED as the books' divergence; the corpus keeps
+both witnesses whole.
+
+**The singers go first (20:21–22).** Jehoshaphat appoints
+singers to march ahead of the army, singing the dedication
+refrain — "Give thanks to the LORD, for his steadfast love
+endures forever" — and the ambush of Judah's enemies begins
+"at the moment they began to sing." The corpus's Hesed file
+records this as its nearest narrative approach: the victory is
+assigned to the singing's timing — the refrain sung, the
+ground named in the congregation's voice, which is liturgy's
+way of narrating, not the narrator's. The closure stands; the
+approach is the closest the test ever came. VERIFIED as
+recorded at Psalms Unit 5 §5.
+
+**Hezekiah's irregular Passover (30:18–20).** The Passover is
+kept a month late (the second month, by the old provision),
+with many eating "who had not cleansed themselves," contrary
+to the rule. Hezekiah prays — "May the good LORD pardon
+everyone who sets his heart to seek God… though not according
+to the sanctuary's rules of cleanness" — "and the LORD heard
+Hezekiah and healed the people." A pardon granted across a
+purity violation, on the heart's direction as the criterion:
+Forgive bending the code it usually enforces, in the code's
+own book. VERIFIED as written, and filed in this corpus as the
+exception that proves the code knew its own purpose.
+
+**Uzziah's forehead (26:16–21).** Kings gives the leprous king
+two verses and no cause beyond the fact. Chronicles stages it:
+Uzziah, strong and proud, enters the temple to burn incense
+himself; eighty-one priests confront him; the leprosy breaks
+out on his forehead *while he is arguing*, in the house, before
+the incense altar — the diagnosis performed in public by the
+offended party. The expansion is Chronicles' signature work:
+the sin specified (usurped priesthood), the judgment located
+(on the forehead that wore the crown near the priest's own
+golden plate, Ex 28:36–38 — the correspondence is the
+commentators' observation, logged as such). VERIFIED as the
+books' difference in scale.
+
+**Eight or eighteen? (36:9).** Jehoiachin is eighteen at his
+accession in 2 Kings 24:8 and eight in this book's Masoretic
+text — this corpus's logged textual exception for Chronicles.
+Some Greek witnesses read eighteen here too; the Hebrew's
+eight is most simply a dropped digit in transmission (a yod,
+in the Hebrew numeral's written form). VERIFIED as a variant;
+the king's three-month reign is unaffected, and his release in
+Babylon closes both histories alike.
+
+**The exile as arrears (36:21).** Jeremiah's seventy years are
+recomputed as land-accounting: the land lay desolate "to
+fulfill the word of the LORD by the mouth of Jeremiah, until
+the land had enjoyed its Sabbaths… seventy years" — the exile
+as the sabbatical years Israel never let the land take,
+collected at once. Leviticus 26:34–35 had threatened exactly
+this arithmetic. The Chronicler closes his history by balancing
+Leviticus's books. VERIFIED as the text's own computation.
+
+**The Hebrew Bible's last word (36:22–23).** In the Jewish
+canon's ordering, Chronicles ends the whole Bible — and it
+ends mid-sentence, on Cyrus's decree: "Whoever is among you
+of all his people, may the LORD his God be with him. Let him
+go up." An unfinished sentence, an open door, a Persian king's
+permission as Scripture's final word (Ezra opens by repeating
+the decree, as if the canon itself re-reads it). VERIFIED as
+the ordering's fact in the Tanakh; the Christian canon's
+Malachi ending is a different editors' decision, and the two
+last words — a curse warned against, and "let him go up" —
+are both canonical, in different arrangements.
