@@ -74,3 +74,82 @@ alive, because the letter means them as witnesses. The season
 ends with the own-hand close: anathema and maranatha in the
 same breath, and "my love be with you all" as the last line,
 unsoftened and unexpanded.
+
+## Trivia — the argued-over passages (retrofit R7)
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such. The trivia
+reports what people have argued the text says; it never
+rewrites what the text says.*
+
+**Baptized for the dead (15:29).** "Otherwise, what do people
+mean by being baptized on behalf of the dead? If the dead are
+not raised at all, why are people baptized on their behalf?"
+— the New Testament's strangest verse, an argument for the
+resurrection from a practice Paul neither commands nor
+condemns and never mentions again. The interpretations number
+in the dozens (vicarious baptism in Corinth, baptism over
+graves, baptism motivated by dead loved ones); one living
+church practices the vicarious reading (the Latter-day
+Saints). The verse is VERIFIED; everything else about it is
+open, and the corpus counts the interpretations without
+joining them.
+
+**The silence passage (14:34–35).** "The women should keep
+silent in the churches" — the corpus's three standing questions
+(the close's file) include the textual one: in the Western
+witnesses (D, F, G and allies) the two verses stand *after*
+v. 40, displaced — the classic fingerprint of a marginal gloss
+that entered the text at different points in different copies.
+Against them stands 11:5, where women pray and prophesy in the
+assembly with heads covered, unrebuked. The displacement is
+VERIFIED in the witnesses; the interpolation case built on it
+is SPLIT; the verses' tension with ch. 11 is the text's own.
+
+**The earliest institution (11:23–25).** "For I received from
+the Lord what I also delivered to you" — Paul's account of the
+Lord's Supper is the first ever written, years before Mark's
+Gospel, delivered as received tradition. The words differ in
+detail from every Gospel's (Luke's are closest — he is Paul's
+companion in the tradition) — "This cup is the new covenant in
+my blood" against Mark's "This is my blood of the covenant."
+VERIFIED as the earliest record; the variants are the
+liturgy's raw material.
+
+**The creed in fifteen verses (15:3–8).** "For I delivered to
+you as of first importance what I also received: that Christ
+died for our sins in accordance with the Scriptures, that he
+was buried, that he was raised on the third day… and that he
+appeared to Cephas, then to the twelve… then to more than five
+hundred brothers at one time, most of whom are still alive,
+though some have fallen asleep." Form critics date the formula
+to within a few years of the crucifixion — the earliest
+datable Christian sentence. The 500 are named nowhere else;
+the "still alive" is an invitation to check, issued c. 55 CE
+and unanswerable now. VERIFIED as the text and its dating
+consensus.
+
+**The love chapter's address (ch. 13).** The canon's most
+wedding-read chapter was written as a rebuke to a church suing
+itself, factionalized, and drunk at the Lord's table — patience
+and kindness itemized against a congregation failing at both,
+set between two chapters about the spiritual gifts they were
+competing over. The wedding career is TRADITION's happiest
+extraction; the address is VERIFIED, and the chapter reads
+differently in Corinth than at the altar rail.
+
+**Two words in the vice list (6:9).** *Malakoi* and
+*arsenokoitai* — the second possibly Paul's own coinage, built
+from the Septuagint's Leviticus 18/20 wording ("whoever lies
+with a male as with a woman," *arsenos koitēn*) — have been
+translated across the centuries as everything from "effeminate"
+and "abusers of themselves with mankind" (KJV) to the modern
+versions' paired terms. The translation history is VERIFIED
+as the record of a genuine lexical difficulty (the word is
+rare enough that its range is argued from its parts); the
+corpus reports the difficulty and the history, and files its
+own rendering questions with the lexicographers.
