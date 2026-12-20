@@ -68,3 +68,64 @@ Eleven books closed (Genesis through First Kings); Second Kings in
 progress. The show coordination (autositcom lane) continues against
 the completed books in parallel; the Quran phase is a text-phase
 commission — no show commitment is recorded for it here.
+
+## NNT variant import — landed and UNWOUND on Robert's correction (Dec 20, 2026)
+
+Recorded so the episode is on the repo's own record, the same way
+the import was: on Dec 20, 2026, 00:52 EST, Robert directed
+"import new nnt stuff into bible2-4 etc" (main chat), and this
+lane imported the two NNT variant runs (MiMo v2.6 Pro, upstream
+`c50a65c`; Helium, upstream `1802c283`) into `nnt-variants/` as
+local commit `613eb69` — byte-identical, SHA-256 verified.
+Seconds after the original directive, Robert corrected it:
+"not 2 or 2.5 oops" — bible2 and bible2.5 are OUT of scope; the
+imports apply to bible3 and bible4 only. The correction reached
+this lane after the local commit landed; the commit was never
+pushed. **Unwind (same night): local reset to `dcf1417`;
+`nnt-variants/` removed; working tree verified clean — nothing
+of the import remains in the pending state or will push.** The
+unwound commit object survives in the local reflog only. The
+variants' in-scope homes are bible3 (Input B2/B3, imported) and
+bible4 (staged, per its own record). bible2's corpus, registry,
+and summaries were never touched by the import or the unwind.
+
+## Style directive — intensification (Robert, Dec 18, 2026, 11:24–11:25 PM EST)
+
+Robert's words: combine bible2 + the NNT framework into **bible3** and
+make it "extremely ten thousand times more extreme intense hilarious
+insane absurd dramatic cool awesome amazing emotional" — and "do the
+same with bible2 generation and editing, ten thousand times all those
+things."
+
+**Multiplier refinement (Robert, Dec 18, 2026, 11:33 PM EST, verbatim:
+"make bible2 1000x those things and bible 10,000x those things"):**
+**bible2 runs at 1,000×** (superseding the 10,000× figure in the 11:25 PM
+directive for this line) and **bible3 keeps the full 10,000×**. Same
+"those things" list, same fidelity boundary in both lines.
+
+**Naming (Robert, Dec 18, 2026, 11:54 PM EST, verbatim: "call the 1000x
+bible2 gen bible2.5"): the 1,000× generation of bible2 is named
+**bible2.5**.** The intensified generation/editing line — Colossians
+onward plus the R1–R7 retrofits, at the 1,000× register — carries the
+name bible2.5; the underlying disciplined corpus stays bible2. The two
+names are never conflated: bible2 is the corpus, bible2.5 is its
+intensified generation.
+
+Standing application in this lane, both lines:
+
+- **bible3** (combination plan: `docs/BIBLE3-PLAN.md`): the
+  intensification is the framing/apparatus/commentary layer's whole
+  register.
+- **bible2 itself:** from Colossians onward, all NEW generation carries
+  the intensified voice in its commentary surfaces — book closes, the
+  trivia layer, index framing. For the 50 completed books, the trivia
+  retrofit batches (R1–R7) are the editing pass: each retrofit already
+  reopens every completed book's summary, and the retrofitted trivia
+  carries the intensified register with it. No separate silent rewrite
+  of finished books.
+- **The fidelity boundary does not move, in either line:** §2
+  quotations and §3 rewrites keep their established disciplined form —
+  the source text stays as-is, §3 remains the only dialogue source,
+  disagreements stay data. The intensification lives in framing,
+  apparatus, commentary, and presentation, never inside the reduced
+  text.
