@@ -229,3 +229,13 @@ show can show a man named Onesimus arriving; it cannot tell
 the audience he is Philemon's slave); the letter from Laodicea
 is ordered and remains unread on screen. The season ends on
 the hand that writes "Remember my prison," and the grace.
+
+---
+
+## Alternate build (archived Dec 20, 2026, by Robert's ruling)
+
+A second complete build of this book — the bible2 main lane's
+2-unit Colossians of Dec 19, 2026 (commit `463f095`) — is
+archived as a named alternate at `books/colossians-alternate/`
+("Colossians (Lane Build)"), preserved in full, not discarded.
+This index's build remains the canonical one.
