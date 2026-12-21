@@ -12,9 +12,10 @@ directory was NOT a source — it stays gated and untouched.
 - `mimo-v2.6-pro.md` — **Input B variant B2**: the MiMo v2.6
   Pro NNT run (Dec 18, 2026, via the Bifrost gateway).
   SHA-256 `074126df7591e3e3efec6557fa108d90f568a4e281847aee71b1049936d26f7a`
-- `helium.md` — **Input B variant B3**: the Helium NNT run
-  (Dec 19, 2026, Gemini web app, Robert's signed-in account).
-  SHA-256 `1626c61348fca9b24f9bcfc9120ccb8098ecbcde67dc83db976556a2f50eea62`
+- `helium.md` — **REMOVED Dec 21, 2026** (was Input B variant
+  B3: the Helium NNT run, Dec 19, 2026, Gemini web app;
+  SHA-256 `1626c61348fca9b24f9bcfc9120ccb8098ecbcde67dc83db976556a2f50eea62`).
+  See the removal record below.
 - `SOURCE-README.md` — bible3's own `nnt/runs/README.md`,
   imported byte-identical as the source's own labeling of the
   two runs. SHA-256 `c9c3fa6f67403d92a0b7ff3485b6a36b0a8453dadf6a5ed64bd610389057a5ae`
@@ -37,3 +38,16 @@ Roster note (Dec 20, 2026): the going-forward NNT set is Neon
 roster and its section was removed from robertpelloni.com/NNT.
 Its run is preserved here as history — which is what a variants
 record is for.
+
+**Removal record (Dec 21, 2026).** The preservation above was
+superseded by Robert's extension ruling (main chat, Dec 21,
+2026 ~05:21 EST, widget-147462a1): "Remove helium.md from the
+bible2 + bible4 imports too" — following the same morning's
+removal of the B3 run from bible3 itself. `helium.md` is
+therefore REMOVED from this import. The removal is from the
+import, not from history: the file's hash is recorded above,
+and the source of record remains in the
+christocentric-wisdom-framework repo (`nnt/runs/helium.md` @
+`1802c283`). The standing preference recorded with the
+removals: only large flagship models in the NNT roster/runs.
+B2 (MiMo) stands; B1 canonical is untouched.
