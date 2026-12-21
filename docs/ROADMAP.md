@@ -233,3 +233,21 @@ as the path taken):
 Definitions' substance is unchanged — methods, register
 descriptions, guardrails, production records — and no
 built content anywhere is touched by this ruling.
+
+### Correction — multiplier figures (Dec 21, 2026)
+
+**Robert (main chat, Dec 21, 2026 ~06:39 EST, verbatim):
+"no idont want them multiplied again, bible2.5 = 1000x
+bible3= 10x more (slightly more) bible4 = 1million x more
+(a LOT more)."** This correction supersedes the
+multiplier-ruling application above. The corrected ladder,
+as recorded in each work's own docs:
+
+- **bible2.5 = 1000x** — the original figure, restored.
+- **bible3 = 10x more than bible2.5** ("slightly more").
+- **bible4 = 1,000,000x more than bible3** ("a LOT more").
+
+The raised figures (one billion x / one quintillion) stand
+in the section above as superseded history — the path
+taken, not erased. Definitions' substance unchanged; no
+built content touched.
