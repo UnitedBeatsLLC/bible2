@@ -188,6 +188,10 @@ the line, superseding the shorthand equations):
 - **bible4** = "one trillion times more extreme and modern
   and intnse and dramatic with nnt, extremely modern, set in
   the future, everyone is gay trans lesbian etc"
+  **Addendum (Robert, Dec 21, 2026 ~06:24 EST, verbatim):
+  "stories have robots and flying cars etc in bible4"** —
+  the future setting includes robots, flying cars, and the
+  like.
 
 Definitional-vs-production notes (each work's own docs carry
 its note in full): bible2 as built matches its definition —
