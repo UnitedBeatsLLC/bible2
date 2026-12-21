@@ -164,3 +164,41 @@ Standing application in this lane, both lines:
   disagreements stay data. The intensification lives in framing,
   apparatus, commentary, and presentation, never inside the reduced
   text.
+
+## Governing canon definitions (Robert, Dec 21, 2026)
+
+Robert's governing definitions of the four works (main chat,
+Dec 21, 2026 ~06:23 EST, verbatim — the identity record for
+the line, superseding the shorthand equations):
+
+- **bible2** = "break down to primitives and rewrite to make
+  sense, explaining things better and with trivia and
+  pointing out where meaning in original language (or
+  translation) is debated over or contested), so anyone can
+  easily understand it and it is as well written as it can be
+  as it is done "mathematically" or "statistically" and
+  unbiased way by a superintelligent machine."
+- **bible2.5** = "primitives broken down and rewrite to be
+  much more 1000x intense, extreme, dramatic, and awesome."
+- **bible3** = "bible2.5 * nnt (modernized retelling of each
+  story using same primitives applied to modern characters,
+  circumstances, and themes, mixing in lessons and rules from
+  NNT, maybe a little more extreme and modern and intense and
+  dramatic)."
+- **bible4** = "one trillion times more extreme and modern
+  and intnse and dramatic with nnt, extremely modern, set in
+  the future, everyone is gay trans lesbian etc"
+
+Definitional-vs-production notes (each work's own docs carry
+its note in full): bible2 as built matches its definition —
+the primitives method is its actual build. bible3 as built
+is the book-granularity NNT treatment over bible2 closes, not
+literally the modernized retelling its definition describes;
+the definition governs its identity, the production record
+stands as built, both labeled (see bible3's PINS.md).
+bible4's definition restores the trillion figure of its
+Dec 19 concept; the "bible3 x 10000" shorthand of Dec 21
+~05:36 stands noted as superseded shorthand in bible4's
+PRODUCTION-PLAN.md. No built content is regenerated or
+re-edited under these definitions without Robert's separate
+order.
