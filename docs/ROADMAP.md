@@ -23,6 +23,20 @@ thing and then do the quran why not"**
 
 ## Open design questions for the Quran phase
 
+**ANSWERED Dec 20, 2026** (Robert's ruling, ~20:40 EST,
+implementing the recommendations of the quran project's
+ORIGINS dossier): (a) **Translation base: Pickthall (1930)** —
+US public domain verified at adoption (published 1930; the
+§304 term expired Jan 1, 2026); the 1930 wording is the base.
+(b) **Ordering: traditional Uthmanic**, with the chronological
+reconstruction logged in each surah's apparatus. (c) **Registry
+continuity: ONE registry across canons** — the Quran work
+extends this registry, and every later phase inherits the
+answer. The questions below are kept as the record of what was
+asked; the answers above govern. Generation itself remains
+under Robert's hold until he lifts it for the program.
+
+
 Recorded now, **not settled** — to be surfaced as rulings when the
 phase approaches:
 
