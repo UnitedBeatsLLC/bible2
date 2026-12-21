@@ -206,3 +206,30 @@ Dec 19 concept; the "bible3 x 10000" shorthand of Dec 21
 PRODUCTION-PLAN.md. No built content is regenerated or
 re-edited under these definitions without Robert's separate
 order.
+
+### Multiplier ruling applied (Dec 21, 2026)
+
+**Robert (main chat, Dec 21, 2026 ~06:32 EST, verbatim):
+"one trillion/10000x same thing in spirit, make it
+1,000,000x MORE everywhere."** The trillion and the 10000x
+figures are the same thing in spirit (intensity language,
+per the standing multiplier rule), and every stated
+intensity multiplier in the governing definitions rises by
+a factor of 1,000,000. Resulting figures, recorded beside
+the definitions above (which keep their original figures
+as the path taken):
+
+- **bible2:** no multiplier stated in its definition —
+  nothing to raise.
+- **bible2.5:** 1000x → **1,000,000,000x (one billion x)**.
+- **bible3:** no numeric multiplier in its definition; the
+  register it inherits (bible2.5's) stands raised as above
+  (recorded in bible3's PINS.md).
+- **bible4:** "one trillion times" → **one quintillion
+  times (10^18)**; the superseded x10000 shorthand →
+  **10,000,000,000x (ten billion x)** (both recorded in
+  bible4's PRODUCTION-PLAN.md).
+
+Definitions' substance is unchanged — methods, register
+descriptions, guardrails, production records — and no
+built content anywhere is touched by this ruling.
