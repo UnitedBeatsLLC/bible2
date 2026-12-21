@@ -178,3 +178,76 @@ letter may have read it in a ruin, or never read it at all.
 **TRADITION** shading into **SPLIT** — filed here because the
 letter's survival, against its address's disappearance, is
 the kind of fact the trivia layer exists to keep visible.
+
+**The angel-worship genitive (2:18).** "Let no one disqualify
+you, insisting on asceticism and worship of angels" — the
+Greek is *thrēskeia tōn angelōn*, and a genitive can point
+either way. Objective: worship offered *to* angels, the
+reading the verse's own warning seems to want. Subjective:
+the worship angels themselves perform, which the visionary
+claims to join — a reading that stopped being a grammarian's
+toy when the Qumran *Songs of the Sabbath Sacrifice* turned up
+a community liturgy built to sing *with* the angels, in the
+right calendar, in visionary participation. On the second
+reading the opponent is not an angel-worshipper but an
+angel-imitator, and the letter's sneer at "taking his stand on
+visions" lands differently. Two millennia of commentators
+divide on a two-letter case ending. **SPLIT.**
+
+**The circumcision made without hands (2:11–12).** In one
+breath the letter spiritualizes circumcision — "made without
+hands," "the circumcision of Christ" — and welds it to baptism:
+"buried with him in baptism, in which you were also raised."
+Paedobaptist readers have marched on this verse for centuries:
+if baptism stands where circumcision stood, and circumcision
+was given to infants, the covenant sign's new form belongs to
+infants too. Credobaptist readers answer that the weld runs
+the other way — the circumcision here is defined precisely by
+what no hand and no infant rite can do, and the burial is
+"through faith" (2:12), which an infant cannot profess. The
+verse is a proof-text conscript in a war it predates by a
+millennium and a half, and both armies quote the same twelve
+words. **SPLIT.**
+
+**The conditional (1:23).** "…if indeed you continue in the
+faith, stable and steadfast, not shifting from the hope of the
+gospel." A small *ei ge* — *if indeed* — carrying the whole
+weight of the perseverance wars. Reformed readers file it as
+the classic warning-form: the truly elect *will* continue, and
+the conditional is how continuance is described from inside a
+life. Arminian and Wesleyan readers file it as a real
+condition on a real outcome: reconciliation (1:22) holds for
+those who continue, and shifting is possible or the warning
+warns of nothing. The letter offers no adjudication; it just
+leaves the hinge audible — *if indeed* — in the middle of its
+most cosmic paragraph, two verses after "all things" were
+reconciled. **SPLIT**, and the split is over what kind of
+sentence a warning is.
+
+**Luke the beloved physician (4:14).** The canon's only
+mention of Luke's profession, dropped in a greetings list —
+and the foundation of one of scholarship's most charming dead
+ends. In 1882 W. K. Hobart argued, from a catalogue of medical
+vocabulary shared by Luke-Acts and the Greek physicians, that
+the third gospel's author was medically trained: *The Medical
+Language of St. Luke*, hundreds of terms deep. Henry Cadbury's
+1920s demolition — the same vocabulary saturates the Septuagint,
+Josephus, and every educated writer of the age — is the
+standard verdict now: Hobart proved Luke was literate, not
+that he was a doctor. The verse itself is **VERIFIED** as the
+record: a Luke, beloved, a physician, standing in Paul's
+circle at the letter's close. Everything built on it is
+**TRADITION** — the evangelist's guild patronage, the
+artist-Luke of later legend — accreted onto one adjective and
+one noun in a farewell list.
+
+*Count note (Dec 21, 2026): this alternate's trivia stood at
+eight entries against the canonical build's twelve. Robert's
+ruling on his own earlier instruction — "'Make both 12' most
+plausibly means bringing the lane alternate's trivia up to 12
+entries too — four new entries to author" (Dec 21, 2026) — is
+executed above: the angel-worship genitive (2:18), the
+circumcision made without hands (2:11–12), the conditional
+(1:23), and Luke the beloved physician (4:14) are the four,
+authored for this build. Both builds now stand at twelve. The
+canonical build is untouched.*
