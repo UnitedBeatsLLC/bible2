@@ -1,7 +1,27 @@
 # Proposed sequence — phase 3: the other famous holy books
 
 **Status: DRAFT for Robert's ruling, prepared Dec 16, 2026 at planning
-pace. Nothing here is authorized work yet.** Robert's direction
+pace. Nothing here is authorized work yet.**
+
+**Update Dec 20, 2026:** Robert directed the ORIGINS program —
+"origins of all other holy books? build into projects please" —
+and the origins layer is now BUILT for the verified set: Quran ·
+Tao Te Ching · Bhagavad Gita · Dhammapada · Analects · Upanishads
+· Mahabharata · Ramayana · Vedas · Buddhist sutras · Talmud ·
+plus the Sumerian/cuneiform corpus. Each is staged as its own
+repo (robertpelloni/<book>) with an ORIGINS.md dossier (origin,
+language and witnesses, public-domain translation candidates,
+the base-text ruling Robert owes, entry into the generations)
+as founding document — see the holy-books section of
+~/workspace/inventory/project-repo-map.md. The set above differs
+from this draft's proposed order: the Book of Mormon, Guru
+Granth Sahib, and Avesta selections remain THIS draft's
+proposals (not in the Dec 20 verified set, not staged), and the
+modern translations proposed in the table below are superseded
+for staging purposes by the dossiers' public-domain candidates
+of record. Generation runs remain under Robert's Dec 20 hold;
+the per-book base rulings are collected in the dossiers and in
+the Dec 20 report to main. Robert's direction
 (Dec 16, 2026): "then do other famous holy books" — following the
 complete Bible (phase 1) and the Quran (phase 2), same five-section
 reduction method throughout.
