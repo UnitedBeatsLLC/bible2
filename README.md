@@ -340,3 +340,14 @@ full thing and then do the quran why not" — sets the full canon as
 the mandate, with the Quran as the successor work after Revelation.
 See `docs/ROADMAP.md` for the recorded direction and the Quran
 phase's open design questions (held open, not settled).
+
+## Origins layer (added Dec 20, 2026)
+
+`docs/ORIGINS.md` carries an origins entry for each of the 66
+books (tradition/authorship, era, language, earliest witnesses,
+translation-base note), and `docs/GROUPINGS.md` treats the
+collections themselves — the Old Testament's groupings and the
+Tanakh's, the New Testament's, and the grouping level of the
+other corpora in the holy-books program (Quran, Sumerian
+corpus, Hindu texts, Buddhist sutras, Taoist/Confucian texts,
+Talmud), whose per-book dossiers live in their own repos.
