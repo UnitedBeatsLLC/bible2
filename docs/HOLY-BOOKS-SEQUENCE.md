@@ -66,3 +66,18 @@ adaptations are proven on story first.
   commentary's tales, Jataka tales generally) count as part of the
   book or as its first commentary — a §2/§4 boundary ruling.
 - Additions Robert may name: this list is a proposal, not a canon.
+
+## The generational pattern generalized (Dec 21, 2026)
+
+Robert's ruling (main chat, Dec 21, 2026 ~05:37 EST, verbatim):
+"quran/all = quran/all2, 2.5, 3, 4" — every work in the
+program gets the bible line's full generational chain: its 2
+(the reduction treatment; the ladder repos in production are
+their lines' 2), its 2.5 (the whole base generated fresh at
+the 1,000× register), its 3 (= 2.5 x NNT), its 4 (= 3 x 10000,
+the parodic amplification, openly labeled). The generations
+for all fourteen lines are registered in the program registry
+(`project-repo-map.md`, holy-books ladder section) as
+registered-only names; repos materialize as the queue
+dictates, each generation slotting behind its own base work's
+completion. The base queue order is unchanged.
