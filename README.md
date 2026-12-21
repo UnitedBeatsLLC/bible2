@@ -341,6 +341,24 @@ the mandate, with the Quran as the successor work after Revelation.
 See `docs/ROADMAP.md` for the recorded direction and the Quran
 phase's open design questions (held open, not settled).
 
+**Latest state (Dec 21, 2026):** the canon is COMPLETE — 66 of 66
+books, closed Dec 20, 2026, and the primitive registry closed with
+it (27 additions beyond the seed set; the set's sufficiency across
+all 66 books is the reduction program's final finding).
+`THE-HOLIER-BIBLE.md` has been regenerated to the completed
+canon, and the GitHub Release "The Holier Bible"
+(`the-holier-bible-v1`) carries the completed-canon edition
+statement, its tag retargeted to the completed tree. The NNT
+variant runs (MiMo v2.6 Pro, Helium) are preserved under
+`nnt-variants/` as a variants record — B1 (Muse Wonder) remains
+the canonical apparatus, and nothing was re-based. The Quran
+phase's design questions are ANSWERED (see `docs/ROADMAP.md`):
+Pickthall (1930) as base, traditional Uthmanic ordering, one
+primitive registry across canons. **The complete text is
+published at
+https://robertpelloni.com/bible2/full-text/** (index, all 66
+book pages, and the Master Summary).
+
 ## Origins layer (added Dec 20, 2026)
 
 `docs/ORIGINS.md` carries an origins entry for each of the 66
