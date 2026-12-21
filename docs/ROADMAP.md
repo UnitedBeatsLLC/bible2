@@ -125,6 +125,27 @@ name bible2.5; the underlying disciplined corpus stays bible2. The two
 names are never conflated: bible2 is the corpus, bible2.5 is its
 intensified generation.
 
+**Scope ruling (Robert, Dec 21, 2026 ~05:35 EST, verbatim):
+"bible2.5 = whole bible2 all books generated at 1000x more
+extreme, intense, dramatic, awesome, inspiring, modern,
+Bible-y."** The naming note above is thereby completed, not
+replaced: the Dec 18 note named the line and pointed at the
+material generated inside bible2 (Colossians onward + the
+retrofits); the Dec 21 ruling settles what the standalone
+work IS — **all 66 books of bible2, generated fresh at the
+1,000× register** (the scope question's option (b): fresh
+generation, not an extraction or re-housing of the material
+inside bible2). His words are the register spec: *more
+extreme, intense, dramatic, awesome, inspiring, modern,
+Bible-y*. bible2.5 is staged as its own work
+(robertpelloni/bible2.5) under the Dec 21, 2026 general
+generation authorization; its slot in the production queue
+stands after bible5 and before the mid shelf (the bible-line
+generations complete before the program turns to the mid
+shelf). The §3 fence stands for bible2 itself: bible2's
+disciplined text is not edited by this ruling — bible2.5 is a
+separate work generated from it.
+
 Standing application in this lane, both lines:
 
 - **bible3** (combination plan: `docs/BIBLE3-PLAN.md`): the
