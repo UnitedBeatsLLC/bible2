@@ -81,3 +81,41 @@ for all fourteen lines are registered in the program registry
 registered-only names; repos materialize as the queue
 dictates, each generation slotting behind its own base work's
 completion. The base queue order is unchanged.
+
+## Series architecture — "The Bible Pre-Trilogy" (Robert's ruling, Dec 26, 2026)
+
+Robert's framing, recorded in his words: **"The Bible
+Pre-Trilogy" — the Old Testament is actually the 4th in a
+series that was planned that way all along.**
+
+How the set's numbering and order present under this
+architecture:
+
+- The series does not begin at the Old Testament. **Three
+  volumes — the Pre-Trilogy, books 1, 2, and 3 — precede
+  it**, and **the Old Testament stands as book 4** of the
+  series.
+- The New Testament and everything after it keep their
+  places after book 4; nothing already built is renumbered,
+  retitled, or reordered in the text. This note records the
+  architecture the series presents under; it is a
+  series-plan and framing record, not a revision of any
+  canon text.
+- The Pre-Trilogy volumes (books 1–3) are planned volumes
+  of the series: their place in the order is fixed by this
+  ruling — before the Old Testament — and their content is
+  Robert's to define when the series reaches them. No
+  content for books 1–3 is asserted, drafted, or implied by
+  this note.
+- Presentation rule for the set (covers, title pages,
+  series listings, and the collection as it is designed):
+  the series order is presented as Pre-Trilogy 1–3 →
+  Old Testament (book 4) → New Testament → the generational
+  works in their ladder order, so a reader meeting the set
+  meets the architecture first and the familiar canon in
+  its series position.
+
+*Documentation/framing only, per Robert's instruction
+(Dec 26, 2026): no canon text rewritten to force the
+architecture, and nothing in the gated staging tree was
+touched in recording it.*
