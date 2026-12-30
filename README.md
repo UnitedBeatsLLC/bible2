@@ -2,6 +2,29 @@
 
 Robert Pelloni's project to take the Bible apart and put it back together so it makes sense.
 
+## Current status (Dec 29, 2026)
+
+**COMPLETE — released and published.** The canon stands at
+66 of 66 books: 325 narrative units, 873,260 words, every
+book with its trivia layer (VERIFIED / SPLIT / TRADITION).
+GitHub Release: *The Holier Bible* (`the-holier-bible-v1`,
+regenerated to the completed canon Dec 21, 2026). Published
+in full at https://robertpelloni.com/bible2/ and
+https://robertpelloni.com/bible2/full-text/. The family
+since grown from this corpus: Bible 2.5 (staged), Bible 3
+(complete; regeneration on 2.5 ruled Dec 29, 2026), the
+Modernized Retelling (in production, paused), Bible 4
+(staged), Bible 5 (staged, public), and the two Condensed
+editions (parallel; Genesis calibrated). Series note: the
+Old Testament stands as book 4 of the series — three
+Pre-Trilogy volumes precede it (Robert's ruling, Dec 26,
+2026; see `docs/HOLY-BOOKS-SEQUENCE.md`). Print editions
+are on HOLD until revenue/lift. A work of United Beats
+Technology Company (United Beats LLC).
+
+*The charter below (Method and Rules) is the founding text
+of Dec 16, 2026 and stands verbatim.*
+
 ## What this is
 
 The Bible is a library written across centuries by many hands. bible2 reduces it to
@@ -341,7 +364,7 @@ the mandate, with the Quran as the successor work after Revelation.
 See `docs/ROADMAP.md` for the recorded direction and the Quran
 phase's open design questions (held open, not settled).
 
-**Latest state (Dec 21, 2026):** the canon is COMPLETE — 66 of 66
+**Latest state (Dec 21, 2026 — superseded by the Dec 29, 2026 status above):** the canon is COMPLETE — 66 of 66
 books, closed Dec 20, 2026, and the primitive registry closed with
 it (27 additions beyond the seed set; the set's sufficiency across
 all 66 books is the reduction program's final finding).
